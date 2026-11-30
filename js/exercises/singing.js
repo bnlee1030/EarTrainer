@@ -3,7 +3,8 @@ import { h, clear, scoreBar, timers, toast } from '../ui.js';
 import { tonicNear, noteName, INTERVALS, DIATONIC_SEMIS, pick, randInt, mod } from '../theory.js';
 import { playSeq, playNote, now, stopAll, ac } from '../audio.js';
 import { record, getSettings, adaptivePick } from '../storage.js';
-import { staffEl, withDisplayAccidentals } from '../staff.js';
+import { withDisplayAccidentals } from '../staff.js';
+import { scoreEl } from '../engrave.js';
 import { generateMelody } from '../melody.js';
 import { PitchTracker, centsOff } from '../pitch.js';
 import { KEY_FIELDS, sessionKey, playCadence, degLabel, voiceCenter } from './common.js';
@@ -12,10 +13,10 @@ const IV = Object.fromEntries(INTERVALS.map((i) => [i.semis, i]));
 
 const ex = {
   id: 'singing',
-  title: 'Sight Singing',
-  icon: '🎤',
+  title: 'Vocal Drills',
+  icon: '',
   category: 'Singing',
-  desc: 'Sing melodies from notation, scale degrees, intervals or matched pitches — graded with your mic.',
+  desc: 'Sing scale degrees, intervals, matched pitches or short melodies; graded through the microphone.',
   defaults: {
     task: 'melody', mode: 'major', keyChoice: 'random', changeEvery: 1, length: 5, motion: 'stepwise', range: 'octave', chromatic: false,
     degreeSet: 'diatonic', intervals: [2, 3, 4, 5, 7, 12], ivDir: 'mixed', octaveFree: true, tolerance: 35, hold: 300, cadence: true, showDegrees: false,
@@ -62,7 +63,7 @@ const ex = {
       const { key, changed } = sessionKey(s, session);
       const tonic = tonicNear(key, voiceCenter());
       const mel = generateMelody(key, tonic, { length: s.length, motion: s.motion, range: s.range, chromatic: s.chromatic });
-      const notes = mel.map((n, i) => ({ ...n, dur: i === mel.length - 1 ? 'h' : 'q' }));
+      const notes = mel.map((n, i) => ({ ...n, mi: 0, ticks: i === mel.length - 1 ? 24 : 12 }));
       return {
         kind: 'melody', key, tonic, notes, i: 0, results: [],
         prompt: `${changed ? 'New key: ' : 'Key: '}${key.label} — sing the melody`,
@@ -111,7 +112,7 @@ const ex = {
       const midi = randInt(c - 6, c + 8);
       return {
         kind: 'single', notes: [{ midi }], i: 0, results: [],
-        prompt: 'Sing back the note you hear', big: '👂', target() { return this.notes[this.i]; },
+        prompt: 'Sing back the note you hear', big: '?', target() { return this.notes[this.i]; },
         intro: () => playNote(midi, now(), 1.5),
         refs: [['Play again', () => playNote(midi, now(), 1.5)]],
         item: () => 'match',
@@ -124,9 +125,9 @@ const ex = {
         const disp = withDisplayAccidentals(task.key, task.notes.map((n, i) => ({
           ...n,
           color: task.results[i] === true ? 'var(--good)' : task.results[i] === false ? 'var(--bad)' : null,
-          label: s.showDegrees ? degLabel(n.semis) : null,
+          lyric: s.showDegrees ? degLabel(n.semis) : null,
         })));
-        clear(visual).append(staffEl(disp, { key: task.key, clef, spacing: 40, highlight: task.i < task.notes.length ? task.i : -1 }));
+        clear(visual).append(scoreEl({ key: task.key, clef, measures: [disp], barlines: false, highlight: task.i < task.notes.length ? task.i : -1 }));
         big.textContent = '';
       } else {
         clear(visual);
@@ -147,7 +148,7 @@ const ex = {
       clear(controls).append(...task.refs.map(([l, fn]) => btn(l, () => { stopAll(); fn(); })));
       clear(actions).append(
         btn(task.kind === 'melody' ? 'Skip note' : 'Give up', () => advance(false)),
-        btn('New →', newTask, 'primary'),
+        btn('New', newTask, 'primary'),
       );
       drawTask();
       task.intro();
@@ -173,7 +174,7 @@ const ex = {
       score.add(all);
       feedbackEl.className = 'feedback ' + (all ? 'good' : 'bad');
       const secs = ((performance.now() - task.started) / 1000).toFixed(1);
-      feedbackEl.textContent = task.kind === 'melody' ? `${good}/${task.notes.length} notes in ${secs}s` : all ? `✓ Nice! ${task.reveal || ''}` : `It was this note ${task.reveal || ''}`;
+      feedbackEl.textContent = task.kind === 'melody' ? `${good} of ${task.notes.length} notes, in ${secs} s.` : all ? `In tune. ${task.reveal || ''}` : `The note was ${task.reveal || 'this one'}.`;
       if (all && task.kind === 'melody') { stopAll(); playSeq(task.notes.map((n) => n.midi), now() + 0.2, 0.45); }
       T.set(newTask, all ? (task.kind === 'melody' ? 3200 : 1100) : 2400);
     }
@@ -182,7 +183,7 @@ const ex = {
     function onPitch(p) {
       const t = performance.now();
       if (p.midi == null) {
-        noteEl.textContent = p.gated ? '🔈' : '–';
+        noteEl.textContent = p.gated ? '…' : '–';
         needle.style.opacity = 0.2;
         holdStart = null;
         needRelease = false;
@@ -220,13 +221,13 @@ const ex = {
       const tgt = task && task.i < task.notes.length ? task.target().midi : (trace.findLast?.((x) => x.m)?.m ?? 60);
       const range = 7;
       const y = (m) => H / 2 - ((m - tgt) / range) * (H / 2);
-      g.strokeStyle = cs.getPropertyValue('--border'); g.lineWidth = 1;
+      g.strokeStyle = cs.getPropertyValue('--faint'); g.lineWidth = 1;
       for (let k = -range; k <= range; k++) { g.globalAlpha = k === 0 ? 0 : 0.5; g.beginPath(); g.moveTo(0, y(tgt + k)); g.lineTo(W, y(tgt + k)); g.stroke(); }
       g.globalAlpha = 1;
-      g.fillStyle = cs.getPropertyValue('--good'); g.globalAlpha = 0.25;
+      g.fillStyle = cs.getPropertyValue('--ink'); g.globalAlpha = 0.07;
       g.fillRect(0, y(tgt + s.tolerance / 100), W, y(tgt - s.tolerance / 100) - y(tgt + s.tolerance / 100));
       g.globalAlpha = 1;
-      g.strokeStyle = cs.getPropertyValue('--accent'); g.lineWidth = 3; g.beginPath();
+      g.strokeStyle = cs.getPropertyValue('--ink'); g.lineWidth = 2.5; g.beginPath();
       let pen = false;
       for (const p of trace) {
         if (p.m == null) { pen = false; continue; }
@@ -247,7 +248,7 @@ const ex = {
         toast('Microphone permission needed');
       }
     }
-    const startBtn = h('button', { class: 'btn primary big start-btn', onclick: () => { startBtn.remove(); startMic(); } }, '🎤 Start (enable microphone)');
+    const startBtn = h('button', { class: 'btn primary big start-btn', onclick: () => { startBtn.remove(); startMic(); } }, 'Begin — enable the microphone');
     actions.append(h('p', { class: 'muted' }, 'Tip: use headphones so the app doesn’t hear its own reference notes. Set your voice range in global Settings.'), startBtn);
 
     return () => { T.clear(); stopAll(); if (tracker) tracker.stop(); };

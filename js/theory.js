@@ -34,9 +34,20 @@ export function parseName(name) {
   return { letter, acc, pc: mod(LETTER_PC[letter] + acc, 12) };
 }
 
+/** Church modes: scale + degree of the parent major scale it starts on. */
+export const MODES = {
+  major: { scale: MAJOR, parent: 0, name: 'major' },
+  minor: { scale: NAT_MINOR, parent: 5, name: 'minor' },
+  dorian: { scale: [0, 2, 3, 5, 7, 9, 10], parent: 1, name: 'Dorian' },
+  phrygian: { scale: [0, 1, 3, 5, 7, 8, 10], parent: 2, name: 'Phrygian' },
+  lydian: { scale: [0, 2, 4, 6, 7, 9, 11], parent: 3, name: 'Lydian' },
+  mixolydian: { scale: [0, 2, 4, 5, 7, 9, 10], parent: 4, name: 'Mixolydian' },
+  locrian: { scale: [0, 1, 3, 5, 6, 8, 10], parent: 6, name: 'Locrian' },
+};
+
 export function makeKey(name, mode = 'major') {
   const p = parseName(name);
-  return { name, mode, letter: p.letter, tonicPc: p.pc, scale: mode === 'major' ? MAJOR : NAT_MINOR, label: `${name} ${mode}` };
+  return { name, mode, letter: p.letter, tonicPc: p.pc, scale: MODES[mode].scale, label: `${name} ${MODES[mode].name}` };
 }
 
 export function randomKey(mode = 'major', exclude) {
@@ -82,7 +93,16 @@ const SEMI_TO_DEG = {
 /** Spell an absolute midi note relative to a key (chromatic notes get sensible spellings). */
 export function spellInKey(key, midi) {
   const semis = mod(midi - key.tonicPc, 12);
-  const [d, alt] = SEMI_TO_DEG[key.mode][semis];
+  let d, alt;
+  if (SEMI_TO_DEG[key.mode]) [d, alt] = SEMI_TO_DEG[key.mode][semis];
+  else {
+    d = key.scale.indexOf(semis);
+    alt = 0;
+    if (d < 0) {
+      const up = key.scale.indexOf(mod(semis + 1, 12));
+      if (up >= 0) { d = up; alt = -1; } else { d = key.scale.indexOf(mod(semis - 1, 12)); alt = 1; }
+    }
+  }
   const s = spellDegree(key, d, alt);
   return spelledNote(midi, s.letter, s.acc);
 }

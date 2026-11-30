@@ -2,35 +2,38 @@
 import { h, clear, scoreBar, timers } from '../ui.js';
 import { stopAll, ac, now } from '../audio.js';
 import { record } from '../storage.js';
-import { METERS, generateRhythm, rhythmSVG, playRhythm, events } from '../rhythm.js';
+import { METERS, generateRhythm, playRhythm, events, rhythmEvents } from '../rhythm.js';
+import { scoreEl } from '../engrave.js';
+import { LEVELS } from './rhythmdict.js';
 
 const ex = {
   id: 'rhythmtap',
   title: 'Rhythm Tapping',
   icon: '👏',
   category: 'Rhythm',
-  desc: 'Read a rhythm (or echo one you hear) and tap it in time. Timing graded to the millisecond.',
-  defaults: { meter: '4/4', level: 2, measures: 2, tempo: 80, mode: 'read', metronome: true, tolerance: 110, offset: 0 },
+  desc: 'Read a rhythm (or echo one you hear) and tap it in time; graded to the millisecond.',
+  defaults: { meter: '4/4', level: 2, measures: 2, tempo: 80, mode: 'read', metronome: true, tolerance: 110, offset: 0, takadimi: true },
   settings: [
     { key: 'mode', label: 'Mode', type: 'seg', options: [['read', 'Read & tap'], ['echo', 'Hear & echo']] },
     { key: 'meter', label: 'Time signature', type: 'seg', options: Object.keys(METERS).map((k) => [k, k]) },
-    { key: 'level', label: 'Difficulty', type: 'select', options: [[1, '1 · Quarters & halves'], [2, '2 · Eighths'], [3, '3 · Dotted & rests'], [4, '4 · Sixteenths'], [5, '5 · Syncopation'], [6, '6 · Triplets']] },
+    { key: 'level', label: 'Difficulty', type: 'select', options: LEVELS },
+    { key: 'takadimi', label: 'Show Takadimi syllables (ta-di, ta-ka-di-mi, ta-ki-da)', type: 'toggle' },
     { key: 'measures', label: 'Measures', type: 'number', min: 1, max: 4 },
     { key: 'tempo', label: 'Tempo (beats/min)', type: 'number', min: 40, max: 160, step: 5 },
     { key: 'metronome', label: 'Metronome while tapping', type: 'toggle' },
     { key: 'tolerance', label: 'Timing window (± ms)', type: 'number', min: 40, max: 200, step: 10 },
     { key: 'offset', label: 'Latency compensation (ms)', type: 'number', min: -150, max: 250, step: 5, help: 'If you are always graded "late" while on the beat, increase this (Bluetooth headphones need ~150–250).' },
   ],
-  mount(root, s) {
+  mount(root, s, opts = {}) {
     const T = timers();
     const score = scoreBar();
     const m = METERS[s.meter];
     let target, taps = [], expected = [], phase = 'idle', window0 = null, audio0 = 0, perf0 = 0;
 
     const promptEl = h('div', { class: 'prompt' });
-    const notation = h('div', { class: 'visual rhythm-box' });
+    const notation = h('div', { class: 'visual' });
     const beatsEl = h('div', { class: 'beats' });
-    const pad = h('button', { class: 'tap-pad', 'aria-label': 'Tap' }, 'TAP');
+    const pad = h('button', { class: 'tap-pad', 'aria-label': 'Tap' }, 'tap');
     const feedbackEl = h('div', { class: 'feedback' });
     const actions = h('div', { class: 'controls' });
     root.append(h('div', { class: 'quiz' }, score.el, promptEl, notation, beatsEl, pad, feedbackEl, actions));
@@ -48,7 +51,7 @@ const ex = {
     };
     document.addEventListener('keydown', onKey);
 
-    function showNotation(colors) { notation.innerHTML = rhythmSVG(target, { meter: s.meter, colors }); }
+    function showNotation(colors) { clear(notation).append(scoreEl({ clef: 'perc', time: m.sig, measures: rhythmEvents(target, s.meter, colors, s.takadimi) })); }
     function beatDots(n) { clear(beatsEl); for (let i = 0; i < n; i++) beatsEl.append(h('span', { class: 'bdot' + (i % m.beats === 0 ? ' down' : '') })); }
     function lightBeats(start, beatSec, n, offset = 0) {
       for (let i = 0; i < n; i++) T.at(start + i * beatSec, () => { [...beatsEl.children].forEach((d, k) => d.classList.toggle('on', k === (i + offset) % beatsEl.children.length)); });
@@ -56,13 +59,13 @@ const ex = {
 
     function newQuestion() {
       T.clear(); stopAll();
-      target = generateRhythm(s.meter, s.level, s.measures);
+      target = opts.generate ? opts.generate() : generateRhythm(s.meter, s.level, s.measures);
       phase = 'idle'; taps = [];
       clear(feedbackEl); feedbackEl.className = 'feedback';
-      if (s.mode === 'read') { showNotation(); promptEl.textContent = 'Press Go, listen to the count-in, then tap the rhythm.'; }
-      else { notation.innerHTML = '<div class="muted center">Listen, then echo it back after the second count-in.</div>'; promptEl.textContent = 'Echo mode'; }
+      if (s.mode === 'read') { showNotation(); promptEl.innerHTML = 'Read & tap <small>— press Go, listen to the count-in, then tap (or speak and tap) the rhythm</small>'; }
+      else { notation.innerHTML = '<p class="caption center">Listen, then echo it back after the second count-in.</p>'; promptEl.textContent = 'Echo'; }
       beatDots(m.beats);
-      clear(actions).append(btn('▶ Go', run, 'primary'), btn('Preview', () => { stopAll(); playRhythm(target, s.meter, s.tempo); }), btn('New', newQuestion));
+      clear(actions).append(btn('Go', run, 'primary'), btn('Preview', () => { stopAll(); playRhythm(target, s.meter, s.tempo); }), btn('New', newQuestion));
     }
 
     function run() {
@@ -103,18 +106,18 @@ const ex = {
       const extras = taps.filter((tt, i) => !used.has(i) && tt >= window0).length;
       const hits = res.filter((r) => r !== 'miss').length;
       const perfect = hits === expected.length && extras === 0;
-      record(ex.id, `L${s.level}`, perfect);
+      record(opts.recordId || ex.id, opts.recordId ? 'rhythm' : `L${s.level}`, perfect);
       score.add(perfect);
       // colour notes (rests keep default)
       let k = 0;
-      const colors = events(target).map((e) => (e.rest ? null : { good: 'var(--good)', ok: 'var(--warn)', miss: 'var(--bad)' }[res[k++]]));
+      const colors = events(target).map((e) => (e.rest ? null : { good: null, ok: 'var(--warn)', miss: 'var(--bad)' }[res[k++]]));
       showNotation(colors);
       const mean = offsets.length ? Math.round((offsets.reduce((a, b) => a + b, 0) / offsets.length) * 1000) : 0;
       const spread = offsets.length ? Math.round(Math.sqrt(offsets.reduce((a, b) => a + (b * 1000 - mean) ** 2, 0) / offsets.length)) : 0;
       feedbackEl.className = 'feedback ' + (perfect ? 'good' : 'bad');
-      feedbackEl.innerHTML = `${perfect ? '✓ ' : ''}${hits}/${expected.length} notes hit${extras ? `, ${extras} extra tap${extras > 1 ? 's' : ''}` : ''}<br><small>Average ${Math.abs(mean)} ms ${mean >= 0 ? 'late' : 'early'} · consistency ±${spread} ms</small>`;
-      promptEl.textContent = 'Green = tight, amber = loose, red = missed.';
-      clear(actions).append(btn('↻ Try again', run), btn('Hear it', () => { stopAll(); playRhythm(target, s.meter, s.tempo); }), btn('Next →', newQuestion, 'primary'));
+      feedbackEl.innerHTML = `${hits} of ${expected.length} notes in time${extras ? `, ${extras} extra tap${extras > 1 ? 's' : ''}` : ''}<br><small>Average ${Math.abs(mean)} ms ${mean >= 0 ? 'late' : 'early'} · consistency ±${spread} ms</small>`;
+      promptEl.innerHTML = 'Result <small>— black: in time · brown: loose · red: missed</small>';
+      clear(actions).append(btn('Try again', run), btn('Hear it', () => { stopAll(); playRhythm(target, s.meter, s.tempo); }), btn('Next', newQuestion, 'primary'));
     }
 
     newQuestion();

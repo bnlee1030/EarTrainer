@@ -106,7 +106,7 @@ export function scoreBar() {
   let n = 0, c = 0, streak = 0, best = 0;
   const render = () => {
     const pct = n ? Math.round((100 * c) / n) : 0;
-    el.innerHTML = `<span><b>${c}</b>/${n}</span><span>${pct}%</span><span title="streak">🔥 ${streak}${best > streak ? ` <small>(best ${best})</small>` : ''}</span>`;
+    el.textContent = n ? `(${c} of ${n} · ${pct}% · run of ${streak}${best > streak ? `, best ${best}` : ''})` : '';
   };
   render();
   return { el, add(ok) { n++; if (ok) { c++; streak++; best = Math.max(best, streak); } else streak = 0; render(); } };
@@ -140,9 +140,9 @@ export function runQuiz(root, def, s) {
   const controls = h('div', { class: 'controls' });
   const choicesEl = h('div', { class: 'choices' });
 
-  const replayBtn = h('button', { class: 'btn', onclick: () => q && q.play() }, '↻ Replay');
+  const replayBtn = h('button', { class: 'btn', onclick: () => q && q.play() }, 'Replay');
   const refBox = h('span', { class: 'refs' });
-  const nextBtn = h('button', { class: 'btn primary', onclick: () => next() }, 'Next →');
+  const nextBtn = h('button', { class: 'btn primary', onclick: () => next() }, 'Next');
 
   controls.append(replayBtn, refBox, nextBtn);
   root.append(h('div', { class: 'quiz' }, score.el, promptEl, visualEl, slotsEl, controls, feedbackEl, choicesEl));
@@ -181,7 +181,7 @@ export function runQuiz(root, def, s) {
     clear(visualEl); if (q.visual) visualEl.append(q.visual);
     clear(refBox); (q.refs || []).forEach((r) => refBox.append(h('button', { class: 'btn', onclick: r.fn }, r.label)));
     feedbackEl.textContent = ''; feedbackEl.className = 'feedback';
-    nextBtn.textContent = 'Skip →';
+    nextBtn.textContent = 'Skip';
     renderChoices(); renderSlots();
     (q.start || q.play)();
   }
@@ -222,10 +222,10 @@ export function runQuiz(root, def, s) {
     const ans = Array.from({ length: q.parts }, (_, i) => partLabel(i)).join(' – ');
     feedbackEl.innerHTML = '';
     feedbackEl.className = 'feedback ' + (ok ? 'good' : 'bad');
-    feedbackEl.append(ok ? '✓ Correct! ' : '✗ Answer: ', q.parts > 1 || !ok ? h('b', {}, ans) : '', q.reveal ? h('span', { class: 'reveal' }, ' ', q.reveal()) : '');
+    feedbackEl.append(ok ? 'Correct. ' : 'The answer: ', q.parts > 1 || !ok ? h('b', {}, ans) : '', q.reveal ? h('span', { class: 'reveal' }, ' ', q.reveal()) : '');
     if (getSettings().sounds && ok && !q.onDone) blip(true);
     const extra = q.onDone ? q.onDone(ok) || 0 : 0;
-    nextBtn.textContent = 'Next →';
+    nextBtn.textContent = 'Next';
     if (ok && getSettings().autoAdvance) T.set(next, 900 + extra);
   }
 
@@ -238,7 +238,7 @@ export function runQuiz(root, def, s) {
   document.addEventListener('keydown', onKey);
 
   // Wait for a tap before first playback (browsers require a gesture for audio).
-  const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); next(); } }, '▶ Start');
+  const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); next(); } }, 'Begin');
   choicesEl.append(start);
 
   return () => { T.clear(); stopAll(); document.removeEventListener('keydown', onKey); };

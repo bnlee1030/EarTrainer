@@ -3,7 +3,8 @@ import { h, clear, scoreBar, timers } from '../ui.js';
 import { tonicNear, spellInKey, mod } from '../theory.js';
 import { playSeq, playNote, now, stopAll, ac } from '../audio.js';
 import { record, getSettings } from '../storage.js';
-import { staffEl, withDisplayAccidentals } from '../staff.js';
+import { withDisplayAccidentals } from '../staff.js';
+import { scoreEl } from '../engrave.js';
 import { keyboard } from '../keyboard.js';
 import { generateMelody } from '../melody.js';
 import { KEY_FIELDS, sessionKey, playCadence, degLabel } from './common.js';
@@ -11,7 +12,7 @@ import { KEY_FIELDS, sessionKey, playCadence, degLabel } from './common.js';
 const ex = {
   id: 'dictation',
   title: 'Melodic Dictation',
-  icon: '✍️',
+  icon: '',
   category: 'Dictation',
   desc: 'Hear a melody after a cadence and write it down on the keyboard; see it on the staff.',
   defaults: { mode: 'major', keyChoice: 'random', changeEvery: 1, length: 5, motion: 'stepwise', range: 'octave', chromatic: false, tempo: 80, firstGiven: true, cadence: true, showDegrees: true },
@@ -49,11 +50,11 @@ const ex = {
         const sp = spellInKey(key, m);
         let color = null;
         if (checked) color = m === melody[i]?.midi ? 'var(--good)' : 'var(--bad)';
-        return { ...sp, dur: 'q', color, label: s.showDegrees ? degLabel(mod(m - tonic, 12)) : null };
+        return { ...sp, ticks: 12, mi: 0, color, lyric: s.showDegrees ? degLabel(mod(m - tonic, 12)) : null };
       });
       const disp = withDisplayAccidentals(key, notes);
-      for (let i = input.length; i < melody.length; i++) disp.push({ rest: true, color: 'var(--faint)' });
-      clear(staffBox).append(staffEl(disp, { key, clef: 'treble', spacing: 36 }));
+      for (let i = input.length; i < melody.length; i++) disp.push({ ticks: 12, placeholder: true, current: i === input.length && !checked });
+      clear(staffBox).append(scoreEl({ key, clef: 'treble', measures: [disp], barlines: false, endBar: input.length >= melody.length ? 'final' : 'none' }));
     }
 
     function newQuestion() {
@@ -68,7 +69,7 @@ const ex = {
       clear(feedbackEl); feedbackEl.className = 'feedback';
       clear(answerBox);
       clear(controls).append(
-        btn('↻ Melody', () => { stopAll(); playMelody(); }),
+        btn('Melody', () => { stopAll(); playMelody(); }),
         btn('Cadence', () => { stopAll(); playCadence(key); }),
         btn('Tonic', () => { stopAll(); playNote(tonic, now(), 1); }),
       );
@@ -92,11 +93,11 @@ const ex = {
 
     function updateActions() {
       clear(actions);
-      if (checked) { actions.append(btn('Next →', newQuestion, 'primary')); return; }
+      if (checked) { actions.append(btn('Next', newQuestion, 'primary')); return; }
       actions.append(
-        btn('⌫ Undo', () => { if (input.length > (s.firstGiven ? 1 : 0)) { input.pop(); drawInput(); updateActions(); } }),
+        btn('Undo', () => { if (input.length > (s.firstGiven ? 1 : 0)) { input.pop(); drawInput(); updateActions(); } }),
         btn('Clear', () => { input = s.firstGiven ? [melody[0].midi] : []; drawInput(); updateActions(); }),
-        h('button', { class: 'btn primary', disabled: input.length < melody.length, onclick: check }, 'Check ✓'),
+        h('button', { class: 'btn primary', disabled: input.length < melody.length, onclick: check }, 'Check'),
       );
     }
 
@@ -112,20 +113,20 @@ const ex = {
       score.add(all);
       drawInput();
       feedbackEl.className = 'feedback ' + (all ? 'good' : 'bad');
-      feedbackEl.textContent = all ? '✓ Perfect!' : `${right}/${melody.length} notes correct. Correct melody:`;
+      feedbackEl.textContent = all ? 'Perfect.' : `${right} of ${melody.length} notes correct. The melody was:`;
       if (!all) {
-        const notes = withDisplayAccidentals(key, melody.map((n) => ({ ...n, dur: 'q', label: degLabel(n.semis), color: 'var(--good)' })));
-        clear(answerBox).append(staffEl(notes, { key, spacing: 36 }));
+        const notes = withDisplayAccidentals(key, melody.map((n) => ({ ...n, ticks: 12, mi: 0, lyric: degLabel(n.semis) })));
+        clear(answerBox).append(scoreEl({ key, clef: 'treble', measures: [notes], barlines: false }));
         clear(controls).append(
-          btn('↻ Correct', () => { stopAll(); playMelody(); }),
-          btn('↻ Yours', () => { stopAll(); playSeq(input, now(), 60 / s.tempo); }),
+          btn('Hear melody', () => { stopAll(); playMelody(); }),
+          btn('Hear yours', () => { stopAll(); playSeq(input, now(), 60 / s.tempo); }),
         );
       }
       updateActions();
       if (all && getSettings().autoAdvance) T.set(newQuestion, 1800);
     }
 
-    const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); newQuestion(); } }, '▶ Start');
+    const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); newQuestion(); } }, 'Begin');
     actions.append(start);
     return () => { T.clear(); stopAll(); };
   },

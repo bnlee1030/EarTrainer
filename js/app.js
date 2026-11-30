@@ -1,9 +1,10 @@
-import { h, clear, openExSettings, settingsForm, modal, toast } from './ui.js';
+import { h, clear, openExSettings, settingsForm, toast } from './ui.js';
 import { getSettings, saveSettings, getExSettings, getStats, streakDays, resetStats, exportAll, importAll } from './storage.js';
 import { preloadPiano, setVolume, unlockAudio, pianoStatus, playChord, now } from './audio.js';
 import { DEGREE_NUM, INTERVALS, CHORDS, SCALES } from './theory.js';
 import { mountTools } from './exercises/tools.js';
 import { cellLabel } from './rhythm.js';
+import { UNITS } from './curriculum.js';
 
 import degrees from './exercises/degrees.js';
 import progressions from './exercises/progressions.js';
@@ -16,22 +17,27 @@ import pitchdiff from './exercises/pitchdiff.js';
 import rhythmdict from './exercises/rhythmdict.js';
 import rhythmtap from './exercises/rhythmtap.js';
 import singing from './exercises/singing.js';
+import progressive from './exercises/progressive.js';
 
-const EXERCISES = [degrees, progressions, dictation, intervals, chords, scales, rhythmdict, rhythmtap, singing, notenames, pitchdiff];
-const CATEGORIES = ['Functional hearing', 'Dictation', 'Intervals & chords', 'Rhythm', 'Singing', 'Pitch'];
+// Order = numbering in the table of contents.
+const PARTS = [
+  ['Functional Hearing', [degrees, progressions]],
+  ['Sight Singing', [progressive, singing]],
+  ['Dictation', [dictation, rhythmdict]],
+  ['Intervals, Chords & Scales', [intervals, chords, scales]],
+  ['Rhythm', [rhythmtap]],
+  ['Pitch', [notenames, pitchdiff]],
+];
+const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI'];
 
 const app = document.getElementById('app');
-const titleEl = document.getElementById('title');
 const backBtn = document.getElementById('back');
 const gearBtn = document.getElementById('gear');
+const pageno = document.getElementById('pageno');
+const plate = document.getElementById('plate');
 let cleanup = null;
-
-function applyTheme() {
-  const t = getSettings().theme;
-  if (t === 'auto') document.documentElement.removeAttribute('data-theme');
-  else document.documentElement.setAttribute('data-theme', t);
-}
 
 function setNav(active) {
   document.querySelectorAll('.tabbar a').forEach((a) => a.classList.toggle('on', a.dataset.tab === active));
@@ -40,39 +46,61 @@ function setNav(active) {
 function accuracy(id) {
   const e = getStats().ex[id];
   if (!e || !e.n) return null;
-  const r = e.recent.length ? e.recent : [];
+  const r = e.recent;
   return { n: e.n, pct: Math.round((100 * r.reduce((a, b) => a + b, 0)) / Math.max(1, r.length)) };
 }
 
+function totalAnswers() { return Object.values(getStats().ex).reduce((a, e) => a + e.n, 0); }
+
+function titleBlock(num, title, sub, meta) {
+  return h('div', { class: 'title-block' },
+    num ? h('div', { class: 'num' }, num) : null,
+    h('h1', {}, title),
+    sub ? h('div', { class: 'sub' }, h('span', { class: 'sub-l' }, `(${sub})`)) : null,
+    meta ? h('div', { class: 'meta' }, meta) : null);
+}
+
 function renderHome() {
-  titleEl.textContent = 'Ear Trainer';
+  pageno.textContent = '';
   const st = getStats();
   const today = st.days[new Date().toISOString().slice(0, 10)];
-  app.append(h('div', { class: 'hero' },
-    h('div', { class: 'hero-stat' }, h('b', {}, streakDays()), h('span', {}, 'day streak')),
-    h('div', { class: 'hero-stat' }, h('b', {}, today ? today.n : 0), h('span', {}, 'answers today')),
-    h('div', { class: 'hero-stat' }, h('b', {}, today && today.n ? Math.round((100 * today.c) / today.n) + '%' : '–'), h('span', {}, 'today’s accuracy')),
-  ));
-  for (const cat of CATEGORIES) {
-    const list = EXERCISES.filter((e) => e.category === cat);
-    app.append(h('h2', { class: 'cat' }, cat));
-    app.append(h('div', { class: 'grid' }, list.map((e) => {
+  const streak = streakDays();
+  app.append(h('div', { class: 'frontis' },
+    h('h1', {}, 'Ear Trainer'),
+    h('p', { class: 'sub' }, '(Complete Studies in Aural Skills)'),
+    h('div', { class: 'rule' }),
+    h('p', { class: 'stats' }, `${streak} day${streak === 1 ? '' : 's'} in a row · today ${today ? today.n : 0} answers${today && today.n ? `, ${Math.round((100 * today.c) / today.n)}% correct` : ''}`)));
+  app.append(h('div', { class: 'contents-h' }, 'Contents'));
+  let n = 0;
+  for (const [part, list] of PARTS) {
+    const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, part));
+    const toc = h('div', { class: 'toc' });
+    for (const e of list) {
       const acc = accuracy(e.id);
-      return h('a', { class: 'card ex-card', href: '#/ex/' + e.id },
-        h('div', { class: 'ex-icon' }, e.icon),
-        h('div', { class: 'ex-text' }, h('h3', {}, e.title), h('p', {}, e.desc)),
-        acc ? h('span', { class: 'badge' + (acc.pct >= 85 ? ' good' : acc.pct < 60 ? ' bad' : '') }, acc.pct + '%') : null);
-    })));
+      toc.append(h('a', { href: '#/ex/' + e.id },
+        h('div', { class: 'toc-line' },
+          h('span', { class: 'toc-num' }, ROMAN[n++] + '.'),
+          h('span', { class: 'toc-title' }, e.title),
+          h('span', { class: 'toc-dots' }),
+          h('span', { class: 'toc-pct' + (acc ? (acc.pct >= 85 ? ' good' : acc.pct < 60 ? ' bad' : '') : '') }, acc ? acc.pct + '%' : '—')),
+        h('div', { class: 'toc-desc' }, e.desc)));
+    }
+    sec.append(toc);
+    app.append(sec);
   }
+  app.append(h('p', { class: 'caption center', style: { marginTop: '22px' } }, 'Figures at the right show your recent accuracy in each study.'));
 }
 
 function renderExercise(id) {
   const ex = byId[id];
   if (!ex) { location.hash = '#/'; return; }
-  titleEl.textContent = ex.title;
+  const idx = EXERCISES.indexOf(ex);
+  pageno.textContent = String(idx + 1);
   backBtn.hidden = false;
   gearBtn.hidden = false;
   let s = getExSettings(ex.id, ex.defaults);
+  const acc = accuracy(ex.id);
+  app.append(titleBlock(ROMAN[idx] + '.', ex.title, ex.desc, acc ? `(${acc.n} answered · ${acc.pct}% recently)` : null));
   const host = h('div', { class: 'ex-host' });
   app.append(host);
   const mount = () => { if (cleanup) cleanup(); clear(host); cleanup = ex.mount(host, s); };
@@ -82,14 +110,19 @@ function renderExercise(id) {
 
 function itemLabel(exId, key) {
   const [a, b] = String(key).split(':');
-  if (exId === 'intervals') return INTERVALS[Number(key)]?.short || key;
+  if (exId === 'intervals') return INTERVALS[Number(key)]?.name || key;
   if (exId === 'chords') return CHORDS[key]?.name || key.replace('inv', 'Inversion ');
   if (exId === 'scales') return SCALES[key]?.name || key;
+  if (exId === 'notenames') return ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'][Number(key)] || key;
   if (exId === 'progressions' && b != null) return `${b} (${a})`;
   if (exId === 'rhythmdict') return cellLabel(key);
   if (exId === 'rhythmtap') return 'Level ' + String(key).slice(1);
-  if (exId === 'notenames') return ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'][Number(key)] || key;
   if ((exId === 'degrees' || exId === 'dictation') && b != null) return `${DEGREE_NUM[Number(b)]} (${a})`;
+  if (exId === 'progressive') {
+    if (a === 'deg') return `Melody note ${DEGREE_NUM[Number(b)]}`;
+    if (a === 'unit') return `Unit ${ROMAN[Number(b)]}: ${UNITS[Number(b)]?.title}`;
+    return { pattern: 'Tonal patterns', improv: 'Improvisation', rhythm: 'Rhythm reading' }[a] || key;
+  }
   if (exId === 'singing') {
     const p = String(key).split(':');
     if (p[0] === 'deg') return `Degree ${DEGREE_NUM[Number(p[2])]} (${p[1]})`;
@@ -101,70 +134,75 @@ function itemLabel(exId, key) {
 }
 
 function renderStats() {
-  titleEl.textContent = 'Progress';
+  pageno.textContent = 'B';
+  app.append(titleBlock('B.', 'Progress', 'a record of practice'));
   const st = getStats();
-  // last 14 days activity
   const days = [];
   for (let i = 13; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = d.toISOString().slice(0, 10); days.push({ k, v: st.days[k]?.n || 0, d }); }
   const max = Math.max(10, ...days.map((d) => d.v));
-  app.append(h('section', { class: 'card' }, h('h3', {}, 'Last 14 days'),
-    h('div', { class: 'bars' }, days.map((d) => h('div', { class: 'barcol', title: `${d.k}: ${d.v}` }, h('div', { class: 'barfill', style: { height: `${(d.v / max) * 100}%` } }), h('span', {}, d.d.getDate()))))));
-  for (const ex of EXERCISES) {
+  app.append(h('section', { class: 'card' }, h('h3', {}, 'The last fourteen days'),
+    h('div', { class: 'bars' }, days.map((d) => h('div', { class: 'barcol', title: `${d.k}: ${d.v}` }, h('div', { class: 'barfill', style: { height: `${(d.v / max) * 100}%` } })))),
+    h('div', { class: 'barlabels' }, days.map((d) => h('span', {}, d.d.getDate())))));
+  EXERCISES.forEach((ex, i) => {
     const e = st.ex[ex.id];
-    if (!e) continue;
+    if (!e) return;
     const items = Object.entries(e.items).map(([k, v]) => ({ k, n: v.n, acc: v.r.reduce((a, b) => a + b, 0) / v.r.length })).sort((a, b) => a.acc - b.acc);
     app.append(h('section', { class: 'card' },
-      h('div', { class: 'row-between' }, h('h3', {}, `${ex.icon} ${ex.title}`), h('button', { class: 'chip', onclick: () => { if (confirm(`Reset stats for ${ex.title}?`)) { resetStats(ex.id); route(); } } }, 'Reset')),
-      h('p', { class: 'muted' }, `${e.n} answered · ${Math.round((100 * e.c) / e.n)}% all-time · ${accuracy(ex.id)?.pct ?? '–'}% recent`),
+      h('div', { class: 'row-between' }, h('h3', {}, `${ROMAN[i]}. ${ex.title}`), h('button', { class: 'chip', onclick: () => { if (confirm(`Reset the record for ${ex.title}?`)) { resetStats(ex.id); route(); } } }, 'reset')),
+      h('p', { class: 'caption' }, `${e.n} answered · ${Math.round((100 * e.c) / e.n)}% overall · ${accuracy(ex.id)?.pct ?? '–'}% recently`),
       h('div', { class: 'items' }, items.map((it) => h('div', { class: 'item-row' },
         h('span', { class: 'item-name' }, itemLabel(ex.id, it.k)),
-        h('div', { class: 'item-bar' }, h('div', { style: { width: `${it.acc * 100}%`, background: it.acc >= 0.85 ? 'var(--good)' : it.acc >= 0.6 ? 'var(--warn)' : 'var(--bad)' } })),
+        h('div', { class: 'item-bar' }, h('div', { style: { width: `${it.acc * 100}%`, background: it.acc >= 0.6 ? 'var(--ink)' : 'var(--bad)' } })),
         h('span', { class: 'item-pct' }, `${Math.round(it.acc * 100)}%`)))),
     ));
-  }
-  if (!Object.keys(st.ex).length) app.append(h('p', { class: 'muted center' }, 'No answers yet — go practise!'));
+  });
+  if (!Object.keys(st.ex).length) app.append(h('p', { class: 'caption center' }, 'Nothing recorded yet.'));
 }
 
 function renderSettings() {
-  titleEl.textContent = 'Settings';
+  pageno.textContent = 'C';
+  app.append(titleBlock('C.', 'Settings', 'sound, notation and voice'));
   const s = { ...getSettings() };
   const schema = [
-    { key: 'instrument', label: 'Instrument', type: 'select', options: [['piano', 'Grand piano (samples)'], ['synthpiano', 'Piano (synth, offline)'], ['epiano', 'Electric piano'], ['organ', 'Organ'], ['strings', 'Strings'], ['sine', 'Sine wave']] },
+    { key: 'instrument', label: 'Instrument', type: 'select', options: [['piano', 'Grand piano (sampled)'], ['synthpiano', 'Piano (synthesised, offline)'], ['epiano', 'Electric piano'], ['organ', 'Organ'], ['strings', 'Strings'], ['sine', 'Sine tone']] },
     { key: 'volume', label: 'Volume', type: 'number', min: 0, max: 1.5, step: 0.05, fmt: (v) => Math.round(v * 100) + '%' },
-    { key: 'a4', label: 'Tuning (A4 Hz)', type: 'number', min: 415, max: 466, step: 1 },
+    { key: 'a4', label: 'Tuning (A4 in Hz)', type: 'number', min: 415, max: 466, step: 1 },
     { key: 'accidentals', label: 'Note names', type: 'seg', options: [['sharp', 'C♯'], ['flat', 'D♭'], ['both', 'C♯/D♭']] },
-    { key: 'degreeLabels', label: 'Scale degree labels', type: 'seg', options: [['numbers', '1 ♭3 5'], ['solfege', 'Do Me Sol'], ['both', 'Both']] },
-    { key: 'voiceRange', label: 'Voice range (singing)', type: 'seg', options: [['low', 'Low (bass/bari)'], ['mid', 'Mid (tenor/alto)'], ['high', 'High (soprano)']] },
-    { key: 'autoAdvance', label: 'Auto-advance after a correct answer', type: 'toggle' },
-    { key: 'sounds', label: 'Right/wrong feedback sounds', type: 'toggle' },
-    { key: 'theme', label: 'Theme', type: 'seg', options: [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']] },
+    { key: 'degreeLabels', label: 'Scale-degree labels', type: 'seg', options: [['numbers', '1 ♭3 5'], ['solfege', 'Do Me Sol'], ['both', 'Both']] },
+    { key: 'voiceRange', label: 'Voice (sets clef and register for singing)', type: 'seg', options: [['low', 'Bass / baritone'], ['mid', 'Tenor / alto'], ['high', 'Soprano']] },
+    { key: 'autoAdvance', label: 'Continue automatically after a correct answer', type: 'toggle' },
+    { key: 'sounds', label: 'Right / wrong signal tones', type: 'toggle' },
   ];
-  app.append(h('section', { class: 'card' }, settingsForm(schema, s, () => { saveSettings(s); setVolume(s.volume); applyTheme(); preloadPiano(); })));
+  app.append(h('section', { class: 'card' }, settingsForm(schema, s, () => { saveSettings(s); setVolume(s.volume); preloadPiano(); })));
   app.append(h('section', { class: 'card' }, h('h3', {}, 'Sound check'),
-    h('p', { class: 'muted' }, 'Piano samples: ', pianoStatus()),
-    h('button', { class: 'btn', onclick: () => { unlockAudio(); playChord([60, 64, 67, 72], now(), 1.5); } }, '▶ Play test chord')));
-  app.append(h('section', { class: 'card' }, h('h3', {}, 'Data'),
+    h('p', { class: 'caption' }, 'Piano samples: ', pianoStatus()),
+    h('div', { class: 'controls', style: { marginTop: '8px' } }, h('button', { class: 'btn', onclick: () => { unlockAudio(); playChord([48, 60, 64, 67, 72], now(), 1.8); } }, 'Play a chord'))));
+  app.append(h('section', { class: 'card' }, h('h3', {}, 'Your data'),
     h('div', { class: 'controls' },
       h('button', { class: 'btn', onclick: () => {
         const blob = new Blob([JSON.stringify(exportAll())], { type: 'application/json' });
-        const a = h('a', { href: URL.createObjectURL(blob), download: 'eartrainer-backup.json' }); a.click();
+        h('a', { href: URL.createObjectURL(blob), download: 'eartrainer-backup.json' }).click();
       } }, 'Export backup'),
       h('label', { class: 'btn' }, 'Import backup', h('input', { type: 'file', accept: '.json', hidden: true, onchange: async (e) => {
         try { importAll(JSON.parse(await e.target.files[0].text())); toast('Imported'); route(); } catch (err) { toast('Import failed'); }
       } })),
-      h('button', { class: 'btn danger', onclick: () => { if (confirm('Erase ALL progress?')) { resetStats(); toast('Progress erased'); } } }, 'Reset all progress'))));
-  app.append(h('p', { class: 'muted center small' }, 'Piano samples: Salamander Grand Piano (CC-BY 3.0, Alexander Holm).'));
+      h('button', { class: 'btn danger', onclick: () => { if (confirm('Erase ALL progress?')) { resetStats(); toast('Progress erased'); } } }, 'Erase progress'))));
+  app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano (CC-BY 3.0).'));
 }
 
 function renderTools() {
-  titleEl.textContent = 'Tools';
-  cleanup = mountTools(app);
+  pageno.textContent = 'A';
+  app.append(titleBlock('A.', 'Tools', 'piano, drone, metronome and tuner'));
+  const host = h('div');
+  app.append(host);
+  cleanup = mountTools(host);
 }
 
 function route() {
   if (cleanup) { cleanup(); cleanup = null; }
   clear(app);
   backBtn.hidden = true; gearBtn.hidden = true;
+  plate.textContent = `E.T. ${String(totalAnswers()).padStart(4, '0')}`;
   window.scrollTo(0, 0);
   const hash = location.hash.replace(/^#\/?/, '');
   const [page, arg] = hash.split('/');
@@ -178,9 +216,7 @@ function route() {
 backBtn.onclick = () => { location.hash = '#/'; };
 window.addEventListener('hashchange', route);
 document.addEventListener('pointerdown', function first() { unlockAudio(); preloadPiano(); document.removeEventListener('pointerdown', first); }, { once: true });
-applyTheme();
-route();
+// Notation is drawn with the music font, so wait for it before the first render.
+(document.fonts ? Promise.race([document.fonts.load('40px Bravura'), new Promise((r) => setTimeout(r, 1500))]) : Promise.resolve()).then(route);
 
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-
-export { modal };
