@@ -22,7 +22,7 @@ function conductor(beats) {
   const P = { 1: [[46, 78]], 2: [[46, 78], [62, 22]], 3: [[46, 80], [80, 50], [50, 16]], 4: [[46, 80], [14, 50], [80, 50], [50, 16]] }[beats] || [[46, 78], [62, 22]];
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 92 92'); svg.setAttribute('class', 'conduct');
+  svg.setAttribute('viewBox', '0 0 100 92'); svg.setAttribute('class', 'conduct');
   const pts = [...P, P[0]];
   const path = document.createElementNS(ns, 'path');
   let d = `M${pts[0][0]} ${pts[0][1]}`;
