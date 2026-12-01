@@ -163,18 +163,18 @@ main#app { flex: 1; }
 .visual { display: flex; flex-direction: column; gap: 4px; }
 .visual:empty { display: none; }
 .score-wrap { width: 100%; }
-svg.score { display: block; max-width: 100%; height: auto; overflow: visible; }
-svg.score .m { font-family: var(--music); fill: var(--ink); }
-svg.score .ink { stroke: var(--ink); }
-svg.score .inkf { fill: var(--ink); }
-svg.score .tempo { font-family: var(--serif); font-weight: 700; fill: var(--ink); }
-svg.score .tempo-n { font-family: var(--serif); fill: var(--ink); }
-svg.score .mno { font-family: var(--serif); font-style: italic; fill: var(--ink); }
-svg.score .lyric { font-family: var(--serif); font-style: italic; fill: var(--ink); }
-svg.score .lyric2 { font-family: var(--serif); fill: var(--ink-2); letter-spacing: .02em; }
-svg.score .hl { fill: var(--hl); }
-svg.score .ph { fill: none; stroke: var(--faint); stroke-dasharray: 3 3; }
-svg.score .ph.cur { stroke: var(--ink); stroke-dasharray: none; stroke-width: 1.2; }
+svg.engraving { font-style: normal; display: block; max-width: 100%; height: auto; overflow: visible; }
+svg.engraving .m { font-family: var(--music); fill: var(--ink); font-style: normal; font-weight: normal; font-synthesis: none; }
+svg.engraving .ink { stroke: var(--ink); }
+svg.engraving .inkf { fill: var(--ink); }
+svg.engraving .tempo { font-family: var(--serif); font-weight: 700; fill: var(--ink); }
+svg.engraving .tempo-n { font-family: var(--serif); fill: var(--ink); }
+svg.engraving .mno { font-family: var(--serif); font-style: italic; fill: var(--ink); }
+svg.engraving .lyric { font-family: var(--serif); font-style: italic; fill: var(--ink); }
+svg.engraving .lyric2 { font-family: var(--serif); fill: var(--ink-2); letter-spacing: .02em; }
+svg.engraving .hl { fill: var(--hl); }
+svg.engraving .ph { fill: none; stroke: var(--faint); stroke-dasharray: 3 3; }
+svg.engraving .ph.cur { stroke: var(--ink); stroke-dasharray: none; stroke-width: 1.2; }
 .caption { font-style: italic; font-size: 14px; color: var(--ink-2); }
 .caption.bad { color: var(--bad); }
 

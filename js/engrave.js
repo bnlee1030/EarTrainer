@@ -359,7 +359,7 @@ export function engrave(opts) {
   });
   const height = yCursor - 1.2 * sp;
   const W = opts.justify === false ? Math.ceil(maxEnd + 2) : width;
-  svg.push(`<svg class="score" viewBox="0 0 ${fmt(W)} ${fmt(height)}" width="${fmt(W)}" height="${fmt(height)}" xmlns="http://www.w3.org/2000/svg">${svgBody}</svg>`);
+  svg.push(`<svg class="engraving" viewBox="0 0 ${fmt(W)} ${fmt(height)}" width="${fmt(W)}" height="${fmt(height)}" xmlns="http://www.w3.org/2000/svg">${svgBody}</svg>`);
   return svg.join('');
 }
 

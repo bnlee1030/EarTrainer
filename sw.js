@@ -1,5 +1,5 @@
 // Offline support: app shell cached on install; samples & fonts cached at runtime.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png',
   'fonts/Bravura.woff2', 'fonts/OldStandard-Regular.woff2', 'fonts/OldStandard-Italic.woff2', 'fonts/OldStandard-Bold.woff2',
