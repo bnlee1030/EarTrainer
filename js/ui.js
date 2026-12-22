@@ -234,7 +234,9 @@ export function runQuiz(root, def, s) {
     if (getSettings().sounds && ok && !q.onDone) blip(true);
     const extra = q.onDone ? q.onDone(ok) || 0 : 0;
     nextBtn.textContent = 'Next';
-    if (ok && getSettings().autoAdvance) T.set(next, 900 + extra);
+    // q.advance: a quick drill that also moves on once a retried question has been answered correctly
+    const solved = ok || (q.advance && s.onWrong !== 'reveal');
+    if (solved && getSettings().autoAdvance) T.set(next, (q.advance || 900) + extra);
   }
 
   const onKey = (e) => {

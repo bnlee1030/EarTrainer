@@ -5,6 +5,8 @@ import { playNote, playSeq, now, stopAll } from '../audio.js';
 import { adaptivePick } from '../storage.js';
 import { degLabel, degSub, KEY_FIELDS, sessionKey, playCadence } from './common.js';
 
+const CADENCE_STEP = 0.5; // seconds per cadence chord; the target follows on the next beat
+
 const SETS = {
   triad: (m) => [0, m === 'minor' ? 3 : 4, 7],
   lower: (m) => DIATONIC_SEMIS[m].slice(0, 5),
@@ -39,7 +41,7 @@ const ex = {
   desc: 'Hear a cadence, then name the scale degree of each note (Functional Ear Trainer style).',
   defaults: {
     mode: 'major', keyChoice: 'random', changeEvery: 10, cadence: 'I-IV-V-I', cadenceAlways: true,
-    degreeSet: 'diatonic', custom: [0, 4, 7], notes: 1, octaves: 1, tempo: 80, resolve: true, onWrong: 'retry', adaptive: true,
+    degreeSet: 'diatonic', custom: [0, 4, 7], notes: 1, octaves: 1, tempo: 80, resolution: false, onWrong: 'retry', adaptive: true,
   },
   settings: [
     ...KEY_FIELDS,
@@ -50,7 +52,7 @@ const ex = {
     { key: 'notes', label: 'Notes per question', type: 'number', min: 1, max: 6 },
     { key: 'octaves', label: 'Range (octaves)', type: 'number', min: 1, max: 3 },
     { key: 'tempo', label: 'Note tempo (bpm)', type: 'number', min: 40, max: 160, step: 5, when: (s) => s.notes > 1 },
-    { key: 'resolve', label: 'Play resolution to tonic after answering', type: 'toggle' },
+    { key: 'resolution', label: 'Play resolution to tonic after answering', type: 'toggle' },
     ON_WRONG,
     { key: 'adaptive', label: 'Adaptive (practise weak degrees more)', type: 'toggle' },
   ],
@@ -74,7 +76,7 @@ const ex = {
           notes.push({ semis, midi });
         }
         const step = 60 / s.tempo;
-        const playNotes = (t = now()) => { stopAll(); return playSeq(notes.map((n) => n.midi), t, step, step * 0.95); };
+        const playNotes = (t = now()) => playSeq(notes.map((n) => n.midi), t, step, step * 0.95);
         const q = {
           key, parts: notes.length,
           prompt: changed ? `New key: ${key.label}` : `Key: ${key.label}`,
@@ -83,17 +85,18 @@ const ex = {
           itemFor: (v) => `${key.mode}:${v}`,
           start: () => {
             stopAll();
-            if (s.cadenceAlways || changed) { const t = playCadence(key, s.cadence); playNotes(t + 0.5); }
+            if (s.cadenceAlways || changed) { playNotes(playCadence(key, s.cadence, now(), CADENCE_STEP)); }
             else playNotes();
           },
-          play: () => playNotes(),
+          play: () => { stopAll(); playNotes(); },
           refs: [
-            { label: 'Cadence', fn: () => { stopAll(); playCadence(key, s.cadence); } },
+            { label: 'Cadence', fn: () => { stopAll(); playCadence(key, s.cadence, now(), CADENCE_STEP); } },
             { label: 'Tonic', fn: () => { stopAll(); playNote(tonic, now(), 1.2); } },
           ],
           playChoice: (v, i) => { stopAll(); playNote(notes[i].midi - notes[i].semis + v, now(), 0.7); },
+          advance: 500,
           onDone: () => {
-            if (!s.resolve) return 0;
+            if (!s.resolution) return 0;
             const last = notes[notes.length - 1];
             const path = resolution(last.midi, last.semis, key.mode);
             stopAll();

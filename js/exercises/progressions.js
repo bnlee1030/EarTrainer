@@ -60,13 +60,14 @@ const ex = {
         const ids = generate(pool, key.mode, s.length, s.startTonic && pool.includes(key.mode === 'major' ? 'I' : 'i'), s.endTonic);
         const voiced = voiceProgression(key, ids);
         const step = 60 / s.tempo;
-        const play = (t = now()) => { stopAll(); return playVoicedProgression(voiced, t, step); };
+        // never stops other sound itself: at the start the cadence is still to be heard
+        const play = (t = now()) => playVoicedProgression(voiced, t, step);
         return {
           key, parts: ids.length,
           prompt: `${changed ? 'New key: ' : 'Key: '}${key.label}`,
           answer: (i) => ids[i], item: (i) => `${key.mode}:${ids[i]}`, itemFor: (v) => `${key.mode}:${v}`,
-          start: () => { if (s.cadenceFirst) { stopAll(); const t = playCadence(key); play(t + 0.6); } else play(); },
-          play: () => play(),
+          start: () => { stopAll(); if (s.cadenceFirst) { const t = playCadence(key); play(t + 0.6); } else play(); },
+          play: () => { stopAll(); play(); },
           refs: [{ label: 'Cadence', fn: () => { stopAll(); playCadence(key); } }],
           playChoice: (v, i) => {
             stopAll();
