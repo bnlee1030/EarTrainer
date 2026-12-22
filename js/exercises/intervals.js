@@ -27,22 +27,23 @@ const ex = {
       id: ex.id,
       choices: (s) => s.set.slice().sort((a, b) => a - b).map((x) => ({ value: x, label: s.labels === 'long' ? BY[x].name : BY[x].short, sub: s.labels === 'long' ? null : BY[x].name })),
       makeQuestion(s) {
-        const semis = adaptivePick(ex.id, s.set, String, s.adaptive);
         const dir = s.dir === 'mixed' ? pick(['asc', 'desc', 'harm']) : s.dir;
+        const semis = adaptivePick(ex.id, s.set, (x) => `${dir}:${x}`, s.adaptive);
         const maxSpan = Math.max(...s.set);
-        const lo = s.root === 'C' ? 60 : randInt(48, Math.max(50, 79 - maxSpan));
+        const lo = s.root === 'C' ? (dir === 'desc' ? 60 - semis : 60) : randInt(48, Math.max(50, 79 - maxSpan));
+        const top = lo + semis;
         const play = (iv = semis) => {
           stopAll();
           const t = now();
           const d = s.tempo;
           if (dir === 'harm') playChord([lo, lo + iv], t, d * 2.2, 0.75);
           else if (dir === 'asc') { playNote(lo, t, d); playNote(lo + iv, t + d, d * 1.4); }
-          else { playNote(lo + iv, t, d); playNote(lo, t + d, d * 1.4); }
+          else { playNote(top, t, d); playNote(top - iv, t + d, d * 1.4); }
         };
         const dirLabel = { asc: 'ascending', desc: 'descending', harm: 'harmonic' }[dir];
         return {
           parts: 1, prompt: `Identify the ${dirLabel} interval`,
-          answer: () => semis, item: () => String(semis),
+          answer: () => semis, item: () => `${dir}:${semis}`, itemFor: (v) => `${dir}:${v}`,
           play: () => play(), playChoice: (v) => play(v),
         };
       },

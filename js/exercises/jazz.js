@@ -83,17 +83,17 @@ const ex = {
           const q = adaptivePick(ex.id, s.set, (k) => `q:${k}`, s.adaptive);
           const rootPc = randInt(0, 11);
           const play = (qq = q) => { stopAll(); playChanges([[0, qq]], rootPc, 1.2); };
-          return { parts: 1, prompt: 'Which chord quality? (root in the bass, rootless voicing above)', answer: () => q, item: () => `q:${q}`, play: () => play(), playChoice: (v) => play(v) };
+          return { parts: 1, prompt: 'Which chord quality? (root in the bass, rootless voicing above)', answer: () => q, item: () => `q:${q}`, itemFor: (v) => `q:${v}`, play: () => play(), playChoice: (v) => play(v) };
         }
         if (s.task === 'cadence') {
           const c = adaptivePick(ex.id, s.cadences, (k) => `c:${k}`, s.adaptive);
           const play = (cc = c) => { stopAll(); playChanges(CADENCES[cc].chords, tonicPc); };
-          return { parts: 1, prompt: 'What kind of cadence is this?', answer: () => c, item: () => `c:${c}`, play: () => play(), playChoice: (v) => play(v) };
+          return { parts: 1, prompt: 'What kind of cadence is this?', answer: () => c, item: () => `c:${c}`, itemFor: (v) => `c:${v}`, play: () => play(), playChoice: (v) => play(v) };
         }
         if (s.task === 'turnaround') {
           const t = adaptivePick(ex.id, Object.keys(TURNAROUNDS), (k) => `t:${k}`, s.adaptive);
           const play = (tt = t) => { stopAll(); const e = playChanges(TURNAROUNDS[tt].chords, tonicPc, 0.75); playChanges([[0, 'maj7']], tonicPc, 0.75, e); };
-          return { parts: 1, prompt: 'Which turnaround leads back to the tonic?', answer: () => t, item: () => `t:${t}`, play: () => play(), playChoice: (v) => play(v) };
+          return { parts: 1, prompt: 'Which turnaround leads back to the tonic?', answer: () => t, item: () => `t:${t}`, itemFor: (v) => `t:${v}`, play: () => play(), playChoice: (v) => play(v) };
         }
         // swing vs straight: a bebop-ish line in eighths over bass and ride clicks
         const swung = Math.random() < 0.5;

@@ -278,6 +278,7 @@ const ex = {
         await tracker.start();
         newTask();
       } catch (e) {
+        if (e.cancelled) return;
         clear(actions).append(h('div', { class: 'feedback bad' }, 'Microphone unavailable: ' + (e.message || e) + '. Allow mic access (HTTPS required) and try again.'), startBtn);
         toast('Microphone permission needed');
       }

@@ -31,10 +31,13 @@ function yin(buf, sr, minF = 65, maxF = 1100, threshold = 0.15) {
 export class PitchTracker {
   constructor(onPitch) { this.onPitch = onPitch; this.running = false; this.hist = []; }
 
+  /** Resolves once listening. If stop() was called while the permission prompt was open, releases the mic and rejects with .cancelled. */
   async start() {
     const ctx = ac();
     try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (e) { /* ignore */ }
-    this.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+    if (this.stopped) { stream.getTracks().forEach((t) => t.stop()); throw Object.assign(new Error('Cancelled'), { cancelled: true }); }
+    this.stream = stream;
     this.src = ctx.createMediaStreamSource(this.stream);
     this.an = ctx.createAnalyser();
     this.an.fftSize = 2048;
@@ -71,6 +74,7 @@ export class PitchTracker {
   }
 
   stop() {
+    this.stopped = true;
     this.running = false;
     cancelAnimationFrame(this.raf);
     if (this.stream) this.stream.getTracks().forEach((t) => t.stop());

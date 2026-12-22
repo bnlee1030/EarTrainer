@@ -1,5 +1,5 @@
 import { h, clear, openExSettings, settingsForm, toast } from './ui.js';
-import { getSettings, saveSettings, getExSettings, getStats, streakDays, resetStats, exportAll, importAll } from './storage.js';
+import { getSettings, saveSettings, getExSettings, getStats, streakDays, resetStats, exportAll, importAll, dayKey, setActiveLevel, levelStatus, LEVEL_WINDOW, LEVEL_PASS, onRecord, confusions, backupStatus, markBackup, hasExSettings, saveExSettings } from './storage.js';
 import { preloadPiano, setVolume, unlockAudio, pianoStatus, playChord, now } from './audio.js';
 import { DEGREE_NUM, INTERVALS, CHORDS, SCALES, chordLabel } from './theory.js';
 import { mountTools } from './exercises/tools.js';
@@ -28,10 +28,14 @@ import form from './exercises/form.js';
 import intonation from './exercises/intonation.js';
 import errors from './exercises/errors.js';
 import jazz from './exercises/jazz.js';
-import { JAZZ } from './lessons-jazz.js';
 import histreview from './exercises/histreview.js';
-import { HISTORY, HISTORY_UNITS } from './history.js';
-import { renderCurriculum } from './curriculum-page.js';
+import written from './exercises/written.js';
+import counterpoint from './exercises/counterpoint.js';
+import themes from './exercises/themes.js';
+import { CHAPTERS, COURSES, courseById } from './courses.js';
+import { catalogue, coursePage, chapterPage, examPage, degreePage } from './course-pages.js';
+import { LEVELS, levelOf } from './levels.js';
+import { todayCard, todayBar } from './today.js';
 
 // Order = numbering in the table of contents.
 const PARTS = [
@@ -43,11 +47,12 @@ const PARTS = [
   ['Rhythm, Form & Style', [rhythmtap, form]],
   ['Pitch & Intonation', [notenames, pitchdiff, intonation]],
   ['Jazz', [jazz]],
-  ['Music History', [histreview]],
+  ['Written Theory', [written, counterpoint]],
+  ['Courses', [histreview, themes]],
 ];
 const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII'];
 
 const app = document.getElementById('app');
 const backBtn = document.getElementById('back');
@@ -81,13 +86,17 @@ function titleBlock(num, title, sub, meta) {
 function renderHome() {
   pageno.textContent = '';
   const st = getStats();
-  const today = st.days[new Date().toISOString().slice(0, 10)];
+  const today = st.days[dayKey()];
   const streak = streakDays();
   app.append(h('div', { class: 'frontis' },
     h('h1', {}, 'Ear Trainer'),
     h('p', { class: 'sub' }, '(Complete Studies in Aural Skills)'),
     h('div', { class: 'rule' }),
     h('p', { class: 'stats' }, `${streak} day${streak === 1 ? '' : 's'} in a row · today ${today ? today.n : 0} answers${today && today.n ? `, ${Math.round((100 * today.c) / today.n)}% correct` : ''}`)));
+  app.append(todayCard(byId));
+  if (backupStatus().due) app.append(h('p', { class: 'lesson-nudge' }, `Your progress lives only on this device, and was last backed up ${backupStatus().days} days ago. `, h('a', { href: '#/settings' }, 'Save a backup')));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — a four-year degree plan ›')));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn' }, `Courses — ${COURSES.length} courses, ${Object.keys(CHAPTERS).length} chapters ›`)));
   app.append(h('div', { class: 'contents-h' }, 'Contents'));
   let n = 0;
   for (const [part, list] of PARTS) {
@@ -108,14 +117,10 @@ function renderHome() {
     sec.append(toc);
     app.append(sec);
   }
-  app.append(h('div', { class: 'contents-h', style: { marginTop: '30px' } }, 'Readings'));
-  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/history' }, `Music History — ${HISTORY.length} chapters, from chant to the present ›`)));
-  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/jazz-symbols' }, `Jazz Theory — ${JAZZ.length} chapters, from chord symbols to improvisation ›`)));
-  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — the whole app as a four-year degree ›')));
   app.append(h('p', { class: 'caption center', style: { marginTop: '22px' } }, 'Figures at the right show your recent accuracy in each study.'));
 }
 
-function renderExercise(id) {
+function renderExercise(id, level) {
   const ex = byId[id];
   if (!ex) { location.hash = '#/'; return; }
   const idx = EXERCISES.indexOf(ex);
@@ -124,19 +129,35 @@ function renderExercise(id) {
   gearBtn.hidden = false;
   if (LESSONS[id]) { lessonBtn.hidden = false; lessonBtn.onclick = () => { location.hash = '#/learn/' + id; }; }
   let s = getExSettings(ex.id, ex.defaults);
+  const graded = LEVELS[id];
+  if (graded && (graded[level] || !hasExSettings(id))) { s = { ...s, ...graded[graded[level] ? level : 0][1] }; saveExSettings(id, s); }
+  if (id === 'progressive' && level != null && level !== '') { s = { ...s, unit: Number(level) }; saveExSettings(id, s); }
   const acc = accuracy(ex.id);
   app.append(titleBlock(ROMAN[idx] + '.', ex.title, ex.desc, acc ? `(${acc.n} answered · ${acc.pct}% recently)` : null));
   if (!acc && LESSONS[id]) app.append(h('p', { class: 'lesson-nudge' }, 'New to this study? ', h('a', { href: '#/learn/' + id }, 'Read the lesson first'), ' — it explains the theory, with examples you can hear.'));
   const host = h('div', { class: 'ex-host' });
   app.append(host);
-  const mount = () => { if (cleanup) cleanup(); clear(host); cleanup = ex.mount(host, s); };
+  const bar = todayBar('ex', id, byId);
+  const levelHost = h('div');
+  host.before(bar.el, levelHost);
+  let lb = null, unmount = null;
+  const offRecord = onRecord(() => setTimeout(() => lb && lb.draw()));
+  const mount = () => {
+    if (unmount) unmount();
+    clear(host); clear(levelHost);
+    const cur = graded ? levelOf(id, s) : null;
+    setActiveLevel(id, cur);
+    if (graded) { lb = levelBar(ex, cur, (i) => { s = { ...s, ...graded[i][1] }; saveExSettings(id, s); mount(); }); levelHost.append(lb.el); }
+    unmount = ex.mount(host, s);
+  };
+  cleanup = () => { if (unmount) unmount(); bar.stop(); offRecord(); setActiveLevel(id, null); };
   gearBtn.onclick = () => openExSettings(ex, s, (ns) => { s = { ...ex.defaults, ...ns }; mount(); toast('Settings saved'); });
   mount();
 }
 
 function itemLabel(exId, key) {
   const [a, b] = String(key).split(':');
-  if (exId === 'intervals') return INTERVALS[Number(key)]?.name || key;
+  if (exId === 'intervals') return b != null ? `${INTERVALS[Number(b)]?.name} ${{ asc: '↑', desc: '↓', harm: '(harmonic)' }[a]}` : INTERVALS[Number(key)]?.name || key;
   if (exId === 'chords') return CHORDS[key]?.name || key.replace('inv', 'Inversion ');
   if (exId === 'scales') return SCALES[key]?.name || key;
   if (exId === 'notenames') return ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'][Number(key)] || key;
@@ -149,7 +170,8 @@ function itemLabel(exId, key) {
   if (exId === 'intonation') return `Degree ${DEGREE_NUM[Number(b)]}`;
   if (exId === 'voicing' || exId === 'form') return b ? `${{ top: 'Top note', bass: 'Bass note', t: 'Tension', meter: 'Meter', form: 'Form', mode: 'Mode' }[a] || a}: ${b}` : key;
   if (exId === 'jazz') return { q: 'Chord', c: 'Cadence', t: 'Turnaround', s: 'Feel' }[a] + ': ' + b;
-  if (exId === 'histreview') { const c = HISTORY.find((x) => x.id === a); return c ? `${c.title}, question ${Number(b) + 1}` : key; }
+  if (exId === 'histreview') return CHAPTERS[a]?.title || key;
+  if (exId === 'written') return b != null ? `${{ keys: 'Signature', interval: 'Interval', chord: 'Chord', roman: 'Numeral', chromatic: 'Chromatic', set: 'Set classes', row: 'Row form' }[a]}: ${b}` : key;
   if (exId === 'errors') return key === 'pitch' ? 'Pitch mistakes' : 'Pitch & rhythm mistakes';
   if (exId === 'singing' && a === 'root') return `Chord root ${chordLabel(String(key).split(':')[2])}`;
   if (exId === 'progressive') {
@@ -172,7 +194,7 @@ function renderStats() {
   app.append(titleBlock('B.', 'Progress', 'a record of practice'));
   const st = getStats();
   const days = [];
-  for (let i = 13; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = d.toISOString().slice(0, 10); days.push({ k, v: st.days[k]?.n || 0, d }); }
+  for (let i = 13; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); const k = dayKey(d); days.push({ k, v: st.days[k]?.n || 0, d }); }
   const max = Math.max(10, ...days.map((d) => d.v));
   app.append(h('section', { class: 'card' }, h('h3', {}, 'The last fourteen days'),
     h('div', { class: 'bars' }, days.map((d) => h('div', { class: 'barcol', title: `${d.k}: ${d.v}` }, h('div', { class: 'barfill', style: { height: `${(d.v / max) * 100}%` } })))),
@@ -181,6 +203,7 @@ function renderStats() {
     const e = st.ex[ex.id];
     if (!e) return;
     const items = Object.entries(e.items).map(([k, v]) => ({ k, n: v.n, acc: v.r.reduce((a, b) => a + b, 0) / v.r.length })).sort((a, b) => a.acc - b.acc);
+    const mix = confusions(ex.id).slice(0, 4);
     app.append(h('section', { class: 'card' },
       h('div', { class: 'row-between' }, h('h3', {}, `${ROMAN[i]}. ${ex.title}`), h('button', { class: 'chip', onclick: () => { if (confirm(`Reset the record for ${ex.title}?`)) { resetStats(ex.id); route(); } } }, 'reset')),
       h('p', { class: 'caption' }, `${e.n} answered · ${Math.round((100 * e.c) / e.n)}% overall · ${accuracy(ex.id)?.pct ?? '–'}% recently`),
@@ -188,6 +211,7 @@ function renderStats() {
         h('span', { class: 'item-name' }, itemLabel(ex.id, it.k)),
         h('div', { class: 'item-bar' }, h('div', { style: { width: `${it.acc * 100}%`, background: it.acc >= 0.6 ? 'var(--ink)' : 'var(--bad)' } })),
         h('span', { class: 'item-pct' }, `${Math.round(it.acc * 100)}%`)))),
+      mix.length ? h('p', { class: 'mixups' }, h('b', {}, 'Often confused: '), mix.map((m, k) => `${k ? '; ' : ''}${itemLabel(ex.id, m.asked)} heard as ${itemLabel(ex.id, m.given)} (${m.n}×)`)) : null,
     ));
   });
   if (!Object.keys(st.ex).length) app.append(h('p', { class: 'caption center' }, 'Nothing recorded yet.'));
@@ -201,13 +225,15 @@ function renderSettings() {
     { key: 'instrument', label: 'Instrument', type: 'select', options: [['piano', 'Grand piano (sampled)'], ['synthpiano', 'Piano (synthesised, offline)'], ['epiano', 'Electric piano'], ['organ', 'Organ'], ['strings', 'Strings'], ['sine', 'Sine tone']] },
     { key: 'volume', label: 'Volume', type: 'number', min: 0, max: 1.5, step: 0.05, fmt: (v) => Math.round(v * 100) + '%' },
     { key: 'a4', label: 'Tuning (A4 in Hz)', type: 'number', min: 415, max: 466, step: 1 },
+    { key: 'theme', label: 'Appearance', type: 'seg', options: [['auto', 'Match device'], ['light', 'Light'], ['dark', 'Dark']] },
+    { key: 'latency', label: 'Sound delay (ms)', type: 'number', min: -100, max: 400, step: 5, help: 'Extra delay before you hear a sound, for example with Bluetooth headphones. Measure it with “Timing check” on the Tools page.' },
     { key: 'accidentals', label: 'Note names', type: 'seg', options: [['sharp', 'C♯'], ['flat', 'D♭'], ['both', 'C♯/D♭']] },
     { key: 'degreeLabels', label: 'Scale-degree labels', type: 'seg', options: [['numbers', '1 ♭3 5'], ['solfege', 'Do Me Sol'], ['both', 'Both']] },
     { key: 'voiceRange', label: 'Voice (sets clef and register for singing)', type: 'seg', options: [['low', 'Bass / baritone'], ['mid', 'Tenor / alto'], ['high', 'Soprano']] },
     { key: 'autoAdvance', label: 'Continue automatically after a correct answer', type: 'toggle' },
     { key: 'sounds', label: 'Right / wrong signal tones', type: 'toggle' },
   ];
-  app.append(h('section', { class: 'card' }, settingsForm(schema, s, () => { saveSettings(s); setVolume(s.volume); preloadPiano(); })));
+  app.append(h('section', { class: 'card' }, settingsForm(schema, s, () => { saveSettings(s); setVolume(s.volume); preloadPiano(); applyTheme(); })));
   app.append(h('section', { class: 'card' }, h('h3', {}, 'Sound check'),
     h('p', { class: 'caption' }, 'Piano samples: ', pianoStatus()),
     h('div', { class: 'controls', style: { marginTop: '8px' } }, h('button', { class: 'btn', onclick: () => { unlockAudio(); playChord([48, 60, 64, 67, 72], now(), 1.8); } }, 'Play a chord'))));
@@ -215,72 +241,29 @@ function renderSettings() {
     h('div', { class: 'controls' },
       h('button', { class: 'btn', onclick: () => {
         const blob = new Blob([JSON.stringify(exportAll())], { type: 'application/json' });
-        h('a', { href: URL.createObjectURL(blob), download: 'eartrainer-backup.json' }).click();
+        h('a', { href: URL.createObjectURL(blob), download: `eartrainer-backup-${dayKey()}.json` }).click();
+        markBackup();
       } }, 'Export backup'),
       h('label', { class: 'btn' }, 'Import backup', h('input', { type: 'file', accept: '.json', hidden: true, onchange: async (e) => {
-        try { importAll(JSON.parse(await e.target.files[0].text())); toast('Imported'); route(); } catch (err) { toast('Import failed'); }
+        try { importAll(JSON.parse(await e.target.files[0].text())); toast('Imported'); applyTheme(); setVolume(getSettings().volume); route(); } catch (err) { toast(`Nothing was imported: ${err.message}`); }
       } })),
       h('button', { class: 'btn danger', onclick: () => { if (confirm('Erase ALL progress?')) { resetStats(); toast('Progress erased'); } } }, 'Erase progress'))));
   app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano (CC-BY 3.0).'));
 }
 
-function renderJazzChapter(ci) {
-  const c = JAZZ[ci];
-  pageno.textContent = 'J' + (ci + 1);
-  backBtn.hidden = false;
-  app.append(titleBlock(`Jazz Theory · ${ROMAN[ci]}.`, c.title, c.subtitle, h('a', { href: '#/learn/jazz' }, 'All jazz chapters ›')));
-  app.append(renderLesson(h('div', { class: 'lesson' }), c.blocks));
-  const nav = h('div', { class: 'lesson-nav' });
-  nav.append(ci > 0 ? h('a', { href: '#/learn/' + JAZZ[ci - 1].id }, `‹ ${ROMAN[ci - 1]}. ${JAZZ[ci - 1].title}`) : h('span'));
-  nav.append(ci < JAZZ.length - 1 ? h('a', { href: '#/learn/' + JAZZ[ci + 1].id }, `${ROMAN[ci + 1]}. ${JAZZ[ci + 1].title} ›`) : h('a', { href: '#/ex/jazz' }, 'Practise jazz harmony ›'));
-  app.append(nav);
-}
-
-function renderHistoryChapter(ci) {
-  const c = HISTORY[ci];
-  pageno.textContent = 'H' + (ci + 1);
-  backBtn.hidden = false;
-  const unit = HISTORY_UNITS.find(([, ids]) => ids.includes(c.id))[0];
-  app.append(titleBlock(`Music History · ${ROMAN[ci]}.`, c.title, c.subtitle, h('a', { href: '#/learn/history' }, 'All history chapters ›')));
-  app.append(h('p', { class: 'era' }, `${unit} — ${c.era}`));
-  app.append(renderLesson(h('div', { class: 'lesson' }), c.blocks));
-  const nav = h('div', { class: 'lesson-nav' });
-  nav.append(ci > 0 ? h('a', { href: '#/learn/' + HISTORY[ci - 1].id }, `‹ ${ROMAN[ci - 1]}. ${HISTORY[ci - 1].title}`) : h('span'));
-  nav.append(ci < HISTORY.length - 1 ? h('a', { href: '#/learn/' + HISTORY[ci + 1].id }, `${ROMAN[ci + 1]}. ${HISTORY[ci + 1].title} ›`) : h('a', { href: '#/ex/histreview' }, 'Review all history ›'));
-  app.append(nav);
-}
-
-function historyToc() {
-  const wrap = h('div');
-  for (const [unit, ids] of HISTORY_UNITS) {
-    const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, unit));
-    const toc = h('div', { class: 'toc' });
-    ids.forEach((id) => {
-      const i = HISTORY.findIndex((c) => c.id === id);
-      const c = HISTORY[i];
-      toc.append(h('a', { href: '#/learn/' + id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, ROMAN[i] + '.'), h('span', { class: 'toc-title' }, c.title), h('span', { class: 'toc-dots' }), h('span', { class: 'toc-pct' }, '')), h('div', { class: 'toc-desc' }, `${c.era} · ${c.subtitle}`)));
-    });
-    sec.append(toc);
-    wrap.append(sec);
-  }
-  return wrap;
-}
-
-function renderHistoryIndex() {
-  pageno.textContent = 'H';
-  backBtn.hidden = false;
-  app.append(titleBlock('', 'Music History', 'a survey from antiquity to the present, with listening lists'));
-  app.append(h('p', { class: 'lesson-nudge' }, 'Each chapter ends with self-check questions; ', h('a', { href: '#/ex/histreview' }, 'History Review'), ' drills them all with spaced repetition.'));
-  app.append(historyToc());
-}
-
 function renderLessonPage(id) {
-  if (id === 'history') { renderHistoryIndex(); return; }
-  if (id === 'curriculum') { pageno.textContent = 'C'; backBtn.hidden = false; renderCurriculum(app, { titleBlock, EXERCISES, ROMAN }); return; }
-  const hi = HISTORY.findIndex((c) => c.id === id);
-  if (hi >= 0) { renderHistoryChapter(hi); return; }
-  const ci = JAZZ.findIndex((c) => c.id === id);
-  if (ci >= 0) { renderJazzChapter(ci); return; }
+  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); backBtn.hidden = false; app.append(catalogue('Music History')); return; }
+  if (id === 'curriculum') { backBtn.hidden = false; degreePage(app, titleBlock, byId); return; }
+  if (CHAPTERS[id]) {
+    backBtn.hidden = false;
+    const token = routeToken;
+    const bar = todayBar('read', id, byId);
+    cleanup = bar.stop;
+    app.append(bar.el);
+    chapterPage(app, id, titleBlock, () => token === routeToken).then(() => { if (token === routeToken) app.addEventListener('click', bar.draw); });
+    const off = cleanup; cleanup = () => { off(); app.removeEventListener('click', bar.draw); };
+    return;
+  }
   const ex = byId[id];
   const lesson = LESSONS[id];
   if (!ex || !lesson) { location.hash = '#/learn'; return; }
@@ -288,8 +271,7 @@ function renderLessonPage(id) {
   pageno.textContent = String(idx + 1);
   backBtn.hidden = false;
   app.append(titleBlock(`${ROMAN[idx]}.`, ex.title, `Lesson — ${lesson.subtitle}`, h('a', { href: '#/ex/' + id }, 'Go to the exercise ›')));
-  const body = renderLesson(h('div', { class: 'lesson' }), lesson.blocks);
-  app.append(body);
+  app.append(renderLesson(h('div', { class: 'lesson' }), lesson.blocks));
   const nav = h('div', { class: 'lesson-nav' });
   const prev = EXERCISES[idx - 1], next = EXERCISES[idx + 1];
   if (prev && LESSONS[prev.id]) nav.append(h('a', { href: '#/learn/' + prev.id }, `‹ ${ROMAN[idx - 1]}. ${prev.title}`)); else nav.append(h('span'));
@@ -299,7 +281,10 @@ function renderLessonPage(id) {
 
 function renderLessonIndex() {
   pageno.textContent = 'L';
-  app.append(titleBlock('', 'Lessons', 'the theory behind each study, with examples to hear'));
+  app.append(titleBlock('', 'Courses & Lessons', 'reading for the whole degree, with examples to hear'));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — four years, term by term ›')));
+  app.append(h('div', { class: 'contents-h' }, 'Courses'), catalogue());
+  app.append(h('div', { class: 'contents-h', style: { marginTop: '34px' } }, 'Lessons for the studies'));
   let n = 0;
   for (const [part, list] of PARTS) {
     const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, part));
@@ -307,23 +292,26 @@ function renderLessonIndex() {
     for (const e of list) {
       const num = ROMAN[n++];
       if (!LESSONS[e.id]) continue;
-      toc.append(h('a', { href: '#/learn/' + e.id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, num + '.'), h('span', { class: 'toc-title' }, e.title), h('span', { class: 'toc-dots' }), h('span', { class: 'toc-pct' }, '')), h('div', { class: 'toc-desc' }, LESSONS[e.id].subtitle)));
+      toc.append(h('a', { href: '#/learn/' + e.id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, num + '.'), h('span', { class: 'toc-title' }, e.title), h('span', { class: 'toc-dots' })), h('div', { class: 'toc-desc' }, LESSONS[e.id].subtitle)));
     }
-    sec.append(toc);
-    app.append(sec);
+    if (toc.firstChild) { sec.append(toc); app.append(sec); }
   }
-  app.append(jazzToc());
-  app.append(h('div', { class: 'contents-h', style: { marginTop: '34px' } }, 'Music History'));
-  app.append(historyToc());
-  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — a four-year plan through all of this ›')));
 }
 
-function jazzToc() {
-  const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, 'Jazz Theory'));
-  const toc = h('div', { class: 'toc' });
-  JAZZ.forEach((c, i) => toc.append(h('a', { href: '#/learn/' + c.id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, ROMAN[i] + '.'), h('span', { class: 'toc-title' }, c.title), h('span', { class: 'toc-dots' }), h('span', { class: 'toc-pct' }, '')), h('div', { class: 'toc-desc' }, c.subtitle))));
-  sec.append(toc);
-  return sec;
+/** Level picker and progress for a graded exercise. */
+function levelBar(ex, current, choose) {
+  const el = h('div', { class: 'levels' });
+  const draw = () => {
+    clear(el);
+    const list = LEVELS[ex.id], st = current == null ? null : levelStatus(ex.id, current);
+    el.append(h('div', { class: 'level-row' }, h('span', { class: 'sc' }, 'Level'), list.map(([name], i) => h('button', { class: 'lvl' + (i === current ? ' on' : '') + (levelStatus(ex.id, i).passed ? ' passed' : ''), title: name, 'aria-label': `Level ${i + 1}: ${name}${levelStatus(ex.id, i).passed ? ', passed' : ''}`, onclick: () => choose(i) }, i + 1))));
+    const need = Math.ceil(LEVEL_WINDOW * LEVEL_PASS);
+    el.append(h('p', { class: 'caption' }, current == null ? 'Your own settings (answers here don’t count toward a level).'
+      : `${list[current][0]}. ${st.passed ? 'Passed ✓' : st.n < LEVEL_WINDOW ? `${Math.round(st.acc * st.n)} right of ${st.n}; you need ${need} of your last ${LEVEL_WINDOW}` : `${Math.round(st.acc * st.n)} right of your last ${LEVEL_WINDOW}; you need ${need}`}`,
+      st && st.passed && current < list.length - 1 ? [' ', h('a', { class: 'xref', href: `#/ex/${ex.id}/${current + 1}` }, `Go on to level ${current + 2} ›`)] : null));
+  };
+  draw();
+  return { el, draw };
 }
 
 function renderTools() {
@@ -334,15 +322,27 @@ function renderTools() {
   cleanup = mountTools(host);
 }
 
+const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+function applyTheme() {
+  const t = getSettings().theme;
+  document.documentElement.dataset.theme = t === 'dark' || (t === 'auto' && darkQuery.matches) ? 'dark' : 'light';
+}
+darkQuery.addEventListener('change', applyTheme);
+applyTheme();
+
+let routeToken = 0;
 function route() {
+  routeToken++;
   if (cleanup) { cleanup(); cleanup = null; }
   clear(app);
   backBtn.hidden = true; gearBtn.hidden = true; lessonBtn.hidden = true;
   plate.textContent = `E.T. ${String(totalAnswers()).padStart(4, '0')}`;
   window.scrollTo(0, 0);
   const hash = location.hash.replace(/^#\/?/, '');
-  const [page, arg] = hash.split('/');
-  if (page === 'ex') { setNav('home'); renderExercise(arg); }
+  const [page, arg, arg2] = hash.split('/');
+  if (page === 'ex') { setNav('home'); renderExercise(arg, arg2); }
+  else if (page === 'course' && courseById[arg]) { setNav('learn'); backBtn.hidden = false; coursePage(app, arg, titleBlock); }
+  else if (page === 'exam' && courseById[arg]) { setNav('learn'); backBtn.hidden = false; const token = routeToken; examPage(app, arg, titleBlock, () => token === routeToken); }
   else if (page === 'learn') { setNav('learn'); if (arg) renderLessonPage(arg); else renderLessonIndex(); }
   else if (page === 'stats') { setNav('stats'); renderStats(); }
   else if (page === 'settings') { setNav('settings'); renderSettings(); }
@@ -352,8 +352,15 @@ function route() {
 
 backBtn.onclick = () => { location.hash = '#/'; };
 window.addEventListener('hashchange', route);
+// Ask the browser not to evict saved progress.
+if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
+// The rhythm study used to keep its own latency setting; carry it over once.
+{ const old = getExSettings('rhythmtap', {}).offset; if (old && !getSettings().latency) { saveSettings({ latency: old }); const { offset, ...rest } = getExSettings('rhythmtap', {}); saveExSettings('rhythmtap', rest); } }
 document.addEventListener('pointerdown', function first() { unlockAudio(); preloadPiano(); document.removeEventListener('pointerdown', first); }, { once: true });
 // Notation is drawn with the music font, so wait for it before the first render.
 (document.fonts ? Promise.race([document.fonts.load('40px Bravura'), new Promise((r) => setTimeout(r, 1500))]) : Promise.resolve()).then(route);
 
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready)
+    .then((reg) => setTimeout(() => reg.active?.postMessage('cache-samples'), 15000)).catch(() => {});
+}

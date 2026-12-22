@@ -34,7 +34,7 @@ const ex = {
         const play = (m = midi, t = now()) => { playNote(m, t, 1.4, 0.8, inst); };
         return {
           parts: 1, prompt: 'Name this note',
-          answer: () => pc, item: () => String(pc),
+          answer: () => pc, item: () => String(pc), itemFor: (v) => String(v),
           start: () => {
             stopAll();
             let t = now();

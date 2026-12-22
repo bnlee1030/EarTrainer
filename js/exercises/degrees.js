@@ -80,6 +80,7 @@ const ex = {
           prompt: changed ? `New key: ${key.label}` : `Key: ${key.label}`,
           answer: (i) => notes[i].semis,
           item: (i) => `${key.mode}:${notes[i].semis}`,
+          itemFor: (v) => `${key.mode}:${v}`,
           start: () => {
             stopAll();
             if (s.cadenceAlways || changed) { const t = playCadence(key, s.cadence); playNotes(t + 0.5); }

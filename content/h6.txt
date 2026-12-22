@@ -1,0 +1,832 @@
+# hist-world
+
+## Ethnomusicology
+
+**Ethnomusicology** studies music in its cultural context — how people make, use and value music — usually through fieldwork. Key ideas: music is not a “universal language” but a set of culturally specific practices; insiders’ concepts (emic) matter as much as outsiders’ analysis (etic). Founders include Erich von Hornbostel and Curt Sachs, whose **instrument classification** (1914) is still used; Alan Merriam (*The Anthropology of Music*, 1964) and Bruno Nettl shaped the field.
+
+| Hornbostel–Sachs class | Sound produced by | Examples
+| Idiophones | the body of the instrument itself | gongs, xylophones, rattles
+| Membranophones | a stretched membrane | drums
+| Chordophones | strings | sitar, koto, violin
+| Aerophones | vibrating air | flutes, shakuhachi, trumpet
+| Electrophones (added later) | electronic means | synthesizer, theremin
+
+## India: raga and tala
+
+Indian classical music has two traditions, **Hindustani** (north) and **Carnatic** (south). A **raga** is more than a scale: a melodic framework with characteristic phrases, ornaments, emphasised notes and associations with times of day or moods. A **tala** is a cyclic rhythmic pattern; **tintal** has 16 beats (4+4+4+4), with the strong first beat (*sam*) and the “empty” ninth beat (*khali*). A typical Hindustani performance unfolds from an unmetred **alap** over the **tanpura** drone to faster sections with **tabla**. Ravi Shankar brought the sitar to world audiences.
+
+## Indonesia: gamelan
+
+A **gamelan** is an ensemble of tuned bronze gongs and metallophones (plus drums, and in Java, voices, flute and bowed rebab). Music is organised in **colotomic** cycles: gongs of different sizes mark points in a repeating cycle, the largest (*gong ageng*) ending each one. Two tuning systems, **slendro** (five notes) and **pelog** (seven), differ from Western tuning and from one gamelan to another. Javanese gamelan tends to be stately; Balinese **gong kebyar** is brilliant and fast, with interlocking parts (*kotekan*). Debussy heard gamelan in Paris in 1889.
+
+## West Africa: rhythm and community
+
+Much West African music is participatory and layered: several repeating patterns interlock in **polyrhythm**, organised around a **timeline** played on a bell. **Call and response** between leader and group is fundamental. **Griots** (jeli) are hereditary musician-historians who sing genealogies to the **kora** (a 21-string harp-lute). These traditions shaped the music of the African diaspora — the blues, jazz, Afro-Cuban and Brazilian music.
+
+@ meter=12/8 clef=perc tempo=90
+xq xq xe xq xq xq xe
+^ The “standard pattern” bell timeline (2+2+1+2+2+2+1 eighths), found across West Africa and in Afro-Cuban music.
+
+@ meter=4/4 clef=perc tempo=100 count
+xq. xq. xq | rq xq xq rq
+^ The 3–2 son clave, the rhythmic key of Afro-Cuban music.
+
+## More traditions
+
+- **Arab and Turkish maqam**: modal systems with intervals outside the piano’s semitones (e.g. “three-quarter tones”), improvised **taqsim** on the oud or ney, and rhythmic modes (*iqa‘at*).
+- **Japan**: *gagaku* court music, the meditative *shakuhachi* repertory (honkyoku), *koto* and *shamisen*, and the aesthetic of *ma* (meaningful space).
+- **China**: the seven-string *qin* (zither of scholars), the *pipa*, and Beijing opera (*jingju*).
+- **Latin America**: tango, samba and bossa nova, son and salsa, Andean panpipe ensembles — many shaped by African, Indigenous and European encounters.
+
+| Tradition | Example | Listen for
+| Hindustani | Ravi Shankar, a raga performance (e.g. *Raga Jog*) | alap without pulse, then tabla and tala
+| Carnatic | M. S. Subbulakshmi, a kriti | devotional song, ornament (gamaka)
+| Javanese gamelan | a gendhing in pelog | colotomic gong cycle
+| Balinese gamelan | gong kebyar, e.g. *Kebyar Ding* | speed, interlocking kotekan
+| Mande (West Africa) | Toumani Diabaté, kora music | cyclic patterns, improvised runs
+| Arab maqam | an oud taqsim (e.g. Munir Bashir) | microtonal intervals, free rhythm
+| Japan | shakuhachi honkyoku, e.g. *Tsuru no sugomori* | breath, silence, timbral nuance
+
+? A raga is best described as…
+- a rhythmic cycle
++ a melodic framework with characteristic phrases and moods
+- a drum
+- a type of gamelan
+? Tintal has how many beats?
+- 7
+- 10
+- 12
++ 16
+? In gamelan music, the largest gong marks…
+- the start of a new piece
++ the end of each colotomic cycle
+- a change of tuning
+- the soloist
+? In the Hornbostel–Sachs system, a xylophone is a…
+- membranophone
+- chordophone
++ idiophone
+- aerophone
+? West African griots are…
+- drum makers
++ hereditary musician-historians
+- dancers only
+- instrument classifications
+
+
+# h6-method
+
+## What does an ethnomusicologist do?
+
+**Ethnomusicology** studies music *as culture* and *in* culture. The definition has shifted: in the late 19th century **comparative musicology** in Berlin, under Carl Stumpf and **Erich von Hornbostel**, compared scales from wax cylinders brought by colonial expeditions. After 1950 scholars such as **Alan Merriam** and **Mantle Hood** changed the emphasis. Merriam's model asks about three things and how they affect each other:
+
+1. **concepts**: what people think music is;
+2. **behaviour**: what they do to make it;
+3. **sound**: the result, which in turn confirms or changes the concepts.
+
+Hood demanded **bi-musicality**: learn to play the music you study.
+
+The word "music" itself does not travel well. Many languages have separate terms for singing, instrument playing and dance and no term that covers all. In Islamic tradition the chanting of the Qur'an is not called music, although an outsider hears melody.
+
+## Fieldwork
+
+The central method is **fieldwork** through **participant observation**: living with people, taking part, taking lessons, asking, recording. An honest field note separates what was seen from what was inferred.
+
+- An **emic** description uses the categories of insiders.
+- An **etic** description uses the observer's analytical categories.
+
+Both are useful. Trouble starts when one is mistaken for the other.
+
+## Transcription
+
+Western notation shows discrete pitches in proportional rhythm. It hides timbre, micro-timing, slides and tunings, and suggests bars where musicians feel cycles. Scholars therefore write *prescriptive* scores (how to perform) and *descriptive* ones (what was heard), add signs, or use spectrograms. Four experts who transcribed one Hukwe bow song for a symposium in 1963 produced four quite different results. A transcription is an interpretation, like a translation.
+
+@ meter=12/8 tempo=96
+xq xq xe xq xq xq xe
+^ A West African bell pattern. Where is beat one? Notation has to decide; dancers may feel several answers.
+
+## Classifying instruments
+
+The **Sachs–Hornbostel** system (1914) sorts by what vibrates:
+
+| Class | Vibrating agent | Examples |
+| Idiophone | the body itself | gong, mbira, maracas |
+| Membranophone | a stretched skin | djembe, tabla |
+| Chordophone | strings | sitar, kora, violin |
+| Aerophone | air | shakuhachi, trumpet, accordion |
+| Electrophone | electrical signal (added later) | synthesizer |
+
+It allows comparison anywhere, but local systems tell us more about ideas. The Chinese *bayin* sorts instruments by material (silk, bamboo, wood, stone, metal, clay, gourd, hide), linking them to seasons and directions.
+
+## Questions to put to any tradition
+
+1. Who makes the music, who may not, and how do they learn?
+2. On what occasions? What would be missing without it?
+3. How is **time** organised: cycles, breath, meters, no pulse?
+4. How are **pitches** organised: scale, mode, tuning, ornaments?
+5. How do parts fit: unison, heterophony, interlocking, harmony?
+6. What makes a performance good, in the words of those who know?
+7. How is it changing, who pays, who profits?
+
+**Heterophony**, in which several performers vary the same melody at once, is one of the world's most widespread textures and has no place in standard Western theory.
+
+## Ethics and power
+
+Collections were made in unequal conditions. Recordings of sacred songs meant for particular people or seasons ended up in public archives. Today archives work on **repatriation**: returning copies and control to communities. Informed consent, credit, payment and shared authorship are now normal expectations.
+
+Think through a case. In 1992 the group Deep Forest had a hit with a sampled lullaby sung by **Afunakwa** in the Solomon Islands, recorded for a UNESCO disc. The Norwegian saxophonist Jan Garbarek then arranged the melody, believing that it came from Central Africa. The singer received nothing. Under copyright law the song was "traditional", hence ownerless.
+
+**World music** was a marketing label agreed on by record companies in a London pub in 1987. **Paul Simon**'s *Graceland* (1986) brought South African musicians to a global audience and broke, some argued, the cultural boycott of apartheid.
+
+## Tradition and change
+
+"Traditional" does not mean unchanged. Every tradition in this course has absorbed instruments, scales and audiences within living memory. **Diaspora** communities may preserve older practices than the homeland or fuse them anew; **UNESCO** lists intangible heritage, helping and sometimes freezing it. Beware two easy stories: that globalisation makes everything the same, and that there were once pure musics.
+
+T ethnomusicology :: the study of music as and in culture
+T participant observation :: research by taking part in what one studies
+T bi-musicality :: competence in performing a second musical culture
+T emic / etic :: insiders' categories / the analyst's categories
+T heterophony :: simultaneous variation of one melody
+T Sachs–Hornbostel :: the classification of instruments by what vibrates
+T repatriation :: returning recordings or objects and control over them to their communities
+T diaspora :: a people dispersed from its homeland
+
+L Afunakwa, *Rorogwela* (Solomon Islands lullaby) | recorded 1970 | hear the source before its later uses
+L Hukwe musician with hunting bow (Namibia/Botswana region) | recorded 1950s | overtones above a drone string
+L Paul Simon with Ladysmith Black Mambazo, *Homeless* | 1986 | isicathamiya harmony; who is credited?
+L Any two recordings of one folk song from your own region | – | what stays the same?
+
+? Merriam's three-part model consists of…
++ concepts, behaviour and sound
+- melody, harmony and rhythm
+- composer, performer and listener
+- past, present and future
+? An emic account…
++ uses the insiders' own categories
+- uses universal scientific terms
+- is written by a tourist
+- describes only sound
+? What does the 1963 symposium on a Hukwe song show?
++ Transcription involves interpretation
+- The song could not be notated
+- Four versions of the song exist
+- Western notation is always adequate
+? An mbira is classified as…
++ an idiophone
+- a chordophone
+- a membranophone
+- an aerophone
+? The Afunakwa case raises questions about…
++ credit and ownership of "traditional" music
+- tuning systems
+- the age of the lullaby
+- the accuracy of wax cylinders
+
+% Do a small piece of fieldwork: attend a musical event in a community that is not your own (with permission) or interview a musician. Write 600 words, separating observation from interpretation, and note what you were unable to understand.
+
+
+# h6-southasia
+
+## Two classical traditions
+
+South Asia has two related art-music systems. **Hindustani** music, of the North (northern India, Pakistan, Bangladesh), developed at Mughal courts under both Hindu and Muslim musicians. **Karnatak** (Carnatic) music, of the South, centres on composed devotional songs, above all by **Tyagaraja** (1767–1847), **Muthuswami Dikshitar** and **Syama Sastri**, the "Trinity". Both rest on **raga** and **tala** over a continuous **drone**, usually on a *tanpura*.
+
+## Raga
+
+A **raga** is more than a scale and less than a tune. It includes:
+
+- the notes available, sometimes different ascending (*aroha*) and descending (*avaroha*);
+- emphasised notes: *vadi* (sonant) and *samvadi* (its partner);
+- typical phrases (*pakad*) by which it is recognised;
+- ornaments: slides (*mind*), oscillations (*gamak*);
+- associations: a time of day, a season, a mood (*rasa*).
+
+Notes are sung with **sargam** syllables: Sa Re Ga Ma Pa Dha Ni. *Sa* is movable, placed where it suits the performer.
+
+| | Sa | Re | Ga | Ma | Pa | Dha | Ni |
+| Rough equivalent on C | C | D | E | F | G | A | B |
+| May be altered? | no | ♭ | ♭ | ♯ | no | ♭ | ♭ |
+
+@ nobar tempo=66
+C4q E4q F#4q G4q A4q B4q C5h B4q A4q G4q F#4q E4q D4q C4h
+^ The notes of *Yaman* on C, with the raised fourth, an evening raga.
+
+Two ragas may share every note and be entirely different in behaviour, as *Bhupali* and *Deshkar* are: same pentatonic set, different emphasis, evening and morning.
+
+## Tala
+
+A **tala** is a cycle of beats, shown by claps and waves. The most common Hindustani one, ***tintal***, has sixteen beats in 4+4+4+4. The first beat, ***sam***, is the point at which everything converges; the ninth is *khali*, "empty", marked by a wave and lighter drum strokes. Tabla players learn a cycle's *theka* by speaking syllables:
+
+*dha dhin dhin dha | dha dhin dhin dha | dha tin tin ta | ta dhin dhin dha*
+
+@ meter=4/4 tempo=96
+xq xq xq xq | xq xq xq xq | xq xq xq xq | xq xq xq xq
+^ Clap on beats 1, 5 and 13 and wave on 9. Say the *theka* aloud.
+
+Others include *jhaptal* (10 = 2+3+2+3) and *rupak* (7 = 3+2+2, with *khali* on the first beat). The Karnatak system's basic cycle is *adi tala*, eight beats (4+2+2), and drummers of the **mridangam** perform breathtaking calculations (*korvai*) that end exactly on the downbeat.
+
+## A Hindustani performance
+
+An instrumental performance on **sitar** or **sarod** passes from freedom to order, and from slow to very fast:
+
+1. ***Alap***: no meter, no drum. The raga is unfolded note by note from the low register upward.
+2. ***Jor***: a pulse appears.
+3. ***Jhala***: rapid strumming on the drone strings.
+4. ***Gat***: a short composition in tala; the **tabla** enters, often greeted by applause. Improvisations depart from it and return to it at *sam*. A ***tihai***, a phrase played three times so that its last note lands on *sam*, brings cadences.
+
+Vocal forms are the austere ***dhrupad*** and the more flexible ***khyal***. The voice is the model for all instruments.
+
+A Karnatak concert is built on songs: *varnam*, *kriti* (with sections *pallavi*, *anupallavi*, *charanam*), and one extended piece, *ragam-tanam-pallavi*. A violin, adopted from Europe around 1800 and held against the chest and foot, shadows the singer.
+
+## Learning and society
+
+Knowledge passes from **guru** (or *ustad*) to disciple through imitation over many years. A Hindustani lineage and its style is a ***gharana***. Courtesans (*tawaifs*) were among the greatest musicians and teachers until colonial and nationalist reformers drove them out; **Gauhar Jaan** made some of India's first commercial discs in 1902. In the South, performance long excluded lower castes; the singer **T. M. Krishna** has criticised this openly. **M. S. Subbulakshmi** became the first musician to receive India's highest civilian honour.
+
+## Beyond the concert
+
+- ***Qawwali***: Sufi devotional song with clapping and harmonium; **Nusrat Fateh Ali Khan** took it to the world.
+- ***Bhajan*** and ***kirtan***: Hindu and Sikh communal song.
+- ***Bhangra***: Punjabi harvest dance with *dhol* drum, remade in Britain in the 1980s.
+- **Bollywood**: film songs recorded by "playback singers" such as **Lata Mangeshkar**, mixing everything with everything. It is the subcontinent's popular music.
+- **Rabindranath Tagore** wrote over 2,000 songs, among them the national anthems of both India and Bangladesh.
+
+**Ravi Shankar**, who taught George Harrison and performed at Woodstock, introduced millions to the sitar. He was distressed when audiences took a sacred art for a soundtrack to drugs.
+
+T raga :: a melodic framework of notes, phrases, ornaments and mood
+T tala :: a cycle of beats that organises rhythm
+T sam :: the first beat of the tala, where parts converge
+T alap :: the unmetered opening exploration of a raga
+T tihai :: a phrase played three times to end on *sam*
+T gharana :: a Hindustani lineage with its own style
+T kriti :: the main composed song form of Karnatak music
+T qawwali :: Sufi devotional singing of South Asia
+
+L Ravi Shankar, *Raga Yaman* or any evening raga | 1960s | the first tabla entry
+L Bhimsen Joshi, *khyal* in Raga Miyan ki Malhar | 1970s | a raga of the rainy season
+L M. S. Subbulakshmi, Tyagaraja's *Endaro mahanubhavulu* | 1960s | composed text and ornament
+L Zakir Hussain, tabla solo in tintal | 1990s | count sixteen; find the *tihai*
+L Nusrat Fateh Ali Khan, *Allah Hoo* | 1980s | accumulating intensity
+L Lata Mangeshkar, *Lag Ja Gale* | 1964 | film song with classical ornament
+
+? What distinguishes a raga from a scale?
++ It prescribes characteristic phrases, emphases and mood
+- It has more notes
+- It must have seven notes
+- It is written in staff notation
+? What is *sam*?
++ The first beat of the rhythmic cycle
+- The drone string
+- The highest note of a raga
+- A drum
+? In an alap there is…
++ no fixed meter and no drum
+- a fast tabla solo
+- a refrain sung by all
+- a cadence on *khali*
+? A tihai is…
++ a thrice-repeated phrase calculated to end on *sam*
+- a three-stringed lute
+- a group of three ragas
+- a slow ornament
+? The Karnatak "Trinity" refers to…
++ three composers around 1800
+- voice, violin and drum
+- three sections of a song
+- three deities of music
+
+% Attend to one raga performance of at least twenty minutes. Make a timeline of *alap*, *jor*, *jhala*, *gat* and changes of speed. In 400 words, describe how the sense of time changes.
+
+
+# h6-eastasia
+
+## Shared inheritance, different voices
+
+China, Korea and Japan share a history of writing, Buddhism, Confucian thought and court ritual. Instruments travelled: the Chinese *zheng* is related to the Korean ***gayageum*** and the Japanese ***koto***; the *pipa* to the *biwa*. Yet each developed different aesthetics. In all three, *timbre* and the life of a single tone receive an attention that Western theory gives to harmony.
+
+## China
+
+Confucius held that proper music orders the state. Emperors established offices of music; after a dynastic change the pitch standard might be recalculated. Bronze **bells** from the tomb of Marquis Yi of Zeng (433 BCE) form a set of sixty-five, each of which can sound two pitches, and are inscribed with a sophisticated theory of scales.
+
+The common basis of melody is the **pentatonic** scale, whose five notes (*gong, shang, jue, zhi, yu*) can each serve as final. Two more notes are used in passing.
+
+@ meter=2/4 key=G tempo=69
+B4e B4s D5s E5s G5s G5s E5s | D5e D5s E5s D5q | B4e B4s D5s E5s G5s G5s E5s | D5e D5s E5s D5q
+^ The opening of *Mo li hua* (Jasmine Flower), which Puccini borrowed in *Turandot*.
+
+- The ***qin***, a seven-stringed zither, is the instrument of scholars. It has over a hundred named touches; sliding after the pluck lets the sound fade into gesture. Its **tablature** gives finger positions but not rhythm, so each player must work out, *dapu*, a personal reading.
+- ***Jiangnan sizhu***, "silk and bamboo", is the teahouse ensemble music of Shanghai: heterophony on a small stock of tunes.
+- **Peking opera** (*jingju*), formed around 1800, unites song, speech, mime and acrobatics. Percussion governs entrances and gestures. Two families of aria patterns, *xipi* (lively) and *erhuang* (serious), carry new words. Role types are shown by painted faces and vocal styles.
+
+In the 20th century conservatories built large orchestras of improved traditional instruments. During the **Cultural Revolution** (1966–76) old plays were banned and a few **model works** ordered. Later, **Cui Jian**'s "Nothing to My Name" (1986) became the voice of a generation.
+
+## Korea
+
+Korean court music, *aak* and *hyangak*, moves in breath-long units, many of them in **triple** divisions, rare in East Asia. A tone starts plainly and then vibrates widely and falls: *nonghyeon*.
+
+***Pansori*** is epic storytelling by one singer (*sorikkun*) and a drummer (*gosu*), who calls encouragement (*chuimsae*). A complete story may last eight hours, alternating song (*sori*), speech (*aniri*) and gesture (*ballim*). The voice is deliberately roughened by training, traditionally beside waterfalls, to express *han*, deep sorrow. Rhythmic cycles, ***jangdan***, match the drama, from slow *jinyang* (6 × 3) to rushing *hwimori*. Of twelve stories five survive, among them *Chunhyangga* and *Simcheongga*.
+
+***Sanjo*** is a solo instrumental suite that accelerates from the slowest to the fastest *jangdan*. ***Samul nori*** put farmers' percussion on the stage in 1978. **K-pop**, from the 1990s, joins trained idol groups, hook-based songwriting by international teams and choreography, and reaches the top of charts around the world.
+
+@ meter=12/8 tempo=72
+xq. xq xe xe xq xq xe
+^ A *jungmori*-like pulse simplified into 12/8. The drummer varies it to support the singer.
+
+## Japan
+
+***Gagaku***, court music brought from the continent in the 7th to 9th centuries, is the oldest continuously played orchestral music in the world. *Hichiriki* (short oboe) and *ryūteki* (flute) play the melody heterophonically; the *shō*, a mouth organ, surrounds it with clusters of five or six notes. Time breathes: beats lengthen toward the strokes of the great drum.
+
+@ nobar tempo=40
+[A4B4D5E5F#5B5]w [G4A4B4D5E5A5]w
+^ Chords in the manner of the *shō* (pitches approximate), an uninflected glow.
+
+***Jo-ha-kyū*** is a principle found throughout Japanese arts: slow introduction, breaking apart, rushing to the end. It shapes a phrase, a play and a day's programme.
+
+- ***Noh***: masked drama perfected by **Zeami** around 1400, with chorus, flute and drums whose players utter calls (*kakegoe*). Silence is material.
+- ***Kabuki***: popular theatre since the 17th century, with *shamisen* ensemble. Founded by a woman, Izumo no Okuni; women were banned from the stage in 1629, and male *onnagata* have played female roles since.
+- ***Bunraku***: puppet theatre with a narrator and a shamisen player.
+- ***Shakuhachi***: an end-blown bamboo flute, used by wandering Zen monks as a "tool of meditation". Breath noise is part of the tone.
+- **Koto** music: *Rokudan no shirabe*, six sections of 104 beats each, attributed to the blind master **Yatsuhashi Kengyō**. His pentatonic tuning with semitones, the *in* scale (D–E♭–G–A–B♭), still sounds "Japanese" to most ears.
+
+@ nobar tempo=60
+D5h C5q Bb4q A4h G4q Eb4q D4h
+^ A descent in the *in* scale.
+
+After 1868 schools taught Western music; the Suzuki method came back the other way. ***Enka*** ballads, city pop and anime soundtracks are recent layers.
+
+T qin :: the seven-stringed zither of Chinese scholars
+T jingju :: Peking opera
+T pansori :: Korean epic storytelling by a singer and a drummer
+T jangdan :: a Korean rhythmic cycle
+T gagaku :: the court music of Japan
+T jo-ha-kyū :: the principle of slow beginning, break and rapid close
+T shakuhachi :: an end-blown bamboo flute of Japan
+T sizhu :: Chinese "silk and bamboo" chamber music
+
+L Guan Pinghu, *Liu shui* (Flowing Water, qin) | recorded 1950s | sent into space on the Voyager record
+L *Zhonghua liuban* (Jiangnan sizhu) | trad. | one tune, many versions at once
+L Mei Lanfang, *The Drunken Concubine* (excerpt) | 1930s–50s | a male performer of female roles
+L Kim So-hee, *Chunhyangga* (excerpt) | 1970s | rough tone; the drummer's cries
+L *Etenraku* (gagaku) | trad. | shō clusters; elastic beat
+L *Rokudan no shirabe* (koto) | 17th c. | gradual acceleration
+L Yamaguchi Gorō, *Tsuru no sugomori* (shakuhachi) | 1960s | nesting cranes in breath sounds
+
+? Why must a qin player interpret rhythm?
++ The tablature gives fingering but not durations
+- The music has no rhythm
+- The rhythm is given by a drummer
+- Notation was destroyed
+? In pansori the drummer…
++ plays rhythmic cycles and calls out encouragement
+- narrates the story
+- sings the female roles
+- conducts an orchestra
+? The texture of Jiangnan sizhu is best described as…
++ heterophonic
+- homophonic
+- monophonic
+- fugal
+? Jo-ha-kyū describes…
++ a course from slow opening to rapid ending
+- a pentatonic tuning
+- three classes of instrument
+- a type of mask
+? The shō contributes to gagaku…
++ sustained clusters around the melody
+- the main tune
+- the bass drum pattern
+- rapid scales
+
+% Compare a phrase of shakuhachi or qin with a phrase of Western melody. In 400 words, explain how each treats the beginning, middle and end of a *single note*.
+
+
+# h6-seasia
+
+## Bronze and time
+
+From Burma to the Philippines ensembles of tuned gongs share a basic idea: large gongs mark *cycles*, middle instruments carry a melody, and small ones subdivide it. Density increases with pitch. We call these **gong-chime cultures**.
+
+## Gamelan in Central Java
+
+A **gamelan** is one instrument played by many people. It is built and tuned as a set, given a name and treated with respect: one does not step over it. No two are tuned alike.
+
+Two tuning systems exist, usually with a set of instruments for each:
+
+- ***Slendro***: five nearly equal steps to the octave, about 240 cents each;
+- ***Pelog***: seven unequal steps, from which five are mostly used at a time.
+
+@ nobar tempo=72
+C4q D4q F4q G4q A4q C5h
+^ A rough piano approximation of *slendro*. The real steps lie between the piano's keys.
+
+@ nobar tempo=72
+E4q F4q G4q B4q C5q E5h
+^ A rough approximation of a *pelog* mode, with its small and large steps.
+
+The music is **colotomic**: gongs punctuate a cycle from the inside out. The large ***gong ageng*** ends each cycle; *kenong*, *kempul* and *kethuk* divide it. In a sixteen-beat *lancaran*:
+
+| Beat | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 |
+| Gong | | kenong | kempul | kenong | kempul | kenong | kempul | kenong + **GONG** |
+
+The weight falls on the *last* beat of the group: think 2-3-4-**1**. The ***balungan*** ("skeleton") is a plain melody on metal-keyed *saron*. Around it the *bonang* anticipates, the gentle *gender* and *gambang* weave, the *rebab* (fiddle) and singers (*pesindhen*) float, each realising an "inner melody" which, some musicians say, nobody actually plays. The *kendhang* drummer guides tempo and transitions without a baton.
+
+***Irama*** is the relation between the balungan and its elaboration: when the skeleton slows to half speed, the ornament doubles, so the surface remains equally busy while the time beneath expands. Western theory has no name for this.
+
+@ meter=4/4 tempo=66
+D4q F4q D4q C4q | D4q F4q G4q A4q
+^ A balungan-like line of two *gatra* (four-note units). Hear beat 4 as the goal.
+
+Gamelan accompanies *wayang kulit*, the shadow theatre in which one puppeteer (*dhalang*) performs episodes from the *Mahabharata* or *Ramayana* all night, speaking all parts and directing the musicians by knocks.
+
+## Bali
+
+Balinese ***gong kebyar*** (from about 1915) is brilliant and explosive. Its features:
+
+- **paired tuning**: instruments are built in pairs, slightly out of tune with each other, so that every note shimmers with **beats** (*ombak*, waves);
+- **interlocking**, ***kotekan***: two players each perform part of a fast line that neither could play alone;
+- sudden stops, rapid unison, changes of dynamics.
+
+@ meter=4/4 tempo=84
+C5s D5s E5s C5s D5s E5s C5s D5s E5s C5s D5s E5s C5s D5s E5s D5s
+^ A composite *kotekan*: one player strikes the C's and D's, the other D's and E's. Together: a stream.
+
+Music belongs to communal life, with temple festivals several times a year; villages own instruments collectively. The ***kecak*** "monkey chant", in which a hundred men interlock on the syllable *cak*, was shaped in the 1930s by dancers together with the German painter Walter Spies for visitors as well as for themselves. It is a famous case of tradition made in an encounter.
+
+## Mainland Southeast Asia
+
+Thai, Khmer and Lao classical ensembles (*piphat*, *pinpeat*) combine xylophones (*ranat*), gong circles (*khong wong*) and a quadruple-reed oboe (*pi*), with small cymbals (*ching*) marking light and heavy beats. In Thailand the octave is divided into seven nearly equal steps. Texture is again a kind of simultaneous variation of a basic melody.
+
+In Cambodia the **Khmer Rouge** (1975–79) murdered about nine-tenths of the country's performing artists. Survivors reassembled the repertory from memory. **Sinn Sisamouth** and **Ros Serey Sothea**, stars of a glowing 1960s rock scene, disappeared; their recordings survived on cassettes. When you hear a court ensemble today you hear an act of rescue.
+
+In Vietnam *ca trù* chamber song and the monochord *đàn bầu*, whose pitch is bent by a flexible rod, are related to East Asian practice. In the southern Philippines ***kulintang*** gong rows are played, often by women. Java also has popular styles: *kroncong* with guitars of Portuguese descent, and ***dangdut***, mixing Indian film song, Malay music and rock, whose king was **Rhoma Irama**.
+
+## Meeting the West
+
+Debussy heard Javanese musicians in 1889. The Canadian composer **Colin McPhee** lived in Bali in the 1930s and transcribed its music; **Benjamin Britten** used it in *The Prince of the Pagodas*, **Lou Harrison** built gamelans in California, and Reich studied Balinese music in the 1970s. More than a hundred sets are played in the United States today. It is one of the easiest world traditions to join: most ensembles welcome beginners, and the first lesson already produces music.
+
+T gamelan :: an Indonesian ensemble chiefly of bronze gongs and metallophones
+T slendro :: a tuning with five nearly equal steps
+T pelog :: a tuning with seven unequal steps
+T colotomic structure :: the marking of a time cycle by different gongs
+T balungan :: the skeletal melody of a Javanese piece
+T irama :: the ratio of melodic density to the balungan
+T kotekan :: Balinese interlocking figuration
+T kecak :: the Balinese vocal chant based on interlocking *cak*
+
+L Court gamelan of Yogyakarta or Pakualaman, *Ketawang Puspawarna* | recorded 1971 | also on the Voyager record
+L Gamelan of Peliatan, *Taruna Jaya* | 1952 | kebyar's explosions
+L *Kecak*, Bali | 1960s–70s | interlocking voices
+L Pinpeat ensemble, Cambodia, *Sathukar* | trad. | opening homage to teachers
+L Sinn Sisamouth, *Champa Battambang* | 1960s | Khmer popular song
+L Lou Harrison, *La Koro Sutro* | 1972 | American-built gamelan
+
+? In Javanese gamelan the heaviest beat of a four-note group is…
++ the last
+- the first
+- the second
+- there is none
+? What causes the shimmer of Balinese instruments?
++ Pairs are tuned slightly apart, producing beats
+- Players use vibrato
+- Metal is covered with cloth
+- They are amplified
+? *Irama* concerns…
++ the changing density of ornament relative to the skeleton melody
+- the choice of tuning
+- the volume of the drum
+- the length of the shadow play
+? Kotekan is…
++ a fast line divided between interlocking players
+- a slow gong melody
+- a type of shadow puppet
+- a singing style
+? What happened to Cambodian music in 1975–79?
++ Most of its performers were killed and the repertory had to be rebuilt by survivors
+- It was moved to Thailand
+- It was standardised by a conservatory
+- It was recorded completely
+
+% With two friends (or a recorder), create a colotomic cycle of eight beats using three pitched objects, and interlock a fast pattern above it. In 300 words, reflect on how responsibility is shared.
+
+
+# h6-mideast
+
+## A connected region
+
+From Morocco to Xinjiang court, urban and religious repertories share melodic modes, rhythmic cycles, related instruments, and a common written theory, in Arabic, Persian and Turkish. **Al-Farabi** (d. 950) discussed Greek theory and the tuning of the lute; **Safi al-Din al-Urmawi** (13th century) systematised the modes. Styles are distinct, and modern borders cut across them.
+
+Religion and music have a complicated relation. Jurists have debated whether instruments are permissible. Two central practices are not considered "music" at all, though they are melodic: the **call to prayer** (*adhān*) and Qur'anic **recitation** (*tajwīd*), which demand beautiful, rule-governed delivery and avoid fixed composition. Sufi orders, on the other hand, use music and movement to approach God; the **Mevlevi** ("whirling dervishes") developed a great ceremonial repertory.
+
+## Maqam
+
+A ***maqam*** (Turkish *makam*, Persian relative *dastgah*, Azerbaijani *mugham*) is a mode in the full sense: a set of notes, a hierarchy, typical phrases, a path (*sayr*), and an emotional character. It is built from smaller cells, ***ajnas*** (singular *jins*), of three to five notes. An improviser moves from one *jins* to another, modulates and returns.
+
+Some intervals lie between the piano's keys. A "**half-flat**" (written with a crossed ♭) lowers a note by about a quarter tone; its exact place varies by region and by melodic direction.
+
+| Maqam | Notes from D or C | Remark |
+| Rast | C D E(half-flat) F G A B(half-flat) C | dignified, "the father of maqamat" |
+| Bayati | D E(half-flat) F G A B♭ C D | very common; tender |
+| Hijaz | D E♭ F♯ G A B♭ C D | augmented second |
+| Nahawand | C D E♭ F G A♭ B(♭) C | close to minor |
+| Saba | D E(half-flat) F G♭ A B♭ C | grief |
+
+@ nobar tempo=66
+D4q Eb4q F#4q G4q A4h Bb4q A4q G4q F#4q Eb4q D4h
+^ Maqam *Hijaz*, which can be played on a piano. *Rast* and *Bayati* cannot.
+
+## Rhythm
+
+Metric cycles are called ***iqa'at*** (Turkish *usul*). They are patterns of a low stroke, ***dum***, and a high one, ***tak***.
+
+- *Maqsum* (4/4): **dum** tak – tak **dum** – tak –
+- *Sama'i thaqil* (10/8): **dum** – – tak – **dum dum** tak – –
+- *Aksak* (9/8): 2+2+2+3
+
+@ meter=4/4 tempo=108
+xe xe re xe xe re xe re
+^ *Maqsum*: low, high, –, high, low, –, high, –.
+
+Turkish court music used cycles of up to 120 beats.
+
+## Taqsim and form
+
+A ***taqsim*** is a solo improvisation without meter that introduces a maqam, moves away and comes home. Audiences respond at the cadences with sighs and shouts. The shared state of emotional ecstasy is ***tarab***, and a performance without it has failed.
+
+Texture is principally one line, sung or played by several musicians in **heterophony**, with drum. Core instruments: the ***'ud*** (fretless lute, ancestor of the European lute), ***qanun*** (plucked zither with small levers), ***nay*** (reed flute), violin and ***riqq*** (tambourine), together the ***takht***. Persian ensembles use ***tar***, ***setar***, ***santur*** (hammered dulcimer), ***kamancheh*** (spike fiddle) and *tombak* drum.
+
+## Persia
+
+Iranian classical music is founded on the ***radif***, a body of several hundred short melodic pieces, *gushehs*, arranged in twelve *dastgahs*. Students memorise it for years. Then they improvise from it. A performance usually begins with an unmetered *avaz* setting poetry by Hafez or Rumi, with a sobbing ornament, *tahrir*. **Mohammad-Reza Shajarian** was its greatest modern singer; after he sided with protesters in 2009, state media stopped broadcasting him. Since 1979 women in Iran have been barred from singing solo before mixed audiences; many work abroad or online.
+
+## Umm Kulthum
+
+The Egyptian **Umm Kulthum** (c. 1898/1904–1975), daughter of a village imam, learned by singing religious songs with her father, dressed as a boy. For almost forty years her concerts were broadcast on the first Thursday of the month and streets from Casablanca to Baghdad emptied. A song such as ***Enta Omri*** (1964, music by **Mohammed Abdel Wahab**) might last an hour, since the audience demanded repetitions of a line and each was sung differently, wringing new meaning from it. Several million people are said to have attended her funeral. Other great voices are **Fairuz** of Lebanon, **Abdel Halim Hafez** and **Warda**.
+
+## Crossroads
+
+- **Al-Andalus**: Muslim Spain (711–1492) produced the *muwashshah*, strophic song with refrain, and its heirs live on in the *nuba* suites of Morocco, Algeria and Tunisia. Its influence on the troubadours is an open question.
+- **Sephardic** and **Mizrahi** Jewish traditions share maqam with their neighbours.
+- **Gnawa** in Morocco: healing ceremonies of descendants of enslaved West Africans, with the bass lute *guembri*.
+- **Raï** from Algeria (**Cheikha Rimitti**, **Khaled**): outspoken popular song.
+- **Central Asia**: *shashmaqam* of Bukhara, Uyghur *muqam*, and, further north, **Tuvan throat singing** (*khöömei*), in which one person produces a drone and a whistling melody of overtones.
+- **Ottoman Janissary** bands gave European orchestras cymbals, bass drum and triangle.
+
+T maqam :: a mode defined by notes, phrases, path and character
+T jins (pl. ajnas) :: a cell of three to five notes from which maqamat are built
+T iqa' :: a rhythmic cycle of low (*dum*) and high (*tak*) strokes
+T taqsim :: an unmetered solo improvisation exploring a maqam
+T tarab :: shared musical ecstasy between performer and audience
+T radif :: the memorised repertory of Persian classical music
+T takht :: the small classical Arab ensemble
+T khöömei :: Tuvan throat singing
+
+L Umm Kulthum, *Enta Omri* (live) | 1964 | the same line sung again and again, never alike
+L Munir Bashir, *'ud taqsim* | 1970s | silence as structure
+L Mevlevi ceremony (*ayin*) | trad. | nay prelude; accelerating dance
+L Mohammad-Reza Shajarian, *Bidad* | 1985 | *tahrir* ornament
+L Fairuz, *Nassam alayna el-hawa* | 1968 | Lebanese popular song and nostalgia
+L Huun-Huur-Tu, *Kongurei* | 1993 | overtone singing
+L Alim Qasimov, *mugham* | 1990s | father and daughter improvising together
+
+? Why cannot maqam Rast be played correctly on a piano?
++ It uses intervals smaller than a tone but larger than a semitone
+- It has too many notes
+- It is unpitched
+- It needs two hands per note
+? A taqsim is…
++ an unmetered improvisation exploring a mode
+- a dance in 9/8
+- a refrain sung by the audience
+- a drum pattern
+? What does *tarab* describe?
++ Emotional ecstasy shared by musicians and listeners
+- A tambourine
+- A tuning peg
+- A form of notation
+? The Persian radif serves as…
++ a memorised repertory from which improvisation grows
+- a fixed set of symphonies
+- a rhythm syllable system
+- a festival
+? Why did Umm Kulthum's songs last so long in concert?
++ Lines were repeated with new nuance at the audience's demand
+- The texts had hundreds of verses
+- The tempo was extremely slow
+- Long drum solos were required
+
+% Listen to a taqsim three times. On the third, mark the time of every return to the final note, and note how the audience or your own breathing responds. 300 words.
+
+
+# h6-africa
+
+## Many musics
+
+Africa has more than fifty countries and perhaps two thousand languages. "African music" is a convenience, not a thing. Still, in much of sub-Saharan Africa certain emphases recur: participation over spectatorship, music bound to dance and occasion, interlocking parts, cyclic form with variation, and rich, buzzing timbre. Many African languages are **tonal**, so that melody must respect the pitch pattern of the words, and drums can "speak" by imitating it.
+
+## Ewe drumming: hearing in layers
+
+Among the **Ewe** of Ghana and Togo an ensemble for a dance such as *Agbadza* or *Gahu* consists of a bell (***gankogui***), a rattle (*axatse*), supporting drums with fixed replies, and a **master drum** that converses with dancers. The bell provides a **timeline**, a repeating asymmetric pattern by which all others orient themselves. The "standard pattern" is known from West Africa to Cuba:
+
+@ meter=12/8 tempo=104
+xq xq xe xq xq xq xe
+^ The standard bell pattern: 2+2+1+2+2+2+1. Tap four equal beats with your foot while you clap it, then three groups in two bars.
+
+These seven strokes in twelve pulses have the same spacing as the major scale's whole and half steps, a coincidence that delights theorists.
+
+Is it "polymeter"? Western writers used to notate each drum in a different meter. Scholars such as **Kofi Agawu** and **David Locke** answer that players share one meter, usually four beats marked by the dancers' feet, and that patterns set up *cross-rhythms* against it, chiefly **three against two**.
+
+@ meter=6/8 tempo=84
+xq xq xq | xq. xq.
+^ First bar: three equal strokes. Second bar: two. Now perform both at once with two hands.
+
+## Griots of the Mande
+
+In Mali, Guinea, Senegal and Gambia hereditary musicians, ***jeliw*** (French *griots*), have served since the empire founded by **Sunjata Keita** in the 13th century as historians, praise singers and mediators. The ***kora***, a twenty-one-string harp-lute, combines a bass ostinato (*kumbengo*), and cascading runs (*birimintingo*). The ***balafon*** is a xylophone with gourd resonators covered with a membrane that buzzes. The *ngoni* lute is among the banjo's relatives. **Toumani Diabaté** claimed over seventy generations of kora players; the women singers, *jelimusow*, such as **Kandia Kouyaté**, are the greatest stars at home.
+
+@ meter=6/8 key=F tempo=66
+F4e A4e C5e E5e C5e A4e | G4e Bb4e D5e F5e D5e Bb4e
+^ A flowing two-hand ostinato in kora style (illustration).
+
+## Mbira of the Shona
+
+The ***mbira dzavadzimu*** of Zimbabwe has more than twenty metal keys on a wooden board, played inside a gourd with shells or bottle tops that buzz. Two players **interlock**, and out of the fusion emerge **inherent patterns**: tunes that nobody plays as such, created by the listener's ear grouping high, middle and low notes. In the *bira* ceremony it calls ancestral spirits. **Stella Chiweshe** defied restrictions on women players; **Thomas Mapfumo** transferred mbira patterns to electric guitars in ***chimurenga*** songs of the liberation war. The Rhodesian government jailed him in the 1970s; under Mugabe he went into exile.
+
+## Voices
+
+- **Central African forest peoples** (Aka, Baka, Mbuti) sing in dense yodelled polyphony based on cyclic patterns that every adult can vary. Ligeti marvelled at it.
+- **Zulu** ***isicathamiya***: soft-footed male choirs, born in migrant workers' hostels. **Ladysmith Black Mambazo** made it famous. The older, louder ***mbube*** takes its name from **Solomon Linda**'s song of 1939, which became "The Lion Sleeps Tonight". He was paid a few shillings and died poor, while others earned millions; his daughters won a settlement in 2006.
+- **"Nkosi Sikelel' iAfrika"** (1897) by **Enoch Sontonga**, a hymn in tonic sol-fa, became the song of the anti-apartheid struggle and part of South Africa's anthem.
+
+## Popular styles
+
+| Style | Place | Names |
+| Highlife | Ghana, Nigeria | E. T. Mensah |
+| **Afrobeat** | Nigeria | **Fela Kuti** and drummer **Tony Allen**: funk, jazz, Yoruba rhythm, political attack |
+| Soukous (Congolese rumba) | DR Congo | Franco, Tabu Ley Rochereau |
+| Mbalax | Senegal | Youssou N'Dour |
+| Township jazz, mbaqanga, kwaito, amapiano | South Africa | Hugh Masekela, **Miriam Makeba** |
+| Desert blues | Mali, Niger | Ali Farka Touré, Tinariwen |
+| **Afrobeats** (with an s) | Nigeria, Ghana, diaspora | Wizkid, Burna Boy, Tems |
+
+Congolese rumba shows how circular influence is: Cuban records, themselves of largely Kongo origin, came back to Kinshasa in the 1930s and were recognised as family.
+
+**Christian choral composition** and art music also flourish. **Fela Sowande**, **Akin Euba** and **J. H. Kwabena Nketia**, who coined much of the vocabulary with which we speak of these things, crossed between traditions.
+
+T timeline :: a repeating asymmetric bell or stick pattern that orients an ensemble
+T cross-rhythm :: a rhythm that conflicts with the main beats, such as three against two
+T griot (jeli) :: a hereditary musician and historian of the Mande peoples
+T kora :: a twenty-one-string harp-lute of West Africa
+T mbira :: a Shona instrument of plucked metal keys
+T inherent patterns :: melodies that arise in the ear from interlocking parts
+T isicathamiya :: soft Zulu male choral style
+T Afrobeat :: Fela Kuti's fusion of Yoruba rhythm, highlife, jazz and funk
+
+L Ewe drum ensemble, *Agbekor* or *Gahu* (Ghana) | trad. | hold on to the bell
+L Toumani Diabaté and Ballaké Sissoko, *New Ancient Strings* | 1999 | two koras interlocking
+L Mbira ensemble, *Nhemamusasa* (Zimbabwe) | trad. | switch attention between registers
+L Aka people, *Diye* (Central African Republic) | recorded 1970s–80s | yodelled polyphony
+L Ladysmith Black Mambazo, *Nomathemba* | 1973 | call and response, soft attacks
+L Fela Kuti, *Zombie* | 1976 | ridicule of soldiers; layers of percussion
+L Miriam Makeba, *Pata Pata* | 1967 | township dance; clicks of Xhosa in "Qongqothwane"
+
+? What is the function of the bell in an Ewe ensemble?
++ It gives a timeline by which other parts orient themselves
+- It leads the dancers with improvisation
+- It imitates speech
+- It ends the piece
+? What are inherent patterns?
++ Melodies heard by the listener that no single player performs
+- Dance steps
+- Rhythms written in notation
+- Songs passed from parent to child
+? The case of Solomon Linda illustrates…
++ exploitation through unequal contracts and copyright
+- the origins of Afrobeat
+- the invention of tonic sol-fa
+- court patronage
+? Agawu and Locke stress that Ewe drummers…
++ share one underlying meter with cross-rhythms against it
+- each play in independent tempos
+- have no concept of beat
+- follow written scores
+? Congolese rumba was influenced by…
++ Cuban music, which itself had Central African roots
+- Zulu choirs
+- Portuguese fado only
+- Indian film song
+
+% Learn the standard bell pattern so that you can clap it for two minutes against foot taps in four, then in six. In 300 words, describe what changes in how the same pattern *sounds* to you.
+
+
+# h6-latin
+
+## Three roots, unequal soil
+
+Latin American and Caribbean musics grew from Indigenous, African and Iberian sources under conquest, slavery and migration. Mixture was real, and so was hierarchy: many genres now seen as national symbols were first condemned as indecent because poor and Black people had created them. Watch for that story in what follows; it happens to nearly every dance.
+
+Common threads: Spanish and Portuguese harmony and poetry such as the ***décima*** (ten-line stanza); guitars of all sizes; African-derived drums, timelines and call and response; the **sesquialtera** of 6/8 against 3/4.
+
+## Cuba
+
+The key to Cuban popular music is ***clave***, a five-stroke timeline over two bars, played on two sticks or simply felt. In the **son clave** 3–2 direction:
+
+@ meter=4/4 tempo=96
+xq. xe rq xq | rq xq xq rq
+^ Son clave, 3–2. Reverse the bars for 2–3. Every other part must agree with its direction.
+
+- ***Son***, from the east around 1900, joins a Spanish-derived verse with an open call-and-response section, ***montuno***, over a repeated piano or *tres* figure (*guajeo*). The bass anticipates the downbeat (***tumbao***). **Arsenio Rodríguez**, blind composer and tres player, added congas, piano and trumpets around 1940.
+- ***Rumba*** (*yambú, guaguancó, columbia*): voice, clave and drums from Black neighbourhoods of Havana and Matanzas.
+- ***Danzón***, ***mambo*** (**Pérez Prado**), ***cha-cha-chá***.
+- ***Santería*** (Lucumí) worship retains Yoruba songs and sacred *batá* drums.
+
+@ meter=4/4 clef=bass tempo=96
+rq C3q. F3q. | re C3q. F3q. re
+^ The tumbao: the bass arrives before the beat (illustration).
+
+In New York, Puerto Rican and Cuban musicians made **salsa** in the 1960s and 70s: **Celia Cruz**, **Tito Puente**, **Willie Colón**, **Rubén Blades**, whose "Pedro Navaja" tells a street story in the manner of "Mack the Knife". Puerto Rico's own ***bomba*** and ***plena*** remain vital; **reggaetón**, on the Jamaican-derived *dembow* beat, now dominates global charts.
+
+## Brazil
+
+**Samba** grew in Rio in the houses of Bahian women such as **Tia Ciata**; "Pelo telefone" (1917) is counted as the first recorded success. Samba was persecuted, then in the 1930s adopted by the state as national emblem. Samba schools parade at Carnival with hundreds of percussionists, the *bateria*: *surdo* drums on the beat, *tamborim* patterns against them.
+
+@ meter=2/4 tempo=96
+xs xs re xs xs re | xs xe xs xe xe
+^ Samba syncopation (one *tamborim*-like pattern, simplified).
+
+**Bossa nova** (late 1950s) reduces samba to a whisper: **João Gilberto**'s guitar and near-spoken voice, **Antônio Carlos Jobim**'s extended chords, in "Garota de Ipanema". After the 1964 coup, **Tropicália** (**Caetano Veloso**, **Gilberto Gil**, **Gal Costa**) mixed electric guitars, irony and folk; its leaders were jailed and exiled. **Choro**, **forró**, **capoeira** songs with *berimbau*, and *funk carioca* fill out the map.
+
+## Argentina and the Southern Cone
+
+**Tango** arose about 1880 in the port districts of Buenos Aires and Montevideo from *milonga*, *candombe* (of African origin), habanera and European dances. The ***bandoneón***, a German concertina intended for churches, gave it its voice. After Paris took it up around 1912 the elite at home followed. **Carlos Gardel** made it song. **Astor Piazzolla**, pupil of Ginastera and Nadia Boulanger, wrote *tango nuevo* with fugue and jazz harmony, grouping eighths as **3+3+2**.
+
+@ meter=4/4 key=F clef=bass tempo=112
+D3q. A2q. D3q | C3q. G2q. C3q
+^ The 3+3+2 bass of Piazzolla's tango (illustration in D minor).
+
+***Nueva canción***, from the 1960s, joined folk instruments to social protest: **Violeta Parra** ("Gracias a la vida"), **Mercedes Sosa**, **Víctor Jara**, whom soldiers murdered after the Chilean coup in 1973.
+
+## The Andes and Mexico
+
+Andean ***siku*** panpipes are made in two complementary halves. Two players alternate notes (*hocket*) to make one melody, a principle of mutuality (*ayni*) that also governs work. The ***charango***, a small lute, was once made from an armadillo shell. ***Huayno*** is the most widespread song and dance.
+
+@ meter=2/4 tempo=88
+A4e C5s D5s E5e D5s C5s | A4e G4e A4q | E5e G5s E5s D5e C5e | A4e G4e A4q
+^ A pentatonic melody in huayno rhythm (illustration): imagine each note passing between two players.
+
+Mexico's ***mariachi*** began as village string bands in Jalisco and gained trumpets with radio and film. ***Son jarocho*** from Veracruz ("La Bamba") revels in 6/8–3/4 play. ***Corridos*** narrate revolution, migration and, controversially, drug trade.
+
+## The English- and French-speaking Caribbean
+
+**Jamaica**: *mento*, then *ska* (accent on the offbeat, around 1960), *rocksteady* and **reggae**, whose bass is melody and whose **one drop** leaves beat one empty. **Bob Marley** carried Rastafarian messages of dignity worldwide.
+
+@ meter=4/4 tempo=72
+re xe re xe re xe re xe
+^ The offbeat "skank" of guitar or keyboard in reggae. Say the beats silently.
+
+**Trinidad**: ***calypso***, witty topical song (**Mighty Sparrow**, **Calypso Rose**), and the **steelpan**, invented around 1940 from oil drums after skin drums and bamboo bands were banned: probably the most important new acoustic instrument of the century. **Haiti**: *vodou* drumming, *kompa*. **Dominican Republic**: *merengue*, *bachata*.
+
+T clave :: a five-stroke pattern that organises Afro-Cuban music
+T montuno :: the open call-and-response section of a son
+T tumbao :: a repeated pattern of bass or conga, with anticipated beats
+T samba :: an Afro-Brazilian dance music with layered percussion
+T bossa nova :: a soft, harmonically rich style derived from samba
+T bandoneón :: the free-reed instrument of tango
+T nueva canción :: Latin American song movement of social protest
+T siku :: Andean panpipe played by pairs in hocket
+T one drop :: a reggae drum pattern with an empty first beat
+
+L Sexteto Habanero or Buena Vista Social Club, *Chan Chan* | 1997 | son and its montuno
+L Los Muñequitos de Matanzas, *Óyelos de nuevo* | 1970 | guaguancó: clave, voices, drums
+L Celia Cruz, *Quimbara* | 1974 | salsa's drive
+L João Gilberto, *Chega de saudade* | 1959 | voice slightly off the guitar's beat
+L Astor Piazzolla, *Libertango* | 1974 | 3+3+2
+L Mercedes Sosa, *Gracias a la vida* (Violeta Parra) | 1971 | simplicity and authority
+L Bob Marley and the Wailers, *Redemption Song* and *One Drop* | 1979–80 | voice alone; bass and drum
+L Trinidad steel orchestra (Panorama recording) | any year | a hundred pans in polyphony
+
+? What does "being in clave" mean?
++ All parts agree with the direction of the five-stroke pattern
+- Playing in the correct key
+- Singing in Spanish
+- Playing the bass on beat one
+? How do two siku players make a melody?
++ By alternating notes between complementary pipes
+- By playing in parallel octaves
+- By taking turns every verse
+- By playing a drone and a tune
+? What pattern do samba, tango and steelpan share in their history?
++ They were created by poor, largely Black communities and at first rejected or banned
+- They were invented by governments
+- They came from church music
+- They were first notated in Paris
+? Piazzolla's rhythmic signature divides eight eighths into…
++ 3+3+2
+- 4+4
+- 2+2+2+2
+- 5+3
+? In reggae's one drop…
++ the first beat is left empty by the drums
+- the guitar plays every beat
+- the bass is silent
+- the singer drops an octave
+
+% Trace one genre in this chapter from its origin to a stadium or a national ceremony. In 500 words, explain who rejected it, who adopted it, and what changed in the music.

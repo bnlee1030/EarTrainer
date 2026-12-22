@@ -64,7 +64,7 @@ const ex = {
         return {
           key, parts: ids.length,
           prompt: `${changed ? 'New key: ' : 'Key: '}${key.label}`,
-          answer: (i) => ids[i], item: (i) => `${key.mode}:${ids[i]}`,
+          answer: (i) => ids[i], item: (i) => `${key.mode}:${ids[i]}`, itemFor: (v) => `${key.mode}:${v}`,
           start: () => { if (s.cadenceFirst) { stopAll(); const t = playCadence(key); play(t + 0.6); } else play(); },
           play: () => play(),
           refs: [{ label: 'Cadence', fn: () => { stopAll(); playCadence(key); } }],

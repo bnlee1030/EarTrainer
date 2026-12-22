@@ -1,0 +1,1556 @@
+# hist-beethoven
+
+## A pivotal figure
+
+**Ludwig van Beethoven** (1770–1827) inherited the Classical forms from Haydn (with whom he studied) and Mozart, and transformed them. His growing deafness — confronted in the **Heiligenstadt Testament** (1802) — and the image of the struggling, independent artist made him the model for the Romantic genius. Scholars traditionally divide his work into three periods.
+
+| Period | Years | Characteristics | Works
+| Early | to c. 1802 | mastery of Classical forms, with new force | Piano Sonata Op. 13 (*Pathétique*, 1798); Symphonies 1–2; Op. 18 quartets
+| Middle (“heroic”) | c. 1803–1814 | expanded forms, struggle-to-victory narratives, motivic intensity | Symphony No. 3 (*Eroica*, 1803–04); No. 5 (1808); *Waldstein* and *Appassionata* sonatas; Violin Concerto; *Fidelio*
+| Late | c. 1815–1827 | introspection, fugue and variation, unusual forms, extremes | *Hammerklavier* Sonata Op. 106; *Missa solemnis*; Symphony No. 9 (1824); late quartets incl. Op. 131 and the *Grosse Fuge*
+
+## Motive and transformation
+
+The Fifth Symphony grows from a four-note rhythmic **motive** (short–short–short–long) that returns in every movement, and its C minor struggle turns to C major triumph in a finale that follows the scherzo without a break. The *Eroica* stretched the symphony’s scale, with a vast development and a funeral march.
+
+@ meter=2/4 tempo=108
+r e G4e G4e G4e | Eb4h
+^ The rhythmic motive that opens the Fifth Symphony (short–short–short–long).
+
+## The Ninth
+
+The **Ninth Symphony** (1824) brought voices into the symphony, setting Schiller’s *Ode to Joy* in a finale that recalls and rejects the earlier movements before the famous theme emerges. It became a touchstone for later composers (Wagner, Brahms, Bruckner, Mahler) — and a political symbol worldwide.
+
+## The late style
+
+The late quartets and sonatas puzzled contemporaries: movements of unusual number and form (Op. 131 has seven, played without pause), fugues of extreme difficulty, songful slow movements, and sudden juxtapositions. They were later revered as the summit of chamber music.
+
+L Piano Sonata Op. 13 (*Pathétique*), mvt 1 | 1798 | slow introduction that returns
+L Symphony No. 3 (*Eroica*), mvts 1–2 | 1803–04 | scale and drama of the development; funeral march
+L Symphony No. 5 | 1808 | motivic unity; dark-to-light trajectory
+L Symphony No. 9, finale | 1824 | choral finale, Ode to Joy
+L String Quartet Op. 131 | 1826 | seven linked movements
+
+? The Heiligenstadt Testament (1802) concerns Beethoven’s…
+- marriage
++ deafness and despair
+- first symphony
+- move to London
+? Which work belongs to the “heroic” middle period?
+- Op. 131 quartet
++ *Eroica* Symphony
+- *Pathétique* Sonata
+- *Missa solemnis*
+? The Ninth Symphony’s finale sets a text by…
+- Goethe
++ Schiller
+- Heine
+- Da Ponte
+? The Fifth Symphony is famous for…
++ a four-note rhythmic motive heard throughout
+- a choral finale
+- a ground bass
+- being unfinished
+? How many movements does the String Quartet Op. 131 have?
+- three
+- four
+- five
++ seven
+
+
+# h3-beethoven1
+
+## Vienna and the new musician
+
+**Ludwig van Beethoven** (1770–1827) came to Vienna from Bonn in 1792, "to receive Mozart's spirit from Haydn's hands", as his patron Count Waldstein wrote. He conquered the salons as a pianist whose improvisations left listeners in tears. Nobles competed to support him; in 1809 three of them guaranteed him an annuity simply to stay in the city and compose as he wished. Together with sales to publishers this gave him an independence that no earlier composer had enjoyed, and a new self-image: the artist who serves art, and whom princes should be honoured to help.
+
+## The crisis
+
+From about 1798 he noticed that he was losing his hearing. In October 1802, at the village of Heiligenstadt, he wrote a letter to his brothers, never sent, now called the **Heiligenstadt Testament**. He describes the shame of being unable to hear a shepherd's flute and admits to thoughts of suicide: "It was only my art that held me back."
+
+A traditional scheme divides his career into three periods:
+
+| Period | Dates | Character |
+| Early | to 1802 | mastery of the Viennese style, with explosive accents |
+| Middle ("heroic") | 1802–c. 1814 | expansion of scale; struggle and victory |
+| Late | c. 1815–1826 | inwardness, counterpoint, fragmentation and song |
+
+The scheme is convenient, and blurs a good deal: humour, lyricism and experiment occur in all three.
+
+## The *Eroica*
+
+**Symphony No. 3** (1803–04) lasts nearly twice as long as a Haydn symphony. Its original title was "Bonaparte". When Napoleon crowned himself emperor, a pupil reports, Beethoven tore the title page in rage; the printed edition is dedicated "to celebrate the memory of a great man".
+
+After two E♭ chords like slammed doors, cellos play a triadic theme that slides, in the seventh bar, to a foreign **C♯**. That note is a question which the movement needs almost seven hundred bars to answer.
+
+@ meter=3/4 clef=bass key=E♭ tempo=150
+Eb3h G3q | Eb3h Bb2q | Eb3q G3q Bb3q | Eb3h D3q | C#3h.
+^ The opening theme of the *Eroica* and its disturbing C♯.
+
+Follow what happens. The development is longer than the exposition and reaches a crisis of syncopated dissonant chords that nearly destroys the meter, after which a seemingly *new* theme appears in remote E minor. Just before the recapitulation the second horn enters with the theme "too early", over dominant harmony. When the recapitulation comes, the C♯ is reinterpreted as D♭ and leads to F major instead of darkness. The **coda**, once a brief farewell, is now some 140 bars, a second development in which the theme at last receives a regular, complete phrase in the brass and winds.
+
+The second movement is a **funeral march** in which, at the end, the theme disintegrates into sobbing fragments. A scherzo and a set of variations on a theme from his ballet *Prometheus* follow: death, energy, creation.
+
+## The Fifth
+
+**Symphony No. 5** (1808) is built on a rhythm. The four-note figure dominates the first movement, returns in the horns of the scherzo and appears as an accompaniment in the finale. In the recapitulation everything stops for a small oboe **cadenza**, a human voice in the machinery.
+
+The most original stroke is the join between third and fourth movements. Strings hold a low A♭, timpani tap the motive on C, softly, for fifty bars of suspense; then the finale breaks out in C major with trombones, piccolo and contrabassoon, instruments new to the symphony. The scherzo's ghost comes back in the middle of the finale, and victory has to be won again. The path from minor to major became the model for symphonies by Brahms, Tchaikovsky, Mahler and Shostakovich.
+
+@ meter=4/4 tempo=84
+C5h E5h | G5h. F5q | E5q D5q C5q D5q | C5w
+^ The finale's theme in outline: a plain C-major triad made triumphant by what came before (rhythm simplified).
+
+## The other heroism
+
+The same concert of December 1808 also introduced the **Symphony No. 6, "Pastoral"**, "more the expression of feeling than painting", in which short patterns repeat many times over unchanging harmony. The **Fourth Piano Concerto** starts with the soloist alone and *piano*. In its slow movement gruff unison strings are gradually calmed by a pleading piano; listeners soon imagined Orpheus taming the Furies.
+
+*Fidelio*, his only opera (1805, final version 1814), shows a woman, Leonore, who disguises herself as a boy to free her husband, a political prisoner. The prisoners' chorus, as they come up into light and air, is the period's ideals of freedom in concentrated form. The trumpet call that announces rescue interrupts the music from offstage.
+
+T Heiligenstadt Testament :: Beethoven's unsent letter of 1802 about his deafness
+T heroic style :: Beethoven's expanded middle-period manner of struggle and triumph
+T coda :: a closing section, which in Beethoven may equal a development in weight
+T cyclic form :: the return of material from one movement in another
+T *Eroica* :: Beethoven's Third Symphony
+T *Fidelio* :: Beethoven's only opera, about a political prisoner rescued by his wife
+
+L Beethoven, *Piano Sonata* Op. 13, "Pathétique" | 1798 | the slow introduction returns twice
+L Beethoven, *Symphony No. 3*, first movement | 1804 | what becomes of the C♯; the early horn
+L Beethoven, *Piano Sonata* Op. 53, "Waldstein" | 1804 | second theme in E, not G
+L Beethoven, *Symphony No. 5* | 1808 | the join to the finale; the scherzo's return
+L Beethoven, *Piano Concerto No. 4*, second movement | 1806 | a dialogue of opposites
+L Beethoven, *Fidelio*, Prisoners' Chorus | 1814 | light growing in the orchestra
+
+? Why is the C♯ in the seventh bar of the *Eroica*'s theme important?
++ It is an unexplained foreign note whose consequences unfold through the movement
+- It establishes the main key
+- It was a printer's mistake
+- It quotes a French hymn
+? What is unusual about the coda of the *Eroica*'s first movement?
++ Its length and function resemble a second development
+- It is missing
+- It is for strings alone
+- It introduces a choir
+? Which instruments first join in the finale of the Fifth?
++ Trombones, piccolo and contrabassoon
+- Harp and cor anglais
+- Clarinets and horns
+- Cymbals and triangle
+? Beethoven's 1809 annuity shows that…
++ patrons would pay a composer to be free to compose
+- he was a court servant
+- his music did not sell
+- he had become a conductor in Prague
+? How does the "Pastoral" differ from heroic-style works?
++ It uses long repetition over static harmony
+- It is entirely in minor
+- It has no program
+- It has one movement
+
+% Trace the four-note motive through all movements of the Fifth Symphony. In 500 words, argue for or against the view that it unifies the work.
+
+
+# h3-beethoven2
+
+## Silence
+
+By 1818 Beethoven was so deaf that visitors wrote their side of a talk in **conversation books**, of which about 140 survive. Family troubles, notably a bitter legal struggle for custody of his nephew Karl, and illness reduced his output. Then came works that contemporaries found baffling: "We know there is something there," one critic said of a late quartet, "but we do not know what it is."
+
+## Features of the late style
+
+- **Variation as transformation.** A theme is pared down to its essence and rebuilt. In the *Diabelli Variations* (1823) a trivial waltz becomes, over thirty-three variations, a march, a joke, a fugue and finally an ethereal minuet.
+- **Counterpoint.** Fugues appear in sonatas and quartets as the outcome of struggle.
+- **Lyricism.** Movements marked *cantabile* and *arioso*, song and recitative without words.
+- **Extremes.** Very high against very low, long trills, abrupt silences, a mix of the sublime with the coarse.
+- **New plans.** Any number of movements, in any order, joined without pause.
+
+## The last sonatas
+
+**Op. 106, "Hammerklavier"** (1818) is a colossus. Falling thirds determine its themes and its key plan, and it closes with a fugue of ferocious difficulty. **Op. 110** contains an *Arioso dolente* ("mournful song") that alternates with a fugue. The song returns broken by rests, "losing strength"; ten swelling G-major chords follow, and the fugue comes back in inversion, "gradually reviving".
+
+**Op. 111** (1822), the last, has two movements: a stormy Allegro in C minor and an **Arietta** with variations in C major. Each variation divides the beat more finely, the third nearly swinging, until rhythm dissolves into trills and only light remains.
+
+@ meter=3/4 tempo=44
+C5q. G4e G4q | D5q. G4e G4q | E5q. D5e C5q | G4h.
+^ The outline of the Arietta: falling fourth and fifth, as simple as speech (written in 9/16).
+
+## *Missa solemnis* and the Ninth
+
+The *Missa solemnis* (1823) carries on its first page: "From the heart, may it go again to the heart." In its *Dona nobis pacem* drums and trumpets of war interrupt the prayer; peace is asked for, and the outcome is not certain.
+
+**Symphony No. 9** (1824) sets part of Schiller's ode *To Joy*. The problem Beethoven set himself was how to justify voices in a symphony. His answer is a drama in the finale's opening:
+
+1. A harsh dissonant fanfare.
+2. Cellos and basses, in wordless recitative, reject reminiscences of the first three movements in turn.
+3. The low strings, alone and quietly, present the "Joy" tune. It gathers instruments, stanza by stanza.
+4. The fanfare again; now a baritone sings: "O friends, not these sounds!"
+5. Variations follow, among them a "Turkish" march, a mystical slow section ("Seek him above the stars") and a double fugue that joins both.
+
+@ meter=4/4 clef=bass key=D tempo=120
+F#3q F#3q G3q A3q | A3q G3q F#3q E3q | D3q D3q E3q F#3q | F#3q. E3e E3h
+^ The "Joy" theme moves almost entirely by step and spans a fifth. Anyone can sing it.
+
+At the first performance the deaf composer had to be turned round to see the applause. Since then the tune has served as hymn, European anthem, and sound of the fall of the Berlin Wall, but also of the birthday celebrations of dictators. Its generality is both strength and danger.
+
+## The late quartets
+
+Five quartets and the *Grosse Fuge* occupied his last years.
+
+- **Op. 132** in A minor has at its centre a "**Holy Song of Thanksgiving** of a Convalescent to the Deity, in the Lydian Mode". A chorale in long notes, F major without any B♭, alternates with a dance marked "feeling new strength". On each return the chorale is more ornate, until every voice sings.
+- **Op. 130** in B♭ has six movements, among them the *Cavatina*, where the first violin falters at a passage marked *beklemmt*, "oppressed". Its original finale was the ***Grosse Fuge***, a work Stravinsky called "absolutely contemporary, forever". The publisher persuaded Beethoven to supply a gentler ending.
+- **Op. 131** in C♯ minor has seven movements played without a break, starting with a slow fugue. Asked which quartet was the best, Beethoven named this one.
+
+@ meter=4/4 tempo=42
+C4h A4h | G4h C5h | F4w
+^ In the manner of the Lydian chorale: F as goal without B♭.
+
+## The shadow
+
+Beethoven's funeral drew perhaps twenty thousand people. For the rest of the century composers had to define themselves in relation to him. Wagner claimed that the Ninth proved symphony must become music drama. Brahms waited until he was forty-three to publish a symphony, saying that one hears a giant marching behind. The concert hall as museum of masterworks, silent audiences, and the ideal of originality all owe much to the way his life was told. That story is worth examining: it made room for some kinds of greatness and hid others.
+
+T conversation books :: notebooks in which visitors wrote to the deaf Beethoven
+T late style :: the inward, contrapuntal and formally free manner of Beethoven's last decade
+T Heiliger Dankgesang :: the Lydian-mode slow movement of Op. 132
+T *Grosse Fuge* :: the original finale of Op. 130, a vast and dissonant fugue
+T character variation :: a variation that gives the theme a new personality
+T Arietta :: the final variation movement of the Piano Sonata Op. 111
+
+L Beethoven, *Piano Sonata* Op. 110 | 1821 | song, fugue, exhausted song, inverted fugue
+L Beethoven, *Piano Sonata* Op. 111, Arietta | 1822 | faster and faster division of a slow beat
+L Beethoven, *Diabelli Variations* (theme, 1, 22, 31–33) | 1823 | parody and transfiguration
+L Beethoven, *Symphony No. 9*, finale | 1824 | rejection of earlier movements, then the tune
+L Beethoven, *String Quartet* Op. 132, third movement | 1825 | alternation of chorale and dance
+L Beethoven, *Grosse Fuge* | 1825 | leaping subject, dotted countersubject
+
+? In the Ninth's finale, what do the cellos and basses do first?
++ Answer themes of the earlier movements in wordless recitative
+- Play the Joy theme immediately
+- Accompany the choir
+- Introduce a fugue
+? What happens in the variations of Op. 111's Arietta?
++ The beat is divided into ever smaller values
+- The tempo changes for each variation
+- The theme moves to minor and stays there
+- A fugue concludes the work
+? The *Heiliger Dankgesang* uses which mode?
++ Lydian
+- Dorian
+- Phrygian
+- Mixolydian
+? Op. 131 is unusual because it…
++ has seven connected movements and begins with a fugue
+- is for five players
+- is a single movement in sonata form
+- includes a singer
+? Why did Beethoven write a second finale for Op. 130?
++ His publisher found the *Grosse Fuge* too difficult
+- The original was lost
+- A patron wanted a waltz
+- He wanted to add a voice
+
+% The scholar Edward Said described late style as "intransigence, difficulty, and unresolved contradiction". Test this against one late work of Beethoven in 500 words.
+
+
+# hist-romantic1
+
+## Romantic ideals
+
+Romantics valued **subjective feeling**, nature, the supernatural, the past and the infinite. Instrumental music, freed from words, was hailed (by E. T. A. Hoffmann, writing on Beethoven) as the most Romantic of arts. Music moved into middle-class homes (the piano, the **Lied**), into public concert halls (virtuosos), and into criticism (Schumann’s *Neue Zeitschrift für Musik*, founded 1834).
+
+## The Lied
+
+**Franz Schubert** (1797–1828) wrote over 600 Lieder — songs for voice and piano on German poetry, the piano as an equal partner depicting scene and psyche. Forms range from **strophic** (same music for each verse) to **through-composed**. *Gretchen am Spinnrade* (1814, the spinning wheel in the piano) and *Erlkönig* (1815, four characters and a galloping horse) are early masterpieces; *Winterreise* (1827) is the great **song cycle**. Robert Schumann’s *Dichterliebe* (1840) and Clara Schumann’s songs continued the genre.
+
+## Piano music
+
+- **Character pieces**: short, evocative works — Schubert’s *Impromptus*, Mendelssohn’s *Songs without Words*, Schumann’s *Carnaval* and *Kinderszenen*, Fanny Hensel’s cycle *Das Jahr* (1841).
+- **Frédéric Chopin** (1810–1849): nocturnes (with bel canto melody and *tempo rubato*), études, ballades, preludes (Op. 28), and the Polish **mazurka** and **polonaise**.
+- **Clara Schumann** (1819–1896): leading concert pianist and composer (*Piano Trio in G minor*, 1846), champion of Robert’s and Brahms’s music.
+
+## Virtuosity
+
+**Niccolò Paganini** (1782–1840) electrified audiences with violin virtuosity (*24 Caprices*). **Franz Liszt** (1811–1886) did the same at the piano, inventing the solo recital, and later turned to orchestral **symphonic poems** and the visionary *Sonata in B minor* (1853), built by **thematic transformation**.
+
+## Program music and the orchestra
+
+**Hector Berlioz** (1803–1869) wrote the **Symphonie fantastique** (1830), a five-movement “episode in the life of an artist” unified by an **idée fixe** — a theme representing the beloved, transformed in each movement, grotesquely in the witches’ sabbath finale that also quotes the *Dies irae*. His *Treatise on Instrumentation* (1844) made orchestration an art in itself. **Felix Mendelssohn** (1809–1847), master of Classical forms, wrote the *Octet* (1825), the *Midsummer Night’s Dream* overture (1826) and the *Violin Concerto in E minor* (1844), and revived Bach.
+
+L Schubert, *Erlkönig* | 1815 | through-composed Lied, four characters
+L Schubert, *Winterreise*: “Der Lindenbaum” | 1827 | modified strophic form, major/minor shifts
+L Fanny Hensel, *Das Jahr*: “März” | 1841 | piano cycle of the months
+L R. Schumann, *Dichterliebe* | 1840 | song cycle, piano postludes
+L Chopin, Nocturne in E♭ major, Op. 9 No. 2; Mazurka Op. 7 No. 1 | 1830–32 | bel canto melody, rubato; national dance
+L Berlioz, *Symphonie fantastique*, mvts 4–5 | 1830 | idée fixe, Dies irae, orchestral colour
+L Liszt, *Les préludes* | c. 1854 | symphonic poem, thematic transformation
+L Mendelssohn, Violin Concerto in E minor | 1844 | linked movements, early cadenza
+
+? A song in which every verse has the same music is…
+- through-composed
++ strophic
+- a cantata
+- a recitative
+? Berlioz’s recurring theme for the beloved in *Symphonie fantastique* is the…
+- leitmotif
++ idée fixe
+- cantus firmus
+- ritornello
+? Which composer is most associated with the mazurka and polonaise?
+- Schubert
++ Chopin
+- Liszt
+- Mendelssohn
+? Liszt invented the orchestral genre of the…
++ symphonic poem
+- concerto grosso
+- opera buffa
+- string quartet
+? Robert Schumann founded…
+- the Leipzig Conservatory
++ the *Neue Zeitschrift für Musik*
+- Bayreuth
+- the Paris Conservatoire
+
+
+# h3-schubert
+
+## Songs at home
+
+**Franz Schubert** (1797–1828), a schoolmaster's son, spent his life in Vienna with a circle of poets, painters and singers. Their evening parties, the **Schubertiads**, were his main public. He had no regular post, held a single public concert of his own work, and died at thirty-one, having written over 600 songs, nine symphonies (some incomplete), chamber music, sonatas and hundreds of dances.
+
+Industrial manufacture had put pianos in middle-class parlours, and German poetry had flowered with Goethe, Heine and the Romantics. The **Lied**, song for voice and piano, brought the two together.
+
+## How a Lied means
+
+| Form | Procedure | Example |
+| Strophic | same music for each stanza | *Heidenröslein* |
+| Modified strophic | altered at key moments | *Der Lindenbaum* |
+| Through-composed | new music as the story requires | *Erlkönig* |
+
+The piano is an equal partner: it paints a scene, supplies what the speaker does not say, and comments after the singer has finished.
+
+***Gretchen am Spinnrade*** (1814), written at seventeen, sets words from Goethe's *Faust*. The right hand turns like a spinning wheel, the left foot treads. Her thoughts of Faust grow more excited, key after key; at "and ah, his kiss!" the wheel *stops* on a dissonant chord. It starts again haltingly. The opening line, "My peace is gone", returns as a refrain that Goethe did not place at the end. A whole psychology is in an accompaniment figure.
+
+***Erlkönig*** (1815): one singer, four characters. A father rides through the night with his feverish child, pursued by the Erlking. Pounding triplet octaves are both hoofbeats and heartbeat.
+
+- Narrator: neutral, minor.
+- Father: low, reassuring.
+- Son: high; each cry of "Mein Vater" is a step higher and clashes by a semitone with the piano.
+- Erlking: major keys, sweet, *pianissimo*, until he threatens force.
+
+At the last line the gallop slows, recitative takes over: "in his arms the child", a silence, "was dead."
+
+@ meter=4/4 key=B♭ tempo=100
+re Eb5e Eb5q D5h | r h Eb5q D5q
+^ The boy's cry in outline: E♭ against D in the accompaniment.
+
+## The song cycles
+
+Two cycles to poems by **Wilhelm Müller** tell of lonely wanderers. In *Die schöne Müllerin* (1823) a young miller loves, loses and drowns, while the brook speaks through the piano. ***Winterreise*** (1827) has almost no plot: a rejected man walks out of town at night into winter, and his mind freezes with the landscape. In "Der Lindenbaum", the memory of a linden tree is in E major, its rustling leaves in triplets; present reality is minor. "Der Leiermann", the last, has a bare fifth drone and an old hurdy-gurdy player whom no one hears. The final question, "Strange old man, shall I go with you?", is left open. Friends were dismayed by these songs; he told them that he liked them more than all the others.
+
+@ meter=3/4 tempo=60
+rh. | E4e A4e A4e B4e C5e B4e | A4q E4q rq
+^ In the manner of "Der Leiermann": fragments of tune above an empty drone. (Illustration.)
+
+## Harmony as colour
+
+Schubert's harmonic signature is the shift by **third**: from C to A♭, or C to E, linked by a common tone and with no conventional modulation. Major and minor change places within a phrase, so major may sound sadder than minor. In the first movement of the **String Quintet in C** (D. 956) the second theme, a duet for two cellos, floats into E♭ by holding the note G while the harmony around it changes. We feel we have been moved without moving.
+
+@ nobar tempo=50
+[C3G3E4G4]h [Eb3G3Eb4G4]h [Bb2F3D4Ab4]h [Eb3G3Eb4G4]h
+^ A common-tone shift by third: G stays and C major becomes E♭ major.
+
+His large instrumental forms let time expand. Schumann praised the "heavenly length" of the "**Great**" **C-major Symphony**, which was rehearsed in Vienna but not performed until 1839 in Leipzig. The **"Unfinished" Symphony** (1822) has two complete movements; its opening theme lies deep in the cellos and basses, almost below the threshold of hearing. In the last **Piano Sonata in B♭** (D. 960) a hymn-like melody is answered by a low trill on G♭, a distant thunder whose meaning the movement slowly explores.
+
+## Reputation
+
+Published mainly as a song composer, Schubert was "discovered" as a symphonist decades after his death. He is a warning to historians that what a period knows of its own music may be a small part of what exists.
+
+T Lied :: a German art song for voice and piano
+T Schubertiad :: an evening of Schubert's music among friends
+T modified strophic form :: a strophic song whose music is altered for some stanzas
+T song cycle :: a group of songs linked by story, poet or idea
+T third relation :: harmonic connection between keys or chords a third apart
+T D. number :: the catalogue number of a work by Schubert, after Otto Erich Deutsch
+T common-tone modulation :: a change of key through one shared, sustained note
+
+L Schubert, *Gretchen am Spinnrade* | 1814 | the wheel stops at "sein Kuss"
+L Schubert, *Erlkönig* | 1815 | how one singer distinguishes four voices
+L Schubert, *Winterreise*, "Gute Nacht", "Der Lindenbaum", "Der Leiermann" | 1827 | major as memory
+L Schubert, *Symphony No. 8*, first movement | 1822 | a cello melody that breaks off in silence
+L Schubert, *String Quintet in C*, first and second movements | 1828 | the two-cello theme; time suspended
+L Schubert, *Piano Sonata in B♭*, D. 960 | 1828 | the low trill
+
+? What does the piano do when Gretchen remembers Faust's kiss?
++ It stops its spinning figure
+- It doubles in speed
+- It modulates to a march
+- It plays a chorale
+? How are the Erlking's stanzas set apart?
++ In major keys with a quiet, enticing melody
+- In low register and minor
+- As spoken text
+- By silence in the piano
+? A characteristic Schubertian modulation moves…
++ by a third through a common tone
+- by a fifth through a sequence
+- by a tritone only
+- never outside the tonic
+? "Der Leiermann" ends *Winterreise* with…
++ an unanswered question over a drone
+- a triumphant major chorus
+- a return of the first song
+- a virtuoso postlude
+? The "Great" C-major Symphony was first performed…
++ after his death, in Leipzig
+- at a Schubertiad
+- in Paris in 1822
+- under Beethoven's direction
+
+% Choose one song and make two columns: what the words say, and what the piano says. In 400 words, explain where the two disagree.
+
+
+# h3-mendelssohn
+
+## An educated family
+
+**Fanny** (1805–1847) and **Felix Mendelssohn** (1809–1847) were grandchildren of the philosopher Moses Mendelssohn and grew up in a wealthy, cultivated Berlin household that converted from Judaism to Christianity. Both studied with Carl Friedrich Zelter, a champion of Bach. Both were astonishingly gifted. At thirteen Fanny played all twenty-four preludes from the first book of *The Well-Tempered Clavier* by heart for her father.
+
+He wrote to her two years later that music might become a profession for Felix, but "for you it can and must be only an ornament". The letter shows how talent was sorted by gender and class.
+
+## Felix: Classic Romantic
+
+Felix wrote his **Octet for Strings** at sixteen and the **Overture to *A Midsummer Night's Dream*** at seventeen. The overture is a sonata form with distinct worlds: four mysterious wind chords open the door to the forest; whispering divided violins are the fairies; a braying leap in a ninth is Bottom with his donkey's head. When the four chords return at the end, with different meaning, the dream is framed.
+
+@ meter=4/4 key=E tempo=60
+[E5G#5]w | [D#5F#5B5]w | [E5A5C6]w | [E5G#5B5]w
+^ The opening wind chords in outline: I, V, a mysterious *minor* iv, I.
+
+His concert overture ***The Hebrides*** (1830, revised 1832) grew from a bar jotted down in Scotland. A one-bar figure rocks like water beneath changing harmonies. Wagner, no friend, called him a landscape painter of the first order.
+
+@ meter=4/4 key=D clef=bass tempo=100
+F#3q. D3s C#3s D3q B2q | F#3q. D3s C#3s D3q B2q
+^ The wave figure of *The Hebrides* (rhythm slightly simplified).
+
+The **Violin Concerto in E minor** (1844) begins with the soloist after a bar and a half, places the cadenza before the recapitulation, so that its arpeggios become an accompaniment to the returning theme, and links all three movements. The symphonies "Italian" and "Scottish" make travel into structure. The **Songs without Words** gave amateurs refined piano pieces.
+
+## Bach revival
+
+On 11 March 1829 the twenty-year-old Felix conducted the *St Matthew Passion* in Berlin, in shortened form, the first performance since Bach's death. The hall was sold out. It began a new relation to the past: concerts became places for old music. As conductor of the **Leipzig Gewandhaus Orchestra** from 1835, he directed with a baton, rehearsed carefully, gave "historical concerts" and premiered Schubert's "Great" C-major Symphony. He founded the Leipzig Conservatory in 1843. His oratorio ***Elijah*** (Birmingham, 1846) placed him beside Handel in the affection of British choirs.
+
+After his death his reputation suffered from anti-Semitism. In *Das Judenthum in der Musik* (1850), Wagner claimed that Jewish composers could imitate but not create. The Nazis banned Mendelssohn's music and removed his statue in Leipzig. Older textbooks that call him "facile" or "sentimental" often repeat this judgement without knowing its source.
+
+## Fanny Hensel
+
+After marriage to the painter Wilhelm Hensel, who encouraged her composing, Fanny organised **Sunday concerts** in Berlin for up to two hundred guests, among them Liszt and Clara Schumann. She chose programmes, conducted a choir and played. This was a public in all but name.
+
+She wrote more than 450 works. Some songs appeared under Felix's name; Queen Victoria, asked by him to choose her favourite, selected one that he had to admit was Fanny's (*Italien*). Felix long discouraged her from publishing. In 1846 she went ahead by herself and issued seven collections before she died of a stroke at forty-one, while rehearsing for a Sunday concert. Felix died six months later.
+
+***Das Jahr*** (1841) is a cycle of twelve character pieces, one for each month, with an epilogue. March quotes the Easter chorale *Christ ist erstanden*; the postlude quotes a Passion chorale to close the year. The fair copy is on coloured papers with vignettes by her husband. Her **Piano Trio in D minor** has a sweeping first movement whose piano writing equals anything of the time. Her *Easter Sonata*, long attributed to Felix, was proved to be hers in 2010.
+
+## A lesson in method
+
+Why does it take so long to write such a composer into history? Because evidence lies in different places: in family letters, manuscripts and salons, not in reviews and contracts. To find music by women, historians had to widen their definition of "public" and ask who controlled print. The change alters the whole picture of the period and does more than add one more name.
+
+T concert overture :: an independent one-movement orchestral piece with a descriptive title
+T salon :: a private social gathering in which much 19th-century music was heard
+T Song without Words :: a lyrical piano piece in the manner of a song
+T Gewandhaus :: the Leipzig concert hall and orchestra directed by Mendelssohn
+T *Das Jahr* :: Fanny Hensel's cycle of piano pieces for the months
+T Bach revival :: the 19th-century recovery of Bach's music, marked by the 1829 *St Matthew Passion*
+
+L Felix Mendelssohn, *Octet*, Scherzo | 1825 | feather-light staccato, based on lines from *Faust*
+L Felix Mendelssohn, *Overture to A Midsummer Night's Dream* | 1826 | how the wind chords frame the piece
+L Felix Mendelssohn, *Violin Concerto in E minor*, first movement | 1844 | where the cadenza falls
+L Felix Mendelssohn, *Elijah*, "Baal, we cry to thee" | 1846 | silence after the unanswered prayer
+L Fanny Hensel, *Das Jahr*, "March" and "September" | 1841 | chorale; a flowing inner-voice melody
+L Fanny Hensel, *Piano Trio in D minor*, first movement | 1847 | surging accompaniment beneath a broad theme
+
+? Where does the cadenza come in Mendelssohn's Violin Concerto?
++ Before the recapitulation
+- At the very end
+- Before the soloist's first theme
+- In the slow movement
+? What did Felix Mendelssohn do in 1829?
++ Conducted a revival of Bach's *St Matthew Passion*
+- Founded a conservatory
+- Published *Elijah*
+- Met Queen Victoria
+? Fanny Hensel's music was mainly heard…
++ at her Sunday concerts in Berlin
+- at the Gewandhaus
+- in Parisian opera houses
+- in church services
+? *Das Jahr* is…
++ a cycle of pieces for the months of the year
+- a symphony
+- an oratorio on the seasons
+- a set of études
+? Why did Mendelssohn's critical reputation fall after 1850?
++ Largely because of anti-Semitic criticism, including Wagner's
+- His manuscripts were lost
+- He stopped using sonata form
+- His music was never performed
+
+% Listen to one piece from *Das Jahr* and one Song without Words by Felix. Without assuming that gender explains style, compare them in 400 words.
+
+
+# h3-schumann
+
+## A writer among composers
+
+**Robert Schumann** (1810–1856), a bookseller's son, came to music from literature. In 1834 he founded the ***Neue Zeitschrift für Musik*** to fight for Bach, Beethoven, Schubert and the gifted young against empty virtuosity. He wrote through imaginary characters: **Florestan**, impulsive and fiery, **Eusebius**, dreamy, and Master Raro, who judges between them. They form the *Davidsbund*, the league of David against the Philistines. His first review greeted Chopin with "Hats off, gentlemen, a genius!"; one of his last introduced the unknown **Brahms**.
+
+A hand injury ended his plans to be a pianist. **Clara Wieck**, daughter of his teacher, became his interpreter. They married in 1840 after a lawsuit against her father.
+
+## The piano cycles
+
+Schumann's early works are cycles of short **character pieces**, connected by hidden motives and by literary hints. ***Carnaval*** (1835) is a masked ball of twenty-one scenes. Its guests include Pierrot, Florestan, Eusebius, Chopin, Paganini, and Clara as "Chiarina". Nearly all derive from a musical cipher: **A–S–C–H** (A, E♭, C, B, or A♭, C, B), the town of his then fiancée, and also the musical letters of his own name.
+
+@ nobar tempo=66
+A4h Eb5h C5h B4h
+^ A–S–C–H spelled in German note names (S = Es = E♭, H = B♮).
+
+In ***Kinderszenen*** (1838) an adult looks back at childhood; "Träumerei" is a rising fourth and an arch that peaks each time on a different harmony. ***Kreisleriana*** swings between extremes. His rhythms often displace the beat for so long that the listener loses it.
+
+@ meter=4/4 key=F tempo=66
+C4q F4h. | F4e E4e F4e A4e C5e F5e F5q | F5q E5e D5e C5h
+^ The rising phrase of "Träumerei" (simplified). The first note is an upbeat.
+
+## 1840: the year of song
+
+Having written only piano music, he composed about 140 songs in the year of his marriage. ***Dichterliebe*** sets sixteen poems by **Heine**, whose tender images turn suddenly to irony. The cycle's first song, "In the wondrous month of May", hovers between A major and F♯ minor and ends on an unresolved **dominant seventh**: love declared, and nothing answered. In "Ich grolle nicht" the poet insists that he bears no grudge, over pounding chords that prove the opposite. When the voice has finished, the piano plays a long **postlude** that recalls music from an earlier song. It knows more than the poet does.
+
+*Frauenliebe und -leben*, on poems about a woman's love and marriage written by a man, has been criticised for its image of submission; its final return to the music of the first song, for piano alone, is among his most moving inventions.
+
+## Later genres
+
+Critics once treated his orchestral music as a pianist's mistake, but conductors now value it. The **Fourth Symphony** runs its movements together with shared themes. The **Piano Quintet** (1842) established a genre. The **Piano Concerto in A minor**, written for Clara, integrates soloist and orchestra; its opening theme spells her name in the Italian form, C–H–A–A.
+
+In 1854, after years of mental illness, Schumann threw himself into the Rhine. He was rescued and died two years later in an asylum near Bonn. Clara was not allowed to visit until the last days.
+
+## Clara Schumann
+
+**Clara Wieck Schumann** (1819–1896) had one of the longest concert careers of the century, over sixty years, while bearing eight children and later supporting them alone. She changed what a recital was:
+
+- played from memory, then considered presumptuous;
+- replaced opera fantasies with Bach, Beethoven, Chopin and Schumann;
+- put the work before display.
+
+As a composer she published a **Piano Concerto** at sixteen, with a slow movement for piano and solo cello, songs, and the **Piano Trio in G minor** (1846), whose control of form and counterpoint equals Robert's of the same years. In a diary entry of 1839 she wrote: "I once believed that I possessed creative talent, but I have given up this idea; a woman must not desire to compose; not one has been able to do it, and why should I expect to?" After 1856 she composed almost nothing. She edited Robert's works, taught in Frankfurt and remained **Brahms**'s closest musical friend.
+
+Read the diary entry as evidence of what a society taught, even to its most successful woman musician. Then listen to the Trio.
+
+T character piece :: a short piano piece that portrays a mood, person or scene
+T *Neue Zeitschrift für Musik* :: the music journal founded by Robert Schumann
+T Florestan and Eusebius :: the two imaginary personalities of Schumann's writings and music
+T musical cipher :: notes that spell a word or name
+T piano postlude :: a closing passage for piano alone after the voice ends
+T *Dichterliebe* :: Schumann's song cycle on poems by Heine
+
+L Robert Schumann, *Carnaval*, Op. 9 (selection) | 1835 | find the A–S–C–H notes
+L Robert Schumann, *Dichterliebe*, songs 1, 7 and 16 | 1840 | an unresolved ending; the long postlude
+L Robert Schumann, *Piano Quintet in E♭* | 1842 | the first theme returns as a fugue subject in the finale
+L Clara Schumann, *Piano Trio in G minor*, first and third movements | 1846 | lyrical, closely worked counterpoint
+L Clara Schumann, *Liebst du um Schönheit* | 1841 | the postponed final cadence
+L Robert Schumann, *Piano Concerto in A minor* | 1845 | C–H–A–A in many guises
+
+? Who are Florestan and Eusebius?
++ Contrasting imaginary aspects of Schumann's personality
+- Characters in a Schubert song
+- Two of his pupils
+- Publishers in Leipzig
+? How does the first song of *Dichterliebe* end?
++ On an unresolved dominant seventh
+- With a full cadence in A major
+- With a spoken line
+- In a canon
+? The A–S–C–H cipher stands for…
++ a town and letters of Schumann's own name
+- Clara's middle name
+- a chord progression
+- a dedication to Bach
+? How did Clara Schumann influence the piano recital?
++ She played serious repertory from memory
+- She introduced improvised duels
+- She played only her own music
+- She added orchestral accompaniment
+? Heine's poetry is known for…
++ sudden irony
+- strict religious feeling
+- epic length
+- nonsense syllables
+
+% Analyse the postlude to *Dichterliebe*: where does the music come from, and what does it say after the words end? 400 words.
+
+
+# h3-chopin
+
+## Paris, capital of the piano
+
+In the 1830s Paris housed a remarkable gathering of pianists. Instrument makers **Érard** and **Pleyel** competed to build pianos with iron bracing, felt hammers, faster repetition and a range of nearly seven octaves. Newly rich bourgeois bought tickets, instruments and sheet music. Two foreigners, born a year apart, explored the possibilities in opposite directions.
+
+## Fryderyk Chopin
+
+**Chopin** (1810–1849), son of a Polish mother and a French father, left Warsaw weeks before the uprising of 1830 against Russian rule and never returned. In Paris he lived by teaching aristocratic pupils and by publishing. He gave barely thirty public concerts in his life. Almost everything that he wrote is for piano.
+
+| Genre | What he made of it |
+| Nocturne | a vocal melody over wide left-hand arpeggios (after **John Field**), often with a stormy centre |
+| Étude | a single technical problem turned into poetry |
+| Prelude | twenty-four, in all keys; some last thirty seconds |
+| Mazurka | a Polish dance in triple time with accents on beat 2 or 3, modal inflections, drones |
+| Polonaise | a stately Polish processional; now heroic and defiant |
+| Ballade | a new large narrative form in 6/4 or 6/8 |
+| Scherzo, sonata | dramatic expansion of old names |
+
+He loved **bel canto** opera, and his melodies ornament themselves as Bellini's singers did. He insisted on **tempo rubato** in which the singing hand is free and the accompanying hand keeps time.
+
+@ meter=12/8 key=E♭ tempo=52
+Bb4e | G5q. F5e G5e F5e Eb5q. Bb4q G5e | C5e C6q G5q Bb5e Ab5q. G5q.
+^ The melody of the Nocturne Op. 9 No. 2 (ornaments omitted).
+
+His harmony is among the most advanced of the time. The **Prelude in E minor** has a nearly motionless melody while left-hand chords slide down by semitone, one voice at a time; the logic is in the *voice leading* and chords arise as passing events. In the **Ballade No. 1** a tale seems to unfold: a recitative-like opening on a Neapolitan chord, a waltz-like first theme in G minor, a radiant second in E♭ which returns transformed, and a violent coda. The form owes something to sonata and something to story, and it reaches its climax very late.
+
+@ meter=4/4 key=G nobar tempo=56
+B4h. C5q B4h. C5q B4h. C5q B4h. Bb4q A4h.
+^ The melody of the E-minor Prelude: almost nothing, over sinking chords.
+
+Schumann called the mazurkas "cannons buried in flowers", for Poland did not exist on the map. Nationalism here is in rhythm and mode, not in text.
+
+## Franz Liszt
+
+**Liszt** (1811–1886), born in German-speaking western Hungary, was a prodigy who heard the violinist **Paganini** in 1832 and resolved to do for the piano what Paganini had done for the violin. Between 1839 and 1847 he gave over a thousand concerts from Ireland to Turkey. He invented the solo **recital** (the term dates from London in 1840), turned the piano so that the audience could see his profile, and played whole programmes, much from memory. Heine named the hysteria **Lisztomania**.
+
+His piano writing asks for ten fingers to sound like an orchestra: octaves, leaps, tremolo, melodies in the thumbs surrounded by arpeggios (a "three-hand" effect). His **transcriptions** brought Beethoven's symphonies, Schubert's songs and scenes from operas to towns with no orchestra.
+
+At thirty-five he stopped touring for money, and settled in **Weimar** to conduct and compose. There he invented the **symphonic poem**, a one-movement orchestral work on a literary or pictorial subject, unified by **thematic transformation**, in which one theme changes its character while keeping its outline. *Les préludes* derives its themes from three notes. The **Sonata in B minor** (1853) plays continuously for half an hour, so that it can be heard both as a single sonata movement and as four movements in one.
+
+@ meter=4/4 key=C tempo=76
+C4h B3q E4q | E4w
+^ The three-note cell of *Les préludes*. It becomes a love song, a storm and a march.
+
+He taught without fee, supported Wagner, Berlioz and many others, and took minor orders in Rome. Late pieces such as *Nuages gris* (1881) and the *Bagatelle sans tonalité* (1885) are sparse and hardly tonal. He said that he wished to hurl a javelin into the future.
+
+## Two ideals
+
+Chopin's art is intimate, finished in every detail; Liszt's is public, open to revision. Chopin's music resists arrangement, Liszt's lives by it. Together they made the modern piano repertory. A third voice deserves hearing beside them: **Louise Farrenc**, professor at the Paris Conservatoire from 1842, who fought for and in time won equal pay, and whose chamber music and symphonies were admired by Schumann.
+
+T nocturne :: a lyrical piano piece suggesting night, with a singing melody over arpeggios
+T mazurka :: a Polish dance in triple time with accents on weak beats
+T ballade (piano) :: a large single-movement narrative piece, invented by Chopin
+T tempo rubato :: flexible timing of melody or tempo for expression
+T recital :: a concert by one performer, established by Liszt
+T symphonic poem :: a one-movement orchestral work on an extra-musical subject
+T thematic transformation :: altering the character of a theme while keeping its identity
+T transcription :: a reworking of music for another medium
+
+L Chopin, *Nocturne in D♭*, Op. 27 No. 2 | 1836 | vocal ornament growing on each return
+L Chopin, *Mazurka in A minor*, Op. 17 No. 4 | 1833 | ambiguous opening chords, which also end it
+L Chopin, *Ballade No. 1 in G minor* | 1835 | how the second theme changes
+L Liszt, *Transcendental Étude No. 4*, "Mazeppa" | 1851 | orchestral piano
+L Liszt, *Sonata in B minor* | 1853 | five motives in the first page and their later lives
+L Liszt, *Nuages gris* | 1881 | an ending without resolution
+L Farrenc, *Symphony No. 3 in G minor*, first movement | 1847 | Classical energy in Paris
+
+? In Chopin's idea of rubato…
++ the melody is free while the accompaniment keeps time
+- both hands slow down together
+- the tempo doubles
+- the bass is omitted
+? What moves the harmony in Chopin's E-minor Prelude?
++ Semitonal voice leading in the left hand
+- Root motion by fifths
+- A pedal point
+- A canon
+? Thematic transformation means…
++ giving one theme new characters
+- replacing a theme by a new one
+- transposing a theme to all keys
+- inverting a fugue subject
+? What did Liszt give the concert world?
++ The solo recital
+- The string quartet series
+- The subscription concert
+- The first conservatory
+? Accents in a mazurka tend to fall on…
++ beats 2 or 3
+- beat 1 only
+- off-beat sixteenths
+- beat 4
+
+% Follow one theme of Liszt's B-minor Sonata through three transformations. In 400 words, say what remains and what changes, and compare this with development in Beethoven.
+
+
+# h3-berlioz
+
+## A guitarist and an orchestra
+
+**Hector Berlioz** (1803–1869), a doctor's son from near Grenoble, never learned the piano; he played flute and guitar. He came to Paris to study medicine, fled the dissecting room, and educated himself in the Conservatoire library with Gluck's scores. His imagination worked directly in orchestral colour. In 1827 he saw Shakespeare's *Hamlet* in English, a language he hardly understood, and fell in love with both the playwright and the Irish actress **Harriet Smithson**.
+
+## *Symphonie fantastique*
+
+The result was the ***Symphonie fantastique: Episode in the Life of an Artist*** (1830), written only six years after Beethoven's Ninth. Berlioz distributed a printed **program**. A young musician of morbid sensibility poisons himself with opium; the dose is too weak, and he dreams.
+
+| Movement | Scene | Music |
+| 1 Reveries, Passions | longing, first sight of the beloved | slow introduction and sonata-like Allegro |
+| 2 A Ball | glimpsed amid dancing | waltz with harps |
+| 3 Scene in the Country | shepherds' pipes, thunder, solitude | cor anglais, offstage oboe, four timpanists |
+| 4 March to the Scaffold | he has killed her and is executed | brass, drums, a chop |
+| 5 Dream of a Witches' Sabbath | his funeral among demons | grotesque dance, *Dies irae*, fugue |
+
+The beloved is represented by a melody, the ***idée fixe*** (a term used in the medicine of the day for obsession). It is long, irregular and accompanied at first by scarcely more than a heartbeat in the strings.
+
+@ meter=4/4 key=C tempo=132
+G4h. | C5w | G4h. E5q | E5h. F5q | E5w | E5q D5q D5h
+^ The opening of the *idée fixe* (outline; the original rhythm has more detail). Its first note is an upbeat.
+
+It returns in each movement in the light of the dream: waltzing at the ball; troubled by low strings in the fields; at the scaffold a solo clarinet begins it, and the blade falls in mid-phrase, with pizzicato for the severed head. At the Sabbath it is a vulgar jig on squealing E♭ clarinet.
+
+The shepherd's pipe calls at the start of the third movement and is answered; at the end it calls again and hears only distant thunder. Solitude was never more precisely scored.
+
+## New sounds
+
+His ***Treatise on Instrumentation*** (1844) is still read. In the finale he asks for *col legno* (the wood of the bow), glissandi in the winds, muffled drums, deep bells and two ophicleides, predecessors of the tuba. Combinations have psychological purpose.
+
+@ meter=4/4 clef=bass nobar tempo=60
+Eb3h D3h Eb3h C3h D3h Bb2h C3h C3h
+^ *Dies irae*, the chant for the dead, as tubas and bassoons intone it (transposition approximate). It is then sped up in brass, and again in the woodwinds as parody.
+
+Other works stretch genre: *Harold en Italie* (1834), a symphony with solo viola, which Paganini refused to play because the part was not flashy enough and later rewarded with 20,000 francs; *Roméo et Juliette*, a "dramatic symphony" with voices in which the love scene is given to the orchestra alone, since instrumental language is "richer, more varied, less precise"; a *Requiem* with four brass bands in the corners and sixteen timpani.
+
+## The virtuoso
+
+**Niccolò Paganini** (1782–1840) created the model of the demonic performer. Left-hand pizzicato, double harmonics, ricochet bowing and playing an entire piece on one string made audiences whisper of a pact with the Devil. His twenty-four **Caprices** set a new level; Liszt, Schumann, Brahms and Rachmaninoff wrote variations on No. 24.
+
+@ meter=2/4 tempo=112
+A4e A4s A4s C5s B4s A4e | E5e E4s E4s G#4s F#4s E4e
+^ The theme of Caprice No. 24.
+
+## What does a program do?
+
+Critics were divided from the start. Is the symphony incomprehensible without its story? Berlioz changed his mind: in 1855 he said that if played alone in concert, titles would be enough. **Eduard Hanslick**, in *On the Musically Beautiful* (1854), argued that music's content is "sonorous forms in motion", and that feelings and stories are supplied by us. Followers of Liszt answered that poetic ideas give form new freedom. The dispute between **absolute** and **program music** ran through the century. When you listen, try both: once with the story, once without, and note what you hear differently.
+
+Berlioz earned his living as a critic, a profession he hated and practised brilliantly. As a touring conductor he taught orchestras from London to St Petersburg how to play. His opera *Les Troyens*, on Virgil, was never given complete in his lifetime. France recognised him only after his death.
+
+T idée fixe :: Berlioz's recurring theme representing the beloved
+T program music :: instrumental music connected with a story, poem or scene
+T absolute music :: instrumental music with no stated extra-musical content
+T Hanslick :: the critic who defined music as "sonorous forms in motion"
+T col legno :: striking the strings with the wood of the bow
+T Dies irae :: the chant sequence on the Day of Judgement, often quoted for death
+T virtuoso :: a performer of exceptional technical skill
+
+L Berlioz, *Symphonie fantastique* (complete) | 1830 | track the *idée fixe* through five scenes
+L Berlioz, *Roméo et Juliette*, "Scène d'amour" | 1839 | a dialogue without words
+L Berlioz, *Requiem*, "Tuba mirum" | 1837 | brass groups in space
+L Paganini, *Caprice No. 24* | c. 1817 | list the techniques used in each variation
+L Berlioz, *Harold en Italie*, second movement | 1834 | pilgrims pass by
+
+? What is the *idée fixe*?
++ A theme for the beloved that returns transformed in every movement
+- A repeating bass pattern
+- A rhythmic motive in the timpani
+- The *Dies irae*
+? Which instrument plays the beloved's theme at the Witches' Sabbath?
++ E♭ clarinet
+- Cor anglais
+- Harp
+- Trombone
+? How does the third movement depict loneliness?
++ A pipe call that was answered at first receives no answer
+- The orchestra falls silent for a minute
+- A solo cello repeats the *idée fixe*
+- The strings play col legno
+? Hanslick believed that the content of music is…
++ sonorous forms in motion
+- the composer's biography
+- a story supplied by the title
+- the listener's emotions
+? In *Roméo et Juliette* why is the love scene purely orchestral?
++ Berlioz thought instruments could express more than words
+- The singers were unavailable
+- The censor removed the text
+- It was a ballet
+
+% Play the March to the Scaffold to a friend without telling the program, and write down what they imagine. In 400 words, use the result to discuss Hanslick's view.
+
+
+# hist-opera19
+
+## Italian bel canto
+
+**Gioachino Rossini** (1792–1868) dominated early-century opera with comic masterpieces (*Il barbiere di Siviglia*, 1816) and serious works, and a standard scene structure: recitative, slow **cantabile**, linking **tempo di mezzo**, and fast **cabaletta**. **Vincenzo Bellini** (*Norma*, 1831; “Casta diva”) and **Gaetano Donizetti** (*Lucia di Lammermoor*, 1835, with its mad scene) perfected **bel canto** — long, ornamented lyrical lines.
+
+## Giuseppe Verdi
+
+**Verdi** (1813–1901) gave Italian opera dramatic truth and became a symbol of Italian unification (*Nabucco*, 1842). His middle-period trio — **Rigoletto** (1851), *Il trovatore* (1853), **La traviata** (1853) — loosened conventional forms for character; **Aida** (1871) adds grand spectacle; late *Otello* (1887) and *Falstaff* (1893) are through-composed and continuous. The *Requiem* (1874) is operatic sacred music.
+
+## Richard Wagner
+
+**Wagner** (1813–1883) rethought opera as **music drama**: a **Gesamtkunstwerk** (total artwork) uniting poetry, music and stage, with continuous **endless melody** rather than separate numbers, the orchestra as narrator, and **leitmotifs** — short themes associated with characters, objects or ideas that develop through the drama. *Der Ring des Nibelungen* (four operas, first complete cycle at his own Bayreuth Festspielhaus, 1876), **Tristan und Isolde** (premiered 1865), *Die Meistersinger* and *Parsifal* (1882) changed music. The **Tristan chord**, which delays resolution for hours, pushed tonality toward its limits. Wagner’s antisemitic writings are an inescapable part of his legacy.
+
+@ clef=bass tempo=46
+[F3B3D#4G#4]w^Tristan_chord | [E3B3D4G#4]w
+^ The Tristan chord and its move to an unresolved dominant seventh.
+
+## France and the verismo
+
+- **Grand opéra** (Meyerbeer, *Les Huguenots*, 1836): five acts, historical spectacle, ballet, huge choruses.
+- **Lyric opera**: Gounod’s *Faust* (1859); Bizet’s **Carmen** (1875), whose realism shocked the Opéra-Comique; Massenet.
+- **Verismo** (realism) in Italy: Mascagni’s *Cavalleria rusticana* (1890); **Giacomo Puccini** (1858–1924): *La bohème* (1896), *Tosca* (1900), *Madama Butterfly* (1904), *Turandot*.
+- Russian opera: Glinka’s *A Life for the Tsar* (1836), Mussorgsky’s *Boris Godunov*, Tchaikovsky’s *Eugene Onegin*.
+
+L Rossini, *Il barbiere di Siviglia*: “Largo al factotum” | 1816 | comic patter
+L Bellini, *Norma*: “Casta diva” | 1831 | bel canto cavatina–cabaletta
+L Verdi, *Rigoletto*: Act III quartet | 1851 | four characters, four emotions at once
+L Verdi, *La traviata*: Act I finale | 1853 | scena structure used dramatically
+L Wagner, *Tristan und Isolde*: Prelude and Liebestod | 1865 | Tristan chord, endless melody
+L Wagner, *Die Walküre*: “Ride of the Valkyries” | 1870 | leitmotif, orchestral power
+L Bizet, *Carmen*: Habanera | 1875 | exoticism, Spanish dance rhythm
+L Puccini, *La bohème*: “Che gelida manina” | 1896 | lyrical verismo
+
+? A recurring theme linked to a character or idea in Wagner is a…
++ leitmotif
+- idée fixe
+- cabaletta
+- ritornello
+? The fast concluding section of a bel canto aria is the…
+- cantabile
++ cabaletta
+- recitative
+- aria da capo
+? Which opera is an example of verismo?
+- *Norma*
++ *Cavalleria rusticana*
+- *Tristan und Isolde*
+- *Les Huguenots*
+? Wagner’s *Ring* was first given complete in…
+- Paris, 1861
++ Bayreuth, 1876
+- Milan, 1887
+- Vienna, 1900
+? Verdi’s *Nabucco* became associated with…
++ Italian unification
+- the French Revolution
+- German nationalism
+- the Counter-Reformation
+
+
+# h3-italy
+
+## Opera as public life
+
+In 19th-century Italy opera was the national entertainment. Every city had a theatre; people attended nightly, ate, talked, gambled in the foyer and fell silent for favourite numbers. An **impresario** ran the season, hired singers and ordered new works at speed. Composers wrote for specific voices and conducted the first three nights. Until Verdi's time the singer, not the score, was sovereign.
+
+## Rossini and the Code
+
+**Gioachino Rossini** (1792–1868) wrote thirty-nine operas by the age of thirty-seven, and then almost none. He supplied Italian opera with reliable conventions that lasted for two generations. The scene plan for a duet or aria, later called ***la solita forma***, "the usual form", is worth memorising:
+
+| Section | Tempo | Drama |
+| Scena | recitative | situation |
+| Tempo d'attacco (in duets) | moderate | confrontation |
+| **Cantabile** | slow | reflection |
+| **Tempo di mezzo** | varied | news arrives, a decision is made |
+| **Cabaletta** | fast, sung twice | reaction, with ornamented repeat and applause |
+
+The form drives a character from thought to action. *Il barbiere di Siviglia* (1816) sparkles with it: Rosina's "Una voce poco fa" begins as a sweet girl's meditation and turns, on the word "but", into a warning about the viper she can be. The **Rossini crescendo** repeats a phrase while instruments and volume are added, until the stage appears to boil.
+
+@ meter=4/4 key=G tempo=138
+D4e G4e B4e G4e D4e G4e B4e G4e | D4e A4e C5e A4e D4e A4e C5e A4e
+^ A crescendo pattern: tonic, dominant, repeated and thickened. (Illustration.)
+
+His last, *Guillaume Tell* (Paris, 1829), is a grand opera about liberty.
+
+## Bel canto
+
+**Bel canto**, "beautiful singing", describes both a vocal ideal (even tone, long breath, agility) and the operas of the 1830s. **Vincenzo Bellini** (1801–1835) wrote long, floating melodies over simple arpeggios. In "Casta diva" from *Norma* (1831) a Druid priestess prays to the moon. The tune takes many bars to reach its highest point, delaying cadences and ornamenting as it goes. Verdi admired its "long, long, long melodies such as no one has written before him". Chopin learned from them.
+
+@ meter=12/8 key=F tempo=48
+A4h. A4q. G4e A4e G4e | F4q. rq F4e A4q C5e Bb4q G4e | A4h. rh.
+^ The start of "Casta diva" (ornaments reduced).
+
+**Gaetano Donizetti** (1797–1848) wrote about seventy operas. In the **mad scene** of *Lucia di Lammermoor* (1835) Lucia, forced into marriage, has killed her husband and imagines her wedding with the man she loves. She recalls melodies from their love duet; her coloratura goes beyond words. Donizetti first scored the accompanying instrument as an eerie **glass harmonica**, later replaced by flute. Madness freed a female character, for one scene, from all obedience.
+
+## Giuseppe Verdi
+
+**Verdi** (1813–1901) transformed these conventions from inside. The early operas are rhythmic and vigorous. The chorus "Va, pensiero" from *Nabucco* (1842), sung by Hebrew slaves in unison, was later taken as the voice of Italians under foreign rule. Recent research shows that much of the legend of its political effect grew after unification in 1861, though by then Verdi truly was a national symbol; his name was read as an acronym for "Vittorio Emanuele Re D'Italia".
+
+In 1851–53 came three masterpieces with outsiders at their centre: a hunchbacked jester (*Rigoletto*), a gypsy mother (*Il trovatore*), and a courtesan (*La traviata*).
+
+***La traviata*** (1853) was shocking because it treated a modern subject. Violetta's Act I scene uses *la solita forma* exactly: the cantabile "Ah, fors'è lui", in which she wonders about love; a tempo di mezzo, "Folly!"; the cabaletta "Sempre libera", in which she vows to remain free. But in the middle of the cabaletta Alfredo's voice, singing his love melody, enters from outside. The convention that ought to let her decide is invaded, and we know that she is lost.
+
+In Act II Germont asks her to give up his son. Their duet passes through a sequence of melodies, each a move in a negotiation: his moral pressure, her broken phrases, at last "Dite alla giovine", where she yields in a simple E♭ melody with a sob built in.
+
+The **quartet** in *Rigoletto* gives four people simultaneous and separate music: the Duke seduces, Maddalena laughs, Gilda weeps in sighs, Rigoletto mutters revenge.
+
+## Late Verdi
+
+*Aida* (Cairo, 1871) combines spectacle with intimate tragedy. After sixteen years he was drawn back to the theatre by the poet-composer **Arrigo Boito** for two Shakespeare operas. ***Otello*** (1887) flows continuously. The love duet closes with a rising orchestral phrase at "un bacio" (a kiss); when Otello has killed Desdemona and himself, the same phrase returns, and breaks off before the third "kiss" can be completed. ***Falstaff*** (1893), at seventy-nine, is a comedy of lightning speed that ends in a fugue: "Everything in the world is a jest."
+
+His *Requiem* (1874) for the writer Manzoni treats the Day of Judgement as theatre and terror.
+
+T bel canto :: the Italian ideal of beautiful, even, agile singing, and the operas built on it
+T cantabile :: the slow, lyrical first part of an Italian double aria
+T cabaletta :: the fast concluding part of a double aria, sung twice
+T tempo di mezzo :: the linking section in which something happens to change the mood
+T Rossini crescendo :: a repeated phrase that grows in scoring and volume
+T Risorgimento :: the movement for Italian unification
+T impresario :: the manager who organised and financed an opera season
+
+L Rossini, *Il barbiere di Siviglia*, "Una voce poco fa" | 1816 | from sweetness to threat
+L Bellini, *Norma*, "Casta diva" | 1831 | a very long approach to the high point
+L Donizetti, *Lucia di Lammermoor*, mad scene | 1835 | remembered themes; glass harmonica or flute
+L Verdi, *Rigoletto*, quartet | 1851 | four characters, four kinds of melody
+L Verdi, *La traviata*, Act I finale | 1853 | cantabile, tempo di mezzo, cabaletta
+L Verdi, *Otello*, Act I duet and the closing scene | 1887 | the "kiss" theme
+
+? In a double aria, what is the role of the tempo di mezzo?
++ It introduces an event that changes the mood
+- It repeats the cabaletta
+- It is a dance
+- It ends the act
+? How does Verdi undermine Violetta's cabaletta?
++ Alfredo's voice enters from offstage
+- The orchestra stops
+- She sings it only once
+- It is in a minor key
+? In the *Rigoletto* quartet, Verdi…
++ gives each character distinct music at the same time
+- sets all in unison
+- uses four spoken parts
+- quotes a hymn
+? The "kiss" motive in *Otello*…
++ returns at his death and remains incomplete
+- is sung by Iago
+- opens the opera
+- is used only once
+? What should we be cautious about regarding "Va, pensiero"?
++ Its fame as a political anthem was partly created later
+- Verdi did not write it
+- It was cut before the première
+- It is in Latin
+
+% Diagram Violetta's Act I scene as *la solita forma*. In 400 words, explain how Verdi uses convention to create drama.
+
+
+# h3-opera
+
+## Grand opera
+
+After the July Revolution of 1830 the **Paris Opéra** was leased to a businessman, Louis Véron, who aimed at the wealthy middle class. The product was **grand opera**: five acts, a historical subject, private lives crushed by public events, ballet, huge choruses, and spectacular sets with new gas and later electric lighting. The librettist **Eugène Scribe** built the plots, and the composer **Giacomo Meyerbeer** (1791–1864) mastered the music.
+
+***Les Huguenots*** (1836) shows the St Bartholomew's Day massacre of 1572. The Lutheran chorale "Ein feste Burg" represents the Protestants (historically inaccurate, but theatrically clear), and returns in fragments as they are killed. The Act IV "Blessing of the Daggers" builds from a priest's chant to a fanatical chorus. Meyerbeer's fame was enormous. Wagner borrowed from him and then attacked him in terms full of envy and anti-Semitism; his operas are now slowly returning to the stage.
+
+**Fromental Halévy**'s *La Juive* (1835) deals directly with religious persecution. Berlioz and Verdi both wrote for the Opéra. Every ambitious opera composer of the century had to reckon with it.
+
+## Lighter stages
+
+**Jacques Offenbach** (1819–1880) opened his own tiny theatre and created the **operetta**: spoken dialogue, satire and irresistible dances. *Orphée aux enfers* (1858) lets the gods dance a galop that became the **can-can**. Vienna answered with **Johann Strauss II**'s *Die Fledermaus* (1874), and London with **Gilbert and Sullivan**. From here the line runs to the musical.
+
+@ meter=2/4 key=D tempo=150
+D5q. E5e | G5e F#5e E5e A5e | A5q. B5e | F#5e G5e E5q
+^ The outline of Offenbach's galop.
+
+## Lyric opera and *Carmen*
+
+Between grand and comic stood **opéra lyrique**, sentimental and melodious: **Gounod**'s *Faust* (1859), **Massenet**'s *Manon* (1884) and *Werther* (1892).
+
+**Georges Bizet** (1838–1875) wrote ***Carmen*** for the Opéra-Comique, a family theatre where engagements were arranged. A free-living factory worker who chooses her lovers and is stabbed onstage was not what the managers wanted. The première in 1875 was received coolly, and Bizet died three months later. Within a decade it was among the world's most popular operas.
+
+Bizet had never been to Spain. The **Habanera** is based on a song by **Sebastián Iradier** in a Cuban rhythm, which Bizet took for folk music. Its melody slides down by semitones, evading each step, over a bass that does not change: exactly her character.
+
+@ meter=2/4 key=F tempo=66
+D5e C#5e C5e C5e | B4e. B4s Bb4e A4e | Ab4e G4e G4e. G4s | F4e E4e D4q
+^ The Habanera melody in outline (in D minor): chromatic, elusive.
+
+@ meter=2/4 clef=bass key=F tempo=66
+D3e. A3s D3e A3e | D3e. A3s D3e A3e
+^ The habanera rhythm.
+
+A "fate" motive with **augmented seconds** connects Carmen to 19th-century ideas about "gypsies" and the East. This is **exoticism**: music that signals a foreign place for a home audience, telling us more about the audience than about the place. Other cases are **Saint-Saëns**'s *Samson et Dalila*, **Delibes**'s *Lakmé*, Verdi's *Aida* and Puccini's *Madama Butterfly*. Ask: who is allowed to be complex? Who sings the "normal" music, and who the "strange"?
+
+## Naturalism and verismo
+
+Literary naturalism, led by Zola, demanded the truth about ordinary people. In Italy it became ***verismo***. **Pietro Mascagni**'s *Cavalleria rusticana* (1890) and **Ruggero Leoncavallo**'s *Pagliacci* (1892) are one-act tragedies of jealousy among villagers and travelling players, with violent emotion, cries and speech breaking into song.
+
+## Puccini
+
+**Giacomo Puccini** (1858–1924) joined Italian melody to Wagnerian motive and Debussyan colour. In *La bohème* (1896) penniless students in Paris fall in love; Mimì's theme, heard on her first entrance, comes back at her death, played by an orchestra that remembers what she can no longer sing. In *Tosca* (1900) the chords of the villain Scarpia (B♭, A♭, E: a tritone apart) open the opera like a blow. *Madama Butterfly* (1904) uses Japanese melodies, and "The Star-Spangled Banner" for the American who abandons her. *Turandot*, unfinished at his death, brings the great Italian tradition to a close.
+
+@ nobar tempo=50
+[Bb2F3D4Bb4]h [Ab2Eb3C4Ab4]h [E2B2G#3E4]w
+^ Scarpia's three chords in *Tosca* (voicing simplified): whole-tone related and brutal.
+
+His orchestra doubles the voice at climaxes, so that a tune seems to come from everywhere. Critics called him manipulative; audiences weep. A good analysis explains how he does it.
+
+T grand opera :: large-scale French historical opera with chorus, ballet and spectacle
+T Meyerbeer :: the leading composer of grand opera
+T operetta :: light opera with spoken dialogue and dances
+T exoticism :: the evocation of a foreign place through musical signs
+T habanera :: a slow Cuban dance rhythm in 2/4
+T verismo :: Italian opera of realistic, violent, everyday subjects
+T opéra-comique :: a French genre with spoken dialogue, and the theatre that staged it
+
+L Meyerbeer, *Les Huguenots*, Act IV "Blessing of the Daggers" | 1836 | a long build to a fanatical chorus
+L Offenbach, *Orphée aux enfers*, "Galop infernal" | 1858 | myth as cabaret
+L Bizet, *Carmen*, Habanera, Act I | 1875 | chromatic descent over a fixed bass
+L Bizet, *Carmen*, final scene | 1875 | offstage bullfight chorus against the murder
+L Leoncavallo, *Pagliacci*, "Vesti la giubba" | 1892 | a clown who must be funny
+L Puccini, *La bohème*, end of Act I and of Act IV | 1896 | love music returning as memory
+L Puccini, *Tosca*, "Vissi d'arte" | 1900 | descending parallel chords
+
+? What did grand opera add to private stories?
++ Large historical conflicts with chorus and spectacle
+- Spoken satire
+- Mythological comedy
+- One-act realism
+? The tune of Carmen's Habanera was derived from…
++ a song by Sebastián Iradier
+- an Andalusian folk song that Bizet heard in Seville
+- a tune by Verdi
+- a Spanish hymn
+? Exoticism is best described as…
++ a home audience's musical image of elsewhere
+- accurate ethnography
+- the use of rare instruments only
+- opera sung in foreign languages
+? Verismo preferred…
++ violent realistic drama among ordinary people
+- gods and allegories
+- medieval legend
+- abstract plots
+? In *La bohème*, how is Mimì's death made moving?
++ The orchestra recalls themes from the lovers' first meeting
+- A new aria is introduced
+- The chorus enters
+- The music becomes atonal
+
+% Choose one "exotic" opera and list the musical signs that mark the foreign. In 500 words, discuss how a present-day production could treat them responsibly.
+
+
+# h3-wagner
+
+## A total programme
+
+**Richard Wagner** (1813–1883) wrote his own librettos, designed his own theatre, published essays on everything, and divided musical Europe. After early works in the manner of Weber, Bellini and Meyerbeer, he took part in the Dresden uprising of 1849 and fled to Zurich. In exile he wrote almost no music for years and a great deal of theory.
+
+In *Opera and Drama* (1851) he argues that opera had made a mistake: music, a means of expression, had become the end; drama, the end, had become a means. He dreamed of a **Gesamtkunstwerk**, "total work of art", uniting poetry, music, gesture and scene as he thought the Greeks had done.
+
+## The technique
+
+- **Endless melody.** No separate numbers, no stops for applause. Cadences are prepared and avoided.
+- **Alliterative verse** (*Stabreim*), short and strongly accented, delivered in flexible declamation.
+- **The orchestra as narrator.** It knows more than the characters.
+- **Leitmotifs.** Short ideas attached to things, persons and concepts, changing as the drama changes.
+
+@ meter=6/8 key=E♭ clef=bass tempo=54
+Eb2q. Eb2q Eb3e | Bb3q. Eb4q. 
+^ The Rhine: an E♭ triad grows for 136 bars at the opening of *Das Rheingold*. No chord change, the birth of a world.
+
+@ meter=3/4 clef=bass key=E♭ tempo=66
+Db3h. | Db3e. Ab2s Db3q. F3e | F3h.
+^ The Valhalla motive in outline (D♭ major): noble brass, and in shape a relative of the Ring motive.
+
+A leitmotif is not a name tag. The Ring motive, a chain of thirds on a dissonant chord, turns smoothly into the Valhalla motive in the first scene change of *Das Rheingold*. The music tells us that the gods' fortress and the dwarf's stolen ring are the same thing: power.
+
+## *Der Ring des Nibelungen*
+
+The *Ring* (1848–74) consists of four operas lasting about fifteen hours. The text was written backwards, from *Siegfried's Death* to its causes. Alberich renounces love to forge a ring that rules the world. Wotan, chief god, bound by his own treaties, needs a free hero to do what he may not. The free act, when it comes, destroys the gods. Performed complete in 1876 at **Bayreuth**, in a theatre built for it, with a darkened hall and an invisible orchestra under the stage: conditions that we now take for granted in the cinema.
+
+George Bernard Shaw read the *Ring* as an allegory of capitalism; others see myth, psychology or ecology.
+
+## *Tristan und Isolde*
+
+Inspired by the philosopher **Schopenhauer**, who held that life is endless will, never satisfied, and by Wagner's own love for Mathilde Wesendonck, *Tristan* (1859, first performed 1865) takes unfulfilled desire as its harmonic principle.
+
+@ meter=6/8 tempo=36
+A3e | F4q. F4q E4e | [F3B3D#4G#4]q. [F3B3D#4]e A4e A#4e | [E3G#3D4B4]q. rq.
+^ The opening of the Prelude, compressed. The "Tristan chord" (F–B–D♯–G♯) resolves to a dominant seventh, itself unresolved.
+
+The famous chord moves to E7, which implies A minor. No A-minor chord comes. The pattern is repeated higher, each time stopping on another dominant seventh. The Prelude consists of such deferrals. In Act II the lovers' duet mounts toward a tremendous climax and is cut off by a shriek. In the final scene, the ***Liebestod***, the interrupted passage is repeated, and now at last arrives in B major, four hours after the question was posed. The motive of the Prelude resolves in its last bars. An entire opera is one delayed cadence.
+
+## *Die Meistersinger* and *Parsifal*
+
+*Die Meistersinger von Nürnberg* (1868), his one mature comedy, is in radiant C major with chorales, a fugal riot and a debate on rules and inspiration. It closes with a speech on "holy German art" that later served the worst purposes. *Parsifal* (1882), a "festival play for the consecration of the stage", moves in immense slow arcs, with orchestral colours that blend like stained glass.
+
+## The problem of Wagner
+
+He published *Judaism in Music* in 1850 under a pseudonym and again in 1869 under his name. His family cultivated Hitler; Bayreuth became a Nazi shrine. Whether anti-Semitic caricature is present in figures such as Beckmesser and Mime is still debated. Live performance in Israel has been subject to an informal ban. Meanwhile Jewish conductors, from Hermann Levi, who led the first *Parsifal*, to Daniel Barenboim, have been among his great interpreters.
+
+A student need not solve this problem, but should be able to state it: the music's power is real, the views were real, and neither cancels the other.
+
+T Gesamtkunstwerk :: the "total work of art" uniting all the arts in drama
+T leitmotif :: a short musical idea linked with a person, object or concept and developed throughout a drama
+T endless melody :: continuous music without closed numbers or full cadences
+T Tristan chord :: the chord F–B–D♯–G♯ that opens *Tristan* and avoids resolution
+T Bayreuth :: the town where Wagner built his festival theatre
+T Liebestod :: "love-death", the final scene of *Tristan und Isolde*
+T Schopenhauer :: the philosopher who saw music as a direct image of the will
+
+L Wagner, *Tannhäuser*, Overture | 1845 | pilgrims against Venusberg
+L Wagner, *Das Rheingold*, Prelude to the first scene change | 1854 | one chord; then Ring becomes Valhalla
+L Wagner, *Die Walküre*, Act III, Wotan's Farewell | 1856 | several motives woven into a lullaby and fire
+L Wagner, *Tristan und Isolde*, Prelude and Liebestod | 1859 | count the unresolved dominants, then the arrival
+L Wagner, *Götterdämmerung*, Siegfried's Funeral March | 1874 | a biography told in motives
+L Wagner, *Parsifal*, Prelude | 1882 | unmeasured-sounding melody and blended colour
+
+? How does Wagner link the Ring and Valhalla?
++ One motive is gradually transformed into the other
+- They are sung in the same words
+- Both are played by solo oboe
+- They appear only together
+? Why does the *Tristan* Prelude feel full of longing?
++ Its dissonances resolve only to further unresolved dominants
+- It is in a slow triple meter
+- It has no melody
+- It repeats one chord throughout
+? What physical features of Bayreuth were new?
++ Darkened auditorium and hidden orchestra
+- Rotating stage and boxes
+- Open-air seating
+- Orchestra seated on stage
+? The *Ring* text was written…
++ in reverse order of the story
+- by Boito
+- after the music
+- in Latin
+? "Endless melody" replaces…
++ separate arias closed by cadences
+- the orchestra
+- singing
+- all repetition
+
+% Choose one leitmotif in the *Ring* and follow it through three appearances. In 500 words, show how its harmony, rhythm or scoring changes with the drama.
+
+
+# hist-romantic2
+
+## The “War of the Romantics”
+
+Mid-century German musical life split between the **New German School** (Liszt and Wagner: program music, music drama, the “music of the future”) and conservatives who prized **absolute music** (instrumental music without a program), championed by the critic **Eduard Hanslick** (*On the Musically Beautiful*, 1854) and embodied by **Johannes Brahms** (1833–1897). Brahms joined Classical forms and Baroque counterpoint to rich Romantic harmony: four symphonies (No. 1, 1876, long awaited in Beethoven’s shadow), *Ein deutsches Requiem* (1868), concertos and chamber music. Schoenberg later called him “Brahms the progressive” for his developing variation.
+
+## The symphony expands
+
+- **Anton Bruckner** (1824–1896): vast, organ-like symphonies built of blocks of sound and chorale themes.
+- **Gustav Mahler** (1860–1911): symphonies that “embrace the world”, mixing the sublime and the banal, songs and folk dances, often with voices (No. 2 *Resurrection*, 1894; *Das Lied von der Erde*, 1908–09).
+- **Richard Strauss** (1864–1949): brilliant **tone poems** (*Don Juan*, 1888; *Till Eulenspiegel*; *Also sprach Zarathustra*) and operas from the shocking *Salome* (1905) to *Der Rosenkavalier* (1911).
+- **Pyotr Ilyich Tchaikovsky** (1840–1893): symphonies (No. 6 *Pathétique*, 1893), ballets (*Swan Lake*, *The Nutcracker*), concertos.
+
+## Nationalism
+
+Composers in countries outside the Austro-German mainstream drew on folk song, dance, language and history to create national styles:
+
+| Country | Composers | Signature works
+| Russia | Glinka; “The Five” (Balakirev, Cui, Borodin, Mussorgsky, Rimsky-Korsakov) | Mussorgsky, *Boris Godunov*, *Pictures at an Exhibition*; Rimsky-Korsakov, *Scheherazade*
+| Bohemia | Smetana, Dvořák, (later) Janáček | Smetana, *Má vlast* (“Vltava”); Dvořák, Symphony No. 9 *From the New World* (1893)
+| Norway | Grieg | Piano Concerto; *Peer Gynt*
+| Finland | Sibelius | *Finlandia* (1899); seven symphonies
+| Spain | Albéniz, Granados, Falla | *Iberia*; *El amor brujo*
+| England | Elgar, Vaughan Williams | *Enigma Variations* (1899); folk-song-based works
+| United States | Amy Beach, Dvořák’s American period | Beach, *Gaelic Symphony* (1896)
+
+## France
+
+After 1871 the *Société nationale de musique* promoted French instrumental music: **Saint-Saëns**, **Franck** (cyclic form), and **Fauré** (*Requiem*, 1887–90; refined songs and chamber music), preparing the ground for Debussy.
+
+L Brahms, Symphony No. 4, finale | 1885 | passacaglia (variations over a repeated bass)
+L Brahms, *Ein deutsches Requiem*, mvt 1 | 1868 | Lutheran Bible texts, warm choral writing
+L Mahler, Symphony No. 2, finale | 1894 | chorus, offstage brass
+L R. Strauss, *Don Juan* | 1888 | virtuoso orchestration, tone poem
+L Mussorgsky, *Boris Godunov*: Coronation Scene | 1874 | bells, modal harmony
+L Dvořák, Symphony No. 9, mvt 2 | 1893 | pentatonic melody, cor anglais
+L Tchaikovsky, Symphony No. 6, finale | 1893 | slow, despairing ending
+L Fauré, *Requiem*: “Pie Jesu” | 1887–90 | serene restraint
+
+? Eduard Hanslick defended…
+- program music
++ absolute music
+- verismo
+- twelve-tone music
+? Which composer belonged to “The Five”?
+- Tchaikovsky
++ Mussorgsky
+- Dvořák
+- Sibelius
+? Brahms’s Fourth Symphony ends with a…
+- fugue
++ passacaglia
+- chorale
+- rondo
+? Dvořák’s Symphony No. 9 is subtitled…
+- *Pathétique*
++ *From the New World*
+- *Resurrection*
+- *Gaelic*
+? Richard Strauss’s *Don Juan* is a…
++ tone poem
+- opera
+- Lied cycle
+- string quartet
+
+
+# h3-brahms
+
+## Two parties
+
+In 1860 **Johannes Brahms** (1833–1897) and three friends signed a manifesto against the "music of the future" of Liszt and his circle. It leaked with only their names on it and was mocked. The so-called **War of the Romantics** opposed the **New German School** (program, symphonic poem, music drama) to those who trusted inherited forms. **Hanslick** spoke for Brahms, others for Wagner. In retrospect the two sides look closer than they believed: both descend from Beethoven, both think in motives, and both stretch tonality.
+
+## The scholar-composer
+
+Son of a Hamburg double-bass player, Brahms was introduced to the world by Schumann's article "New Paths" (1853) when he was twenty. He collected manuscripts, edited Couperin and Schubert, and studied Renaissance counterpoint. He destroyed much that dissatisfied him, about twenty string quartets before he published the first.
+
+***Ein deutsches Requiem*** (1868) comforts the living, with texts he chose from Luther's Bible in place of the Latin Mass. In the second movement a funeral march *in triple time* tolls "All flesh is as grass".
+
+## Developing variation
+
+**Arnold Schoenberg**, in his essay "Brahms the Progressive", named Brahms's method **developing variation**: each phrase varies something in the previous one, so that a theme is already a process. Take the opening of the **Symphony No. 4** (1885). The violins play pairs of notes, falling third, rising sixth, falling third, rising sixth. If you write the pitches in one register, they form a chain of descending thirds: B–G–E–C–A–F♯–D♯–B.
+
+@ meter=4/4 key=G tempo=80
+B4q | G4h rq E5q | C5h rq A4q | F#5h rq D#5q | B4h rq
+^ The opening of the Fourth Symphony (register adapted): a chain of thirds disguised as sighs. The first note is an upbeat.
+
+The finale is a **passacaglia**: thirty variations and a coda on an eight-bar theme adapted from Bach's Cantata No. 150. Some variations have the grandeur of trombones, one is a lonely flute solo, and through the string of eight-bar units he projects a larger three-part shape. No earlier symphony had ended so, and few have ended more severely.
+
+@ meter=3/4 key=G tempo=80
+E4h. | F#4h. | G4h. | A4h. | A#4h. | B4h. | B4h. | E4h.
+^ The passacaglia theme (upper line; last B drops an octave in the original).
+
+His First Symphony took more than fourteen years. When people pointed out that its finale resembles the "Joy" theme, he replied that any fool could see that. The Second is lyrical, with shadows; the Third opens with F–A♭–F and closes quietly, unusual for a symphony.
+
+## Rhythm
+
+Brahms constantly plays with meter: **hemiola** (3/4 heard as 3/2), phrases displaced by a beat, two against three, bar lines that the ear cannot find. The influence of Hungarian–Romani fiddling is also strong, as in the *Hungarian Dances* and the finale of the Violin Concerto.
+
+@ meter=3/4 key=D tempo=132
+D5h F#5q | A5h F#5q | D5q E5q F#5q | G5h F#5q | E5q D5h | C#5h.
+^ Try clapping three while singing: the fifth bar pulls across the beat. (Illustration.)
+
+## Chamber music, song and late style
+
+Two sextets, three quartets, quintets, trios and sonatas make up the greatest body of chamber music after Beethoven. The clarinettist **Richard Mühlfeld** inspired a late **Clarinet Quintet** (1891), autumnal and exact. The short piano pieces Opp. 116–119 pack intricate counterpoint into lullabies; he called one group "cradle songs of my sorrows". The ***Four Serious Songs*** were written as **Clara Schumann** lay dying.
+
+## Bruckner
+
+**Anton Bruckner** (1824–1896), organist, Catholic and Wagnerian, was drawn into the quarrel as the other side's symphonist. His nine numbered symphonies begin out of silence, a tremolo from which a theme condenses. They proceed in large blocks separated by pauses, as if changing organ registrations, and pile up toward climaxes of brass chorale. The Seventh's Adagio mourns Wagner with four **Wagner tubas**. He revised the works repeatedly, often on friends' advice, so any performance has to choose an edition: the "Bruckner problem".
+
+## Is it "absolute"?
+
+Brahms wrote no programs, but his friends knew that private meanings lay beneath: a motto, a folk song, a letter. The opposition of absolute and program music says more about what composers wished to *declare* than about what listeners may find.
+
+T developing variation :: continuous growth of music by varying features of what came before
+T War of the Romantics :: the dispute between the New German School and the supporters of Brahms
+T New German School :: Liszt, Wagner and their followers
+T passacaglia :: continuous variations on a repeated theme, usually in the bass
+T hemiola :: a regrouping of beats, such as two bars of 3 heard as three groups of 2
+T Wagner tuba :: a brass instrument between horn and trombone in sound
+T Bruckner problem :: the existence of several versions of most Bruckner symphonies
+
+L Brahms, *Ein deutsches Requiem*, second movement | 1868 | a triple-time march with a drum
+L Brahms, *Piano Quintet in F minor*, first movement | 1864 | the opening unison varied at once
+L Brahms, *Symphony No. 4*, first movement and finale | 1885 | chains of thirds; thirty variations
+L Brahms, *Intermezzo in A*, Op. 118 No. 2 | 1893 | the theme inverted in an inner voice
+L Brahms, *Clarinet Quintet* | 1891 | the opening returning at the very end
+L Bruckner, *Symphony No. 7*, Adagio | 1883 | Wagner tubas and a slow climb to the climax
+
+? Developing variation means…
++ each idea grows by altering features of the previous one
+- a theme followed by separate decorated versions
+- the use of a leitmotif
+- variation only in the development section
+? The finale of Brahms's Fourth is…
++ a passacaglia on a theme adapted from Bach
+- a rondo on a folk song
+- a double fugue
+- a choral movement
+? What links the opening notes of the Fourth Symphony?
++ A chain of thirds
+- A whole-tone scale
+- The B–A–C–H motive
+- Repeated fifths
+? A typical Bruckner symphony begins with…
++ a tremolo out of which a theme emerges
+- a loud unison
+- a wind solo without accompaniment
+- a fast dance
+? Why did Brahms's *Requiem* depart from tradition?
++ It uses German biblical texts chosen to comfort the living
+- It is for orchestra alone
+- It includes the *Dies irae* twice
+- It sets poems by Heine
+
+% Reduce the first eight bars of any late piano piece by Brahms to its motives. In 400 words, show how the following phrase develops them.
+
+
+# h3-nations
+
+## The idea of a national music
+
+The French Revolution, the Napoleonic wars and the philosophy of **Herder**, who thought that each people has a soul revealed in its language and songs, turned "nation" into a passion. In lands ruled by others (Bohemia, Poland, Finland, Norway) and in those that felt overshadowed by Germany and Italy (Russia, Spain, England), composers sought a recognisable voice. Means were similar everywhere: folk tunes or inventions like them, dance rhythms, modal scales, legends, landscapes and operas in the local language.
+
+Two cautions. German and Italian music is national too, though textbooks called it "universal". And "folk" materials were selected, tidied up and sometimes invented by city people. National style is made, and people come to love it as if it had always existed.
+
+## Russia
+
+**Mikhail Glinka**'s *A Life for the Tsar* (1836) and *Ruslan and Lyudmila* (1842) set the model. *Ruslan* has a **whole-tone scale** for an evil sorcerer and changing backgrounds around a repeated tune, a procedure typical of Russian music.
+
+Around **Mily Balakirev** gathered the **Mighty Handful** (the Five), mostly amateurs who were suspicious of conservatories:
+
+- **Alexander Borodin**, a chemist: *Prince Igor*, *In the Steppes of Central Asia*;
+- **Modest Musorgsky**, a civil servant: the most radical;
+- **Nikolai Rimsky-Korsakov**, a naval officer who became a master orchestrator and teacher of Stravinsky: *Scheherazade*, and the **octatonic** scale (alternating tones and semitones) for magic;
+- **César Cui**, engineer and critic.
+
+Musorgsky's ***Boris Godunov*** (1869, revised 1872) sets speech patterns with harsh truth. The **Coronation Scene** alternates two chords whose roots are a tritone apart (A♭7 and D7), clanging like great bells, while a boyar demands cheers from the crowd. The people are the opera's collective hero and victim. ***Pictures at an Exhibition*** (1874), for piano, was orchestrated by Ravel. Its "Promenade" alternates 5/4 and 6/4, like a Russian song leader answered by a choir.
+
+@ key=B♭ nobar tempo=104
+G4q F4q Bb4q C5e F5e D5q C5e F5e D5q Bb4q C5q G4q F4q
+^ The "Promenade" from *Pictures at an Exhibition*.
+
+@ nobar tempo=54
+[Ab2Gb3C4Eb4]h [D3F#3C4D4]h [Ab2Gb3C4Eb4]h [D3F#3C4D4]h
+^ The Coronation chords: two dominant sevenths a tritone apart share C and G♭/F♯.
+
+**Pyotr Ilyich Tchaikovsky** (1840–1893) graduated from the new St Petersburg Conservatory and moved between both worlds. The ballets *Swan Lake*, *The Sleeping Beauty* and *The Nutcracker* gave dance symphonic substance. In *Eugene Onegin* he set Pushkin with restraint. The **Symphony No. 6, "Pathétique"** (1893) puts a limping waltz in 5/4 second, a brilliant march third, and ends with a slow lament that fades into silence. He died nine days after conducting the première; rumours of suicide are unproven. That he was homosexual, and suffered from having to conceal it, is documented in his letters.
+
+## Bohemia
+
+**Bedřich Smetana** (1824–1884) composed the comic opera *The Bartered Bride* and *Má vlast* ("My Country"), six symphonic poems. *Vltava* follows a river from two springs, past a hunt, a peasant wedding and moonlit nymphs, over rapids to Prague.
+
+**Antonín Dvořák** (1841–1904), helped by Brahms, achieved world success with *Slavonic Dances*, original tunes in folk rhythms such as the **furiant** (3/4 with cross-accents). From 1892 to 1895 he directed the National Conservatory in New York. There, his student **Harry T. Burleigh** sang spirituals to him, and Dvořák declared that the future music of America should be founded on African American melodies. The "**New World**" Symphony uses no actual spiritual, but its cor anglais melody sounds so like one that it later received words, "Goin' Home".
+
+@ meter=4/4 key=E♭ clef=treble tempo=50
+G4e. Bb4s Bb4q G4e. F4s Eb4q | F4e. G4s Bb4e. G4s F4h | G4e. Bb4s Bb4q G4e. F4s Eb4q | F4e. G4s F4e. Eb4s Eb4h
+^ The Largo theme of the "New World" Symphony (transposed from D♭), largely pentatonic.
+
+## The North and elsewhere
+
+**Edvard Grieg** (1843–1907) drew on Norwegian fiddle music with its drones, sharpened fourths and shifting accents; his *Lyric Pieces* and *Slåtter* are bolder than the popular *Peer Gynt*. **Jean Sibelius** (1865–1957) became the voice of Finland with *Finlandia* and tone poems on the *Kalevala*. His symphonies grow from fragments that find each other only gradually; the Seventh is one continuous movement.
+
+**Edward Elgar** in England (*Enigma Variations*, 1899), **Isaac Albéniz** and **Enrique Granados** in Spain, and **Teresa Carreño**, the Venezuelan pianist and composer, show the reach of the movement. In the United States, **Amy Beach** answered Dvořák with her "**Gaelic**" **Symphony** (1896), the first by an American woman to be published and performed, using Irish tunes on the ground that these were her own heritage.
+
+T nationalism (music) :: the use of local melody, rhythm, language and legend to express a people's identity
+T Mighty Handful :: Balakirev, Borodin, Cui, Musorgsky and Rimsky-Korsakov
+T octatonic scale :: an eight-note scale alternating whole and half steps
+T whole-tone scale :: a six-note scale made only of whole steps
+T furiant :: a fiery Czech dance with cross-accents in triple time
+T *Má vlast* :: Smetana's cycle of six symphonic poems on his homeland
+T *Kalevala* :: the Finnish epic that inspired Sibelius
+
+L Musorgsky, *Boris Godunov*, Coronation Scene | 1872 | two chords as bells
+L Rimsky-Korsakov, *Scheherazade*, first movement | 1888 | violin storyteller and brass sultan
+L Tchaikovsky, *Symphony No. 6*, second and fourth movements | 1893 | 5/4 waltz; a dying close
+L Smetana, *Vltava* | 1874 | scenes along a river
+L Dvořák, *Symphony No. 9*, second movement | 1893 | pentatonic melody, startling opening chords
+L Grieg, *Lyric Pieces*, "Bell Ringing", Op. 54 No. 6 | 1891 | stacked open fifths
+L Sibelius, *Symphony No. 5*, finale | 1919 | the "swan" theme in the horns
+L Beach, *"Gaelic" Symphony*, second movement | 1896 | a lilting tune, then a quick central section
+
+? What makes the harmony of Boris Godunov's coronation so striking?
++ Two dominant sevenths a tritone apart alternate without resolving
+- It is entirely pentatonic
+- It is a standard cadence in C
+- It has no bass
+? What did Dvořák recommend to American composers?
++ To build on African American melodies
+- To imitate Wagner
+- To avoid folk music
+- To study only Bach
+? Which group distrusted conservatory training?
++ The Mighty Handful
+- The Gewandhaus circle
+- The New German School
+- The Davidsbund
+? Why is "nationalism" a problem as a label for only some countries?
++ It implies that German and Italian music is not national
+- Only Russians used folk songs
+- It refers only to anthems
+- It began in the 20th century
+? Amy Beach's symphony uses…
++ Irish melodies
+- Norwegian dances
+- Creole songs
+- Lutheran chorales
+
+% Select a "national" work and investigate its folk sources. In 500 words, say which elements were found, which were invented, and whether it matters.
+
+
+# h3-fin
+
+## Too much, too late
+
+The years from 1880 to 1914 called themselves an end: *fin de siècle*. Science, cities and Freud's study of the unconscious shook certainties. Music grew to extremes: larger orchestras, denser harmony, longer spans, and beside them sudden miniatures.
+
+## Mahler
+
+**Gustav Mahler** (1860–1911), born into a Jewish family in Bohemia, became the greatest conductor of his time. To direct the Vienna Court Opera (1897–1907) he had to be baptised. He composed in summer holidays: songs and symphonies.
+
+"The symphony must be like the world. It must embrace everything," he told Sibelius. And so cowbells, military bands, klezmer-like clarinets, chorales, café waltzes and birdsong stand side by side. Sigmund Freud heard from him that as a boy he had run from a violent quarrel between his parents into the street, where a barrel organ was playing a popular song; high tragedy and light amusement were joined in his mind ever after.
+
+The first four symphonies are linked with songs from ***Des Knaben Wunderhorn***. In the **First** (1888) a funeral march is made from "Frère Jacques" in minor, played by a solo double bass, and interrupted by street-band music. The **Second** goes from funeral to resurrection with choir. The Fifth contains the *Adagietto* for strings and harp, a love letter to Alma Schindler. The Sixth ends with hammer blows of fate.
+
+@ meter=4/4 key=F clef=bass tempo=60
+D3q E3q F3q D3q | D3q E3q F3q D3q | F3q G3q A3h | F3q G3q A3h
+^ "Frère Jacques" in the minor, from the First Symphony.
+
+His orchestra is vast but often used as shifting chamber groups. Keys no longer frame a work: the Ninth starts in D and closes in D♭. ***Das Lied von der Erde*** (1909) sets Chinese poems in German versions. Its half-hour finale, "Der Abschied" ("The Farewell"), ends with the singer repeating *ewig*, "forever", over a chord to which a sixth is added and never resolved.
+
+@ nobar tempo=44
+E4h D4w E4h D4w
+^ "Ewig … ewig": the voice stops on the second degree, and the harmony (C–E–G–A) hangs in the air.
+
+**Alma Mahler** gave up composing on his demand; some of her songs were published later. **Hugo Wolf** (1860–1903) wrote 250 songs in bursts, with Wagnerian harmony compressed into miniature.
+
+## Strauss
+
+**Richard Strauss** (1864–1949), son of a famous horn player, took over Liszt's symphonic poem and renamed it **tone poem**. In *Don Juan* (1888), *Till Eulenspiegel* (1895), *Also sprach Zarathustra* (1896) and *Ein Heldenleben* the orchestra can describe anything: bleating sheep in *Don Quixote*, a hero's critics, a gallows. In *Till*, a rondo, the rogue has two themes, a horn call that stumbles over its own rhythm and a cackling clarinet.
+
+@ meter=6/8 key=F tempo=112
+re C4e F4e G4e G#4e A4e | re C4e F4e G4e G#4e A4e | re C4e F4e G4e G#4q | A4e rq rq.
+^ Till's horn call, simplified: a five-note figure that slips against the meter.
+
+Then he turned to opera. ***Salome*** (1905), after Oscar Wilde, ends with a girl kissing a severed head, on a chord so dissonant that it became notorious. ***Elektra*** (1909), the first of his works with the poet **Hugo von Hofmannsthal**, goes to the edge of atonality. *Der Rosenkavalier* (1911) steps back into a Vienna of waltzes and silver celesta chords, in which the Marschallin stops the clocks at night to hold back time. In old age, in 1948, he wrote the *Four Last Songs*. He had remained in Nazi Germany and for a while held an official post; judgement of his conduct varies.
+
+## France: Fauré, Franck and the Conservatoire
+
+France's defeat by Prussia in 1870–71 led to the **Société Nationale de Musique**, "Ars Gallica", to foster French chamber and orchestral music. **César Franck** joined Bach's organ to Liszt's transformation in the *Violin Sonata*, whose finale is a canon. **Gabriel Fauré** (1845–1924), with modal harmony and long fluid melodies, wrote exquisite songs and a *Requiem* without the terror of Judgement. As director he opened up the Conservatoire. **Ernest Chausson**, **Cécile Chaminade** and **Henri Duparc** belong here too. **Ethel Smyth** in England, who composed *The Wreckers* and the suffragettes' "March of the Women", fought for women's right to be heard.
+
+## The state of harmony in 1908
+
+By now a phrase might contain all twelve notes; dominant chords carried ninths, elevenths and thirteenths; chords slid chromatically; resolution was postponed for minutes. Three ways lay open: abandon the tonal centre (Schoenberg), treat chords as colour (Debussy), or renew tonality from folk and modal sources (Bartók, Vaughan Williams). The next semester starts here.
+
+T tone poem :: Strauss's term for the symphonic poem
+T *Des Knaben Wunderhorn* :: a collection of German folk poetry set by Mahler
+T progressive tonality :: ending a work in a different key from its beginning
+T fin de siècle :: the culture of the end of the 19th century
+T Société Nationale de Musique :: the society founded in 1871 to promote French music
+T Hofmannsthal :: the poet who wrote librettos for Strauss
+T orchestral song :: a song with full orchestral accompaniment, as in Mahler
+
+L Mahler, *Symphony No. 1*, third movement | 1888 | canon, band music and a song quotation
+L Mahler, *Symphony No. 5*, Adagietto | 1902 | suspensions and the harp
+L Mahler, *Das Lied von der Erde*, "Der Abschied" | 1909 | an ending that does not close
+L Strauss, *Till Eulenspiegel* | 1895 | two themes, and the gallows
+L Strauss, *Salome*, final scene | 1905 | tonality at breaking point
+L Wolf, *Das verlassene Mägdlein* | 1888 | one rhythm throughout, augmented triads
+L Fauré, *Requiem*, "In paradisum" | 1890 | light without drama
+L Smyth, *The Wreckers*, Overture | 1906 | an English opera composer with force
+
+? What does "progressive tonality" describe?
++ Ending in a different key from the opening
+- Using more sharps in every movement
+- The gradual increase of tempo
+- Twelve-tone writing
+? How did Mahler use his large orchestra?
++ Often as changing small groups of soloists
+- Always in full tutti
+- Without strings
+- Only to double the choir
+? The tune of the First Symphony's funeral march is…
++ "Frère Jacques" in minor
+- the *Dies irae*
+- a Bach chorale
+- a Hungarian dance
+? *Der Rosenkavalier* contrasts with *Elektra* by…
++ returning to waltzes and tonal warmth
+- being atonal throughout
+- having no singers
+- being a one-act tragedy
+? Fauré's *Requiem* is distinctive for…
++ omitting the terror of the Last Judgement
+- four brass bands
+- using German texts
+- being the longest of its time
+
+% Compare the endings of Mahler's "Der Abschied" and Strauss's *Salome*. In 500 words, explain how each uses harmony to say that an era is over.
+
+
+# h3-institutions
+
+## From court to market
+
+Most history of music is told through composers and works. This chapter asks instead who paid, who listened, who played and who was left out. In 1750 a typical composer was a servant. By 1850 he, and it was usually he, was a professional in a market, and nearly every institution of our musical life existed.
+
+## The concert
+
+| City | Institution | Founded |
+| London | Philharmonic Society | 1813 |
+| Vienna | Gesellschaft der Musikfreunde | 1812 |
+| Vienna, New York | Vienna Philharmonic, New York Philharmonic | 1842 |
+| Leipzig | Gewandhaus concerts | 1781 |
+| Boston | Boston Symphony Orchestra | 1881 |
+
+Early programmes were mixed: a symphony might be split by an aria and a solo on one string. Audiences talked and clapped between movements, or during them. Over the century programmes grew more uniform, works were played whole, and listeners sat silent in the dark. About 1800, some 80 percent of the pieces on programmes were by living composers. By 1870, in many cities, the ratio had reversed. A **canon** of masterworks had formed, with Bach, Haydn, Mozart and Beethoven at its core.
+
+This changed what composing meant. A new symphony no longer competed with last month's; it competed with the best of a century.
+
+## The orchestra and the conductor
+
+Around 1800 an orchestra was led from the violin or keyboard. As scores grew complex, a separate **conductor** with a baton appeared: Spohr, Weber, Mendelssohn, Berlioz. Wagner's *On Conducting* (1869) treats him as an interpreter who discovers the right tempo from the melody. **Hans von Bülow** drilled the Meiningen orchestra to play from memory. The star conductor was born.
+
+Instruments were mechanised. **Theobald Boehm** redesigned the flute (1832, 1847); **valves** (from about 1815) made horns and trumpets chromatic; **Adolphe Sax** patented the saxophone in 1846. Pianos acquired iron frames, and **Steinway** and **Bechstein** produced them by the thousands.
+
+## Print, copyright and criticism
+
+Lithography and cheap paper made sheet music a mass commodity. Publishers in Leipzig (**Breitkopf & Härtel**, **Peters**) issued complete editions, first of Bach (from 1851), and cheap study scores. Composers sold works in several countries on the same day to escape piracy. The Berne Convention (1886) began to regulate international copyright. In 1851 the French society **SACEM** was founded after songwriters refused to pay for drinks at a café where their music was being played for free.
+
+Newspapers employed critics. Journals such as the *Allgemeine musikalische Zeitung* (from 1798), in which **E. T. A. Hoffmann** wrote his famous review of Beethoven's Fifth, taught the public how to listen, and introduced the notion of instrumental music as the most Romantic of the arts.
+
+## Learning
+
+The **Paris Conservatoire** (1795), a child of the Revolution, became the model for state training: entrance examinations, competitions, uniform methods. Prague, Vienna, Leipzig, St Petersburg, Boston and others followed. Women were admitted, mainly in piano and singing; composition classes often excluded them. **Musicology** became a university discipline: Guido **Adler** set out its branches in 1885.
+
+## At home
+
+For most people music meant playing or singing at home. The piano was furniture, status and, for girls, a required accomplishment. Symphonies were known mainly through **four-hand arrangements**. A huge repertory of songs, dances and easy pieces served this market, much of it by women. **Tekla Bądarzewska**'s *The Maiden's Prayer* sold perhaps a million copies.
+
+@ meter=4/4 key=E♭ tempo=88
+rq Eb5q G5q Bb5q | Eb6h D6q C6q | Bb5h Ab5h | G5w
+^ Parlour style: broken octaves, thirds and sighs. (Illustration.)
+
+Choral singing was the other mass movement. German *Liedertafeln* and British choral societies joined thousands of amateurs; at the 1859 Handel Festival in London the choir exceeded 2,700. Workers' choirs and brass bands gave industrial towns their own proud institutions. **Tonic sol-fa** notation, promoted by **John Curwen** from Sarah Glover's method, taught millions to read.
+
+## The United States
+
+Lowell **Mason** brought music into Boston's public schools in 1838. Touring stars such as **Jenny Lind**, managed by P. T. Barnum, created the celebrity tour. **Theodore Thomas** took his orchestra along the railways. The dominant popular entertainment, from the 1840s, was **blackface minstrelsy**, in which white performers caricatured Black people. **Stephen Foster**, whose songs everyone knew, wrote for it. Its images did lasting harm, and it can't be left out of the story: American popular song, theatre and later jazz grew in its shadow and against it. After emancipation, the **Fisk Jubilee Singers** (from 1871) toured the world with concert versions of **spirituals**, raising money for their university, and forced audiences to hear Black singers as artists.
+
+T canon :: the body of works regarded as permanently valuable
+T conductor :: a musician who directs and interprets without playing
+T four-hand arrangement :: a version of an orchestral or chamber work for two players at one piano
+T conservatory :: a specialised school for training professional musicians
+T SACEM :: the French society formed in 1851 to collect performance fees for authors
+T minstrelsy :: blackface theatrical entertainment that caricatured African Americans
+T Fisk Jubilee Singers :: the choir that brought concert spirituals to an international public
+T Adler :: the scholar who defined the branches of musicology in 1885
+
+L Beethoven, *Symphony No. 5*, in Liszt's piano transcription | 1865 | how most people once knew a symphony
+L Bądarzewska, *The Maiden's Prayer* | 1851 | parlour virtuosity within reach
+L Fisk Jubilee Singers, *Swing Low, Sweet Chariot* (1909 recording) | arr. 1870s | blend, slow tempo, unaccompanied
+L Foster, *Hard Times Come Again No More* | 1854 | a parlour song of sympathy
+L Sousa, *The Washington Post* | 1889 | band music as mass entertainment
+
+? What happened to concert programmes between 1800 and 1870?
++ Music by dead composers came to dominate
+- Living composers came to dominate
+- Symphonies disappeared
+- Concerts moved into churches
+? Why were four-hand arrangements important?
++ They were how many people came to know orchestral music
+- They replaced orchestras in halls
+- They were used to train conductors only
+- They avoided copyright
+? The event that led to SACEM concerned…
++ songwriters who refused to pay at a café playing their songs
+- a dispute over Wagner's scores
+- a strike of orchestra players
+- the theft of a violin
+? What made horns and trumpets fully chromatic?
++ Valves
+- Longer crooks
+- The Boehm system
+- Iron frames
+? The Fisk Jubilee Singers are significant because they…
++ presented spirituals as concert art to an international public
+- invented ragtime
+- performed in minstrel shows
+- wrote the first American opera
+
+% Look up a concert programme from before 1830 and one from the past year. In 500 words, compare length, variety, the share of living composers, and what each expects of its audience.

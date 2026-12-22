@@ -1,6 +1,6 @@
 // Rhythm reading / echo: tap rhythms in time and get timing feedback.
 import { h, clear, scoreBar, timers } from '../ui.js';
-import { stopAll, ac, now } from '../audio.js';
+import { stopAll, ac, now, outputDelay } from '../audio.js';
 import { record } from '../storage.js';
 import { METERS, generateRhythm, playRhythm, events, rhythmEvents } from '../rhythm.js';
 import { scoreEl } from '../engrave.js';
@@ -12,7 +12,7 @@ const ex = {
   icon: '👏',
   category: 'Rhythm',
   desc: 'Read a rhythm (or echo one you hear) and tap it in time; graded to the millisecond.',
-  defaults: { meter: '4/4', level: 2, measures: 2, tempo: 80, mode: 'read', metronome: true, tolerance: 110, offset: 0, takadimi: true },
+  defaults: { meter: '4/4', level: 2, measures: 2, tempo: 80, mode: 'read', metronome: true, tolerance: 110, takadimi: true },
   settings: [
     { key: 'mode', label: 'Mode', type: 'seg', options: [['read', 'Read & tap'], ['echo', 'Hear & echo']] },
     { key: 'meter', label: 'Time signature', type: 'seg', options: Object.keys(METERS).map((k) => [k, k]) },
@@ -22,7 +22,6 @@ const ex = {
     { key: 'tempo', label: 'Tempo (beats/min)', type: 'number', min: 40, max: 160, step: 5 },
     { key: 'metronome', label: 'Metronome while tapping', type: 'toggle' },
     { key: 'tolerance', label: 'Timing window (± ms)', type: 'number', min: 40, max: 200, step: 10 },
-    { key: 'offset', label: 'Latency compensation (ms)', type: 'number', min: -150, max: 250, step: 5, help: 'If you are always graded "late" while on the beat, increase this (Bluetooth headphones need ~150–250).' },
   ],
   mount(root, s, opts = {}) {
     const T = timers();
@@ -82,7 +81,7 @@ const ex = {
       const beatSec = r.beatSec;
       lightBeats(t, beatSec, m.beats * (s.measures + 1));
       audio0 = ctx.currentTime; perf0 = performance.now();
-      const lat = (ctx.outputLatency || 0) + (ctx.baseLatency || 0) + s.offset / 1000;
+      const lat = outputDelay();
       expected = events(target).filter((e) => !e.rest).map((e) => r.start + e.start * r.tickSec + lat);
       window0 = r.start - beatSec * 0.5;
       taps = [];

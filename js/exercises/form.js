@@ -77,7 +77,7 @@ const ex = {
           const meter = adaptivePick(ex.id, METER_ANS.map((x) => x[0]), (x) => `meter:${x}`, s.adaptive);
           const r = rhythmicMelody(key, tonicNear(key, 67), meter, 2, 4, { motion: 'small', range: 'octave' });
           const play = () => { stopAll(); perform(key, meter, r.events, s.tempo); };
-          return { parts: 1, prompt: 'What is the meter? Feel for the strong beats.', answer: () => meter, item: () => `meter:${meter}`, play, refs: [{ label: 'Tap along', fn: () => { stopAll(); const b = 60 / s.tempo; for (let i = 0; i < 8; i++) click(now() + i * b * (METERS[meter].compound ? 1 : 1), false, 0.3); perform(key, meter, r.events, s.tempo); } }] };
+          return { parts: 1, prompt: 'What is the meter? Feel for the strong beats.', answer: () => meter, item: () => `meter:${meter}`, itemFor: (v) => `meter:${v}`, play, refs: [{ label: 'Tap along', fn: () => { stopAll(); const b = 60 / s.tempo; for (let i = 0; i < 8; i++) click(now() + i * b * (METERS[meter].compound ? 1 : 1), false, 0.3); perform(key, meter, r.events, s.tempo); } }] };
         }
         if (s.task === 'phrase') {
           const form = adaptivePick(ex.id, FORMS, (x) => `form:${x}`, s.adaptive);
@@ -95,7 +95,7 @@ const ex = {
           [...new Set(form.split(''))].forEach((l, i) => { lib[l] = phraseOf(i === 0 ? 0 : i === 1 ? 2 : 4); });
           const events = form.split('').flatMap((l) => lib[l]);
           const play = () => { stopAll(); perform(key, meter, events, s.tempo); };
-          return { parts: 1, prompt: 'Four two-bar phrases. Which are the same and which are new?', answer: () => form, item: () => `form:${form}`, play };
+          return { parts: 1, prompt: 'Four two-bar phrases. Which are the same and which are new?', answer: () => form, item: () => `form:${form}`, itemFor: (v) => `form:${v}`, play };
         }
         const mode = adaptivePick(ex.id, s.modes, (x) => `mode:${x}`, s.adaptive);
         const mk = makeKey(pick(KEY_NAMES.major), mode);
@@ -110,7 +110,7 @@ const ex = {
           playNote(tonic - 12, now(), len, 0.45, 'organ'); playNote(tonic - 5, now(), len, 0.3, 'organ');
           perform(mk, meter, r.events, s.tempo, { accompany: false });
         };
-        return { parts: 1, prompt: 'Over a tonic drone: which mode is the melody in?', answer: () => mode, item: () => `mode:${mode}`, play, reveal: () => `(${mk.label})` };
+        return { parts: 1, prompt: 'Over a tonic drone: which mode is the melody in?', answer: () => mode, item: () => `mode:${mode}`, itemFor: (v) => `mode:${v}`, play, reveal: () => `(${mk.label})` };
       },
     }, s);
   },

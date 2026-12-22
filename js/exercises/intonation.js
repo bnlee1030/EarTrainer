@@ -123,7 +123,7 @@ const ex = {
     async function begin() {
       ac();
       try { tracker = new PitchTracker(onPitch); await tracker.start(); }
-      catch (e) { toast('Microphone unavailable — allow mic access (HTTPS required).'); return; }
+      catch (e) { if (!e.cancelled) toast('Microphone unavailable — allow mic access (HTTPS required).'); return; }
       newKey(); next();
       clear(controls).append(
         btn('Hear target', () => { playNote(target.midi, now(), 1); }),

@@ -125,7 +125,7 @@ const ex = {
           const play = () => { stopAll(); playVoiced(voiced, step()); };
           return {
             key, parts: ids.length, prompt: `${changed ? 'New key: ' : ''}${key.label} — name each chord, with its inversion`,
-            answer: (i) => ids[i], label: (i) => chordLabel(ids[i]), item: (i) => `${key.mode}:${ids[i]}`,
+            answer: (i) => ids[i], label: (i) => chordLabel(ids[i]), item: (i) => `${key.mode}:${ids[i]}`, itemFor: (v) => `${key.mode}:${v}`,
             play, refs: [{ label: 'Cadence', fn: () => { stopAll(); playCadence(key); } }, { label: 'Bass only', fn: () => { stopAll(); voiced.forEach((c, i) => playNote(c.bass, now() + i * step(), step() * 0.9)); } }],
             playChoice: (v, i) => { stopAll(); const vv = voiceSequence([...ids.slice(0, i), v].map((id) => ({ key, id }))); const c = vv[vv.length - 1]; playChord([c.bass, ...c.upper], now(), 1.3, 0.7); },
           };
@@ -146,7 +146,7 @@ const ex = {
           const reveal = () => `(${voiced.map((c) => chordLabel(c.id)).join(' – ')}${s.task === 'modulation' && type !== 'none' ? ` — ends in ${voiced[voiced.length - 1].key.label}` : ''})`;
           return {
             parts: 1, prompt: s.task === 'cadence' ? `${key.label} — how does the phrase end?` : 'Where does the music go?',
-            answer: () => type, item: () => type, play, reveal,
+            answer: () => type, item: () => type, itemFor: (v) => v, play, reveal,
             refs: s.task === 'cadence' ? [{ label: 'Cadence', fn: () => { stopAll(); playCadence(key); } }] : [{ label: 'Home tonic', fn: () => { stopAll(); playChord([key.tonicPc + 48, key.tonicPc + 60, key.tonicPc + 64, key.tonicPc + 67], now(), 1.5); } }],
           };
         },

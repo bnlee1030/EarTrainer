@@ -7,6 +7,8 @@ import { h, clear } from './ui.js';
 import { makeKey, keySigAccFor, LETTERS, LETTER_PC } from './theory.js';
 import { playNote, playChord, wood, click, now, stopAll } from './audio.js';
 import { scoreEl } from './engrave.js';
+import { srsAnswer, getNote, saveNote } from './storage.js';
+import { shuffle } from './theory.js';
 import { METERS } from './rhythm.js';
 
 const DUR = { w: 48, 'h.': 36, h: 24, 'q.': 18, q: 12, 'e.': 9, e: 6, s: 3, et: 4, qt: 8 };
@@ -84,15 +86,22 @@ const GLYPH = { w: '\uECA2', h: '\uECA3', q: '\uECA5', e: '\uECA7', s: '\uECA9',
 export function markup(text) {
   const esc = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   return esc
+    .replace(/\*\*\*(.+?)\*\*\*/g, '<b><i>$1</i></b>')
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
     .replace(/\*(.+?)\*/g, '<i>$1</i>')
     .replace(/\{(r?[whqes]\.?|sharp|flat|natural|gclef|fclef)\}/g, (m0, g) => (GLYPH[g] ? `<span class="mglyph inl${g.startsWith('r') ? ' rest' : ''}">${GLYPH[g]}</span>` : m0))
     .replace(/\[\[ex:([a-z0-9-]+)\|([^\]]+)\]\]/g, '<a class="xref" href="#/ex/$1">$2</a>')
+    .replace(/\[\[course:([a-z0-9]+)\|([^\]]+)\]\]/g, '<a class="xref" href="#/course/$1">$2</a>')
     .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, '<a class="xref" href="#/learn/$1">$2</a>');
 }
 
 /** Render a lesson (array of blocks) into root. */
-export function renderLesson(root, blocks) {
+const plain = (t) => String(t).replace(/\*/g, '');
+const searchLinks = (work) => { const q = encodeURIComponent(plain(work)); return [['Spotify', `https://open.spotify.com/search/${q}`], ['YouTube', `https://www.youtube.com/results?search_query=${q}`]].map(([l, u]) => h('a', { class: 'xref', href: u, target: '_blank', rel: 'noopener' }, l)); };
+
+/** chapter: id of the course chapter, if any; its self-check answers then feed the spaced-repetition schedule. */
+export function renderLesson(root, blocks, { chapter = null } = {}) {
+  let qn = 0;
   for (const b of blocks) {
     if (b.h) root.append(h('h2', { class: 'lesson-h' }, b.h));
     else if (b.h3) root.append(h('h3', { class: 'lesson-h3' }, b.h3));
@@ -116,13 +125,31 @@ export function renderLesson(root, blocks) {
           h('button', { class: 'btn play-btn', onclick: () => playExample(measures, { bpm: mu.tempo || 80, arpeggiate: mu.arpeggiate, countIn: mu.countIn ? mu.meter : null, swing: mu.swing, bass: mu.bass }) }, '▸ Listen'),
           mu.caption ? h('span', { html: ' ' + markup(mu.caption) }) : null));
       root.append(fig);
+    } else if (b.terms) {
+      root.append(h('h2', { class: 'lesson-h' }, 'Key terms'), h('dl', { class: 'terms' }, b.terms.map(([t, d]) => [h('dt', { html: markup(t) }), h('dd', { html: markup(d) })])));
+    } else if (b.listen) {
+      root.append(h('h2', { class: 'lesson-h' }, 'Listening'), h('ul', { class: 'listening' }, b.listen.map(([w, d, what]) => h('li', {}, h('span', { html: markup(w) }), h('small', {}, ` ${d}`), h('div', { class: 'listen-for', html: markup(what) }), h('div', { class: 'listen-links' }, searchLinks(w))))));
+    } else if (b.essays) {
+      root.append(h('h2', { class: 'lesson-h' }, 'Written assignment'));
+      b.essays.forEach((prompt, i) => {
+        const id = `${chapter}:${i}`;
+        const count = h('small', { class: 'muted' });
+        const box = h('textarea', { rows: 5, 'aria-label': 'Your answer', placeholder: 'Write here; it is saved on this device and included in your backup.', oninput: () => { saveNote(id, box.value); show(); } });
+        const show = () => { const n = box.value.trim().split(/\s+/).filter(Boolean).length; count.textContent = n ? `${n} words` : ''; };
+        box.value = getNote(id); show();
+        root.append(h('div', { class: 'essay' }, h('p', { html: markup(prompt) }), box, count));
+      });
     } else if (b.quiz) {
       const box = h('section', { class: 'lesson-quiz' }, h('div', { class: 'quiz-h' }, 'Check your understanding'));
-      b.quiz.forEach((item, qi) => {
+      b.quiz.forEach((raw, qi) => {
+        const order = shuffle(raw.o.map((_, i) => i));
+        const item = { ...raw, o: order.map((i) => raw.o[i]), a: order.indexOf(raw.a) };
+        const card = chapter ? `${chapter}:${qn++}` : null;
         const fb = h('p', { class: 'quiz-fb' });
         const opts = h('div', { class: 'quiz-opts' });
         item.o.forEach((opt, oi) => opts.append(h('button', { class: 'quiz-opt', onclick: (ev) => {
           const ok = oi === item.a;
+          if (card) srsAnswer(card, ok);
           opts.querySelectorAll('.quiz-opt').forEach((x, k) => { x.disabled = true; if (k === item.a) x.classList.add('right'); });
           if (!ok) ev.currentTarget.classList.add('wrong');
           fb.innerHTML = (ok ? '<b>Right.</b> ' : '<b>Not quite.</b> ') + markup(item.why || '');

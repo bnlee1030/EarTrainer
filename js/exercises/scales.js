@@ -40,7 +40,7 @@ const ex = {
           const seq = s.dir === 'asc' ? up : s.dir === 'desc' ? up.slice().reverse() : [...up, ...up.slice(0, -1).reverse()];
           playSeq(seq, now(), 60 / s.tempo);
         };
-        return { parts: 1, prompt: 'Which scale is this?', answer: () => type, item: () => type, play: () => play(), playChoice: (v) => play(v) };
+        return { parts: 1, prompt: 'Which scale is this?', answer: () => type, item: () => type, itemFor: (v) => v, play: () => play(), playChoice: (v) => play(v) };
       },
     }, s);
   },

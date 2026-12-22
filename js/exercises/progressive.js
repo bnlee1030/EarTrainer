@@ -3,7 +3,7 @@
 // tonal-pattern work, a preparation routine before singing, and improvisation.
 import { h, clear, scoreBar, timers, toast } from '../ui.js';
 import { tonicNear, pick, mod, spellInKey, degreeMidi, noteName } from '../theory.js';
-import { playSeq, playNote, click, now, stopAll, ac } from '../audio.js';
+import { playSeq, playNote, click, now, stopAll, ac, outputDelay } from '../audio.js';
 import { record, getSettings, saveExSettings } from '../storage.js';
 import { scoreEl } from '../engrave.js';
 import { measuresWithAccidentals } from '../staff.js';
@@ -101,7 +101,7 @@ const ex = {
     const mic = async () => {
       if (tracker) return true;
       try { tracker = new PitchTracker((p) => listener && listener(p)); await tracker.start(); return true; }
-      catch (e) { tracker = null; toast('Microphone unavailable — allow mic access (HTTPS required).'); return false; }
+      catch (e) { tracker = null; if (!e.cancelled) toast('Microphone unavailable — allow mic access (HTTPS required).'); return false; }
     };
 
     const unitSel = h('select', { 'aria-label': 'Unit', onchange: (e) => { s.unit = Number(e.target.value); save(); renderUnit(); } },
@@ -224,8 +224,10 @@ const ex = {
           T.at(tStart + b * beat, () => cond.set(b));
         }
         const barT = m.beats * 12;
+        // the singer follows what they hear, which arrives a little after it is scheduled
+        const late = outputDelay();
         const windows = mel.notes.map((n) => {
-          const st = tStart + (n.mi * barT + n.start) * tick;
+          const st = tStart + late + (n.mi * barT + n.start) * tick;
           const dur = n.ticks * tick;
           return { st, en: st + dur, a: st + Math.min(0.14, dur * 0.3), b: st + dur - Math.min(0.06, dur * 0.15), samples: [] };
         });
@@ -237,7 +239,7 @@ const ex = {
           pm.show(p, tgt, s.tolerance, s.octaveFree);
           if (i >= 0 && p.midi != null && t >= windows[i].a && t <= windows[i].b) windows[i].samples.push(centsOff(p.midi, mel.notes[i].midi, s.octaveFree));
         };
-        T.at(tStart + total * beat + 0.2, () => {
+        T.at(tStart + late + total * beat + 0.2, () => {
           listener = null; running = false; curIdx = -1;
           const res = windows.map((w) => w.samples.length >= 2 && w.samples.filter((c) => Math.abs(c) <= s.tolerance).length / w.samples.length >= 0.5);
           finishMelody(res, windows);
@@ -388,7 +390,7 @@ const ex = {
       el.append(h('p', { class: 'caption' }, `Chant each rhythm on Takadimi (beat = ta; ${m.compound ? 'ta-ki-da for the three-part division, ta-va-ki-di-da-ma for subdivision' : 'ta-di for the division, ta-ka-di-mi for subdivision, ta-ki-da for triplets'}). Tap the beat with your foot, and tap the rhythm on the pad — or conduct while you chant.`));
       const host = h('div');
       el.append(host);
-      const sub = { meter, level, measures: 2, tempo: s.tempo, mode: 'read', metronome: true, tolerance: 110, offset: 0, takadimi: true };
+      const sub = { meter, level, measures: 2, tempo: s.tempo, mode: 'read', metronome: true, tolerance: 110, takadimi: true };
       return rhythmtap.mount(host, sub, { generate: () => generateRhythm(meter, level, 2), recordId: ex.id });
     }
 

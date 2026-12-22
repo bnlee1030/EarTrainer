@@ -1,0 +1,558 @@
+# hist-american
+
+## Roots
+
+African American music — spirituals, work songs, ring shouts, the **blues** (with its AAB lyrics, 12-bar form and blue notes) and **ragtime** (Scott Joplin, *Maple Leaf Rag*, 1899: syncopated melody over a march-like bass) — combined with European harmony and brass-band instruments to create jazz. W. C. Handy popularised the blues in print (*St. Louis Blues*, 1914); singers such as **Bessie Smith** made it a recorded art in the 1920s.
+
+## Jazz styles
+
+| Style | Era | Traits | Key figures / recordings
+| New Orleans / Dixieland | 1910s–20s | collective improvisation (trumpet lead, clarinet, trombone) | King Oliver; Louis Armstrong, *West End Blues* (1928)
+| Swing / big band | 1930s–mid-40s | dance music, riffs, sections, the soloist star | Duke Ellington, Count Basie, Benny Goodman, Billie Holiday
+| Bebop | 1940s | fast tempos, complex harmony, virtuoso improvisation, small groups | Charlie Parker, Dizzy Gillespie, Thelonious Monk, Bud Powell
+| Cool / West Coast | late 40s–50s | relaxed, arranged textures | Miles Davis, *Birth of the Cool*; Dave Brubeck, *Take Five* (1959)
+| Hard bop | 1950s | gospel and blues roots, driving rhythm | Art Blakey, Horace Silver, Clifford Brown
+| Modal jazz | late 50s–60s | long stretches on one mode | Miles Davis, *Kind of Blue* (1959); John Coltrane
+| Free jazz | 1959 on | freedom from fixed changes and meter | Ornette Coleman, *Free Jazz* (1961); Coltrane, *A Love Supreme* (1965)
+| Fusion | late 60s–70s | rock rhythms and electric instruments | Miles Davis, *Bitches Brew* (1970); Weather Report; Herbie Hancock
+
+**Duke Ellington** (1899–1974) wrote for the individual sounds of his players and expanded jazz composition (*Ko-Ko*, 1940; extended suites). Since the 1980s, jazz has embraced historical repertory (Wynton Marsalis), global fusions and new composers such as Maria Schneider, Wayne Shorter’s later quartet, Vijay Iyer and Esperanza Spalding. See [[jazz-symbols|Jazz Theory]] for the harmony.
+
+## Song, stage and screen
+
+- **Tin Pan Alley** (popular song publishing, c. 1890–1950) and the **Great American Songbook**: Irving Berlin, Jerome Kern, Cole Porter, Rodgers and Hart — mostly 32-bar AABA songs that became jazz standards.
+- **Musical theatre**: *Show Boat* (1927) integrated story and song; *Oklahoma!* (1943); *West Side Story* (Bernstein, 1957); Sondheim; *Hamilton* (2015) with hip hop.
+- **Film music**: from Max Steiner and Korngold’s symphonic scores to Bernard Herrmann, John Williams and today’s hybrid electronic scores.
+
+## Popular music
+
+Gospel, rhythm and blues, country and the blues fed **rock and roll** in the 1950s (Chuck Berry, Little Richard, Elvis Presley). The 1960s brought the Beatles’ studio experiments (*Sgt. Pepper’s Lonely Hearts Club Band*, 1967), Motown, soul (Aretha Franklin) and the singer-songwriters; then funk (James Brown), disco, punk, and **hip hop**, born at Bronx block parties in the 1970s (DJ Kool Herc) and now a global music. Popular music is studied today with its own analytical tools — groove, production, timbre — alongside notated repertoire.
+
+L Joplin, *Maple Leaf Rag* | 1899 | syncopation over a steady bass
+L Bessie Smith, *Lost Your Head Blues* | 1926 | classic blues, AAB lyrics
+L Louis Armstrong & His Hot Five, *West End Blues* | 1928 | opening trumpet cadenza
+L Duke Ellington, *Ko-Ko* | 1940 | big-band composition
+L Charlie Parker, *Ko-Ko* | 1945 | bebop virtuosity
+L Miles Davis, *So What* (*Kind of Blue*) | 1959 | modal jazz
+L Ornette Coleman, *Lonely Woman* | 1959 | free-jazz melody without fixed changes
+L Bernstein, *West Side Story*: “Tonight” quintet | 1957 | Broadway ensemble
+L The Beatles, *A Day in the Life* | 1967 | studio as instrument
+L Grandmaster Flash and the Furious Five, *The Message* | 1982 | early socially conscious hip hop
+
+? A classic blues lyric stanza follows the pattern…
+- ABA
++ AAB
+- ABAB
+- AABA
+? Which style is associated with Charlie Parker and Dizzy Gillespie?
+- swing
++ bebop
+- cool jazz
+- fusion
+? *Kind of Blue* (1959) is a landmark of…
++ modal jazz
+- free jazz
+- ragtime
+- big band swing
+? Scott Joplin is the leading composer of…
++ ragtime
+- bebop
+- gospel
+- Broadway
+? Hip hop originated in…
+- New Orleans in the 1910s
++ the Bronx in the 1970s
+- Detroit in the 1960s
+- Memphis in the 1950s
+
+
+# h5-roots
+
+## Out of the Middle Passage
+
+Between the 16th and 19th centuries more than twelve million Africans were forced across the Atlantic. They came from many peoples, among them Akan, Yoruba, Kongo, Wolof and Mande, and were deliberately mixed. No single "African music" arrived, but shared principles did:
+
+- **call and response** between leader and group;
+- layered rhythm, in which patterns interlock over a common pulse;
+- music joined with movement, handclapping and participation;
+- buzzing, rasping or bent tone valued over a "pure" one;
+- improvisation within a known frame.
+
+In much of the United States drums were banned after the Stono Rebellion in South Carolina (1739), where they had been used to signal. Rhythm moved into the body: **patting juba**, stamping, clapping. The **ring shout** joined counterclockwise shuffling with sung praise. In **Congo Square**, New Orleans, enslaved people gathered on Sundays to dance and drum openly until the mid-19th century. The **banjo** descends from West African plucked lutes such as the *akonting*.
+
+## Work songs and spirituals
+
+**Work songs** and **field hollers** set the pace of labour and carried news. The **spiritual** joined Biblical stories to African American experience. "Go Down, Moses" speaks of Egypt and of Georgia. **Frederick Douglass** wrote in 1845 that slave songs "breathed the prayer and complaint of souls boiling over with the bitterest anguish", and that hearing them as signs of contentment was a grave mistake.
+
+@ meter=4/4 key=F tempo=66
+rq rq D4q Bb4q | Bb4q A4q A4e Bb4e rq | D4q Bb4e Bb4e A4q A4q | D4h rh
+^ A spiritual-like call in the minor (illustration in the manner of "Go Down, Moses").
+
+After the Civil War, concert arrangements by the **Fisk Jubilee Singers**, and later by **Harry T. Burleigh** and **Hall Johnson**, brought spirituals to the concert stage; the older, freer practice lived on in churches.
+
+## Minstrelsy
+
+From the 1830s white performers darkened their faces with burnt cork and presented a grotesque of Black life. **Minstrel shows** were the most popular American entertainment for half a century, with fiddle, banjo, bones and tambourine. After the war Black troupes also performed, often under the same mask, since this was almost the only paid stage open to them. **James Bland** wrote songs for it; **Bert Williams** gave the mask a tragic dignity. The legacy is double: a persistent racist imagery, and the first national market for a music based, however distortedly, on Black sources. "Love and theft", the historian Eric Lott called it.
+
+## Ragtime
+
+**Ragtime**, from the 1890s, puts a **syncopated** right hand against a steady "oom-pah" left. Form comes from the march: several sixteen-bar **strains**, each repeated, with a move to the subdominant at the trio (AABBACCDD).
+
+@ meter=2/4 key=A♭ tempo=76
+re Ab4s Eb5s Ab4s C5e Eb5s | Ab4s C5s Eb5e Eb5q
+^ Rag syncopation: the sixteenth–eighth–sixteenth cell crosses the beat.
+
+**Scott Joplin** (c. 1868–1917) wrote the ***Maple Leaf Rag*** (1899), whose royalties, a cent a copy, gave him a small income for life. He regarded his rags as composed art music, "not fast", and spent his last years on the opera ***Treemonisha***, about education as liberation, which was staged properly only in 1972. In 1976 he received a posthumous Pulitzer Prize. Player-piano rolls spread the style across the world; Debussy, Satie and Stravinsky answered.
+
+## The blues
+
+The **blues** emerged around 1900 in the Mississippi Delta, Texas and the Piedmont. One voice, usually with guitar, speaks in the first person. The standard twelve-bar stanza is AAB in text: a line, the line again, a rhyme that answers. Each four-bar phrase leaves room for an instrumental reply, so call and response takes place within one performer. **Blue notes**, shaded thirds, fifths and sevenths, lie between the keys of the piano.
+
+| Line | Bars 1–2 | Bars 3–4 |
+| A | voice over I | guitar answers, I |
+| A | voice over IV | guitar answers, I |
+| B | voice over V (IV) | guitar answers, I |
+
+**W. C. Handy** published blues from 1912 ("St. Louis Blues", 1914, combines them with a tango rhythm). In 1920 **Mamie Smith**'s "Crazy Blues" sold so many copies that companies started **race records** for Black buyers. The first stars were women: **Ma Rainey** and **Bessie Smith**, the "Empress", whose huge voice bends time and pitch to sense, and whose songs treat love, work, violence and desire with frankness.
+
+Then came solo men from the country: **Blind Lemon Jefferson**, **Charley Patton**, **Son House** and **Robert Johnson**, whose twenty-nine songs (1936–37) make one guitar into a bass, a rhythm part and a second voice. With the **Great Migration**, in which six million Black people moved north and west between 1910 and 1970, the blues went to Chicago, plugged in, and became the foundation of rock.
+
+**Gospel** grew beside it. **Thomas A. Dorsey**, once a blues pianist, wrote "Take My Hand, Precious Lord" after the death of his wife and child in 1932. **Mahalia Jackson** and **Sister Rosetta Tharpe** (with electric guitar) gave it voice.
+
+T call and response :: a leader's phrase answered by a group or instrument
+T ring shout :: a sacred circle dance with song of enslaved African Americans
+T spiritual :: a religious song created by enslaved African Americans
+T ragtime :: a composed style with syncopated melody over a regular bass
+T strain :: one of the sixteen-bar sections of a rag or march
+T blue note :: a third, fifth or seventh lowered by a variable amount
+T race records :: early commercial recordings marketed to Black Americans
+T Great Migration :: the movement of six million Black Americans from the South, 1910–1970
+
+L Bessie Jones and the Georgia Sea Island Singers, *Buzzard Lope* | recorded 1960 | clapping, call and response
+L Joplin, *Maple Leaf Rag* (his 1916 piano roll) | 1899 | form AABBACCDD
+L Bessie Smith with Louis Armstrong, *St. Louis Blues* | 1925 | cornet replies to the voice
+L Robert Johnson, *Cross Road Blues* | 1936 | irregular bar lengths; several parts on one guitar
+L Mahalia Jackson, *Take My Hand, Precious Lord* | 1956 | free tempo and shaped vowels
+L Blind Willie Johnson, *Dark Was the Night, Cold Was the Ground* | 1927 | wordless moan and slide guitar
+
+? Why did rhythm in North America turn to body percussion?
++ Drums were restricted by law in many places
+- Drums were unknown in Africa
+- Banjos were forbidden
+- It was required in church
+? The form of a typical blues stanza is…
++ AAB
+- AABA
+- ABAC
+- AABBACCDD
+? The left hand in ragtime usually plays…
++ a steady alternation of bass note and chord
+- syncopated melody
+- an Alberti bass
+- a drone
+? The first blues recording stars were mostly…
++ women such as Mamie Smith and Bessie Smith
+- Delta guitarists
+- white minstrels
+- Chicago electric bands
+? Who wrote the opera *Treemonisha*?
++ Scott Joplin
+- W. C. Handy
+- James Bland
+- Thomas A. Dorsey
+
+% Transcribe one stanza of a blues recording: words, bar numbers, and where the instrument answers. In 400 words, describe how the singer places words against the beat.
+
+
+# h5-jazz1
+
+## New Orleans
+
+Around 1900 New Orleans was a port with French, Spanish, Caribbean, African American and Creole populations. Brass bands accompanied parades and funerals; opera, dance halls and the Storyville district employed players. Segregation laws pushed the classically trained **Creoles of color** into the same bands as Black musicians who played by ear, and both gained. The cornettist **Buddy Bolden** is remembered as the first king; he left no recordings.
+
+In **collective improvisation**, cornet leads with the tune, clarinet weaves above, trombone slides below ("tailgate"), over banjo, tuba or bass, piano and drums. It is counterpoint with fixed roles. The first jazz record, in 1917, was by a white group, the **Original Dixieland Jass Band**. **King Oliver**'s Creole Jazz Band made the first great series in 1923, with the young **Louis Armstrong** on second cornet and **Lil Hardin** at the piano. **Jelly Roll Morton** boasted that he had invented jazz; he was its first important composer, and insisted on the "Spanish tinge" of habanera rhythm.
+
+## Armstrong
+
+**Louis Armstrong** (1901–1971) changed jazz from an ensemble music to a soloist's art. In the **Hot Five** and **Hot Seven** recordings (1925–28), he plays with a tone and rhythmic freedom that make those around him sound earthbound. Listen to ***West End Blues*** (1928): an unaccompanied cadenza opens it, tossing time in the air; a wordless vocal duet with clarinet follows; in the last chorus he holds one high B♭ for almost four bars, then breaks into a cascade.
+
+His principles became everybody's:
+
+- **swing**: placing notes slightly against the beat so that it leans forward;
+- solos that tell a coherent story, varying short motives;
+- **scat singing**, voice as horn;
+- singing pop songs by paraphrase, which taught Billie Holiday, Bing Crosby and Sinatra.
+
+@ meter=4/4 key=E♭ swing tempo=100
+re Bb4e Eb5e G5e Bb5q G5e Eb5e | re F5e Gb5e G5e Eb5e C5e Bb4q
+^ A phrase in Armstrong's manner (illustration): an arpeggio, a syncopated peak, a blue-note slide home.
+
+## Harlem and the big band
+
+The Great Migration carried jazz to Chicago, Kansas City and New York. Harlem pianists such as **James P. Johnson** and **Fats Waller** played **stride**, in which the left hand leaps between bass and mid-register chords. **Fletcher Henderson** and his arranger **Don Redman** created the big-band plan: brass against reeds, **riffs** in call and response, written passages that alternate with solos.
+
+From 1935 swing was the nation's popular music. **Benny Goodman**, using Henderson's arrangements, was crowned "King of Swing". He also led an integrated quartet with **Teddy Wilson** and **Lionel Hampton** in a segregated country. Kansas City's **Count Basie** built performances from **head arrangements**, riffs worked out by ear, over the finest rhythm section of the time; his tenor saxophonist **Lester Young** played light, long lines, the opposite of **Coleman Hawkins**, whose ***Body and Soul*** (1939) abandons the tune almost at once to explore its harmony. **Mary Lou Williams** arranged for Kansas City bands and later mentored the modernists.
+
+@ meter=4/4 key=D♭ swing tempo=152
+Db4e F4e Ab4q rq re Ab4e | Bb4e Ab4e F4q rh | Db4e F4e Ab4q rq re Ab4e | Bb4e Ab4e F4q rh
+^ A riff: short, rhythmic, repeatable over changing harmony (illustration).
+
+## Duke Ellington
+
+**Edward Kennedy "Duke" Ellington** (1899–1974) treated his orchestra as an instrument and wrote for the individuals in it: the growling plunger trumpet of **Cootie Williams**, the creamy alto of **Johnny Hodges**, the baritone of **Harry Carney**. From 1927 the band was resident at the **Cotton Club** in Harlem, where Black artists performed "jungle" fantasies for whites only. Within these limits he invented new voicings, often crossing sections (the **Ellington effect**).
+
+*Mood Indigo* (1930) turns the usual order of clarinet, trumpet and trombone upside down. *Ko-Ko* (1940) is a minor blues that builds with relentless dissonance. *Concerto for Cootie* unfolds one theme through different mutes. In 1943 he presented ***Black, Brown and Beige***, "a tone parallel to the history of the Negro in America", at Carnegie Hall. From 1939 **Billy Strayhorn** was his collaborator; he composed "Take the 'A' Train" and "Lush Life", and Ellington gave him, a gay man living openly, a home and partial credit.
+
+## Singers
+
+**Billie Holiday** had a small range and used it to transform banal songs by delaying, flattening and leaning on words. In ***Strange Fruit*** (1939), about lynching, she sang what popular music had never said. **Ella Fitzgerald**, discovered in an amateur contest, became the supreme scat improviser. Both had to use back entrances to hotels where their names stood in lights.
+
+By 1945 wartime taxes, a recording ban, the draft and exhaustion with routine were ending the big-band era. In small clubs after hours a new music was already being worked out.
+
+T collective improvisation :: several players improvising complementary lines at the same time
+T swing (feel) :: forward-leaning rhythmic quality created by placement around the beat
+T scat :: improvised singing on nonsense syllables
+T stride piano :: a style with a left hand leaping between bass notes and chords
+T riff :: a short repeated phrase
+T head arrangement :: an arrangement worked out by ear and memorised
+T Ellington effect :: tone colours created by voicing across sections for individual players
+T Creoles of color :: mixed-ancestry New Orleanians, many with European musical training
+
+L King Oliver's Creole Jazz Band, *Dippermouth Blues* | 1923 | polyphony, then breaks and a solo
+L Louis Armstrong, *West End Blues* | 1928 | opening cadenza; the held note
+L Jelly Roll Morton, *Black Bottom Stomp* | 1926 | changing textures in each strain
+L Coleman Hawkins, *Body and Soul* | 1939 | solo built on harmony
+L Count Basie, *One O'Clock Jump* | 1937 | blues choruses growing by riffs
+L Duke Ellington, *Ko-Ko* | 1940 | plunger mutes; mounting tension
+L Billie Holiday, *Strange Fruit* | 1939 | restraint as power
+
+? What did Armstrong's recordings of 1925–28 establish?
++ The improvised solo as the centre of jazz
+- The use of electric instruments
+- Written big-band arrangements
+- Free improvisation without a beat
+? In New Orleans style, which instrument typically carries the main tune?
++ Cornet or trumpet
+- Clarinet
+- Trombone
+- Banjo
+? What was distinctive about Ellington's writing?
++ He composed for the individual sounds of his players
+- He avoided dissonance
+- He wrote no solos
+- He used only one section at a time
+? Head arrangements were…
++ developed by ear in rehearsal and memorised
+- published for dance bands
+- solo piano pieces
+- arrangements for vocal groups
+? Coleman Hawkins's *Body and Soul* is important because…
++ it improvises on the harmony and scarcely states the tune
+- it was the first jazz recording
+- it is entirely composed
+- it introduced the saxophone
+
+% Compare two versions of one song, for example Armstrong's and Holiday's "All of Me" or "Body and Soul" by two artists. In 500 words, describe timing, tone, and distance from the tune.
+
+
+# h5-jazz2
+
+## Bebop
+
+In the early 1940s young musicians met after work at **Minton's Playhouse** in Harlem. They were tired of playing for dancers and of white bands profiting from Black inventions. **Charlie Parker** (alto), **Dizzy Gillespie** (trumpet), **Thelonious Monk** (piano), **Kenny Clarke** and **Max Roach** (drums) made a music for listening.
+
+**Bebop** is fast, played by a small group, and harmonically dense. Improvisers target upper extensions (9, ♯11, 13), fill in with chromatic approach, and phrase asymmetrically. Drummers move the pulse to the **ride cymbal** and drop accents ("bombs") on the bass drum. The repertoire often consists of **contrafacts**, new melodies on the chords of standards: Parker's *Ko-Ko* on "Cherokee", *Anthropology* on "I Got Rhythm". New tunes also earned royalties.
+
+@ meter=4/4 key=B♭ swing tempo=184
+re F5e D5e Bb4e G4e A4e Bb4e D5e | C5e A4e F#4e G4e Bb4e Db5e C5e A4e | Bb4q rq rh
+^ A bebop-type line (illustration): arpeggios, enclosures and chromatic links over I–VI–ii–V.
+
+Monk stood apart: spare, percussive, with dissonances placed like punctuation and silences that swing. He remains the most-played jazz composer after Ellington.
+
+## Cool, hard bop and modal
+
+**Miles Davis** (1926–1991) helped to start almost every new direction. *Birth of the Cool* (1949–50, with **Gil Evans** and **Gerry Mulligan**) used a nonet with horn and tuba and a soft, even tone. The **Modern Jazz Quartet** joined blues with fugue, and **Dave Brubeck**'s *Time Out* (1959) put "Take Five" in 5/4 on the charts.
+
+**Hard bop** answered with gospel and blues: **Art Blakey** and the Jazz Messengers, **Horace Silver**, **Clifford Brown**, **Sonny Rollins**. **Charles Mingus** wrote raucous, tender, political suites (*Fables of Faubus* mocks a segregationist governor).
+
+In 1959 Davis recorded ***Kind of Blue***. Instead of racing through chords, players had a **mode** for sixteen bars. "So What" is AABA: eight bars of D Dorian, eight more, eight of E♭ Dorian, eight of D. The bass asks, the band answers with two chords (built in fourths with a third on top). With little harmonic motion, melody, space and tone come forward. The pianist **Bill Evans** compared it to Japanese ink painting in which no stroke can be corrected.
+
+@ nobar tempo=88
+[E3A3D4G4B4]h [D3G3C4F4A4]h
+^ The "So What" voicing, moving down by a whole step.
+
+## Coltrane
+
+**John Coltrane** (1926–1967) went both ways. In *Giant Steps* (1959) keys a major third apart (B, G, E♭) race past in half-bars, the hardest obstacle course in jazz. In ***A Love Supreme*** (1964), a four-part suite of thanks for spiritual recovery, a four-note bass motive is taken through every key and then chanted. In "Psalm" his saxophone "speaks", syllable for syllable, a poem printed on the sleeve.
+
+@ nobar clef=bass tempo=100
+F2e Ab2e F2e Bb2q. rq F2e Ab2e F2e Bb2q.
+^ The motive of *A Love Supreme*: root, minor third, root, fourth.
+
+## Free jazz
+
+**Ornette Coleman** arrived in New York in 1959 with a plastic saxophone and a quartet without piano. Improvisers followed the *melody's* mood instead of chord changes. *Lonely Woman* floats over a fast beat. *Free Jazz* (1960), for double quartet, gave the movement its name. **Cecil Taylor** made the piano "eighty-eight tuned drums"; **Albert Ayler** played hymn tunes with a cry; **Sun Ra**'s Arkestra dressed for outer space. Many linked musical freedom to the civil rights struggle: **Max Roach** and **Abbey Lincoln**'s *We Insist! Freedom Now Suite* (1960) says so outright. In Chicago the **AACM** (1965) and the **Art Ensemble of Chicago** embraced "Great Black Music, Ancient to the Future".
+
+## Fusion and after
+
+By 1968 rock had taken the young audience. Davis plugged in. ***Bitches Brew*** (1970) layers electric pianos, bass clarinet and several drummers over vamps, and was assembled by tape editing. His sidemen founded **Weather Report**, **Return to Forever**, the Mahavishnu Orchestra; **Herbie Hancock**'s *Head Hunters* went to funk.
+
+In the 1980s the trumpeter **Wynton Marsalis** led a return to acoustic swing and blues, and as director of Jazz at Lincoln Center built an institution. His oratorio *Blood on the Fields* was the first jazz work to win the Pulitzer Prize (1997). Critics asked if a canon would freeze a living art.
+
+Meanwhile jazz has become worldwide and plural: **Keith Jarrett**'s solo concerts, the ECM sound from Europe, Afro-Cuban jazz from **Machito** and Gillespie's *Manteca* to today, **Geri Allen**, **Maria Schneider**'s orchestral writing, **Vijay Iyer**, **Esperanza Spalding**, **Robert Glasper**'s ties to hip hop, **Kamasi Washington**, **Cécile McLorin Salvant**, and **Mary Halvorson**. The question "what is jazz?" has never had an agreed answer, and that has been good for it.
+
+T bebop :: the complex small-group style of the 1940s
+T contrafact :: a new melody on an existing chord progression
+T hard bop :: a 1950s style adding blues and gospel to bebop
+T modal jazz :: improvisation based on scales held for long spans
+T free jazz :: improvisation without preset chord changes or regular meter
+T fusion :: the union of jazz improvisation with rock and funk
+T ride cymbal :: the cymbal that carries the time in modern jazz drumming
+T So What voicing :: stacked fourths topped by a major third
+
+L Charlie Parker, *Ko-Ko* | 1945 | "Cherokee" at furious speed, theme omitted
+L Thelonious Monk, *'Round Midnight* (solo) | 1957 | weight and silence
+L Miles Davis, *So What* | 1959 | mode for sixteen bars; how each soloist uses it
+L John Coltrane, *A Love Supreme*, "Acknowledgement" and "Psalm" | 1964 | motive; saxophone as speech
+L Charles Mingus, *Better Git It in Your Soul* | 1959 | church in 6/8
+L Ornette Coleman, *Lonely Woman* | 1959 | two tempos at once
+L Herbie Hancock, *Chameleon* | 1973 | bass line as theme
+L Esperanza Spalding, *Little Fly* | 2010 | voice, bass and strings on Blake
+
+? What is a contrafact?
++ A new melody written on existing chord changes
+- An improvised introduction
+- A fast 5/4 theme
+- A tape edit
+? "So What" has the form AABA. What marks the B section?
++ The mode moves up a half step
+- The tempo doubles
+- It becomes a blues
+- The bass stops
+? In *A Love Supreme*, "Psalm" is…
++ an instrumental reading of a written poem
+- a drum solo
+- a blues sung by Coltrane
+- a fugue
+? Ornette Coleman's quartet was unusual in…
++ lacking a chordal instrument
+- having two pianos
+- using written solos
+- playing only standards
+? *Bitches Brew* depended on…
++ electric instruments and tape editing
+- a string orchestra
+- a live audience
+- strict twelve-bar form
+
+% Listen to four solos on "So What". For each, write three sentences on range, rhythm and use of space. Then argue in 200 words which best serves the idea of modal playing.
+
+
+# h5-popular
+
+## Before rock
+
+American popular song before 1950 was written by professionals in **Tin Pan Alley**, published as sheet music and sung by many performers. After 1945 the *recording* became the work. Charts were divided by race: *pop*, *country and western*, and (from 1949, replacing "race records") ***rhythm and blues***.
+
+**R&B** had small, loud combos, boogie bass, a heavy **backbeat** on 2 and 4, and honking saxophone. **Louis Jordan**, **Big Mama Thornton**, **Fats Domino** and **Ruth Brown** led it.
+
+@ meter=4/4 tempo=132
+xq xq xq xq | xe xe xq xe xe xq
+^ Clap beats 2 and 4 hard over a stamped 1 and 3: the backbeat.
+
+## Rock and roll
+
+In the mid-1950s teenagers had money, transistor radios and curiosity. White listeners tuned in to Black stations; the disc jockey **Alan Freed** spread the name "rock and roll". **Chuck Berry** joined guitar riffs to wry stories of cars and school; **Little Richard** hammered eighth notes and screamed; **Elvis Presley**, recording at Sun in Memphis, mixed country and blues. Record companies routinely issued tamer **covers** by white singers, who earned the money. By 1960 Presley was in the army, Little Richard in the ministry, Berry on trial and **Buddy Holly** dead.
+
+## The sixties
+
+**Girl groups** and the **Brill Building** writers (**Carole King**) sang teenage drama; **Phil Spector** stacked instruments into a "wall of sound". **Motown**, founded by **Berry Gordy** in Detroit in 1959, applied car-factory methods to song: staff writers **Holland–Dozier–Holland**, the house band the **Funk Brothers**, and acts such as **the Supremes**, **Marvin Gaye** and **Stevie Wonder**. It crossed over to white audiences, and it was Black-owned.
+
+**The Beatles** arrived in America in 1964. Growth was astonishing: from "She Loves You" (1963) to "Tomorrow Never Knows" (1966), with tape loops over one chord, and *Sgt. Pepper's Lonely Hearts Club Band* (1967), an album conceived as a whole. With their producer **George Martin** they made the **studio an instrument**. **Bob Dylan** brought literary ambition, and offended folk purists by going electric in 1965. The **Rolling Stones**, **Jimi Hendrix**, who made feedback expressive (his "Star-Spangled Banner" at Woodstock is a commentary on war), and **the Velvet Underground** set other models.
+
+## Soul and funk
+
+**Ray Charles** secularised gospel in "I Got a Woman" (1954). **Sam Cooke**, **Otis Redding** and **Aretha Franklin** followed. Franklin's "**Respect**" (1967) takes a man's song by Redding and turns it, with a new bridge and the spelled-out word, into an anthem of women's and Black dignity.
+
+**James Brown** moved the weight to beat one ("the One") and treated every instrument as a drum. "Cold Sweat" (1967) has scarcely any chord changes: interlocking patterns for bass, guitar, horns and drums. That is **funk**; **Sly and the Family Stone** and **Parliament-Funkadelic** expanded it.
+
+@ meter=4/4 key=C clef=bass tempo=108
+C3e. C3s re Bb2s C3s re Eb3e C3q | C3e. C3s re Bb2s C3s re G2e Bb2q
+^ A funk bass line (illustration): firm on one, syncopated afterwards.
+
+## The seventies and eighties
+
+Rock divided into **progressive** (long forms), **heavy metal** (power chords, from Black Sabbath), **singer-songwriters** (Joni Mitchell's altered tunings) and **punk** (Ramones, Sex Pistols, 1976: three chords and refusal). Jamaica contributed **reggae**, with **Bob Marley**, and **dub**, in which **King Tubby** remixed tracks at the mixing desk. **Disco** came from Black, Latin and gay clubs: a kick drum on every beat, extended twelve-inch mixes; the synthesizer pulse of **Donna Summer**'s "I Feel Love" (1977, produced by Giorgio Moroder) points to all later dance music. When disco was attacked by rock fans in 1979 the target was plain. It went underground, and became **house** in Chicago (Frankie Knuckles) and **techno** in Detroit (Juan Atkins, Derrick May, Kevin Saunderson).
+
+MTV (1981) made image essential: **Michael Jackson**'s *Thriller*, **Madonna**, **Prince**.
+
+## Hip hop
+
+On 11 August 1973, at a party in the Bronx, **DJ Kool Herc** used two copies of a record to prolong the **break**, the few bars when only drums play. Around the break grew DJing, breakdancing, graffiti and rhyming. **Grandmaster Flash** perfected the mix; "**The Message**" (1982) turned to social reality. With cheap **samplers**, producers built tracks from fragments: **Public Enemy**'s *It Takes a Nation of Millions…* (1988) layers dozens. Lawsuits from 1991 made such density unaffordable.
+
+**Flow** is the rapper's rhythm against the beat: compare the on-beat couplets of 1979 with **Rakim**'s internal rhymes, or later **Missy Elliott**, **Nas**, **Lauryn Hill** and **Kendrick Lamar**. By 2017 hip hop and R&B were the most consumed genre in the United States.
+
+@ meter=4/4 tempo=92
+xq xs xs xe xq xe xe | xe xe xs xs xe xq xq
+^ Read this as a rap rhythm on "da". Notice which syllables land off the beat.
+
+## How to analyse a track
+
+Standard notation catches little. Ask instead:
+
+1. **Form**: intro, verse, pre-chorus, chorus, bridge, drop. Time each.
+2. **Groove**: what does each layer do in one bar?
+3. **Sound**: which timbres, where in the stereo field, what kind of space?
+4. **Voice**: register, grain, closeness to the microphone.
+5. **Harmony**: loop, or progression with a goal?
+6. **Production history**: samples, writers, producers, credits.
+
+T backbeat :: strong accents on beats 2 and 4
+T cover :: a new recording of a song already recorded by someone else
+T Motown :: the Detroit label founded by Berry Gordy
+T funk :: a style of interlocking rhythmic patterns with emphasis on beat one
+T break (breakbeat) :: a passage for drums alone, extended by DJs
+T sampling :: reuse of part of a recording in a new one
+T flow :: the rhythmic delivery of a rapper
+T dub :: Jamaican remixing in which parts are removed and echoed
+
+L Chuck Berry, *Johnny B. Goode* | 1958 | guitar introduction; blues form
+L The Beatles, *A Day in the Life* | 1967 | two songs joined by an orchestral cluster
+L Aretha Franklin, *Respect* | 1967 | backing voices and stop-time
+L James Brown, *Cold Sweat* | 1967 | one chord, many patterns
+L Donna Summer, *I Feel Love* | 1977 | electronic pulse
+L King Tubby and Augustus Pablo, *King Tubby Meets Rockers Uptown* | 1976 | dub echo and dropout
+L Public Enemy, *Fight the Power* | 1989 | density of samples
+L Kendrick Lamar, *Alright* | 2015 | flow, jazz saxophone, protest
+
+? What is meant by "the studio as an instrument"?
++ Creating music through recording techniques that cannot be reproduced simply live
+- Performing in a studio audience
+- Tuning a room acoustically
+- Recording each concert
+? James Brown's funk differs from earlier soul by…
++ emphasis on beat one and interlocking repeated parts
+- richer chord progressions
+- lush strings
+- absence of bass
+? What did DJ Kool Herc extend?
++ The drum break
+- The chorus
+- The guitar solo
+- The fade-out
+? Why did dense sampling become rarer after 1991?
++ Court rulings required licences for samples
+- Samplers were banned
+- Drum machines replaced DJs
+- Audiences lost interest
+? Franklin's "Respect" is a reinterpretation because it…
++ changes the speaker and thus the meaning of Redding's song
+- translates it into French
+- removes the rhythm section
+- is in a waltz meter
+
+% Choose a hit recording and make a timeline with form, layers and production details. In 500 words, argue what makes it work, using sound and not lyrics alone.
+
+
+# h5-stage
+
+## The American musical
+
+Broadway grew from several ancestors: minstrelsy, vaudeville, European **operetta**, the revue, and Black musicals such as *In Dahomey* (1903) and **Sissle and Blake**'s *Shuffle Along* (1921). Before 1927 a "musical comedy" was largely a string of songs and jokes on a thin plot.
+
+***Show Boat*** (1927), by **Jerome Kern** and **Oscar Hammerstein II**, treated racism, desertion and time across forty years, with "Ol' Man River" as a recurring centre. In the 1930s **George and Ira Gershwin**, **Cole Porter**, **Irving Berlin** and **Rodgers and Hart** filled shows with songs that became **standards**. Most follow the thirty-two-bar AABA **refrain**, after an introductory **verse** now often omitted.
+
+@ meter=4/4 key=C tempo=88
+E4h G4q A4q | G4h. rq | E4h G4q A4q | D4h. rq
+^ An A-phrase of show-tune type (illustration): a memorable cell stated and answered.
+
+## Integration
+
+In ***Oklahoma!*** (1943) **Richard Rodgers** and Hammerstein made song, dance and dialogue serve one story. The curtain rises on a woman churning butter, and a cowboy begins to sing offstage, alone. A **dream ballet** by **Agnes de Mille** shows the heroine's hidden fears. This model, the **integrated musical**, reigned for a generation: *Carousel*, *South Pacific*, *My Fair Lady* (Lerner and Loewe), *Fiddler on the Roof* (Bock and Harnick).
+
+Song types to recognise:
+
+| Type | Job |
+| Opening number | sets world and tone |
+| "I want" song | reveals the protagonist's desire |
+| Conditional love song | "If I loved you": love denied while expressed |
+| Production number | energy of the ensemble |
+| Eleven o'clock number | late showpiece, turning point |
+| Reprise | an old tune in a new situation |
+
+## Bernstein and Sondheim
+
+***West Side Story*** (1957), by **Leonard Bernstein** with lyrics by the young **Stephen Sondheim** and choreography by **Jerome Robbins**, puts *Romeo and Juliet* among New York gangs. The **tritone** is its motto: unresolved in "Cool", where it opens a twelve-tone fugue, and in the "Prologue"; resolved up a half step in "Maria". The "Tonight" quintet combines five viewpoints as Verdi would have done. Its portrayal of Puerto Ricans, by an all-white creative team, has been criticised and revised.
+
+@ meter=4/4 key=E♭ tempo=84
+Eb4e A4e Bb4h. | Eb4e A4e Bb4e C5e A4e Bb4q.
+^ A tritone (E♭–A) resolving to the fifth, as in "Maria".
+
+**Stephen Sondheim** (1930–2021) made the musical an art of ambivalence. *Company* (1970) has no linear plot. *Sweeney Todd* (1979), close to opera, is threaded with motives derived in part from the *Dies irae*. *Sunday in the Park with George* builds a song dot by dot like Seurat's canvas. His lyrics rhyme with perfect accuracy, and his vamps carry what characters do not admit.
+
+After 1968 came rock (*Hair*), the British **megamusical**, sung through and heavily staged (*Cats*, *Les Misérables*, *The Phantom of the Opera*), **Jonathan Larson**'s *Rent*, **Jeanine Tesori**'s *Fun Home*, and **Lin-Manuel Miranda**'s ***Hamilton*** (2015), which tells the nation's founding through hip hop and a cast of colour, with leitmotifs assigned to each character.
+
+## Film music
+
+Silent film was never silent: a pianist, organist or orchestra played from **cue sheets**. With synchronised sound (from 1927) music could be fixed. **Max Steiner**'s *King Kong* (1933) showed what an original score adds. **Erich Wolfgang Korngold**, a Viennese prodigy in exile, brought Straussian opulence to *The Adventures of Robin Hood* (1938): large orchestra, leitmotifs, continuous scoring.
+
+Terms:
+
+- **Diegetic** music belongs to the story's world (a radio, a singer in a bar); **non-diegetic** music, or **underscore**, is heard by us alone.
+- **Mickey-mousing** copies physical action.
+- **Spotting** is the decision where music starts and stops.
+- **Temp track**: existing music used while editing, which composers are asked to imitate.
+
+**Bernard Herrmann** broke the Romantic habit with short cells, unusual ensembles and no tunes. For ***Psycho*** (1960) he used strings alone, "black and white" sound. Hitchcock had wanted the shower scene silent; Herrmann wrote shrieking glissandos and changed his mind.
+
+@ nobar tempo=132
+[Eb5E5]q [Eb5E5]q [Eb5E5]q [Eb5E5]q [D5Eb5E5]q [D5Eb5E5]q [D5Eb5E5]q [D5Eb5E5]q
+^ The principle of the *Psycho* cue: piled-up semitones struck again and again (range reduced).
+
+The 1950s and 60s brought jazz (**Alex North**, *A Streetcar Named Desire*; Ellington, *Anatomy of a Murder*), **Ennio Morricone**'s whistles, whips and electric guitars, and **Quincy Jones**. Pop soundtracks followed *The Graduate*. In 1977 **John Williams**'s *Star Wars* restored the symphonic leitmotif to the screen, with debts to Korngold, Holst and Stravinsky. **Hans Zimmer** joined synthesizers and orchestra in massive ostinatos; **Hildur Guðnadóttir** (*Joker*) wrote from the cello before a frame was shot; **Ryuichi Sakamoto**, **Rachel Portman**, **Terence Blanchard** and **A. R. Rahman** show the global range. **Joe Hisaishi**'s scores for Miyazaki and **Koji Kondo**'s for Nintendo games are known to more people than most symphonies. Game music adds a new problem: it must respond to a player's choices, by looping and layering.
+
+T integrated musical :: a show in which song, dance and dialogue all advance the drama
+T thirty-two-bar form :: the AABA refrain typical of Tin Pan Alley and Broadway
+T "I want" song :: an early number that states the protagonist's desire
+T diegetic music :: music that belongs to the world of the story
+T underscore :: music heard only by the audience
+T Mickey-mousing :: music that mimics on-screen action exactly
+T spotting :: deciding where music enters and leaves a film
+T megamusical :: a sung-through, spectacular show marketed worldwide
+
+L Kern and Hammerstein, *Show Boat*, "Ol' Man River" | 1927 | wide range, pentatonic melody
+L Rodgers and Hammerstein, *Carousel*, "If I Loved You" (bench scene) | 1945 | speech, song and underscore interwoven
+L Bernstein and Sondheim, *West Side Story*, "Cool" and "Tonight" quintet | 1957 | tritones; five views at once
+L Sondheim, *Sweeney Todd*, "Epiphany" and "A Little Priest" | 1979 | rage turned to a comic waltz
+L Miranda, *Hamilton*, "Satisfied" | 2015 | rewinding the story
+L Herrmann, *Vertigo*, "Prelude" | 1958 | spirals of thirds in contrary motion
+L Williams, *The Empire Strikes Back*, "The Imperial March" | 1980 | minor triads a third apart
+L Morricone, *The Good, the Bad and the Ugly*, "The Ecstasy of Gold" | 1966 | voice as instrument
+
+? What made *Oklahoma!* a model?
++ Song and dance carried the plot and character
+- It used only existing songs
+- It had no dialogue
+- It was the first show with an orchestra
+? The tritone in *West Side Story*…
++ serves as a unifying motive, resolved in "Maria"
+- is used only in dances
+- represents the police
+- is avoided until the finale
+? A song heard from a car radio within the film is…
++ diegetic
+- underscore
+- a temp track
+- a cue sheet
+? What was unusual about the scoring of *Psycho*?
++ It used only strings
+- It used no music in dramatic scenes
+- It was all electronic
+- It quoted a symphony by Mahler
+? A conditional love song…
++ expresses love while denying or postponing it
+- can be cut without harm
+- is always a duet in minor
+- ends Act II
+
+% Choose a film scene with music. Watch it muted, then listen without the picture, then both. In 500 words, explain what the music contributes to time, feeling and point of view.

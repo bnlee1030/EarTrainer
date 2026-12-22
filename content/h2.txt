@@ -1,0 +1,1595 @@
+# hist-baroque1
+
+## A new style around 1600
+
+Around 1600 composers turned from equal-voiced polyphony to a texture of **melody and bass**: a solo voice declaiming the text expressively over a **basso continuo** — a bass line played by a keyboard or lute (realising chords) and a bass instrument. The idea came partly from the Florentine **Camerata** (Count Bardi, Vincenzo Galilei), who sought to revive the power of ancient Greek drama. **Giulio Caccini**’s *Le nuove musiche* (1602) published solo songs in this new style, called **monody**.
+
+## Figured bass
+
+Continuo players read a bass line with **figures** — numbers showing the intervals to play above it — and improvised the harmony. Figured bass is the root of Western harmonic thinking (see the [[harmony|harmony lesson]]).
+
+@ clef=bass meter=4/4 tempo=60
+C3h D3q:6 B2q:6 | C3q F3q G3q:7 G3q | C3w
+^ Illustration: a bass line with figures (6 = first-inversion chord, 7 = seventh chord).
+
+## The birth of opera
+
+The first operas were Florentine court entertainments: Jacopo **Peri**’s *Euridice* (1600) is the earliest that survives complete. **Claudio Monteverdi** (1567–1643) made opera a great art: **L’Orfeo** (Mantua, 1607) combined recitative, arias, choruses, dances and a rich orchestra. In 1637 the first public opera house opened in Venice; opera became commercial entertainment, and Monteverdi’s late **L’incoronazione di Poppea** (1643) shows its new realism.
+
+| Term | Meaning
+| Recitative | speech-like singing that carries action and dialogue
+| Aria | lyrical song that expresses a feeling
+| Ritornello | an instrumental refrain
+| Libretto | the text of an opera
+
+## Sacred and chamber music
+
+- **Concertato** style mixed voices and instruments in contrasting groups.
+- **Oratorio** (sacred dramatic work, unstaged) and **cantata** (smaller vocal work) developed in Rome; **Giacomo Carissimi**’s *Jephte* is a classic oratorio.
+- **Barbara Strozzi** (1619–1677) in Venice published eight volumes of cantatas and arias — more secular vocal music in print than almost any composer of her time.
+- **Heinrich Schütz** (1585–1672), who studied with Gabrieli and met Monteverdi, brought Italian styles to Lutheran Germany.
+- **Girolamo Frescobaldi** (1583–1643) wrote toccatas and ricercars of great expressive freedom for organ and harpsichord.
+
+L Caccini, *Amarilli, mia bella* | 1602 | monody
+L Monteverdi, *L’Orfeo*: “Possente spirto”; “Tu se’ morta” | 1607 | virtuoso aria; expressive recitative
+L Monteverdi, *L’incoronazione di Poppea*: “Pur ti miro” | 1643 | love duet over a ground bass
+L Strozzi, *Lagrime mie* | 1659 | expressive solo cantata
+L Schütz, *Saul, Saul, was verfolgst du mich* | 1650 | dramatic concertato motet
+L Frescobaldi, toccatas from *Toccate … libro primo* | 1615 | free, sectional keyboard writing
+
+? Basso continuo consists of…
+- a sustained drone
++ a bass line plus improvised chords
+- a solo violin
+- four equal voices
+? The earliest surviving complete opera is…
+- Monteverdi’s *L’Orfeo*
++ Peri’s *Euridice*
+- Purcell’s *Dido and Aeneas*
+- Handel’s *Giulio Cesare*
+? The first public opera house opened in 1637 in…
+- Florence
+- Rome
++ Venice
+- Paris
+? Speech-like singing that advances the action is…
+- aria
++ recitative
+- ritornello
+- chorale
+? Which composer published eight volumes of vocal music in mid-17th-century Venice?
++ Barbara Strozzi
+- Francesca Caccini
+- Hildegard
+- Élisabeth Jacquet de La Guerre
+
+
+# h2-monody
+
+## A quarrel about counterpoint
+
+In the 1570s and 80s a circle of scholars, noblemen and musicians met at the Florentine house of Count **Giovanni de' Bardi**. We call them the **Florentine Camerata**. One question obsessed them: ancient writers claimed that Greek music could rouse, calm or heal. Why did modern music, with all its skill, do nothing of the kind?
+
+The classicist **Girolamo Mei** supplied an answer from his study of Greek sources: Greek music was a *single* melodic line, solo or choral, which followed the natural rise and fall of speech. **Vincenzo Galilei**, lutenist and father of the astronomer, turned this into an attack. In his *Dialogo* (1581) he mocked madrigalists for making voices run when the text says "flee". An orator, he argued, does not act out single words; he conveys a state of mind through pitch, pace and inflection. When four voices sing different words in different rhythms at once, the passions cancel out.
+
+## Monody and the new notation
+
+The result was **monody**: a solo voice with simple chordal support. To make it work, musicians needed a shorthand that left the player free. **Basso continuo** gives only a bass line, with figures for the chords. A melody instrument (cello, viol, bassoon) usually plays the bass while a harpsichord, organ, lute or **theorbo** improvises the harmony. Texture had polarised into two essential lines, melody and bass, and the inner parts became accompaniment.
+
+**Giulio Caccini**'s *Le nuove musiche* (1602) collects solo songs with a long preface on singing. He describes ornaments that intensify feeling, such as the *esclamazione* (a swell or fade on a note) and the *trillo* (an accelerating repetition of one pitch), and a flexible approach to rhythm he calls *sprezzatura*, noble negligence.
+
+@ meter=4/4 key=G tempo=60
+D5h:A- D5q.:ma- C5e:ril- | B4h.:li, D5q:mia | C5e:bel- B4e:_ A4q:_ G4q. A4e | A4w:la
+^ In the manner of Caccini's *Amarilli, mia bella*: short, speech-like phrases over slow harmony. (Illustration.)
+
+## Recitative
+
+Theatre required something still closer to speech. **Jacopo Peri** explained his method in the preface to *Euridice*. Listening to people talk, he noticed that certain syllables are sustained and could carry a harmony, while others pass quickly between them. So he kept the bass still beneath a stretch of speech and allowed the voice to pass through dissonances, returning to consonance on the stressed syllables. This is **recitative** (*stile recitativo*), and its rule, dissonance justified by diction, would have scandalised a strict contrapuntist.
+
+@ meter=4/4 clef=treble tempo=58
+rq E4e E4e E4q F4e G4e | A4h rq A4q | G#4q A4e B4e C5h | B4h A4h
+^ Recitative style: repeated notes, natural stresses, rests where a speaker would breathe. (Illustration.)
+
+Compare the message scene in *Euridice* (1600), when Dafne reports Eurydice's death. As she arrives at the terrible words the harmony changes with a lurch and her line sinks. There is no tune to remember, only a voice in a situation.
+
+## The first operas
+
+Drama with music was not new. Between the acts of plays, Florentine courts staged **intermedi**, lavish allegorical scenes with song, dance and machinery; those for a Medici wedding in 1589 used over sixty performers and involved most of the future inventors of opera. What was new was a drama sung **throughout**.
+
+- *Dafne* (1598), by Peri to a libretto by **Ottavio Rinuccini**: mostly lost.
+- *Euridice* (1600), by Peri with additions by Caccini, given in Florence for the wedding of Maria de' Medici to Henry IV of France: the earliest opera to survive complete.
+- *Rappresentatione di Anima, et di Corpo* (Rome, 1600), by **Emilio de' Cavalieri**: a sacred morality play sung throughout.
+
+Why so many Orpheus operas? If a drama is to be sung, a hero who *is* a singer, and whose power lies in moving hearts through song, provides both a justification and a manifesto.
+
+## The Artusi controversy
+
+In 1600 the Bolognese theorist **Giovanni Maria Artusi** published a dialogue condemning unnamed madrigals, in fact **Monteverdi**'s. He singled out *Cruda Amarilli*, in which the soprano enters on an unprepared ninth above the bass, then falls to a seventh.
+
+@ meter=4/4 key=G tempo=58
+rq A5q F#5q F#5q
+^ The disputed soprano notes over a G in the bass (score pitch may vary by edition): a ninth and then a seventh, both reached without preparation.
+
+Monteverdi replied in 1605, and his brother Giulio Cesare enlarged on the reply in 1607. There are two practices. In the ***prima pratica*** of Ockeghem, Josquin and Palestrina, harmony is mistress of the words. In the ***seconda pratica***, begun by Rore, the words are mistress of the harmony. The dissonances break rules on behalf of the text ("cruel"). Note that he does not reject the old way: both are valid, for different ends. For the first time composers chose between styles knowingly.
+
+T Florentine Camerata :: the circle around Count Bardi that debated how Greek music moved its hearers
+T monody :: accompanied solo song of the early 17th century
+T basso continuo :: an instrumental bass with chords improvised from figures
+T recitative :: singing that follows the rhythm and inflection of speech
+T theorbo :: a large bass lute used for continuo
+T intermedio :: a musical spectacle performed between the acts of a play
+T seconda pratica :: the practice in which the words govern the harmony
+T libretto :: the text of an opera
+
+L Caccini, *Amarilli, mia bella* | 1602 | supple rhythm; ornaments on key words
+L Peri, *Euridice*, Dafne's narration "Per quel vago boschetto" | 1600 | a static bass; sudden harmonic change at the death
+L Cavalieri, *Rappresentatione di Anima, et di Corpo*, opening | 1600 | dance-like choruses and speech-song
+L Monteverdi, *Cruda Amarilli* | 1605 | unprepared dissonance on "cruda" and "ahi lasso"
+
+? Vincenzo Galilei criticised madrigals chiefly because…
++ many voices at once and literal word-painting weaken emotion
+- they were too hard to sing
+- they used only one voice
+- they ignored the Church
+? What made Peri's recitative harmonically daring?
++ The voice passes through dissonances over a held bass
+- The bass moves with every syllable
+- It uses no consonances at all
+- It is sung in canon
+? In the seconda pratica…
++ the words rule the harmony
+- harmony rules the words
+- the bass is omitted
+- dissonance is forbidden
+? The oldest opera to survive complete is…
++ Peri's *Euridice*
+- Peri's *Dafne*
+- Monteverdi's *L'Orfeo*
+- Cavalli's *Giasone*
+? What did basso continuo notation leave to the player?
++ The voicing and rhythm of the chords
+- The bass line
+- The key
+- The words
+
+% Peri believed he had recovered Greek practice; in fact he had invented something new. In 400 words, discuss how a mistaken view of the past can be musically productive. Use one further example from any period.
+
+
+# h2-monteverdi
+
+## A court opera: *L'Orfeo*
+
+**Claudio Monteverdi** (1567–1643) was in the service of the Gonzagas at Mantua when *L'Orfeo* was given in a palace room in February 1607 for an academy of gentlemen. Peri's experiment became, in Monteverdi's hands, a rich drama. He used everything available: recitative, strophic song, madrigal choruses, dances, and an orchestra of about forty instruments whose colours signify places. Strings and recorders belong to the fields of Thrace; cornetts, trombones and the snarling **regal** organ to the Underworld.
+
+The five acts are framed by **ritornellos**, and symmetry governs the whole. The centre is Orpheus's great plea to Charon, ***Possente spirto***. Six stanzas are sung over a repeating bass pattern, a **strophic variation**. Monteverdi printed two versions of the vocal line, plain and lavishly ornamented, giving us a priceless record of virtuoso practice. Between lines, pairs of instruments echo: violins, cornetts, harp. Yet Charon is not moved; he merely falls asleep. What finally persuades him, and us, may be the simpler stanza with no display at all.
+
+Study the arrival of the Messenger in Act II. The shepherds are singing cheerful songs in F and C. Silvia breaks in with "Ahi, caso acerbo" on a foreign A-major chord. The keys clash, instruments drop out, and Orpheus answers her long account with two broken words: "Ohimè." It is among the first moments in opera in which harmony *is* the event.
+
+## Lament
+
+Of his *L'Arianna* (1608) only the **lament** survives. Abandoned on Naxos, Ariadne moves from despair to rage to remorse, "Lasciatemi morire" returning as a refrain. At the first performance ladies were said to have wept. Monteverdi later explored lament over a **ground bass**, a repeating pattern in the bass. In the *Lamento della ninfa* (1638) four notes descend from tonic to dominant thirty-four times while the nymph's phrases overlap the pattern, as though she cannot hear that she is trapped in it. The descending tetrachord became the emblem of lament from Venice to Purcell and beyond.
+
+@ meter=3/4 clef=bass tempo=60
+A3h. | G3h. | F3h. | E3h.
+^ The minor descending tetrachord, tonic to dominant.
+
+In his eighth book of madrigals (1638) he announced a new ***stile concitato***, "agitated style", with rapid repeated notes to depict war and anger. The *Combattimento di Tancredi e Clorinda* applies it and asks the strings for **tremolo** and **pizzicato** effects.
+
+## Venice: opera for paying customers
+
+In 1637 the **Teatro San Cassiano** in Venice opened its doors to anyone who bought a ticket. Within a few years several theatres competed during Carnival season. The consequences shaped opera for good:
+
+| Court opera | Public opera |
+| paid for by a prince, single occasion | paid for by box-holders and ticket sales, a run of nights |
+| large, colourful orchestra | small string band with continuo |
+| chorus and dance prominent | chorus reduced or gone |
+| mythological allegory | mixed plots, comedy, disguise, history |
+| star is the patron | star is the singer |
+
+## *L'incoronazione di Poppea*
+
+At seventy-five Monteverdi took the story of Nero and Poppaea from Tacitus: a historical plot, without a hero. Lust and ambition triumph; the philosopher Seneca is ordered to die; the wronged wife Ottavia is as murderous as her rival. Characters are defined by *how* they sing. Seneca has noble, wide-ranging declamation; the page boy and nurse have comic tunes; Nero and Poppea slip continually from recitative into sensuous triple-time lyricism, as if speech cannot hold them.
+
+The closing duet, *Pur ti miro*, over a repeating four-note bass, is one of the most beautiful love scenes in opera, sung by two people whom we have watched commit murder. It was probably composed by a younger musician, such as Francesco Sacrati or Benedetto Ferrari. Opera scores of the period were working materials, altered for every revival.
+
+@ meter=3/4 clef=bass key=G tempo=80
+G3h. | F#3h. | E3h. | D3h.
+^ The descending ground of *Pur ti miro*. In major, the same shape as the lament becomes tender.
+
+## After Monteverdi
+
+**Francesco Cavalli** (1602–1676), his pupil, wrote some thirty operas for Venice. *Giasone* (1649) was among the most performed operas of the century. In it, recitative and **aria** begin to separate: speech for action, song for feeling. **Antonio Cesti** carried opera to Innsbruck and Vienna. Two new kinds of star emerged. **Anna Renzi**, the first Ottavia, was celebrated in print as an actress of extraordinary truth. And **castrati**, men castrated before puberty to preserve a high voice, dominated heroic roles for the next 150 years, uniting a child's larynx with an adult's lungs. The practice was illegal and widely known, and the singers paid its costs.
+
+T ritornello :: a recurring instrumental passage
+T strophic variation :: new melody for each stanza over the same bass
+T ground bass :: a short pattern repeated in the bass
+T stile concitato :: Monteverdi's agitated style, with rapid repeated notes
+T lament :: an opera scene of grief, often over a descending tetrachord
+T castrato :: a male singer castrated before puberty to keep a high voice
+T regal :: a small reed organ with a harsh sound, used for the Underworld
+T Teatro San Cassiano :: the first public opera house (Venice, 1637)
+
+L Monteverdi, *L'Orfeo*, Act II from "Vi ricorda" to "Tu se' morta" | 1607 | pastoral song shattered by the Messenger's chord
+L Monteverdi, *L'Orfeo*, "Possente spirto" | 1607 | ornament and instrumental echoes, stanza by stanza
+L Monteverdi, *Lamento della ninfa* | 1638 | phrases overlapping the four-note bass
+L Monteverdi, *Combattimento di Tancredi e Clorinda* | 1624 | stile concitato, pizzicato
+L Monteverdi and others, *L'incoronazione di Poppea*, final scene | 1643 | the descending ground turned to love
+L Cavalli, *Giasone*, "Lassa, che far degg'io" | 1649 | lament and incantation in opera's new language
+
+? In *L'Orfeo*, how is the Underworld characterised?
++ By cornetts, trombones and regal
+- By recorders and harp
+- By silence
+- By a wordless choir
+? What did public theatres change about opera?
++ Star singers and varied plots mattered more; choruses shrank
+- Orchestras grew to sixty players
+- Recitative disappeared
+- Only mythological subjects were allowed
+? The nymph's phrases in the *Lamento della ninfa*…
++ overlap the regular four-note bass
+- repeat exactly with the bass
+- are sung without accompaniment
+- are in stile concitato
+? The bass of a 17th-century lament typically…
++ descends stepwise from tonic to dominant
+- rises an octave
+- stays on the tonic
+- alternates I and IV
+? *L'incoronazione di Poppea* is unusual in that…
++ the immoral characters win
+- it has no recitative
+- it was written for children
+- it has a sacred subject
+
+% Write a 400-word dramaturgical note on the final scene of *Poppea* for a modern audience. How should the beauty of the music affect our judgement of the characters?
+
+
+# h2-sacred17
+
+## Chamber cantata
+
+In Roman palaces and Venetian academies the leading genre of vocal chamber music was the **cantata**: a secular work for solo voice and continuo with contrasting sections of recitative, arioso and aria. It was performed for connoisseurs, and was as adventurous as opera without the cost.
+
+**Barbara Strozzi** (1619–1677), adopted (and probably natural) daughter of the poet Giulio Strozzi, sang for her father's academy, the Unisoni. She published eight collections, more than almost any contemporary, supporting herself and four children partly by this means. *Lagrime mie* ("My tears") opens with a long descending line over a static bass, beginning on a high note and passing through grinding dissonances, a wail held back by art. The word "respiro" is broken by rests as though the singer lacks breath. The refrain returns after each new episode, so grief frames the whole.
+
+@ nobar key=G tempo=48
+E5q. D#5e C5q B4e A4e G4q F#4e E4e D#4h
+^ An illustration of a Strozzi-like lament opening: a descent through harmonic minor with stressed dissonance.
+
+**Giacomo Carissimi** in Rome and later **Alessandro Scarlatti**, with over 600 cantatas, established a standard pattern of two or three recitative–aria pairs.
+
+## The sacred concerto
+
+The new style entered church at once. **Lodovico Viadana**'s *Cento concerti ecclesiastici* (1602) were the first sacred works published with continuo; they allowed a church with only one or two singers to perform modern music. Small **sacred concertos** suited modest forces; the **grand concerto** in the line of Gabrieli combined soloists, choirs and instruments across the galleries.
+
+Monteverdi's **Vespers of 1610** gathers both. Psalms are built on chant tones held like steel beams amid swirling virtuosity, and between them come intimate solo motets such as *Nigra sum*. *Duo seraphim* begins with two angels calling; when the text speaks of the Trinity, a third voice joins, and on "these three are one" they merge in a unison.
+
+## Oratorio
+
+In Rome during Lent, when theatres closed, prayer halls (*oratorii*) offered sacred stories in music. An **oratorio** resembles opera, with recitative, aria and chorus, but is not staged. A narrator, the *testo* or *historicus*, tells the story, and the chorus may comment or act.
+
+Carissimi's ***Jephte*** (c. 1648) retells the story from Judges. Jephthah vows to sacrifice whatever first greets him on his return from victory; it is his daughter. The final scene is her lament on the mountains, with two sopranos echoing her cadences like rocks returning her voice, followed by a six-voice chorus, "Plorate, filii Israel", of overlapping suspensions. Handel borrowed it.
+
+## Women's convents
+
+Many of the finest sacred composers were nuns. **Chiara Margarita Cozzolani** in Milan published motets and Vespers dialogues in the 1640s and 50s; **Isabella Leonarda** of Novara wrote some 200 works, including the first sonatas published by a woman (1693). In the convents, all parts, including bass, were sung or adapted by women.
+
+## Heinrich Schütz
+
+**Heinrich Schütz** (1585–1672) stands at the head of German Baroque music. He studied with Giovanni Gabrieli in Venice, became Kapellmeister at Dresden, and visited Venice again in 1628 to learn Monteverdi's newer style. His career was shaped by the **Thirty Years War** (1618–48), which destroyed perhaps a fifth of the German population and drained the chapel at Dresden of money and musicians.
+
+The works mirror these conditions:
+
+- *Psalmen Davids* (1619), before the war: splendid polychoral settings in the Venetian manner.
+- *Kleine geistliche Konzerte* (1636, 1639), at its height: one to five voices with organ. His preface laments that music has been ruined by the times.
+- *Symphoniae sacrae* III (1650), after the peace: large forces again.
+
+***Saul, was verfolgst du mich*** (1650) sets the voice from heaven on the road to Damascus. It starts low in the basses, a murmur, "Saul, Saul, why do you persecute me?", and climbs through paired voices to full double choir, violins and echoes marked *forte*, *mezzopiano*, *pianissimo*. In a few minutes a private voice inside a man's head becomes a blaze that fills the world.
+
+In old age Schütz wrote a *Christmas Story* with colourful instrumental groups for each set of characters, and three **Passions** for unaccompanied voices, as severe as chant.
+
+## Rhetoric
+
+German theorists such as **Joachim Burmeister** named musical **figures** after those of classical oratory. A chromatic descent is *passus duriusculus*, a "rather hard step"; a sudden pause, *aposiopesis*. The idea that a composer is an orator, who must invent, arrange and decorate an argument in order to move an audience, lies behind most Baroque music.
+
+T cantata (17th c.) :: a multi-section chamber work for solo voice and continuo
+T sacred concerto :: a church work for voices with independent instruments or continuo
+T oratorio :: an unstaged sacred drama with recitative, aria and chorus
+T testo :: the narrator of an oratorio
+T Barbara Strozzi :: the Venetian singer who published eight collections of vocal chamber music
+T Schütz :: the Dresden composer who united Italian style and the German Bible
+T musical rhetoric :: the theory that music persuades through figures, as oratory does
+
+L Strozzi, *Lagrime mie* | 1659 | the opening descent; rests that break "respiro"
+L Monteverdi, *Vespers of 1610*, *Duo seraphim* | 1610 | two voices, then three, then unison
+L Carissimi, *Jephte*, final lament and chorus | c. 1648 | echo effects; suspensions in "Plorate"
+L Cozzolani, *Magnificat* (first setting) | 1650 | dialogue refrains
+L Schütz, *Saul, was verfolgst du mich* | 1650 | from depths to double choir, then echo
+L Schütz, *O lieber Herre Gott* or *Eile mich, Gott, zu erretten* | 1636 | a single voice in recitative
+
+? What separates an oratorio from an opera?
++ It is not staged and usually has a sacred subject
+- It has no recitative
+- It is purely instrumental
+- It is always in Latin
+? Why did Schütz write *Kleine geistliche Konzerte* for small forces?
++ War had depleted his musicians
+- His patron disliked choirs
+- Large halls did not exist
+- The texts were very short
+? How does Carissimi suggest a mountain landscape in *Jephte*?
++ Two sopranos echo the daughter's phrase endings
+- Horns play fanfares
+- The bass imitates thunder
+- The chorus sings in canon
+? Monteverdi's *Duo seraphim* illustrates the Trinity by…
++ adding a third voice and then uniting all three
+- using triple meter throughout
+- three separate choirs
+- three keys at once
+? Strozzi's published output was mainly…
++ secular cantatas and arias for solo voice
+- operas
+- organ music
+- trio sonatas
+
+% Follow the text and translation of *Saul, was verfolgst du mich*. In 400 words, explain how Schütz controls register, scoring and dynamics to stage a conversion without a stage.
+
+
+# hist-baroque2
+
+## France: Lully and the court of Louis XIV
+
+**Jean-Baptiste Lully** (1632–1687), an Italian-born dancer and violinist, controlled music at Versailles. With the playwright Quinault he created the **tragédie en musique** (French opera), with dance, spectacle and recitative shaped by French declamation. His **French overture** — slow, stately dotted rhythms followed by a fast imitative section — was imitated across Europe. The orchestra of 24 violins (*Vingt-quatre Violons du Roi*) set new standards of discipline.
+
+French keyboard music (**François Couperin**, 1668–1733) favoured dances and character pieces rich in **agréments** (ornaments). **Élisabeth Jacquet de La Guerre** (1665–1729) was celebrated at court for harpsichord suites, cantatas and the opera *Céphale et Procris* (1694). **Jean-Philippe Rameau** (1683–1764) wrote the *Traité de l’harmonie* (1722), founding modern harmonic theory (chord roots, inversions), and operas such as *Hippolyte et Aricie* (1733).
+
+## England: Purcell
+
+**Henry Purcell** (1659–1695) wrote anthems, odes, theatre music and the short opera **Dido and Aeneas** (c. 1689). Dido’s lament “When I am laid in earth” unfolds over a **ground bass** — a repeating bass pattern built on the descending chromatic tetrachord, the Baroque emblem of grief.
+
+@ clef=bass meter=4/4 tempo=72
+G2h F#2h | F2h E2h | Eb2h D2h
+^ The descending chromatic “lament” tetrachord, as used for many Baroque grounds.
+
+## Italian opera seria
+
+**Opera seria** (serious opera) dominated 18th-century courts: heroic or historical plots, librettos by Metastasio, secco **recitative** (with continuo only) alternating with **da capo arias** (A–B–A, with the singer ornamenting the return). Star singers — including **castrati** such as Farinelli and Senesino — were the attraction. Alessandro Scarlatti in Naples was a leading composer.
+
+## George Frideric Handel
+
+**Handel** (1685–1759), German-born and trained in Italy, made his career in London: Italian operas such as **Giulio Cesare** (1724), then, when opera seria lost its audience, English **oratorios** — sacred dramas for concert performance with grand choruses. **Messiah** (Dublin, 1742) is the most famous; *Water Music* (1717) and *Music for the Royal Fireworks* (1749) are open-air orchestral suites.
+
+L Lully, *Armide*: overture and “Enfin il est en ma puissance” | 1686 | French overture; French recitative
+L Purcell, *Dido and Aeneas*: “When I am laid in earth” | c. 1689 | aria over a ground bass
+L Jacquet de La Guerre, Suite in D minor (harpsichord) | 1687 | French dance suite with ornaments
+L Handel, *Giulio Cesare*: “V’adoro, pupille” | 1724 | da capo aria
+L Handel, *Messiah*: “Hallelujah”; “Every valley” | 1742 | oratorio chorus and aria
+L Rameau, *Hippolyte et Aricie* | 1733 | French opera, rich harmony
+
+? A French overture typically begins with…
+- a fast fugue
++ slow, dotted rhythms
+- a recitative
+- a chorale
+? A da capo aria has the form…
+- AB
++ ABA
+- ABACA
+- theme and variations
+? Dido’s lament is built over…
++ a ground bass
+- a cantus firmus
+- a twelve-tone row
+- an Alberti bass
+? Handel’s *Messiah* is a…
+- opera seria
++ oratorio
+- Mass
+- cantata for Leipzig
+? Rameau’s *Traité de l’harmonie* (1722) is important because it…
+- invented opera
++ founded the theory of chord roots and inversions
+- introduced twelve-tone technique
+- described isorhythm
+
+
+# h2-france
+
+## Music as statecraft
+
+**Louis XIV** (reigned 1643–1715) used the arts to govern. He danced leading roles himself, including Apollo, the sun; ballet displayed order, hierarchy and discipline, and kept nobles busy at Versailles. Music was organised into three departments: the *Chambre* (indoor), the *Écurie* (stables, for wind and military music) and the *Chapelle*. The **Vingt-quatre Violons du Roi**, twenty-four strings in five parts, was the first permanent orchestra in Europe, famed for uniform bowing and crisp attack.
+
+## Lully
+
+**Jean-Baptiste Lully** (1632–1687), a miller's son from Florence, rose by dance, wit and ruthless politics. From 1672 he held a royal monopoly on sung drama. With the poet **Philippe Quinault** he created the **tragédie en musique**: five acts and a prologue in praise of the king, mythological or chivalric plots, and in every act a **divertissement** of dance and chorus.
+
+French critics considered Italian recitative false to their language. Lully went to hear great actors declaim Racine and designed **récitatif** whose meter changes from bar to bar so that the accented syllable always falls on a downbeat. His airs are short, syllabic and dance-like, without display. *Armide*'s monologue "Enfin, il est en ma puissance" (1686) was admired for a century: she stands over the sleeping knight with a dagger, resolves, hesitates, cannot strike. The voice breaks off in rests, and the harmony turns.
+
+The **French overture** has two parts: slow, with dotted rhythms and stately gait, then fast and imitative, sometimes with a return to the slow tempo. It spread everywhere: Handel's *Messiah* and Bach's orchestral suites open with one.
+
+@ meter=4/4 key=G tempo=56
+G4q. G4e A4q. A4e | B4q. C5e D5q. B4e | C5q. B4e A4q. G4e | F#4w
+^ The dotted gait of a French overture. In performance the dotted notes were often lengthened further.
+
+@ meter=4/4 key=G tempo=112
+D5q B4e C5e D5e C5e B4e A4e | G4q G5q F#5e E5e D5e C5e | B4h r h
+^ The second section: quick and imitative. (Illustration.)
+
+Lully died of an infected foot, which he struck while beating time with a staff.
+
+## Dance
+
+French dance types became the vocabulary of European music. Learn them by meter, tempo and characteristic upbeat:
+
+| Dance | Meter | Character |
+| Allemande | 4/4 | moderate, flowing, short upbeat |
+| Courante | 3/2 (French), 3/4 (Italian corrente) | shifting accents; or fast running |
+| Sarabande | 3 | slow, weight on beat 2 |
+| Gigue | 6/8, 12/8 | fast, often imitative |
+| Minuet | 3/4 | moderate, two-bar steps |
+| Gavotte | 2/2 | half-bar upbeat |
+| Bourrée | 2/2 | quick, one-quarter upbeat |
+
+## Charpentier, La Guerre and sacred music
+
+**Marc-Antoine Charpentier** (1643–1704), who had studied with Carissimi in Rome, was kept from the stage by Lully's monopoly. His sacred music unites Italian harmony and French grace; the prelude to his *Te Deum* is known to millions as the Eurovision fanfare. **Élisabeth Jacquet de La Guerre** (1665–1729) played for the king as a child and became the first French woman to have an opera performed (*Céphale et Procris*, 1694); her harpsichord suites and cantatas are equally distinguished. **Michel-Richard de Lalande** wrote **grands motets** for the royal chapel, large psalm settings for soloists, choir and orchestra.
+
+## The harpsichordists
+
+Lutenists could not sustain notes, so they broke chords into overlapping voices, the ***style brisé***. Harpsichordists took over the manner. **François Couperin** (1668–1733) called his suites *ordres* and gave the pieces titles: *Les barricades mystérieuses*, *Le tic-toc-choc*. Some are portraits. The surface shimmers with **agréments**, small ornaments shown by signs, which he insisted be played exactly as he explained in *L'art de toucher le clavecin* (1716). In his trio sonatas and *Les goûts réunis* he sought to unite French and Italian taste.
+
+@ meter=3/4 key=B♭ tempo=60
+G4q Bb4q. A4e | G4q D5h | C5q Bb4q. A4e | A4h.
+^ Sarabande rhythm: listen for the weight of the second beat.
+
+## Rameau
+
+**Jean-Philippe Rameau** (1683–1764) was fifty when he produced his first opera, *Hippolyte et Aricie* (1733). Its rich harmony and orchestration split Paris into *lullistes* and *ramistes*; a hostile critic called the music "baroque", misshapen, one of the first uses of the word in music.
+
+He was already famous as a theorist. The ***Traité de l'harmonie*** (1722) proposed that a chord keeps its identity when inverted, that every chord has a root, and that the succession of roots, the **fundamental bass**, explains progression. He named *tonic*, *dominant* and *subdominant*. Harmony teaching still rests on these claims.
+
+In the 1750s the **Querelle des Bouffons** set supporters of French opera against those of Italian comic opera, whose champion **Rousseau** declared that the French had no music and could not have any. The Italian company's success with Pergolesi's *La serva padrona* pointed to a simpler style.
+
+T tragédie en musique :: French serious opera in five acts and a prologue, created by Lully and Quinault
+T divertissement :: a scene of dance and chorus within a French opera
+T French overture :: a slow dotted section followed by a fast imitative one
+T style brisé :: broken-chord texture taken from the lute
+T agréments :: French ornaments indicated by signs
+T fundamental bass :: Rameau's line of chord roots that explains harmonic progression
+T grand motet :: a large French psalm setting for soloists, choir and orchestra
+T notes inégales :: the French custom of playing equal written notes unequally
+
+L Lully, *Armide*, overture and "Enfin, il est en ma puissance" | 1686 | dotted grandeur; recitative with changing meters
+L Charpentier, *Te Deum*, Prelude | c. 1692 | rondeau form
+L Jacquet de La Guerre, *Suite in A minor* | 1687 | an unmeasured prelude, then dances
+L Couperin, *Les barricades mystérieuses* | 1717 | style brisé in the low register
+L Rameau, *Hippolyte et Aricie*, "Trio des Parques" | 1733 | enharmonic changes that performers found almost impossible
+L Rameau, *Les Indes galantes*, "Les Sauvages" | 1736 | a rondeau, and a colonial fantasy worth questioning
+
+? Why does the meter of Lully's recitative change so often?
++ To place accented syllables on downbeats
+- To accompany dancers
+- To imitate Italian practice
+- Because of printing errors
+? The first part of a French overture is…
++ slow and dotted
+- a fugue
+- a minuet
+- unmeasured
+? The sarabande is recognisable by…
++ slow triple meter with weight on beat two
+- a half-bar upbeat in duple meter
+- fast compound rhythm
+- 4/4 with running sixteenths
+? Rameau's theory held that an inverted chord…
++ keeps the same root and identity
+- becomes a new chord
+- is a dissonance
+- must resolve upward
+? What was at stake in the Querelle des Bouffons?
++ The merits of French versus Italian opera
+- Whether women could sing on stage
+- The tuning of the harpsichord
+- The ownership of Lully's scores
+
+% In what ways was a tragédie en musique political? Take the prologue of one of Lully's operas and explain in 400 words how text, music and dance glorify the king.
+
+
+# h2-england
+
+## Masque and Commonwealth
+
+At the Stuart court, music, poetry, dance and scenery met in the **masque**, an entertainment in which nobles took part and which ended in a general dance. Ben Jonson wrote texts and Inigo Jones built machinery. Civil war ended court life in 1642. Under the Commonwealth, theatres closed and church choirs were dissolved, but the Puritans did not oppose music at home: John **Playford**'s *English Dancing Master* (1651) sold for decades. *The Siege of Rhodes* (1656) got round the ban on plays by being sung throughout.
+
+At the **Restoration** (1660) Charles II, back from France, wanted a string band of twenty-four and tuneful anthems to which he could beat time.
+
+## Henry Purcell
+
+**Purcell** (1659–1695) was organist of Westminster Abbey at twenty and dead at thirty-six. He absorbed French dance and Italian sonata, and joined them to an English love of dissonance. In a preface he said that he aimed at "a just imitation of the most fam'd Italian masters".
+
+***Dido and Aeneas***, his only opera sung throughout, was given at a girls' boarding school in Chelsea by 1689. It lasts an hour. Three of its arias stand over ground basses. In "When I am laid in earth" a chromatic descent of five bars is stated eleven times. The voice avoids the pattern's joints: its phrases begin and end where the bass does not, and "Remember me" is sung to a single repeated note, a queen beyond melody. After her last note the strings continue alone, their upper parts sinking chromatically, as if the ground bass had spread to the whole orchestra.
+
+@ clef=bass key=B♭ nobar tempo=60
+G3h F#3h. F3q E3h. Eb3q D3h. Bb2q C3q D3h G2h.
+^ The ground bass of Dido's lament: a chromatic fourth, then a cadence. Five bars, against the expected four.
+
+His setting of English is a model. He places strong syllables on longer or higher notes, uses the "Scotch snap" (short–long) for words like "pity" and "ever", and decorates expressive words with melisma. Most of his theatre work consists of **semi-operas**, spoken plays with extended musical scenes, such as *King Arthur* and *The Fairy Queen*. The shivering chorus of the Frost Scene in *King Arthur* notates trembling with wavy lines.
+
+His odes, anthems and the *Funeral Music for Queen Mary* (1695), with its flat-trumpet march, were followed by his own burial a few months later. No native composer of equal stature appeared in England for two centuries.
+
+## Music for the public
+
+London invented the commercial concert. In 1672 the violinist **John Banister** began afternoon performances, a shilling a head, in a room by a tavern; **Thomas Britton**, a coal merchant, held weekly concerts above his shop from 1678. With no court rich enough to employ everyone, music became a trade carried on through tickets, teaching and printing.
+
+## Spain
+
+Spanish theatre mixed speech and song. The **zarzuela**, named after a royal hunting lodge, alternates dialogue with music. **Juan Hidalgo** composed *Celos aun del aire matan* (1660), an opera to a text by Calderón. The guitar, strummed as well as plucked, was the national instrument; **Gaspar Sanz**'s 1674 method includes **folías** and **canarios**. The **villancico**, once a rustic song, became a sacred genre sung at Christmas and other feasts, with refrain (*estribillo*) and verses (*coplas*), often in comic dialect.
+
+## Latin America
+
+Cathedral music flourished in the Americas. **Juan Gutiérrez de Padilla** directed a large establishment at Puebla, Mexico, writing double-choir Masses and lively villancicos. **Tomás de Torrejón y Velasco**'s *La púrpura de la rosa* (Lima, 1701) is the earliest surviving opera composed in the Americas. **Manuel de Zumaya**, born in Mexico City, wrote an opera in 1711 and led the cathedral's music. At Jesuit missions among the Guaraní and Chiquitos, Indigenous musicians copied, performed and built instruments; music by **Domenico Zipoli** was preserved there for centuries.
+
+These archives also document unequal relations. Some villancicos stage caricatures of African and Indigenous speech, for example the **negrilla** or *guineo*. Performers today debate how to present them: as evidence of vitality, of prejudice, or of both.
+
+@ meter=6/8 key=F tempo=92
+F4q F4e A4q C5e | Bb4e A4e G4e A4q. | F4q F4e A4q C5e | Bb4q A4q G4q
+^ The last bar shows the **sesquialtera** of Hispanic dance: 6/8 regrouped as three quarters. (Illustration.)
+
+T masque :: an English court entertainment uniting poetry, music, dance and scenery
+T semi-opera :: a spoken play with substantial musical scenes
+T zarzuela :: Spanish musical theatre mixing speech and song
+T villancico :: an Iberian song with refrain and verses, later used in church
+T sesquialtera (hemiola) :: regrouping six beats as three twos instead of two threes
+T Scotch snap :: a short accented note followed by a longer one
+T *La púrpura de la rosa* :: the earliest surviving opera composed in the Americas (Lima, 1701)
+
+L Purcell, *Dido and Aeneas*, "Thy hand, Belinda … When I am laid in earth" | c. 1689 | phrases that overlap the ground
+L Purcell, *King Arthur*, Frost Scene | 1691 | notated shivering, chromatic harmony
+L Purcell, *Funeral Music for Queen Mary*, "Thou knowest, Lord" | 1695 | simple homophony
+L Sanz, *Canarios* | 1674 | alternation of 6/8 and 3/4
+L Padilla, *Missa Ego flos campi* | mid-17th c. | double choir in triple time
+L Torrejón y Velasco, *La púrpura de la rosa* (excerpt) | 1701 | strophic song and continuo guitars
+
+? How does Dido's vocal line relate to the ground bass?
++ Its phrases deliberately do not coincide with the bass repetitions
+- It doubles the bass
+- It is in strict canon with it
+- It pauses at each repetition
+? Why did London develop public concerts so early?
++ Musicians needed income beyond a limited court
+- The king forbade private music
+- Opera had been invented there
+- Churches sold tickets
+? The Scotch snap is…
++ a short accented note followed by a long one
+- a drum stroke
+- a dotted long–short rhythm
+- a type of reel
+? A semi-opera…
++ combines spoken drama with musical scenes
+- is half as long as an opera
+- has no singing
+- uses only two singers
+? *La púrpura de la rosa* was first performed in…
++ Lima
+- Madrid
+- Mexico City
+- Naples
+
+% Choose a villancico in dialect from the colonial repertory and write a 300-word programme note that is honest about both its musical interest and its caricature.
+
+
+# h2-organ
+
+## A land of many courts
+
+Seventeenth-century Germany consisted of some three hundred states, and its musicians were employed by towns, churches and courts. Lutheran congregational song gave composers a store of melodies known to everyone, and builders such as **Arp Schnitger** created organs with several contrasting divisions and powerful independent pedals. Out of this came the richest organ repertory in history.
+
+## Sweelinck, Frescobaldi, Froberger
+
+Two teachers stand at the source. **Jan Pieterszoon Sweelinck** (1562–1621) played public recitals in Amsterdam, where Calvinists banned the organ during services but not before or after. North Germans flocked to study with him. **Girolamo Frescobaldi** (1583–1643) was organist of St Peter's in Rome. His toccatas are restless, passing from idea to idea; his preface tells the player to vary the tempo with the affect, as in modern madrigals. His *Fiori musicali* was copied out by Bach.
+
+His pupil **Johann Jacob Froberger** (1616–1667) settled the core of the keyboard **suite**, allemande, courante, sarabande and gigue (the gigue at first often placed second), and wrote personal programmatic pieces, such as a lament on the death of Ferdinand III that ends in a rising scale to heaven.
+
+## Toccata, prelude and fugue
+
+The North German **praeludium** or toccata, brought to its height by **Dieterich Buxtehude** (c. 1637–1707) in Lübeck, alternates free and fugal sections:
+
+1. a brilliant opening, with scales and pedal solos;
+2. a fugue;
+3. a free, harmonically daring interlude;
+4. a second fugue, on a variant of the first subject;
+5. a closing flourish.
+
+This is the ***stylus phantasticus***, which a 17th-century theorist called the freest method of composing. Later composers simplified it to a pair: prelude and fugue.
+
+Buxtehude's evening concerts, the **Abendmusiken**, drew listeners from afar. In 1705 the young Bach walked from Arnstadt to hear them, some 250 miles, and overstayed his four weeks' leave by about three months.
+
+## Fugue
+
+In a **fugue** a **subject** is stated alone, then answered at the fifth while the first voice continues with a **countersubject**. When all voices have entered, the **exposition** is complete. **Episodes** without the full subject lead to further entries in other keys. Theory III treats this fully; for now, learn to hear the entrances.
+
+@ meter=4/4 key=B♭ tempo=80
+G4q D5q Bb4q. A4e | G4e Bb4e A4e G4e F#4e A4e D4q
+^ The subject of Bach's "Little" Fugue in G minor (c. 1707), a North German inheritance: a bold triad and then motion that gathers speed.
+
+## Chorale on the organ
+
+| Type | How the chorale is treated |
+| Chorale variations (partita) | the tune as a theme for a set of variations |
+| Chorale fantasia | each phrase developed at length, with virtuosity |
+| Chorale prelude | one statement, introducing the congregation's hymn |
+
+Within the short **chorale prelude** there are several manners: each phrase prepared by imitation in smaller notes (associated with **Johann Pachelbel**), the melody highly ornamented in the top voice (**Buxtehude**, **Georg Böhm**), or the tune plain above a consistent accompanying motive.
+
+## Pachelbel's Canon
+
+**Pachelbel** (1653–1706) is known for one piece. It is a strict three-voice canon at the unison above a two-bar bass that repeats twenty-eight times. The bass falls a fourth and rises a step, falls a fourth and rises a step, a pattern that pop songwriters have never stopped using.
+
+@ meter=4/4 clef=bass key=D tempo=60
+D3q A2q B2q F#2q | G2q D2q G2q A2q
+^ The bass of the Canon in D.
+
+## The keyboard suite and sonata
+
+**Johann Kuhnau** (1660–1722), Bach's predecessor in Leipzig, transferred the Italian sonata to the keyboard. His *Biblical Sonatas* (1700) tell stories: in the first, David's stone flies in a rising run and Goliath falls with a thud.
+
+## Cantata
+
+Lutheran composers used many texts for the main music of Sunday: Bible verses, chorales and new poetry. Buxtehude's *Membra Jesu nostri* (1680), a cycle of seven cantatas addressed to the limbs of the crucified Christ, is meditative and tender; in "Ad latus" and "Ad cor" the strings throb in repeated notes. Around 1700 the pastor **Erdmann Neumeister** wrote cantata texts in operatic form, with recitatives and da capo arias. Conservatives grumbled at theatre in church. Bach's cantatas depend on this reform.
+
+T praeludium (North German) :: a multi-section organ work alternating free and fugal passages
+T stylus phantasticus :: a free, improvisatory manner of composing
+T chorale prelude :: a short organ setting of one statement of a hymn tune
+T subject :: the main theme of a fugue
+T countersubject :: the recurring counterpoint to a fugue subject
+T episode :: a passage of a fugue without a complete statement of the subject
+T Abendmusiken :: Buxtehude's public evening concerts in Lübeck
+T Neumeister :: the poet-pastor who introduced operatic recitative and aria into cantata texts
+
+L Frescobaldi, *Toccata nona* (Book II) | 1627 | clashing rhythms; "one reaches the end not without fatigue"
+L Froberger, *Lamentation on the Death of Ferdinand III* | 1657 | a final scale to heaven
+L Buxtehude, *Praeludium in G minor*, BuxWV 149 | c. 1680s | ostinato opening, two fugues
+L Buxtehude, *Membra Jesu nostri*, "Ad cor" | 1680 | viols in throbbing chords
+L Pachelbel, *Canon and Gigue in D* | c. 1690 | follow one violin through each variation
+L Böhm, *Vater unser im Himmelreich* | c. 1700 | the ornamented chorale
+
+? What characterises Buxtehude's praeludia?
++ Alternation of free and fugal sections
+- A single long fugue
+- Strict variation form
+- A sung chorale
+? In a chorale prelude the congregation's hymn is…
++ stated once in a decorated or accompanied form
+- never quoted
+- sung in canon by the choir
+- played as a fugue in minor
+? Froberger's importance for the suite is that he…
++ established the core dances: allemande, courante, sarabande, gigue
+- invented the minuet
+- wrote the first symphony
+- added words to dances
+? What did Neumeister add to cantata texts?
++ Poetry for recitative and da capo aria
+- More Latin psalms
+- Spoken dialogue
+- Secular dances
+? The exposition of a fugue ends when…
++ every voice has stated the subject or answer
+- the pedal enters
+- the key returns to the tonic
+- the countersubject disappears
+
+% Listen to one Buxtehude praeludium with the score. Make a formal diagram showing sections, tempo character and key, and in 300 words explain what holds the piece together.
+
+
+# hist-baroque3
+
+## Sonata and concerto
+
+**Arcangelo Corelli** (1653–1713) set the models: **trio sonatas** (two violins and continuo) in the church (*da chiesa*, slow–fast–slow–fast) and chamber (*da camera*, dance) types, and the **concerto grosso** (Op. 6, 1714), contrasting a small group (*concertino*) with the full orchestra (*ripieno*). **Antonio Vivaldi** (1678–1741), who taught at Venice’s Ospedale della Pietà, wrote some 500 concertos, mostly solo concertos in three movements (fast–slow–fast) using **ritornello form**: a recurring orchestral refrain alternating with solo episodes that modulate. *The Four Seasons* (published 1725) adds programmatic sonnets.
+
+## Keyboard genres
+
+- **Suite**: a sequence of dances in one key — allemande, courante, sarabande, gigue, often with optional dances (minuet, gavotte, bourrée).
+- **Prelude and fugue**; **toccata**; **chorale prelude** (organ elaboration of a hymn).
+- **Fugue**: a subject stated in each voice in turn (the *exposition*), then episodes and further entries in related keys.
+- **Domenico Scarlatti** (1685–1757) wrote 555 single-movement keyboard sonatas full of Spanish colour.
+
+## Johann Sebastian Bach
+
+**J. S. Bach** (1685–1750) worked as organist (Arnstadt, Mühlhausen, Weimar), as Kapellmeister at Köthen (instrumental music: *Brandenburg Concertos*, 1721; suites; *The Well-Tempered Clavier* Book I, 1722) and from 1723 as **Thomaskantor in Leipzig**, writing cycles of church **cantatas** and the **St Matthew Passion** (1727). Late works — the *Goldberg Variations* (1741), the *Mass in B minor* (completed 1749), *The Art of Fugue* — summarise the contrapuntal art. Bach fused German counterpoint, Italian concerto and French dance; largely forgotten after his death, he was revived in the 19th century (Mendelssohn’s performance of the St Matthew Passion, 1829).
+
+@ meter=4/4 tempo=72
+C4e D4e E4e F4e D4e E4e C4e G4e | C5q B4q C5h
+^ Illustration: a fugue-like subject — a clear head motif and running eighths, easy to recognise in every voice.
+
+## Temperament and affect
+
+Baroque musicians spoke of the **affections**: a piece or movement typically sustains one emotional state. Tuning moved toward **well-tempered** systems that made all keys usable (hence “Well-Tempered Clavier”), not yet exactly the equal temperament of today.
+
+L Corelli, Concerto grosso Op. 6 No. 8 (“Christmas”) | publ. 1714 | concertino vs ripieno
+L Vivaldi, *The Four Seasons*: “Spring”, mvt 1 | publ. 1725 | ritornello form, program
+L Bach, *Brandenburg Concerto No. 5*, mvt 1 | 1721 | harpsichord cadenza
+L Bach, *Well-Tempered Clavier* I: Prelude and Fugue in C minor | 1722 | prelude figuration; three-voice fugue
+L Bach, Cantata *Wachet auf*, BWV 140 | 1731 | chorale-based cantata
+L Bach, *St Matthew Passion*: “Erbarme dich” | 1727 | aria with violin obbligato
+L Bach, *Goldberg Variations* | 1741 | variations on a bass; canons
+L D. Scarlatti, Sonata in D major, K. 119 | c. 1749 | Spanish guitar-like effects
+
+? In a concerto grosso, the small solo group is called the…
+- ripieno
++ concertino
+- tutti
+- continuo
+? Vivaldi’s solo concertos usually use…
++ ritornello form
+- sonata-rondo
+- strophic form
+- isorhythm
+? Bach held the post of Thomaskantor in…
+- Weimar
+- Köthen
++ Leipzig
+- Halle
+? A Baroque suite is mainly a sequence of…
+- fugues
++ dances
+- arias
+- variations
+? Who led the famous 1829 revival of the St Matthew Passion?
+- Beethoven
++ Mendelssohn
+- Brahms
+- Liszt
+
+
+# h2-italy
+
+## The violin
+
+Around Cremona the **Amati**, **Stradivari** and **Guarneri** families made violins that have never been surpassed. They met a new public: churches with resident orchestras, princely academies, and amateurs who bought printed sonatas. Instrumental music took over vocal expressiveness and added brilliance.
+
+## Sonata types
+
+A Baroque sonata names its essential lines, not its players. A **solo sonata** has one melody and continuo (three people); a **trio sonata** has two melodies and continuo (four people). Two characters developed:
+
+- **sonata da chiesa** (church): usually four movements, slow–fast–slow–fast, the fast ones often fugal;
+- **sonata da camera** (chamber): a prelude followed by dances.
+
+**Arcangelo Corelli** (1653–1713) worked in Rome for Cardinal Ottoboni and published only six collections, each polished to perfection. His music was reprinted all over Europe, taught, imitated and ornamented. It presents, with a new clarity, the full machinery of **tonality**:
+
+- chords related by root motion of fifths and directed to a tonic;
+- **sequences** that lead away from and back to the key;
+- chains of suspensions over a walking bass;
+- modulations to nearby keys confirmed by cadences.
+
+@ meter=4/4 key=D tempo=66
+F#5h E5h | E5h D5h | D5h C#5h | C#5h B4h
+^ One upper voice of a Corellian suspension chain. The other violin moves in the gaps, so that each held note becomes a dissonance and falls.
+
+## Concerto
+
+The **concerto grosso** contrasts a small group, the **concertino**, with the full **ripieno**. In Corelli's Op. 6 (published 1714) the ripieno mostly reinforces cadences. No. 8, the "Christmas Concerto", ends with a **pastorale** over a drone, suggesting shepherds' bagpipes.
+
+**Giuseppe Torelli** in Bologna shaped the solo concerto in three movements, fast–slow–fast. **Vivaldi** made it universal.
+
+## Vivaldi
+
+**Antonio Vivaldi** (1678–1741), the "red priest", taught at the **Pio Ospedale della Pietà** in Venice, a foundling home for girls, whose best musicians formed one of Europe's finest orchestras. Behind an iron screen women played every instrument, including bassoon and double bass. **Anna Maria della Pietà** was famous for the concertos that he wrote for her. He composed about 500 concertos.
+
+His fast movements use **ritornello form**. The orchestral ritornello consists of several short, detachable ideas. After the opening it returns in part, in different keys, between solo episodes; the last return is in the tonic.
+
+| Section | Who | Key |
+| Ritornello 1 | tutti | I |
+| Episode 1 | solo | I → V |
+| Ritornello 2 (part) | tutti | V |
+| Episode 2 | solo | moving |
+| Ritornello 3 (part) | tutti | vi or another |
+| Episode 3 | solo | → I |
+| Final ritornello | tutti | I |
+
+The form works because ritornellos state keys and episodes travel. Bach learned it by transcribing Vivaldi's *L'estro armonico* (1711) for keyboard.
+
+@ key=E nobar tempo=104
+E5e G#5e G#5e G#5e F#5s E5s B5q. B5s A5s G#5e G#5e G#5e F#5s E5s B5q.
+^ The ritornello of "Spring": short, triadic, and instantly recognisable on its return.
+
+***The Four Seasons*** (1725) pairs each concerto with a sonnet, perhaps his own. In "Spring" the ritornello stands for the season, while episodes paint birds, streams and thunder. In the slow movement a solo violin (the sleeping goatherd) plays above murmuring violins (leaves) and a viola on two rough repeated notes: the barking dog. Program and form support each other, because description falls exactly where the form calls for freedom.
+
+## Other centres
+
+- **Domenico Gabrielli** in Bologna wrote among the earliest music for solo cello.
+- **Alessandro Marcello**'s oboe concerto in D minor and **Tomaso Albinoni**'s concertos reached Bach.
+- **Francesco Geminiani** and **Pietro Locatelli** extended Corelli's technique; Locatelli's *L'arte del violino* (1733) contains caprices that anticipate Paganini.
+- **Giuseppe Tartini**, known for the "Devil's Trill" sonata, discovered **difference tones** and published a treatise on ornaments.
+
+The "Adagio in G minor by Albinoni" is a composition of the 20th-century scholar Remo Giazotto.
+
+## Why it matters
+
+The concerto dramatises relations between an individual and a group. In Vivaldi the relation is mostly cheerful display. Listen for how it changes in Bach, Mozart and Beethoven. The scholar Susan McClary has famously heard the harpsichord cadenza of Bach's Fifth Brandenburg as a servant's revolt, and others have found this fanciful. Either way, the form invites social interpretation.
+
+T trio sonata :: a sonata for two melody lines and continuo, usually played by four people
+T sonata da chiesa :: the church sonata, typically slow–fast–slow–fast
+T sonata da camera :: the chamber sonata, a series of dances
+T concerto grosso :: a concerto contrasting a small solo group with the full orchestra
+T ripieno :: the full ensemble in a concerto grosso
+T ritornello form :: returning tutti passages alternating with solo episodes
+T Ospedale della Pietà :: the Venetian foundling home where Vivaldi taught
+T sequence :: a pattern repeated at successively higher or lower pitch
+
+L Corelli, *Trio Sonata* Op. 3 No. 2 | 1689 | suspensions over a walking bass; a fugal gigue
+L Corelli, *Concerto Grosso* Op. 6 No. 8, "Christmas" | publ. 1714 | the closing pastorale
+L Vivaldi, *Concerto* Op. 3 No. 8 in A minor for two violins | 1711 | fragments of ritornello return
+L Vivaldi, *The Four Seasons*, "Winter" | 1725 | chattering teeth; rain as pizzicato
+L Marcello, *Oboe Concerto in D minor*, Adagio | c. 1717 | compare Bach's ornamented version, BWV 974
+
+? How many players normally perform a trio sonata?
++ Four
+- Three
+- Two
+- Six
+? In ritornello form, the returns of the tutti chiefly…
++ confirm the keys reached
+- introduce new themes each time
+- modulate freely
+- feature the soloist
+? In "Spring", the pictures of birds and storm fall mainly in the…
++ solo episodes
+- final ritornello
+- slow movement's bass
+- opening bars only
+? Which feature of Corelli's music helped establish tonality?
++ Root motion by fifths, sequences and clear cadences
+- Whole-tone scales
+- Modal chant tenors
+- Avoidance of dissonance
+? The concertino is…
++ the small solo group
+- a short concerto
+- the continuo keyboard
+- the full orchestra
+
+% Diagram the first movement of any Vivaldi concerto: list each ritornello and episode with its key and length. In 300 words, explain how the pacing of returns creates expectation.
+
+
+# h2-handel
+
+## The conventions of opera seria
+
+By 1700 Italian opera was an international business with fixed habits. Literary reformers, above all **Pietro Metastasio** (1698–1782), tidied librettos: noble characters from ancient history, a conflict between love and duty, no comic scenes, and a ruler whose mercy resolves everything. His texts were set hundreds of times by different composers. Modern taste sometimes finds this **opera seria** rigid, but its audience valued it as a frame for singing, much as we do not mind that a blues has twelve bars.
+
+Drama moves in **secco** (dry) recitative, with continuo only. High tension calls for **accompanied recitative** with orchestra. At the end of each scene feeling is distilled in an aria, after which the singer usually leaves to applause.
+
+## The da capo aria
+
+| Section | Music | Purpose |
+| A | ritornello, first text stanza sung twice, tonic to dominant and back | main affect |
+| B | second stanza, contrasting key, often lighter scoring | another side of it |
+| A | "da capo", from the top, with improvised ornaments | the singer's art |
+
+The return is the point. The words and notes are the same, but after B we hear them differently, and the singer's ornaments show passion growing. Judge a performance by its second A.
+
+**Alessandro Scarlatti** (1660–1725) in Naples and Rome set the pattern. The great castrati **Senesino** and **Farinelli** and sopranos **Faustina Bordoni** and **Francesca Cuzzoni** were stars paid far more than composers.
+
+## Handel in London
+
+**George Frideric Handel** (1685–1759), born in Halle a month before Bach, learned counterpoint in Germany, melody in Italy, and business in London, where *Rinaldo* (1711) was a sensation. He became composer to the **Royal Academy of Music** (1719), a company financed by selling shares.
+
+***Giulio Cesare*** (1724) shows how he used convention for character. Caesar has eight arias, each a different facet: rage, courtesy, stealth ("Va tacito", in which a solo horn stalks beside the voice), love. Cleopatra changes most. She begins as a flirt; in "V'adoro, pupille" she stages a seduction with an onstage orchestra of muted strings, harp and viola da gamba; in prison she sings "Piangerò la sorte mia", an E-major lament over a descending bass, with a furious B section vowing to haunt her enemy. After the storm the lament returns, and it has become dignity.
+
+@ meter=3/4 key=E tempo=60
+E4h G#4q | B4h. | A4q. G#4e F#4q | G#4h.
+^ The calm triadic opening shape of an E-major lament in this style. (Illustration.)
+
+## Ruin and reinvention
+
+Tastes shifted. **John Gay**'s *The Beggar's Opera* (1728), with popular tunes and thieves in place of heroes, mocked Italian opera and politicians together. A rival company poached Handel's singers; subscriptions fell; in 1737 he suffered a stroke. He turned to a cheaper genre that needed no sets, no Italian stars, and which could be given in Lent: the **English oratorio**.
+
+It was an invention of his own, joining operatic aria, English anthem and Greek-style chorus. Subjects came from the Old Testament, whose embattled chosen nation British audiences readily identified with their own. *Saul* (1739), *Israel in Egypt* (1739), *Samson* (1743), *Judas Maccabaeus* (1747) and *Jephtha* (1752) are dramas in all but staging.
+
+## *Messiah*
+
+*Messiah* (Dublin, 1742) is exceptional: no plot, only scriptural passages, compiled by **Charles Jennens**, tracing prophecy, passion and redemption. Handel wrote it in twenty-four days, borrowing from some of his Italian duets. Its choruses show his mastery of **texture as drama**. In "Hallelujah" listen for four ways of setting words: chordal shouts; a unison proclamation ("for the Lord God omnipotent"); fugal entries ("and he shall reign for ever and ever"); and sustained single notes climbing by step ("King of Kings") against rhythmic shouts below. Each is simple. Their combination is overwhelming.
+
+@ meter=4/4 key=D tempo=100
+D5q. A4e B4e A4e rq | D5q. A4e B4e A4e rq
+^ The "Hallelujah" motive.
+
+From 1750 he performed it yearly for the **Foundling Hospital**. Massive choral festivals after his death made *Messiah* the first work in history never to leave the repertory.
+
+## Borrowing
+
+Handel reused his own music and other composers' extensively. Contemporaries noticed. The usual defence was that he repaid with interest: he seldom borrowed without transforming. Compare this to the Renaissance imitation Mass, and to sampling today.
+
+He lost his sight in the 1750s, and continued to play organ concertos from memory and by improvisation between the acts of his oratorios. Three thousand people attended his burial in Westminster Abbey.
+
+T opera seria :: 18th-century Italian serious opera
+T da capo aria :: an aria in ABA form with an ornamented return
+T secco recitative :: speech-like singing accompanied by continuo only
+T accompanied recitative :: recitative supported by the orchestra
+T Metastasio :: the most influential librettist of opera seria
+T affect (Affekt) :: a single emotional state governing a movement or section
+T ballad opera :: English spoken comedy with popular tunes, such as *The Beggar's Opera*
+T English oratorio :: Handel's unstaged drama in English with prominent choruses
+
+L Alessandro Scarlatti, *La Griselda* (any da capo aria) | 1721 | ritornello and ornamented return
+L Handel, *Giulio Cesare*, "Va tacito" and "Piangerò la sorte mia" | 1724 | obbligato horn; lament and fury
+L Handel, *Saul*, "Dead March" and "Mourn, Israel" | 1739 | grief in a major key
+L Handel, *Messiah*, "Comfort ye", "He was despised", "Hallelujah" | 1742 | recitative, da capo aria, chorus
+L Handel, *Concerto Grosso* Op. 6 No. 6 | 1739 | the musette
+L Gay and Pepusch, *The Beggar's Opera* | 1728 | known tunes, new satire
+
+? Where does dramatic action mostly take place in opera seria?
++ In recitative
+- In da capo arias
+- In the overture
+- In choruses
+? What does the return of A in a da capo aria allow?
++ Improvised ornamentation that deepens the affect
+- A change of text
+- A new key
+- A comic interlude
+? Why did Handel turn to oratorio?
++ Italian opera had become financially unsustainable in London
+- He was forbidden to write opera
+- He had joined a monastery
+- Oratorio needed larger sets
+? How does *Messiah* differ from Handel's other oratorios?
++ It has no dramatic plot or characters
+- It has no choruses
+- It is in Italian
+- It was staged
+? *The Beggar's Opera* satirised…
++ Italian opera and politicians
+- Lutheran worship
+- the French court
+- amateur musicians
+
+% Compare two recordings of "He was despised" or "Piangerò". In 400 words, assess how each singer uses ornament, tempo and tone in the return of the A section.
+
+
+# h2-bach1
+
+## The craftsman's path
+
+**Johann Sebastian Bach** (1685–1750) came from a family that had supplied Thuringia with musicians for generations. Orphaned at ten, he learned from an older brother, copying scores (legend says by moonlight). He never left Germany, never wrote an opera, and studied the music of others tirelessly: French suites, Italian concertos, North German toccatas. His jobs explain what he wrote:
+
+| Years | Post | Main output |
+| 1703–08 | organist, Arnstadt and Mühlhausen | organ works, first cantatas |
+| 1708–17 | organist and concertmaster, Weimar | great organ works, concerto transcriptions, *Orgelbüchlein* |
+| 1717–23 | Kapellmeister, Cöthen (Calvinist court) | chamber, orchestral and keyboard music |
+| 1723–50 | cantor, Leipzig | cantatas, Passions, late cycles |
+
+## Weimar: learning from Vivaldi
+
+Transcribing Italian concertos taught Bach, in the words of his first biographer, to *think musically*: to order ideas, relate them and carry them through. North German fantasy now meets Italian tonal planning. In the *Orgelbüchlein* each short chorale prelude takes one motive as an image of the text. In *Durch Adams Fall ist ganz verderbt* ("Through Adam's fall all is corrupted") the pedal drops again and again through diminished sevenths, a fall you can feel in your feet.
+
+@ clef=bass nobar tempo=54
+A3q B2q rq G3q G#2q rq
+^ The "fall" figure in the pedals: plunging sevenths (illustration based on the Orgelbüchlein's idea).
+
+## Cöthen: suites and concertos
+
+Prince Leopold was a keen musician whose Calvinist chapel required little church music. The **six Brandenburg Concertos** (dedicated 1721) each use a different, often unprecedented, combination of instruments. No. 2 has trumpet, recorder, oboe and violin as equals; No. 3 has three each of violins, violas and cellos; No. 6 has no violins, and puts two violas, the humble players, in front.
+
+**No. 5** has flute, violin and harpsichord as soloists. The harpsichord, normally the accompanist, grows bolder in each episode until the others fall silent, and it bursts into a sixty-five-bar cadenza. It is the first great keyboard concerto movement, and the harpsichordist was Bach.
+
+For *unaccompanied* violin and cello he wrote **six sonatas and partitas** (1720) and **six suites**. A melodic instrument here suggests several voices through **compound melody**: one line leaps between registers, and the ear connects high notes with high and low with low.
+
+@ meter=4/4 clef=bass key=G tempo=72
+G2s D3s B3s A3s B3s D3s B3s D3s G2s D3s B3s A3s B3s D3s B3s D3s
+^ The opening of the First Cello Suite: a bass, a middle voice and a melody within one broken chord.
+
+The ***Chaconne*** that ends the D-minor Partita consists of sixty-four variations on a four-bar pattern in the tempo of a sarabande. Its middle third turns to D major. Brahms wrote that if he had conceived such a piece, the excitement would have driven him mad.
+
+## *The Well-Tempered Clavier*
+
+Book I (1722) contains a prelude and fugue in each of the twenty-four major and minor keys, "for the use and profit of musical youth eager to learn". The title refers to a tuning in which all keys are usable, not necessarily equal temperament. Each key has its own world. Study two as opposites:
+
+- **C major, Book I**. The prelude is a chain of broken chords, thirty-five bars of pure harmony. The fugue has twenty-four entries of its subject and no real episodes; it is all argument.
+- **C minor, Book I**. A dance-like fugue in three voices, with a regular countersubject, clear episodes in sequence and transparent keys, ideal for first analysis.
+
+@ meter=4/4 key=E♭ tempo=80
+re C5s B4s C5e G4e Ab4e C5s B4s C5e D5e | G4e C5s B4s C5e D5e F4s G4s Ab4q G4s F4s
+^ The subject of the C-minor Fugue, Book I.
+
+His teaching pieces, the **Inventions and Sinfonias**, aim, he writes, at a *cantabile* manner of playing and "a strong foretaste of composition". The **English and French Suites** and the **Partitas** elaborate the dance suite.
+
+## Goldberg Variations
+
+The *Aria with Diverse Variations* (1741) keeps a **bass** and harmonic plan of thirty-two bars, not the melody. The aria has thirty-two bars; the work has thirty-two movements. Every third variation is a **canon**, at the unison, then the second, the third, up to the ninth; between them stand dances, a French overture and virtuoso hand-crossing pieces. The twenty-fifth, a slow chromatic arioso in G minor, is the emotional centre. In place of the expected canon at the tenth, Variation 30 is a **quodlibet**, combining folk songs over the bass; one of the texts says "I have been away from you so long". Then the Aria returns, note for note, and sounds changed.
+
+T compound melody :: a single line that implies several voices
+T Brandenburg Concertos :: six concertos for varied instruments dedicated in 1721
+T well-tempered tuning :: a system in which all keys can be used
+T prelude and fugue :: a free piece paired with a strict contrapuntal one
+T partita :: a suite of dances
+T quodlibet :: a combination of popular tunes in counterpoint
+T chaconne :: continuous variations over a repeating bass or harmonic pattern
+T obbligato :: an essential, fully written instrumental part
+
+L Bach, *Brandenburg Concerto No. 5*, first movement | c. 1720 | the harpsichord's gradual takeover
+L Bach, *Cello Suite No. 1*, Prelude | c. 1720 | implied voices; a long dominant pedal
+L Bach, *Partita No. 2 for violin*, Chaconne | 1720 | the turn to major and back
+L Bach, *The Well-Tempered Clavier* I, C major and C minor | 1722 | entries of the subject
+L Bach, *Passacaglia and Fugue in C minor* | c. 1710 | twenty variations on an eight-bar theme
+L Bach, *Goldberg Variations*, Aria, Var. 25, Var. 30, Aria | 1741 | the unchanged bass
+
+? What did Bach learn from transcribing Vivaldi?
++ Clear large-scale planning through ritornello and key
+- How to write recitative
+- Isorhythmic technique
+- Chorale harmonisation
+? What is surprising in the Fifth Brandenburg Concerto?
++ The harpsichord becomes the dominant soloist with a long cadenza
+- There is no slow movement
+- It is for voices
+- It has two orchestras
+? Compound melody means that…
++ one line suggests two or more voices
+- two instruments play in unison
+- a tune is in compound meter
+- a melody is repeated in sequence
+? In the Goldberg Variations what stays constant?
++ The bass line and harmonic framework
+- The melody of the aria
+- The tempo
+- The meter
+? "Well-tempered" indicates a tuning in which…
++ every key is usable
+- all fifths are pure
+- all thirds are pure
+- only sharp keys sound well
+
+% Analyse the C-minor Fugue from Book I: mark every entry of the subject with voice and key, and every episode. Then write 300 words on how the episodes prepare the entries.
+
+
+# h2-bach2
+
+## A town employee
+
+In 1723 Bach became cantor of the St Thomas School in Leipzig, responsible for music in four churches and for teaching boys. The council had preferred **Telemann** and Graupner; one member remarked that since the best could not be had, they must make do with a mediocre one. In his first years Bach composed or revised a cantata nearly every week. Around 200 survive, perhaps three-fifths of the total.
+
+## The cantata
+
+A cantata lasted about twenty-five minutes and stood next to the sermon, as a second sermon in sound. Typical plan: opening chorus; pairs of recitative and da capo aria; simple four-part **chorale** at the end. In his second year (1724–25) he wrote a cycle of **chorale cantatas**, each based on one hymn.
+
+***Wachet auf, ruft uns die Stimme*** (BWV 140, 1731), on the parable of the wise and foolish virgins, is a symmetrical arch of seven movements. The chorale stands at the beginning, middle and end.
+
+1. **Chorus.** Three layers: an orchestral ritornello with dotted march rhythm; sopranos with the chorale in long notes; lower voices, excited, in imitation. On "alleluia" they break into a dance.
+2. Recitative: the watchman announces the bridegroom.
+3. **Love duet** between the Soul and Jesus. The two voices interlock ("When will you come?" "I am coming").
+4. **Chorale** for tenors against a striding string melody that would do for a dance.
+5. Recitative for Christ, with a halo of strings.
+6. A second duet, now united in parallel thirds and sixths.
+7. Chorale in plain harmony.
+
+@ meter=4/4 key=E♭ nobar tempo=72
+Eb4h G4h Bb4h. Bb4q Bb4h C5h Bb4h
+^ The chorale phrase *Wachet auf*: a rising triad like a horn call at midnight.
+
+## The Passions
+
+The **St John Passion** (1724) and **St Matthew Passion** (1727) tell the Gospel story through a narrator, the **Evangelist** (tenor), with individual characters and a crowd (*turba*). Arias and chorales interrupt the narrative to reflect: chorales voice the congregation, arias the single believer.
+
+The St Matthew is for **double choir and double orchestra**. In the opening chorus two choirs question and answer ("See him!" "Whom?") in a slow, swaying 12/8 lament in E minor, and high above them boys sing a German *Agnus Dei* in G major. Around the words of Jesus strings form a halo, which vanishes once: at "My God, why have you forsaken me?" When Peter realises that he has betrayed Jesus, the Evangelist's recitative melts into a long melisma on "wept bitterly", and the aria ***Erbarme dich*** follows for alto and solo violin, its line drooping in siciliano rhythm over a pulsing bass.
+
+The chorale "O Haupt voll Blut und Wunden" comes back five times in different harmonisations; at the moment of death it is at its most chromatic and in the Phrygian mode. The tune began as a love song by Hassler.
+
+## Leipzig beyond church
+
+From 1729 Bach directed the **Collegium Musicum**, students and professionals who gave weekly concerts at Zimmermann's coffee house. For them he produced harpsichord concertos and the *Coffee Cantata*, about a father who cannot cure his daughter of her addiction.
+
+## The last works
+
+In the 1740s Bach gathered his art into encyclopaedic cycles.
+
+- ***The Musical Offering*** (1747): during a visit to Potsdam, **Frederick the Great** gave him a chromatic theme and challenged him to improvise. Bach returned home and wrote two ricercars, ten canons and a trio sonata on it.
+- ***The Art of Fugue***: fourteen fugues and four canons on one subject, including mirror fugues that can be turned upside down. The last breaks off shortly after a subject spelling B–A–C–H (B♭, A, C, B♮).
+- ***Mass in B minor*** (completed 1749): assembled from works of thirty-five years. A Lutheran wrote a complete Catholic Mass that no church he knew could use. In the *Credo* the "Crucifixus" lies at the centre, over a chromatic ground bass stated thirteen times; its last statement slips to G major, very low and quiet, and "Et resurrexit" explodes in D major with trumpets.
+
+@ nobar clef=bass tempo=54
+E3h D#3h D3h C#3h C3h B2h
+^ The chromatic ground of the "Crucifixus" in outline: compare Dido's lament.
+
+@ nobar tempo=50
+Bb4h A4h C5h B4h
+^ B–A–C–H in German note names.
+
+## Reputation
+
+In his lifetime Bach was famous as an organist and considered old-fashioned as a composer. A critic, **Scheibe**, complained in 1737 that he obscured beauty with excessive art. He was never entirely forgotten: his sons and pupils taught *The Well-Tempered Clavier* to a generation that included Mozart and Beethoven. Public revival came with Mendelssohn's performance of the *St Matthew Passion* in 1829.
+
+T church cantata :: a multi-movement work linked to the readings of a Sunday or feast
+T chorale cantata :: a cantata based throughout on one hymn
+T Passion :: a musical setting of the Gospel account of Christ's suffering and death
+T Evangelist :: the narrator of a Passion
+T turba :: the crowd choruses in a Passion
+T mirror fugue :: a fugue that can be performed in complete inversion
+T Collegium Musicum :: the student ensemble that Bach directed in a Leipzig coffee house
+T B–A–C–H :: the motive B♭–A–C–B♮, Bach's name in German notation
+
+L Bach, *Wachet auf*, BWV 140 | 1731 | chorale in movements 1, 4 and 7
+L Bach, *St Matthew Passion*, opening chorus and "Erbarme dich" | 1727 | double choir; violin and voice as two weeping lines
+L Bach, *Mass in B minor*, "Crucifixus" to "Et resurrexit" | assembled 1749 | the shift from E minor to D major
+L Bach, *The Art of Fugue*, Contrapunctus I and XIV | 1740s | the subject; the unfinished end
+L Bach, *Coffee Cantata* | c. 1734 | comic recitative and aria
+
+? In the first movement of BWV 140, the sopranos…
++ sing the chorale in long notes
+- are silent
+- imitate the lower voices
+- sing recitative
+? How is Jesus's recitative distinguished in the St Matthew Passion?
++ By a sustained string accompaniment
+- By trumpets and drums
+- By being sung in Latin
+- By a chorale melody
+? What is at the centre of the Credo of the B-minor Mass?
++ The "Crucifixus"
+- "Et resurrexit"
+- "Confiteor"
+- "Sanctus"
+? *The Musical Offering* is based on…
++ a theme supplied by Frederick the Great
+- a Lutheran chorale
+- the B–A–C–H motive only
+- a folk song
+? Contemporary critics such as Scheibe thought Bach's music…
++ too complicated and artificial
+- too simple
+- too Italian
+- too theatrical for the court
+
+% Choose one aria from the *St Matthew Passion*. In 500 words, explain how text, key, meter, instruments and motive form a single argument, and what the aria contributes at its point in the story.
+
+
+# hist-classical
+
+## Enlightenment and a new style
+
+Mid-18th-century taste preferred **natural**, songful melody over learned counterpoint. The **galant** style favoured short, balanced phrases (often 4 + 4 bars) over simple accompaniments such as the **Alberti bass**; the north German **empfindsamer Stil** (“sensitive style”) of **C. P. E. Bach** prized sudden emotional shifts. Public concerts, music publishing and amateur music-making grew, and the piano gradually replaced the harpsichord.
+
+@ clef=bass meter=4/4 tempo=100
+C3e G3e E3e G3e C3e G3e E3e G3e | B2e G3e D3e G3e C3e G3e E3e G3e
+^ Alberti bass: a broken-chord accompaniment pattern (C major – G7 – C major).
+
+## Sonata form
+
+**Sonata form** — the principle of most first movements — is a drama of keys:
+
+| Section | What happens
+| Exposition | first theme in the tonic; transition; second theme group in the dominant (or relative major in minor keys); closing; usually repeated
+| Development | themes fragmented and recombined, modulating through remote keys; retransition to the dominant
+| Recapitulation | both theme groups return in the tonic — the conflict is resolved
+| Coda (optional) | a closing section, sometimes substantial
+
+Other movement forms: **minuet and trio** (ABA of binary dances), **rondo** (ABACA…), **theme and variations**. The multi-movement **sonata cycle** shapes the **symphony**, **string quartet**, **piano sonata** and **concerto** (with a double exposition for orchestra and soloist, and a cadenza).
+
+## Opera reform and comic opera
+
+**Gluck** (*Orfeo ed Euridice*, 1762; reform preface to *Alceste*, 1769) attacked singers’ excesses and sought dramatic simplicity. Comic opera flourished: Italian **opera buffa** (Pergolesi’s intermezzo *La serva padrona*, 1733, sparked the Parisian *Querelle des Bouffons*), French *opéra comique* and German **Singspiel**, all with spoken or quick dialogue and everyday characters.
+
+## Joseph Haydn
+
+**Haydn** (1732–1809) served the Esterházy princes for nearly 30 years, isolated and free to experiment, then triumphed in London (12 *London* symphonies, 1791–95). He shaped the **string quartet** (Op. 33, 1781, “in a new and special manner”) and the **symphony** (104 of them), with wit, surprise and **motivic development**. His late oratorio *The Creation* (1798) crowns his career.
+
+## Wolfgang Amadeus Mozart
+
+**Mozart** (1756–1791), a child prodigy, left Salzburg for freelance life in Vienna (1781). His **piano concertos** (e.g. No. 20 in D minor, K. 466) made the genre a dialogue of equals; his operas with Lorenzo Da Ponte — **Le nozze di Figaro** (1786), **Don Giovanni** (1787), *Così fan tutte* (1790) — and the Singspiel **Die Zauberflöte** (1791) are the summit of Classical opera, with ensembles that develop character and action. His last symphonies (Nos. 39–41, 1788) and the unfinished Requiem (1791) show his range.
+
+L C. P. E. Bach, Keyboard Sonata in A major, Wq. 55/4 | 1779 | empfindsamer Stil
+L Gluck, *Orfeo ed Euridice*: “Che farò senza Euridice” | 1762 | reform simplicity
+L Haydn, String Quartet Op. 33 No. 2 (“The Joke”) | 1781 | rondo finale with a comic ending
+L Haydn, Symphony No. 94 (“Surprise”), mvt 2 | 1791 | variations; the famous loud chord
+L Mozart, Piano Concerto No. 20 in D minor, K. 466 | 1785 | double exposition, dramatic minor key
+L Mozart, *Don Giovanni*: Act I ensemble; “Là ci darem la mano” | 1787 | operatic characterisation
+L Mozart, Symphony No. 40 in G minor, K. 550 | 1788 | sonata form in a minor key
+
+? In a major-key sonata-form exposition, the second theme group is normally in the…
+- tonic
++ dominant
+- subdominant
+- relative minor
+? Which section of sonata form modulates most widely?
+- exposition
++ development
+- recapitulation
+- introduction
+? The Alberti bass is…
++ a broken-chord accompaniment figure
+- a type of bass instrument
+- a ground bass
+- a figured bass
+? Haydn spent most of his career in the service of…
++ the Esterházy family
+- the Archbishop of Salzburg
+- Louis XIV
+- the Leipzig town council
+? Which of these is a Singspiel?
+- *Don Giovanni*
+- *Le nozze di Figaro*
++ *Die Zauberflöte*
+- *Orfeo ed Euridice*
+
+
+# h2-galant
+
+## A change of taste
+
+By the 1730s younger listeners found dense counterpoint laborious. The new ideal was **galant**: pleasing, light, conversational. Its style is easily described by what it lacks, but its positive features are the seeds of Classicism:
+
+- melody in short, balanced phrases of two and four bars;
+- light accompaniment, slower **harmonic rhythm**;
+- frequent cadences and rests that punctuate like speech;
+- variety of feeling *within* a movement.
+
+Enlightenment thinkers prized nature, clarity and universal reason. The public widened too: concert series such as the Paris **Concert Spirituel** (from 1725), music journals, and amateurs, many of them women at the keyboard, who wanted attractive pieces of moderate difficulty.
+
+@ meter=2/4 key=G tempo=76
+D5q B4e G4e | C5e A4e F#4q | G4e B4e D5e C5e | B4q A4q
+^ A galant phrase: two bars, two bars, a half cadence. (Illustration.)
+
+A common accompaniment was the **Alberti bass**, broken triads named after Domenico Alberti. Composers also shared a stock of patterns, which the scholar Robert Gjerdingen calls **schemata**, learned by exercises (*partimenti*) in the Naples conservatories. Fluent composition was, like fluent conversation, a matter of familiar moves well placed.
+
+## Comic opera
+
+In Naples short comic scenes were played between the acts of opera seria. **Pergolesi**'s ***La serva padrona*** (1733) has two singers and a mute. A maid tricks her master into marriage. Its music follows gesture and patter; the bass leaps in comic indecision. From such pieces grew **opera buffa**, with ordinary characters, regional dialects, bass voices and lively ensembles. France had **opéra comique** with spoken dialogue, and Germany the **Singspiel**.
+
+## Domenico Scarlatti
+
+**Scarlatti** (1685–1757), son of Alessandro and an exact contemporary of Bach and Handel, spent his last decades in Portugal and Spain teaching **Maria Bárbara**, a gifted princess who became queen. For her he wrote about 555 keyboard sonatas, most in one movement in **binary form**. The second half ends with the same material that closed the first, now in the tonic. Hand-crossing, repeated notes and leaps are matched with sounds of Spain: strummed guitars with clashing added notes, castanets, Phrygian cadences.
+
+## Empfindsamer Stil
+
+**Carl Philipp Emanuel Bach** (1714–1788), Johann Sebastian's second surviving son, worked for Frederick the Great and then in Hamburg. He is the master of the **empfindsam** ("sensitive") style: sighing motives, sudden rests, surprising harmonies, mood changes from bar to bar. In his *Essay on the True Art of Playing Keyboard Instruments* (1753) he says that a musician cannot move others unless he himself is moved. His free fantasias are like someone thinking aloud. Haydn, Mozart and Beethoven all studied him.
+
+@ meter=4/4 key=B♭ tempo=50
+Bb4q A4q rq F#4e G4e | Eb5q. D5e rq C5e Bb4e | A4h rh
+^ Empfindsam rhetoric: sighs, silences and leaps. (Illustration.)
+
+His younger half-brother **Johann Christian Bach** (1735–1782) in London wrote graceful, singing music. He organised subscription concerts with Abel, played the new **fortepiano** in public in 1768, and befriended the eight-year-old Mozart.
+
+## The symphony
+
+The three-movement opera overture (**sinfonia**, fast–slow–fast) moved into the concert hall. **Giovanni Battista Sammartini** in Milan wrote some of the earliest independent symphonies. At **Mannheim** the Elector's orchestra, trained by **Johann Stamitz**, was "an army of generals". It was famous for precision and novel effects: the long crescendo (later nicknamed "roller"), the upward triadic **rocket**, sudden silences. Stamitz made four movements usual by adding a minuet before the finale.
+
+## Gluck's reform
+
+**Christoph Willibald Gluck** (1714–1787) and the poet **Ranieri de' Calzabigi** wished to rescue opera from singers' vanity. In the preface to ***Alceste*** (1767) they state their aims: music should serve poetry; no ritornello should interrupt the action; the overture should prepare the drama; the gap between recitative and aria should narrow; the goal is "a beautiful simplicity". In ***Orfeo ed Euridice*** (Vienna, 1762) Orpheus pleads with the Furies, who shout "No!" in unison; over the course of the scene their cries weaken. When he has lost her a second time he sings "Che farò senza Euridice", in C *major*. Critics have long asked whether so serene a tune can express such grief, and Gluck himself said that the slightest change of tempo would turn it into a puppet dance.
+
+T galant style :: the light, elegant, periodic style of the mid-18th century
+T Alberti bass :: a broken-chord accompaniment pattern
+T opera buffa :: Italian comic opera, sung throughout
+T Singspiel :: German comic opera with spoken dialogue
+T Empfindsamkeit :: the "sensitive" style of sudden contrasts and sighs, associated with C. P. E. Bach
+T Mannheim rocket :: a rapidly rising arpeggiated theme
+T Sammartini :: the Milanese pioneer of the concert symphony
+T *Alceste* preface :: Gluck's statement of operatic reform
+
+L Pergolesi, *La serva padrona*, "Sempre in contrasti" | 1733 | patter and leaps for the grumpy master
+L Domenico Scarlatti, *Sonata in D*, K. 492, or *in D minor*, K. 141 | c. 1750 | guitar and castanet effects
+L C. P. E. Bach, *Fantasia in C minor*, H. 75 | 1753 | no bar lines; speech at the keyboard
+L J. C. Bach, *Keyboard Sonata* Op. 5 No. 2 | 1766 | contrasting themes; a young Mozart arranged it
+L Stamitz, *Symphony in D*, Op. 3 No. 2 | c. 1755 | crescendo and tremolo
+L Gluck, *Orfeo ed Euridice*, Act II opening | 1762 | the Furies' "No!"
+
+? Which is NOT typical of the galant style?
++ Dense imitative counterpoint
+- Short balanced phrases
+- Slow harmonic rhythm
+- Light accompaniment
+? Scarlatti's sonatas are mostly in…
++ one-movement binary form
+- four-movement cycles
+- ritornello form
+- fugue
+? C. P. E. Bach believed that a performer must…
++ feel the emotions that he wants to arouse
+- never depart from the tempo
+- avoid ornaments
+- play from memory
+? Gluck's reforms aimed to…
++ subordinate music to drama and curb vocal display
+- increase the number of da capo arias
+- remove the chorus
+- return to spoken dialogue
+? The Mannheim orchestra was celebrated for…
++ disciplined ensemble and dynamic effects
+- its use of voices
+- playing without a leader
+- historical instruments
+
+% Compare a sonata by Domenico Scarlatti with a two-part invention by J. S. Bach. In 400 words, contrast phrase structure, texture and the role of surprise.
+
+
+# h2-haydn
+
+## Isolation and originality
+
+**Joseph Haydn** (1732–1809), a wheelwright's son, learned music as a choirboy in Vienna and was dismissed when his voice broke. After years of teaching and studying C. P. E. Bach, he entered the service of the **Esterházy** princes in 1761 and stayed nearly thirty years. His contract required him to wear livery, compose on demand and keep order among the musicians. He later said: "I was cut off from the world, there was no one near to confuse and annoy me, and so I had to become original."
+
+He had at Eszterháza an orchestra to experiment with, two opera houses, and Prince Nikolaus, who played the **baryton**, a bowed instrument with extra plucked strings, for which Haydn wrote over 120 trios.
+
+## The string quartet
+
+Haydn did not invent music for two violins, viola and cello, but he turned it into the central genre of chamber music. His sixty-eight quartets are a laboratory.
+
+- **Op. 20** (1772): six works of great seriousness, three with fugal finales, in which the cello becomes a full participant.
+- **Op. 33** (1781): written, he told subscribers, "in a new and special manner". Themes break into motives that all four players discuss. Minuets are renamed *scherzo*, joke.
+- **Op. 76** (1797): expansive late works, including the "Emperor", with variations on his hymn for the Austrian Emperor.
+
+Goethe compared a quartet to hearing four rational people converse.
+
+## Wit
+
+Haydn's humour depends on shared expectations. In the finale of **Op. 33 No. 2**, "The Joke", the rondo theme's four phrases are separated by rests at the end. The piece seems over; a pause; then the first phrase again, very softly, and silence. Listeners laugh because they do not know whether to clap. The joke works by showing that an *opening* phrase, played alone, can serve as an ending.
+
+The "Surprise" chord in **Symphony No. 94** is the best-known example, but subtler ones are everywhere: a recapitulation in the wrong key, a theme that starts with a cadence, a **false reprise**.
+
+@ meter=2/4 tempo=72
+C4e C4e E4e E4e | G4e G4e E4q | F4e F4e D4e D4e | B3e B3e G3q
+^ The theme of the Andante in Symphony No. 94: as simple as a nursery song, to prepare for the shock.
+
+## Symphonies
+
+Haydn composed over 100. Three phases reward study.
+
+**Early and middle.** Around 1770 comes a group of intense works in minor keys, often labelled ***Sturm und Drang*** ("storm and stress") after a later literary movement. **No. 45**, the "Farewell" (1772), is in F♯ minor. In its last movement the players finish one by one, blow out their candles and leave until only two violins remain, a hint that the prince's musicians wished to go home to their wives.
+
+**Paris** (Nos. 82–87, 1785–86): commissioned for an orchestra much larger than his own.
+
+**London** (Nos. 93–104, 1791–95). After Nikolaus's death the violinist and impresario **Johann Peter Salomon** arrived: "I am Salomon from London and have come to fetch you." Two visits brought fame, wealth and an Oxford doctorate. The late symphonies address a large paying public, and combine tunes anyone can hum with development that connoisseurs admire.
+
+## Monothematic exposition
+
+In a textbook sonata form a new theme announces the new key. Haydn often brings back the *first* theme in the dominant instead. In **No. 104** the opening theme, eight bars of almost hymn-like calm, returns as the secondary theme. This **monothematic exposition** shows that the form is a drama of *keys*: the same melody sounds different because its place in the tonal scheme has changed.
+
+@ meter=4/4 key=D tempo=116
+D5h F#5q A5q | A5q G5q F#5q E5q | D5q D5q D5q E5q | F#5h E5h
+^ In the manner of a Haydn Allegro theme: square and singable, made of parts that can be taken to pieces. (Illustration.)
+
+## *The Creation*
+
+Hearing Handel's oratorios in Westminster Abbey moved him deeply. ***The Creation*** (1798), published with both German and English texts, opens with a "Representation of Chaos": clouded C minor, cadences evaded, phrases that do not arrive. The chorus whispers "And God said: let there be light, and there was light", and on *light* the full orchestra blazes in C major. At the first performance the audience could not continue for several minutes.
+
+In 1808, a year before his death, he was carried into a performance in his honour. At the great chord he pointed upward and said: "It came from there."
+
+T string quartet :: the ensemble of two violins, viola and cello, and the genre written for it
+T monothematic exposition :: a sonata exposition that uses the first theme again in the new key
+T false reprise :: a deceptive return of the main theme before the real recapitulation
+T Sturm und Drang :: an agitated minor-key style of around 1770
+T Esterházy :: the princely family that employed Haydn
+T Salomon :: the impresario who brought Haydn to London
+T scherzo :: "joke"; the quick movement that replaced the minuet
+
+L Haydn, *String Quartet* Op. 20 No. 5, first movement and finale | 1772 | F minor gravity; a double fugue
+L Haydn, *String Quartet* Op. 33 No. 2, finale | 1781 | the disappearing ending
+L Haydn, *Symphony No. 45*, "Farewell" | 1772 | players leave one at a time
+L Haydn, *Symphony No. 88*, finale | 1787 | a rondo theme and a canon
+L Haydn, *Symphony No. 104*, first movement | 1795 | one theme in two keys
+L Haydn, *The Creation*, "Chaos" to "Let there be light" | 1798 | evaded cadences, then C major
+
+? Haydn explained his originality by…
++ his isolation at the Esterházy court
+- his studies in Italy
+- his rivalry with Beethoven
+- his training at Mannheim
+? What is the joke at the end of Op. 33 No. 2?
++ The opening phrase, separated by silences, serves as the ending
+- The cellist plays wrong notes
+- The players leave the stage
+- A sudden loud chord
+? What does a monothematic exposition demonstrate?
++ That key contrast, more than thematic contrast, drives sonata form
+- That Haydn lacked ideas
+- That the development can be omitted
+- That binary form was obsolete
+? The "Representation of Chaos" suggests formlessness chiefly by…
++ evading expected cadences
+- using random notes
+- omitting strings
+- unmeasured rhythm
+? The London Symphonies were written for…
++ public concerts organised by Salomon
+- the Esterházy chapel
+- the Paris Opéra
+- the Emperor's private quartet
+
+% Choose one finale by Haydn and explain, in 400 words, three moments of wit. For each, say what the listener expects, why, and what happens instead.
+
+
+# h2-mozart1
+
+## A prodigy at work
+
+**Wolfgang Amadeus Mozart** (1756–1791) toured Europe from the age of six with his sister **Maria Anna** ("Nannerl"), herself a brilliant keyboard player whose public career ended when she reached marriageable age. Their father, **Leopold**, author of an important violin treatise, managed everything. The travels gave Wolfgang fluent command of every style: J. C. Bach in London, symphonies in Paris and Mannheim, opera in Italy, counterpoint in Bologna.
+
+Unhappy as a servant of the archbishop of Salzburg, he broke free in 1781 and settled in Vienna as one of the first major composers to live mainly by freelance work: teaching, publishing, performing, commissions. He earned well and spent more. The picture of a pauper's grave is a myth; he had an ordinary burial under the regulations of the day.
+
+## Many voices in one theme
+
+Where Haydn builds from a motive, Mozart tends to lay out a wealth of contrasted ideas. The first movement of the **Piano Sonata in F, K. 332** passes in forty bars through a singing minuet, a learned-style imitation, a hunting-horn call, and a stormy D-minor passage. Listeners of 1783 recognised each as a **topic**, a reference to a known social kind of music. Sonata form became a way of making characters meet.
+
+## The piano concerto
+
+Mozart's greatest instrumental achievement is probably the series of some seventeen piano concertos written in Vienna, many for his own subscription concerts. The first movement fuses Baroque ritornello with sonata form:
+
+| Section | Function |
+| Orchestral exposition | presents several themes, mostly in the tonic |
+| Solo exposition | the piano enters, often with a new idea, and moves to the dominant |
+| Development | free exchange |
+| Recapitulation | brings together themes from both expositions |
+| Cadenza and coda | soloist's improvisation on a ⁶₄ chord, then the orchestra closes |
+
+The relation between piano and orchestra is that of an opera singer to the ensemble. In the **D-minor Concerto, K. 466**, the orchestra begins with throbbing syncopation, all mood and no tune. When the piano finally enters, it does not take up this material; it sings something alone, a new recitative-like theme. Self and world are different from the start. In the slow movement of the **C-major Concerto, K. 467**, muted strings pulse in triplets under a melody of irregular phrase lengths (three bars, three, then five or more), so long and seamless that listeners rarely notice the asymmetry.
+
+@ meter=4/4 key=F tempo=60
+C5h. F5q | A5q. C5e C5h | C5h B4h
+^ The wide leaps of a Mozart Andante melody. (Illustration in the style of K. 467.)
+
+His wind writing was new: flutes, oboes, clarinets, bassoons and horns converse with the soloist as equals.
+
+## Quartets for Haydn
+
+Mozart dedicated six quartets (1782–85) to Haydn, calling them the fruit of long and laborious effort. Haydn told Leopold: "Before God and as an honest man I tell you that your son is the greatest composer known to me." The last of the set, **K. 465**, is called the **"Dissonance"**. Its slow introduction, over a pulsing C in the cello, brings in A♭, E♭, G and then A♮ against the just-heard A♭, so that no key can settle. The C-major Allegro that follows sounds like sunlight.
+
+The string *quintets* with two violas, K. 515 in C and K. 516 in G minor, are among his deepest works, and the **Clarinet Quintet**, K. 581, written for Anton Stadler, among his most serene.
+
+## The last symphonies
+
+In the summer of 1788, within about two months, he wrote three symphonies, each a world:
+
+- **No. 39 in E♭**: warm, with clarinets in place of oboes;
+- **No. 40 in G minor**: an accompaniment begins alone, a restless theme enters on the upbeat, and the development breaks its first three notes into ever smaller pieces. The finale's development opens by touching eleven of the twelve pitch classes; only the tonic G is missing;
+- **No. 41 in C, "Jupiter"**: festive trumpets and drums. The finale combines five short motives, first presented separately in sonata form. In the coda they sound together in quintuple invertible counterpoint.
+
+@ meter=4/4 tempo=138
+C5w | D5w | F5w | E5w
+^ The four-note motto of the "Jupiter" finale, an old church-music formula.
+
+@ key=B♭ nobar tempo=190
+Eb5e D5e D5q Eb5e D5e D5q Eb5e D5e D5q Bb5q
+^ The opening of No. 40: a sigh repeated until it becomes agitation.
+
+T topic :: a musical reference to a recognised style, such as hunt, march or learned counterpoint
+T double-exposition form :: the first-movement form of the Classical concerto
+T cadenza :: an improvised or written solo passage near the end of a concerto movement
+T Köchel (K.) number :: the catalogue number of a work by Mozart
+T slow introduction :: a slow opening section before a sonata-form Allegro
+T Nannerl Mozart :: Wolfgang's elder sister, a prodigy whose public career was cut short
+
+L Mozart, *Piano Sonata in F*, K. 332, first movement | 1783 | count the topics
+L Mozart, *Piano Concerto No. 20 in D minor*, K. 466 | 1785 | how the piano first enters
+L Mozart, *Piano Concerto No. 21 in C*, K. 467, Andante | 1785 | irregular phrases over steady triplets
+L Mozart, *String Quartet in C*, K. 465, introduction | 1785 | A♭ against A♮
+L Mozart, *String Quintet in G minor*, K. 516 | 1787 | a slow introduction to the finale
+L Mozart, *Symphony No. 41*, finale | 1788 | five motives combined in the coda
+
+? In a Mozart concerto, the opening orchestral section usually…
++ stays mainly in the tonic
+- modulates to the dominant and stays there
+- contains the cadenza
+- is played by the soloist alone
+? The nickname "Dissonance" refers to…
++ the slow introduction of K. 465
+- the finale of K. 551
+- an error in the first edition
+- the minuet of K. 516
+? What is remarkable about the "Jupiter" finale's coda?
++ Five motives are combined in invertible counterpoint
+- It introduces a chorus
+- It ends in the minor
+- It is improvised
+? A musical "topic" is…
++ a recognisable style that carries associations
+- the first theme of a sonata
+- a written title
+- the key of a movement
+? What changed for Mozart in 1781?
++ He left Salzburg service to work independently in Vienna
+- He became court composer in London
+- He stopped performing
+- He began studying with Haydn at Eszterháza
+
+% Take the first forty bars of K. 332. Label each topic you hear and, in 400 words, argue whether the movement is unified or a collection of contrasts.
+
+
+# h2-mozart2
+
+## Comedy that thinks
+
+In his Italian comic operas with the librettist **Lorenzo Da Ponte** Mozart brought sonata-style drama to the stage. Opera seria had given each character a succession of single affects. Mozart lets people *change* in front of us, and lets several do so at the same time.
+
+## *Le nozze di Figaro* (1786)
+
+Beaumarchais' play had been banned in Vienna for its attack on aristocratic privilege. Da Ponte removed the most explicit speeches; the music kept the politics. In "Se vuol ballare" the servant Figaro sings of his master in a **minuet**, the nobleman's dance: "If you want to dance, my little Count, I'll play the guitar."
+
+Characters are drawn by style. The Countess's "Porgi amor" and "Dove sono" have the breadth of opera seria; Cherubino's breathless "Non so più" cannot keep its phrases together; Susanna's wit appears in ensembles, and only near the end, in "Deh vieni", does she sing alone at length.
+
+**Ensemble** is Mozart's triumph. In the sextet of Act III, Figaro discovers that the woman who was suing to marry him is his mother. Joy, fury and confusion are sung at once, and sonata form governs them: Susanna's entry in a rage falls at the new key, and her understanding comes with the return to the tonic.
+
+The **Act II finale** runs for some twenty minutes without recitative. It begins as a duet and grows to seven voices, each new arrival bringing a twist, a tempo and a key: E♭, B♭, G, C, F, B♭, E♭. Plot and tonal plan close together.
+
+@ meter=3/4 key=F tempo=132
+F4q G4q A4q | Bb4q A4q G4q | A4q Bb4q C5q | C5h.
+^ The minuet step that lies behind "Se vuol ballare". (Illustration.)
+
+In the last scene the Count, exposed, kneels: "Contessa, perdono." Her answer is a phrase of extraordinary simplicity, taken up by everyone in hushed chords. For a moment farce becomes something close to a sacrament.
+
+## *Don Giovanni* (1787)
+
+Written for Prague, where *Figaro* had been a craze, it was labelled *dramma giocoso*. Serious characters (Donna Anna, Don Ottavio), comic (Leporello, Masetto) and mixed (Donna Elvira) share a stage. In the Act I ballroom scene **three orchestras** play simultaneously a minuet in 3/4 for the nobles, a contredanse in 2/4 for the middle rank, and a German dance in 3/8 for the peasants. Social order is heard, and heard to collapse.
+
+The overture's D-minor chords return when the statue of the murdered Commendatore comes to dinner. **Trombones**, reserved for church and the supernatural, sound with him. His line moves in huge, slow steps, like stone walking. Giovanni refuses to repent. Romantic critics cut the cheerful final sextet, preferring to end in hell. Mozart left us with the survivors, who seem somewhat smaller without him.
+
+## *Così fan tutte* (1790)
+
+Two officers bet on the fidelity of their fiancées, and in disguise each woos the other's. The 19th century thought the plot immoral. The music is disturbing because it is sincere where the situation is false: in the farewell trio "Soave sia il vento", for people deceived, deceivers and a cynic, undulating muted violins and a glowing dissonance on "desir" are real beauty.
+
+## German opera
+
+***Die Entführung aus dem Serail*** (1782) was a **Singspiel** for Vienna's national theatre, with fashionable "Turkish" percussion. ***Die Zauberflöte*** (1791), with a text by the actor-manager **Emanuel Schikaneder** for a suburban theatre, combines fairy tale, farce and Masonic ritual. It is an encyclopaedia of styles: Papageno's folk songs; the Queen of the Night's furious coloratura, reaching high F; Sarastro's hymns; a chorale prelude in the manner of Bach for the two armed men; a fugal overture. Three flats, three chords and three ladies signal Masonic number.
+
+It also contains remarks about women and about the Moor Monostatos that productions today must decide how to handle. Pamina, however, passes the trials at Tamino's side and leads him.
+
+## *Requiem*
+
+In July 1791 a messenger commissioned a Requiem for an anonymous patron, in fact Count Walsegg, who planned to pass it off as his own. Mozart died on 5 December, having completed only the opening movement in full and drafted much of the rest. **Constanze Mozart**, in need of the fee, had his pupil **Süssmayr** finish it. The *Lacrimosa* breaks off after eight bars in his hand. Editors have proposed other completions, so check which one you are hearing.
+
+@ meter=12/8 key=F tempo=48
+re F5e E5e re G5e F5e re A5e C#5e re E5e D5e
+^ The sighing violin figure of the *Lacrimosa*, simplified.
+
+## How to listen to an ensemble
+
+1. Read the text and note what each character wants.
+2. Identify each one's melodic style.
+3. Mark the moment when new information arrives, and check whether the key, tempo or texture changes there.
+4. Ask who agrees with whom at the end, and whether the music agrees with them.
+
+T Da Ponte :: the librettist of *Figaro*, *Don Giovanni* and *Così fan tutte*
+T dramma giocoso :: an opera mixing serious and comic characters
+T ensemble finale :: a long, continuous closing scene that accumulates characters
+T Schikaneder :: the librettist, manager and first Papageno of *Die Zauberflöte*
+T Süssmayr :: the pupil who completed Mozart's Requiem
+T coloratura :: rapid, ornamented vocal writing
+
+L Mozart, *Le nozze di Figaro*, Act II finale | 1786 | keys and tempos that follow each arrival
+L Mozart, *Le nozze di Figaro*, "Contessa, perdono" | 1786 | sudden stillness
+L Mozart, *Don Giovanni*, Act I ballroom and Act II statue scene | 1787 | three dances at once; trombones
+L Mozart, *Così fan tutte*, "Soave sia il vento" | 1790 | the chord on "desir"
+L Mozart, *Die Zauberflöte*, "Der Hölle Rache" and "In diesen heil'gen Hallen" | 1791 | extremes of voice and character
+L Mozart, *Requiem*, Introit and Lacrimosa | 1791 | basset horns and the archaic style
+
+? Why does Figaro sing "Se vuol ballare" as a minuet?
++ He mocks the Count by using the aristocracy's dance
+- He is at a ball
+- Minuets were assigned to basses
+- He is imitating the Countess
+? How does the Act II finale of *Figaro* build tension?
++ It adds characters, tempos and keys without recitative
+- It repeats one aria
+- It uses spoken dialogue
+- It gradually reduces the orchestra
+? The three orchestras in *Don Giovanni* represent…
++ social classes with their dances
+- heaven, earth and hell
+- three acts of the opera
+- three nations
+? Trombones in the statue scene suggest…
++ the supernatural and the sacred
+- a hunting party
+- a military parade
+- comic relief
+? Who completed the Requiem most familiar in concert halls?
++ Süssmayr
+- Salieri
+- Haydn
+- Count Walsegg
+
+% Choose one ensemble from *Figaro* and write 500 words on how the musical form follows the shifting knowledge of the characters. Cite bar numbers or timings.

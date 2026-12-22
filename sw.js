@@ -1,30 +1,57 @@
-// Offline support: app shell cached on install; samples & fonts cached at runtime.
-const VERSION = 'v7';
+// Offline support. The app itself is cached on install and refreshed from the network whenever
+// there is one; the piano samples are cached separately, so an update does not download them again.
+const VERSION = 'v8';
+const APP = 'shell-' + VERSION;
+const SAMPLES = 'samples-1';
+const TIMEOUT = 4000; // on a poor connection, stop waiting and use the cached copy
+
+const list = (dir, ext, names) => names.split(' ').map((n) => `${dir}/${n}.${ext}`);
 const SHELL = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png',
-  'fonts/Bravura.woff2', 'fonts/OldStandard-Regular.woff2', 'fonts/OldStandard-Italic.woff2', 'fonts/OldStandard-Bold.woff2',
-  'js/engrave.js', 'js/syllables.js', 'js/curriculum.js', 'js/exercises/progressive.js', 'js/entry.js', 'js/tunes.js', 'js/lesson.js', 'js/lessons.js', 'js/lessons-rudiments.js', 'js/lessons-functional.js', 'js/lessons-jazz.js', 'js/exercises/jazz.js', 'js/history.js', 'js/history-1.js', 'js/history-2.js', 'js/history-3.js', 'js/exercises/histreview.js', 'js/curriculum-page.js',
-  'js/exercises/harmony.js', 'js/exercises/harmonize.js', 'js/exercises/earplay.js', 'js/exercises/voicing.js', 'js/exercises/form.js', 'js/exercises/intonation.js', 'js/exercises/errors.js',
-  'js/app.js', 'js/ui.js', 'js/audio.js', 'js/storage.js', 'js/theory.js', 'js/staff.js', 'js/keyboard.js', 'js/melody.js', 'js/pitch.js', 'js/rhythm.js',
-  'js/exercises/common.js', 'js/exercises/degrees.js', 'js/exercises/intervals.js', 'js/exercises/chords.js', 'js/exercises/scales.js',
-  'js/exercises/progressions.js', 'js/exercises/notenames.js', 'js/exercises/pitchdiff.js', 'js/exercises/dictation.js',
-  'js/exercises/singing.js', 'js/exercises/rhythmdict.js', 'js/exercises/rhythmtap.js', 'js/exercises/tools.js',
+  ...list('fonts', 'woff2', 'Bravura OldStandard-Regular OldStandard-Italic OldStandard-Bold'),
+  ...list('js', 'js', 'app audio content course-pages courses curriculum engrave entry keyboard lesson lessons-functional lessons-jazz lessons-rudiments lessons levels melody pitch rhythm staff storage syllables themes theory today tunes ui'),
+  ...list('js/exercises', 'js', 'chords common counterpoint degrees dictation earplay errors form harmonize harmony histreview intervals intonation jazz notenames pitchdiff progressions progressive rhythmdict rhythmtap scales singing themes tools voicing written'),
+  ...list('content', 'txt', 'h1 h2 h3 h4 h5 h6 t1 t2 t3 t4 t5 t6 m1 m2'),
 ];
+const PIANO = list('audio/piano', 'mp3', 'A1 A2 A3 A4 A5 A6 C1 C2 C3 C4 C5 C6 C7 Ds1 Ds2 Ds3 Ds4 Ds5 Ds6 Ds7 Fs1 Fs2 Fs3 Fs4 Fs5 Fs6');
+
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open('shell-' + VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(APP).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
+
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith('shell-') && k !== 'shell-' + VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  const keep = [APP, SAMPLES];
+  e.waitUntil(caches.keys()
+    .then((keys) => Promise.all(keys.filter((k) => !keep.includes(k)).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()));
 });
+
+// The page asks for this once it has settled, so the 5 MB of samples never delay the first visit.
+self.addEventListener('message', (e) => {
+  if (e.data !== 'cache-samples') return;
+  e.waitUntil(caches.open(SAMPLES).then(async (c) => {
+    for (const f of PIANO) if (!(await c.match(f))) await c.add(f).catch(() => {});
+  }));
+});
+
+const store = (name, req, res) => {
+  if (res.ok && res.status === 200) { const copy = res.clone(); caches.open(name).then((c) => c.put(req, copy)).catch(() => {}); }
+  return res;
+};
+
+async function networkFirst(req) {
+  const cached = await caches.match(req, { ignoreSearch: true });
+  const net = fetch(req).then((r) => store(APP, req, r));
+  if (!cached) return net;
+  const late = new Promise((ok) => setTimeout(() => ok(cached), TIMEOUT));
+  // a server error is as useless as no network at all
+  return Promise.race([net.then((r) => (r.ok ? r : cached)).catch(() => cached), late]);
+}
+
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET') return;
-  if (url.origin === location.origin) {
-    // network-first for the app itself so updates arrive; fall back to cache offline
-    e.respondWith(fetch(e.request).then((r) => {
-      const copy = r.clone(); caches.open('shell-' + VERSION).then((c) => c.put(e.request, copy)); return r;
-    }).catch(() => caches.match(e.request, { ignoreSearch: true })));
-  } else if (/tonejs\.github\.io|fonts\.(googleapis|gstatic)\.com/.test(url.host)) {
-    e.respondWith(caches.open('assets').then((c) => c.match(e.request).then((hit) => hit || fetch(e.request).then((r) => { if (r.ok || r.type === 'opaque') c.put(e.request, r.clone()); return r; }))));
-  }
+  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (url.pathname.includes('/audio/')) {
+    e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((r) => store(SAMPLES, e.request, r))));
+  } else e.respondWith(networkFirst(e.request));
 });

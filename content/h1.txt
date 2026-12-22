@@ -1,0 +1,1734 @@
+# hist-intro
+
+## Why history matters to musicians
+
+Every score you play was written within a tradition: its forms, harmonies, instruments and performance practices made sense to its first listeners. Music history gives you the context to play, analyse and listen with understanding — to know why a Bach suite has dances in it, why Beethoven’s Ninth shocked its audience, or why a Debussy prelude avoids a cadence.
+
+## The periods at a glance
+
+| Period | Approx. dates | Key traits | Representative figures
+| Antiquity | to c. 500 | theory of intervals, modes, ethos; little surviving music | Pythagoras, Aristoxenus, Boethius
+| Middle Ages | c. 500–1400 | chant, notation, troubadours, organum, motet, ars nova | Hildegard, Léonin, Pérotin, Machaut
+| Renaissance | c. 1400–1600 | smooth imitative polyphony, the mass and motet, madrigal, printing | Du Fay, Josquin, Palestrina, Byrd, Lassus
+| Baroque | c. 1600–1750 | basso continuo, opera, tonal harmony, concerto, fugue | Monteverdi, Lully, Purcell, Vivaldi, Bach, Handel
+| Classical | c. 1750–1820 | periodic phrasing, sonata form, symphony, string quartet | Haydn, Mozart, Beethoven
+| Romantic | c. 1820–1900 | expression, virtuosity, program music, nationalism, expanded harmony | Schubert, Chopin, Wagner, Verdi, Brahms
+| Modern | c. 1890–1945 | impressionism, atonality, twelve-tone, neoclassicism, folk sources | Debussy, Schoenberg, Stravinsky, Bartók
+| Since 1945 | 1945–today | serialism, chance, electronic music, minimalism, pluralism | Messiaen, Cage, Ligeti, Reich, Saariaho
+^ Period labels are conveniences invented afterwards; styles overlap, and dates differ by country.
+
+## How to study a work
+
+1. **Listen first**, several times, with and without the score.
+2. **Place it**: who wrote it, when, where, for whom, for what occasion?
+3. **Genre and form**: what kind of piece is it, and how is it organised?
+4. **Style**: melody, harmony, rhythm, texture, timbre, text-setting — what is typical of its time, and what is new?
+5. **Reception**: how was it received, and how has its meaning changed since?
+
+## Sources and the canon
+
+Historians work from manuscripts, prints, treatises, letters, iconography and recordings. The “canon” of great works is itself historical: it was largely formed in the 19th century and has been widened in recent decades to include women composers, composers of colour, and musics outside the European concert tradition. This course includes both the traditional canon and those wider voices.
+
+> Keep a listening journal: for each work on the listening lists, write the date, the genre, three features you heard and one question.
+
+? Which period saw the rise of basso continuo and the invention of opera?
+- Renaissance
++ Baroque
+- Classical
+- Romantic
+= Opera and basso continuo both appear around 1600, at the start of the Baroque.
+? Roughly when did the Classical period flourish?
+- 1600–1700
++ 1750–1820
+- 1820–1900
+- 1890–1945
+= Haydn, Mozart and early Beethoven define c. 1750–1820.
+? Period labels such as “Baroque” are best understood as…
+- exact dates agreed by composers
++ later conveniences that simplify overlapping styles
+- names composers gave their own music
+- legal categories
+= They were applied afterwards; real stylistic change is gradual and uneven.
+
+
+# h1-ancient
+
+## Evidence for vanished sound
+
+How do we study music that left almost no notation? Historians of antiquity combine four kinds of evidence: **surviving instruments**, **images** of performers, **writings about music**, and the few fragments of **notated music**. Each has limits. An instrument shows possible pitches but not melodies; a vase painting may show an ideal rather than a real event; a philosopher may describe the music he wished people would play.
+
+The oldest known instruments are bone and ivory flutes from caves in southern Germany, about 40,000 years old. The first abundant evidence comes from **Mesopotamia**. Lyres and harps from the royal tombs at Ur (c. 2500 BCE) survive with their inlaid decoration, and texts name genres, performers and even tunings. **Enheduanna**, high priestess at Ur around 2300 BCE, composed hymns to the moon god and to Inanna, and is the earliest author, and the earliest composer, whose name we know. Babylonian clay tablets from about 1800 BCE describe how to tune a string instrument by alternating fourths and fifths, which yields seven diatonic scales comparable to those on the white keys of the piano.
+
+The **Hurrian songs**, tablets found at Ugarit on the Syrian coast (c. 1400–1250 BCE), include a nearly complete hymn to the goddess Nikkal. Scholars agree that it is notated music, but its interval names have been transcribed in very different ways, so every modern performance is one hypothesis among several.
+
+## Music in Greek life
+
+For the Greeks *mousikē* covered poetry, melody and dance together. Epic and lyric poetry were sung. Two instruments carried opposite associations: the **lyre** (and its larger professional relative, the **kithara**) belonged to Apollo, education and measured song; the **aulos**, a pair of reed pipes played together, belonged to Dionysus, drama and ecstatic worship. Professional competition flourished: the Pythian Games at Delphi included contests for kithara and aulos, and Sakadas of Argos won in 586 BCE with a piece portraying Apollo's fight with a serpent, an early report of instrumental music that tells a story.
+
+Attic tragedy was closer to opera than to spoken theatre: a **chorus** sang and danced odes accompanied by aulos, and actors sang at moments of high emotion. A papyrus fragment preserves a few lines of music for Euripides' *Orestes*, possibly by the playwright himself.
+
+## Thinking about music
+
+Greek writers left two ideas that shaped European thought for two thousand years. The first is that **music is number**. Tradition credited **Pythagoras** (6th century BCE) with finding that the simplest string-length ratios give the purest consonances: 2:1 the octave, 3:2 the fifth, 4:3 the fourth. If number governs both sound and planets, the cosmos itself is a kind of harmony, the "music of the spheres" described in Plato's *Timaeus*.
+
+The second is **ethos**: the belief that music forms character. In the *Republic* Plato would admit only the Dorian and Phrygian *harmoniai*, which encourage courage and temperance, and would banish those he considered soft or mournful. **Aristotle**, more generous, allowed music for amusement and release as well as education. Debates over whether some music corrupts the young have used Plato's arguments ever since.
+
+**Aristoxenus** (4th century BCE), a pupil of Aristotle, objected to pure number-theory. The judge of music, he argued, is the trained **ear**, and the unit of analysis is the way a melody moves. His system builds scales from the **tetrachord**, four notes spanning a perfect fourth. The outer notes are fixed; the two inner notes move, giving three *genera*:
+
+| Genus | Intervals (from the top down) | Character described by ancient writers |
+| Diatonic | tone, tone, semitone | natural, vigorous |
+| Chromatic | minor third, semitone, semitone | sweet, plaintive |
+| Enharmonic | major third, quarter tone, quarter tone | noble, difficult |
+
+Tetrachords were joined into a two-octave **Greater Perfect System**, whose octave segments received ethnic names (Dorian, Phrygian, Lydian). Medieval theorists borrowed these names for the church modes but attached them to different scales, so Greek Dorian and medieval Dorian are not the same.
+
+@ nobar tempo=66
+A4q G4q F4q E4h
+^ A diatonic tetrachord: tone, tone, semitone, descending from its upper fixed note.
+
+## The Seikilos epitaph
+
+About forty-five to sixty pieces of Greek music survive, most of them fragments. The complete one is short. A tombstone found near Tralles in Asia Minor, probably from the 1st or 2nd century CE, carries a poem with letters above the words giving pitches and marks showing durations. The text says: while you live, shine; grieve at nothing; life lasts only a little while, and time demands its due. The melody spans exactly one octave, begins with a bold rising fifth, and sets its first word to that leap; each phrase descends as if settling. It is in diatonic genus, in clear rhythm, and it needs no conjecture to sing.
+
+@ meter=6/8 key=D notime tempo=54
+A4e E5q E5q. | C#5e D5e E5e D5q.
+^ The opening of the epitaph in one common modern transcription, simplified in rhythm.
+
+## Rome and the transmission
+
+Roman music took over Greek practice and added brass instruments for army and state, such as the long straight *tuba* and curved *cornu*. No Roman notation survives. What mattered for the future was a set of books. As the western Empire dissolved, scholars compressed ancient learning into the seven **liberal arts**. Music sat in the mathematical **quadrivium** beside arithmetic, geometry and astronomy, apart from the verbal *trivium*. **Boethius** and **Martianus Capella** passed this scheme to the monasteries. One result is that, for a medieval scholar, a *musicus* was someone who understood ratios, and a mere performer ranked below.
+
+T ethos :: the Greek belief that music affects character and behaviour
+T tetrachord :: four notes spanning a perfect fourth, the building block of Greek scales
+T aulos :: a pair of reed pipes associated with Dionysus and drama
+T kithara :: the large professional lyre used in Greek competitions
+T quadrivium :: the four mathematical liberal arts: arithmetic, geometry, astronomy and music
+T Aristoxenus :: the theorist who held that the trained ear, not ratio, judges music
+T Enheduanna :: a Mesopotamian priestess and hymn writer, the earliest composer known by name
+
+L *Epitaph of Seikilos* | 1st–2nd c. CE | the rising fifth on the first word, and the descent of each phrase
+L Mesomedes, *Hymn to the Muse* | 2nd c. CE | a composer known by name, at the court of Hadrian
+L *Hurrian Hymn No. 6* (compare two reconstructions) | c. 1400 BCE | how far the transcriptions differ from each other
+L Euripides, *Orestes* fragment (reconstruction) | 5th c. BCE | short agitated rhythms suited to the text
+
+? Why do modern recordings of the Hurrian hymn sound so different from each other?
++ Its interval notation can be interpreted in several ways
+- The tablet has been lost
+- Different hymns share one title
+- It has words but no musical signs
+= The tablet clearly contains music, but scholars disagree about how its interval terms should be realised.
+? In Plato's *Republic*, which *harmoniai* are allowed because they strengthen character?
++ Dorian and Phrygian
+- Lydian and Mixolydian
+- Ionian and Aeolian
+- All of them
+= He rejects the others as mournful or soft.
+? How did Aristoxenus differ from the Pythagoreans?
++ He judged intervals by the trained ear rather than by numerical ratio
+- He denied that scales exist
+- He preferred the aulos to the kithara
+- He invented staff notation
+? In the diatonic genus, the tetrachord descends by…
++ tone, tone, semitone
+- semitone, semitone, minor third
+- quarter tone, quarter tone, major third
+- three equal steps
+? In the medieval scheme of the liberal arts, music was grouped with…
++ arithmetic, geometry and astronomy
+- grammar, rhetoric and logic
+- painting and sculpture
+- medicine and law
+
+% In 300–400 words, compare Plato's argument about music and character with one modern argument that a kind of music is harmful or beneficial. What assumptions do they share, and what evidence would settle the matter?
+
+
+# hist-antiquity
+
+## Greek inheritance
+
+Almost no ancient Greek music survives (the *Epitaph of Seikilos*, c. 1st century CE, is a rare complete song), but Greek **theory** shaped European thought for two millennia. **Pythagoras** linked consonant intervals to simple ratios (octave 2:1, fifth 3:2, fourth 4:3); the doctrine of **ethos** held that modes affect character; **Boethius** (c. 480–524) transmitted this learning to the Middle Ages in *De institutione musica*, dividing music into *musica mundana* (of the spheres), *humana* (of body and soul) and *instrumentalis* (sounding music).
+
+## Plainchant and the liturgy
+
+**Plainchant** (Gregorian chant) is the monophonic, unaccompanied singing of Latin liturgical texts. It was codified in the Frankish empire in the 8th–9th centuries and attributed in legend to Pope Gregory I. Chant is heard in two main services:
+
+| Service | Parts | Notes
+| The **Mass**: Ordinary (same text every day) | Kyrie, Gloria, Credo, Sanctus, Agnus Dei | later the basis of polyphonic Mass settings
+| The **Mass**: Proper (text changes with the day) | Introit, Gradual, Alleluia, Offertory, Communion | Graduals and Alleluias are the most elaborate (melismatic)
+| The **Office** (Divine Office) | eight daily services: Matins, Lauds … Vespers, Compline | psalms with antiphons, hymns, responsories
+
+Text-setting styles: **syllabic** (one note per syllable), **neumatic** (a few notes per syllable) and **melismatic** (many notes on one syllable). Forms include **psalmody** (recitation on a reciting tone), **antiphonal** (alternating choirs) and **responsorial** (soloist and choir) singing. Additions to chant — **tropes** and **sequences** — became a creative outlet; the *Dies irae* sequence is the most famous.
+
+@ nobar tempo=76
+F4q:Di- E4q:es F4q:i- D4q:rae E4q:di- C4q:es D4q:il- D4h:la
+^ The opening of the sequence *Dies irae* (Day of Wrath), later quoted by Berlioz, Liszt, Rachmaninoff and countless film scores.
+
+## Notation and Guido
+
+Chant was first written with **neumes** — signs above the text showing melodic shape — as reminders for singers who knew the melodies. Heighted neumes, then lines, gave pitch. **Guido of Arezzo** (c. 991–after 1033) promoted the **staff** with letter clefs and taught sight-singing with the syllables **ut re mi fa sol la**, taken from the hymn *Ut queant laxis*, and the overlapping six-note **hexachords** — the ancestor of today’s solfège.
+
+## The church modes
+
+| Mode | Name | Final | Type
+| 1 | Dorian | D | authentic
+| 2 | Hypodorian | D | plagal
+| 3 | Phrygian | E | authentic
+| 4 | Hypophrygian | E | plagal
+| 5 | Lydian | F | authentic
+| 6 | Hypolydian | F | plagal
+| 7 | Mixolydian | G | authentic
+| 8 | Hypomixolydian | G | plagal
+^ Authentic modes range an octave above the final; plagal modes lie a fourth lower. Each also has a reciting tone (tenor).
+
+## Hildegard of Bingen
+
+**Hildegard of Bingen** (1098–1179), abbess, visionary, scientist and composer, wrote some 70 chants of unusually wide range and soaring melismas, collected as the *Symphonia*, and the morality play *Ordo virtutum*, the earliest surviving music drama not tied to the liturgy.
+
+L *Epitaph of Seikilos* | c. 1st c. CE | a complete ancient Greek song
+L Gregorian chant: *Viderunt omnes* (Gradual for Christmas) | chant tradition | melismatic solo–choir alternation
+L Sequence *Victimae paschali laudes* | 11th c. | paired verses
+L Hildegard, *Ordo virtutum*; *O virtus Sapientiae* | 12th c. | wide range, ecstatic melismas
+
+? Which part of the Mass keeps the same text every day?
+- The Proper
++ The Ordinary
+- The Office
+- The Gradual
+= The Ordinary (Kyrie, Gloria, Credo, Sanctus, Agnus Dei) is fixed; the Proper changes.
+? A setting with many notes on a single syllable is…
+- syllabic
+- neumatic
++ melismatic
+- antiphonal
+? Guido of Arezzo is associated with…
+- the invention of opera
++ the staff and the solmization syllables ut–re–mi
+- the first printed music
+- isorhythm
+? The final of the Phrygian mode is…
+- D
++ E
+- F
+- G
+? Who transmitted Greek music theory to the Middle Ages in *De institutione musica*?
+- Pythagoras
++ Boethius
+- Hildegard
+- Franco of Cologne
+
+
+# h1-liturgy
+
+## Why the Church needed song
+
+Early Christians inherited from Jewish practice the reading of scripture and the singing of psalms. By the 4th century, once Christianity was legal in the Roman Empire, monks in Egypt and Palestine were singing psalms around the clock, and congregations gathered in large basilicas where a sung text carried better than a spoken one. Church leaders were uneasy about the pleasure of music. **Augustine** confessed that he sometimes felt more moved by the singing than by what was sung, and judged that he had then sinned; yet he concluded that song helps weaker spirits toward devotion.
+
+## Many chants, then one
+
+There was no single early chant. Regions developed their own **rites**: Byzantine in the East, and in the West **Old Roman**, **Ambrosian** (Milan, where it is still used), **Gallican** (Gaul) and **Mozarabic** (Spain). Unification was political. In 754 Pope Stephen II visited the Frankish king **Pippin** with his singers; Pippin and his son **Charlemagne** then imposed the Roman rite across their lands to bind them together. Northern singers absorbed Roman melodies and probably reshaped them. The mixture, written down in Frankish manuscripts from the 9th century on, is what we call **Gregorian chant**. The story that the Holy Spirit, as a dove, dictated it to Pope Gregory I gave this new repertory the authority of age.
+
+## A day and a year in song
+
+Religious communities sang the **Office** at eight fixed hours, completing all 150 psalms every week, and celebrated **Mass** daily. Two cycles governed the texts. The *Proper of the Time* follows the life of Christ, from Advent through Christmas, Lent and Easter to Pentecost and the Sundays after; the *Proper of the Saints* honours individual saints on fixed dates.
+
+| Mass item | Ordinary or Proper | Sung how |
+| Introit | Proper | choir, antiphon with psalm verse, during the entrance |
+| Kyrie | Ordinary | Greek text, threefold petitions |
+| Gloria | Ordinary | syllabic to neumatic; omitted in Advent and Lent |
+| Gradual | Proper | soloist and choir, highly melismatic |
+| Alleluia (Tract in Lent) | Proper | long melisma, the *jubilus*, on the final syllable |
+| Credo | Ordinary | syllabic, the longest text |
+| Offertory | Proper | melismatic |
+| Sanctus | Ordinary | before the consecration |
+| Agnus Dei | Ordinary | three petitions |
+| Communion | Proper | short, antiphonal origin |
+
+## How chant is made
+
+A **psalm tone** is a formula for chanting any psalm verse: an opening *intonation*, the *reciting tone* or tenor, a bend at mid-verse (*mediant*), the tenor again, and a closing *termination*. There is one for each mode. Because psalms vary in length, the formula stretches to fit: an unlimited number of syllables can sit on the tenor.
+
+@ nobar tempo=100
+F4e:in- G4e:to- A4e:na- A4e:tion A4e:ten- A4e:or A4q:_ Bb4e:me- A4q:diant A4e:ten- A4e:or A4e:_ G4e:ter- F4e:mi- G4e:na- G4q:tion
+^ The outline of a psalm tone. The repeated A is the reciting tone and expands to fit the verse.
+
+More elaborate chants also draw on stock material. Graduals in the same mode often share whole phrases, reused in varying order, a technique called **centonization**. This suggests how singers managed thousands of melodies before notation: they learned a grammar of openings, middles and cadences, and rebuilt each chant around it. Whether the repertory was fixed by memory or partly recomposed at each performance remains one of the liveliest debates in the field.
+
+## Adding to the sacred
+
+Once the Roman repertory was fixed, creative energy went into additions. A **trope** adds words, music or both to an existing chant, commenting on it as a gloss comments on scripture. A **sequence** began as extra text for the long Alleluia melisma. The monk **Notker Balbulus** of St Gall (9th century) says that he struggled as a boy to remember these long melodies, and was delighted when a visiting monk showed him words fitted to them, one syllable to a note. Sequences became independent pieces built of paired versicles: a, bb, cc, dd and so on. By the 12th century, in the hands of **Adam of St Victor**, they were rhymed and regular in metre. The Council of Trent later removed all but four; *Dies irae* and *Victimae paschali laudes* were among those kept.
+
+## Drama in the sanctuary
+
+One Easter trope, *Quem quaeritis in sepulchro* ("Whom do you seek in the tomb?"), is a tiny dialogue between the angel and the women at the grave. Sung by different voices with simple actions, it grew into **liturgical drama**, and from there into longer plays such as the 12th–13th-century *Play of Daniel* from Beauvais, with processions, instruments and comedy.
+
+## Hildegard as a case study
+
+**Hildegard of Bingen**'s melodies stand apart. Compare one with an ordinary antiphon: hers may span a twelfth or more, leap a fifth and then a fourth to reach the octave in two bounds, and circle around a few motives that she varies ceaselessly. In *Ordo virtutum* sixteen Virtues sing for the soul, Anima; the Devil can only shout, for he has no music. She described herself as untaught and her songs as divine revelation, a claim that also protected a woman who was teaching doctrine in public.
+
+> Sing the psalm-tone outline above on "la", then fit an English sentence of any length to it. You will feel at once why the formula works.
+
+T Office :: the daily round of eight prayer services in which the psalms are sung
+T jubilus :: the long melisma on the last syllable of "Alleluia"
+T centonization :: building chants from a shared stock of melodic formulas
+T trope :: words or music added to an existing chant
+T sequence :: a chant in paired verses that grew out of the Alleluia
+T reciting tone :: the repeated pitch on which most of a psalm verse is chanted
+T Mozarabic chant :: the chant of the old Spanish rite
+T liturgical drama :: a sacred story sung in dialogue within or beside a service
+
+L Introit *Puer natus est nobis* (Christmas Day) | chant tradition | the joyful rising fifth at the opening
+L Alleluia *Pascha nostrum* | chant tradition | the jubilus, then the soloist's verse
+L Wipo of Burgundy (attributed), *Victimae paschali laudes* | 11th c. | paired phrases, dialogue with Mary Magdalene
+L Hildegard, *Ordo virtutum*, closing scene | c. 1151 | wide leaps; the Devil speaks and never sings
+L *Play of Daniel* (Beauvais) | 12th–13th c. | processional songs called conductus
+
+? What political aim lay behind the spread of Roman chant north of the Alps?
++ The Carolingian kings wanted a uniform rite to unite their lands
+- The Pope wanted to end monasticism
+- Printers needed a standard edition
+- Byzantium demanded it
+? Which Mass item contains the *jubilus*?
++ Alleluia
+- Kyrie
+- Credo
+- Agnus Dei
+? A psalm tone can fit a verse of any length because…
++ the reciting tone can be repeated as often as needed
+- verses are cut to fit
+- each verse has its own melody
+- the choir improvises freely
+? What do we learn from Notker's account of the sequence?
++ Words were set to long melismas as an aid to memory
+- Sequences were first played on the organ
+- Sequences were banned at St Gall
+- He invented the staff
+? In Hildegard's *Ordo virtutum*, how is the Devil marked out?
++ He does not sing
+- He sings the lowest notes
+- He sings in German
+- He sings only melismas
+
+% Choose one Gradual and one hymn and describe, in 300 words, how the job each performs in the service (who sings, when, for how long) explains its musical style.
+
+
+# h1-theory
+
+## Reading the first notation
+
+The earliest chant books with music date from around 900. Their signs, **neumes**, are drawn above the words. A *virga* marks a relatively high note, a *punctum* a lower one; compound signs show groups, so a *podatus* goes up, a *clivis* down, a *torculus* up and down. They tell you the shape of the gesture and often, in the finest manuscripts from St Gall and Laon, delicate details of rhythm and emphasis. They do not tell you the size of an interval. Such notation presupposes a singer who already knows the melody.
+
+Precision came in stages. Aquitanian scribes placed neumes at measured heights around an imaginary line. Someone then scratched a real line for F, later coloured red, and another for C in yellow. **Guido of Arezzo** extended the idea to a system of lines a third apart, around 1025. He boasted that boys could now sing at sight melodies that they had never heard, and that training which had taken ten years would take one or two. Few inventions have changed music more: a melody could travel without a singer.
+
+## Guido's syllables
+
+Guido noticed that each phrase of the hymn *Ut queant laxis* begins one step higher than the last. Its opening syllables became a sight-singing tool.
+
+@ nobar tempo=88
+C4q:Ut D4q:que- F4e:ant D4e:_ E4q:la- D4h:xis D4q:re- D4e:so- C4e:na- D4e:re E4e:fi- E4h:bris
+^ The first two phrases of *Ut queant laxis*. The phrase openings give ut, re, then mi, fa, sol, la.
+
+The six syllables, the **hexachord**, have one semitone, always between *mi* and *fa*. The hexachord could start on C (*natural*), G (*hard*, with B natural) or F (*soft*, with B flat). To sing beyond six notes you changed hexachord on a shared pitch, a process called **mutation**. The two forms of B were written as a square and a round letter b; from these come our natural, sharp and flat signs. The "Guidonian hand", which places each note on a joint of the fingers, let a teacher point out melodies silently.
+
+## The eight modes
+
+Modes were first a filing system. Singers needed to match each antiphon to the right psalm tone, and so classified it by its **final**, its **range** and its **tenor**. Four finals (D, E, F, G) each have an **authentic** form, ranging mostly above the final, and a **plagal** form, ranging about a fourth below to a fifth above.
+
+| Mode | Final | Range | Tenor |
+| 1 Dorian | D | D–D | A |
+| 2 Hypodorian | D | A–A | F |
+| 3 Phrygian | E | E–E | C |
+| 4 Hypophrygian | E | B–B | A |
+| 5 Lydian | F | F–F | C |
+| 6 Hypolydian | F | C–C | A |
+| 7 Mixolydian | G | G–G | D |
+| 8 Hypomixolydian | G | D–D | C |
+
+The theory was laid over melodies that already existed, so some chants fit badly and were "corrected". In 1547 the Swiss humanist **Heinrich Glarean** added modes on A and C, later called Aeolian and Ionian: a sign that practice was drifting toward minor and major.
+
+## Measuring time
+
+Chant could do without exact rhythm, but polyphony could not. Notre Dame scribes showed rhythm by context: a chain of **ligatures** in the pattern three–two–two signalled the first rhythmic mode. This worked for melismas. It failed for motets, in which each note has its own syllable and ligatures are impossible.
+
+**Franco of Cologne** solved the problem around 1280 by giving each duration a shape: **long**, **breve** and **semibreve**. A long normally contained three breves, a "perfection" that he linked to the Trinity. For the first time the look of a note told you its length, and our own notation still depends on that principle.
+
+The 14th-century **ars nova** made duple division equal to triple. **Philippe de Vitry** and **Jehan des Murs** described levels of division: *modus* (long into breves), *tempus* (breve into semibreves) and *prolation* (semibreve into minims). Each could be perfect (three) or imperfect (two). Four combinations of tempus and prolation correspond roughly to modern meters:
+
+| Sign | Tempus / prolation | Modern equivalent |
+| ⊙ | perfect / major | 9/8 |
+| ○ | perfect / minor | 3/4 |
+| ₵ with dot (dotted half-circle) | imperfect / major | 6/8 |
+| C (half-circle) | imperfect / minor | 2/4 |
+
+The half-circle still appears on our staves as "common time". It never stood for the letter C.
+
+## Musica ficta
+
+Singers were expected to add accidentals that scribes left out, a practice called **musica ficta**. Two reasons were given. *Necessity* meant avoiding a tritone or diminished octave. *Beauty* meant making a sixth major before it opens to an octave, or a third minor before it closes to a unison, so that one voice moves by semitone. Modern editors place their suggestions above the staff; compare two recordings of one piece and you may hear different choices.
+
+T neume :: an early notational sign showing the shape of a melodic gesture
+T hexachord :: six notes with a single semitone, between mi and fa
+T mutation :: changing from one hexachord to another on a shared note
+T ligature :: several notes joined in one sign, used to show rhythmic modes
+T Franconian notation :: the late 13th-century system in which a note's shape gives its duration
+T musica ficta :: accidentals added by performers though not written in the source
+T prolation :: the division of the semibreve into minims
+T plagal mode :: a mode whose range extends about a fourth below its final
+
+L *Ut queant laxis* | chant tradition | each line begins a step higher
+L Kyrie *Cunctipotens genitor* | 10th c. | Dorian: hear the final D and tenor A
+L Introit *Resurrexi* | chant tradition | plagal Phrygian: a quiet Easter in a narrow range
+
+? What could a singer NOT learn from early unheighted neumes?
++ The exact intervals
+- The syllable a note belongs to
+- Whether the melody rises or falls
+- How notes are grouped
+? Where is the semitone in every hexachord?
++ Between mi and fa
+- Between ut and re
+- Between sol and la
+- Between re and mi
+? Why did modal ligature notation fail for motets?
++ Each note needed its own syllable, so ligatures could not be used
+- Motets had no rhythm
+- Motets used only one voice
+- Parchment was too expensive
+? A chant with final D, tenor F and range A to A is in mode…
++ 2 (Hypodorian)
+- 1 (Dorian)
+- 4 (Hypophrygian)
+- 8 (Hypomixolydian)
+? The sign we call "common time" descends from…
++ a half-circle showing imperfect tempus
+- the letter C for "common"
+- Guido's C-line
+- a clef
+
+% Take a short tune you know and write it down using only up, down and same marks above the words. Give it to someone who does not know it. In 200 words, explain what your experiment shows about neumes and oral tradition.
+
+
+# hist-medieval
+
+## Secular monophony
+
+Poet-composers in southern France, the **troubadours** (and women **trobairitz** such as the Comtessa de Dia), sang of *fin’amors* (courtly love) in Occitan from the late 11th century; the northern **trouvères** (e.g. Adam de la Halle) and German **Minnesinger** followed. Their songs survive as melodies without rhythm or accompaniment, so performances today are reconstructions. Bernart de Ventadorn’s *Can vei la lauzeta mover* is a classic.
+
+## Organum: the first polyphony
+
+Polyphony grew from embellishing chant. The 9th-century treatise *Musica enchiriadis* describes **parallel organum**: a second voice (*vox organalis*) shadowing the chant (*vox principalis*) a fourth or fifth below. Later styles freed the added voice: **free organum** (contrary and oblique motion), then **florid (melismatic) organum** of the Aquitanian repertory (St Martial, 12th c.), where many notes of the upper voice sound over each sustained chant note.
+
+@ nobar tempo=70
+[A3D4]q [B3E4]q [C4F4]q [D4G4]q [C4F4]q [B3E4]q [A3D4]h
+^ Illustration: parallel organum at the fourth below a chant-like line.
+
+## Notre Dame polyphony
+
+Around 1160–1250 the cathedral of Notre Dame in Paris produced the *Magnus liber organi*, associated with **Léonin** (two-voice organum) and **Pérotin** (three- and four-voice organum, such as the four-voice *Viderunt omnes*, 1198). Notre Dame composers organised rhythm with the six **rhythmic modes** — repeating patterns of long and short notes — the first systematic rhythmic notation. Sections in which both voices move in modal rhythm are called **discant clausulae**.
+
+| Rhythmic mode | Pattern | Poetic foot
+| 1 | long – short | trochee
+| 2 | short – long | iamb
+| 3 | long. – short – long | dactyl
+| 4 | short – long – long. | anapest
+| 5 | long – long | spondee
+| 6 | short – short – short | tribrach
+
+@ meter=6/8 clef=perc tempo=70
+xq:long xe:short xq xe | xe:short xq:long xe xq
+^ Modes 1 and 2 in modern notation.
+
+## Conductus and motet
+
+The **conductus** set new Latin poetry with all voices in the same rhythm. The **motet** (from French *mot*, word) began when words were added to the upper voices of clausulae: over a chant **tenor** in rhythmic patterns, upper voices sang different texts — sacred and secular, Latin and French — simultaneously. **Franco of Cologne** (*Ars cantus mensurabilis*, c. 1280) codified notation in which a note’s shape shows its duration; the 13th-century style is called **ars antiqua**.
+
+L Bernart de Ventadorn, *Can vei la lauzeta mover* | c. 1170 | strophic troubadour song
+L Comtessa de Dia, *A chantar m’er* | late 12th c. | the only trobairitz song with its melody
+L Aquitanian organum, *Jubilemus, exultemus* | 12th c. | florid upper voice
+L Pérotin, *Viderunt omnes* (organum quadruplum) | 1198 | four voices in rhythmic modes over long tenor notes
+L Motet *Amours mi font / En mai / Flos filius eius* | 13th c. | three texts at once
+L Adam de la Halle, *Jeu de Robin et de Marion* | c. 1280s | trouvère pastoral play with songs
+
+? Which treatise describes parallel organum?
++ *Musica enchiriadis*
+- *Ars nova*
+- *Le nuove musiche*
+- *Traité de l’harmonie*
+? Léonin and Pérotin are associated with…
+- St Martial
++ Notre Dame of Paris
+- Venice
+- Mannheim
+? Rhythmic modes are…
+- scales
++ repeating long–short patterns
+- tuning systems
+- church services
+? A defining feature of the 13th-century motet is…
+- instrumental accompaniment only
++ different texts sung simultaneously over a chant tenor
+- basso continuo
+- strophic form
+? The troubadours wrote in…
+- Latin
++ Occitan
+- German
+- Italian
+
+
+# h1-song
+
+## The world of the troubadours
+
+Around 1100 poet-musicians in the south of France began making songs in **Occitan**, their own language, about love, politics and wit. The first whose poems survive, **Guillaume IX**, was duke of Aquitaine, but troubadours came from every rank; **Marcabru** was said to be a foundling and **Bernart de Ventadorn** a servant's son. About 2,600 poems survive, only a tenth of them with melodies.
+
+Their central subject is *fin'amor*, refined love: the poet serves a lady, usually of higher rank and often married, as a vassal serves a lord, and is ennobled by longing. Genres include the **canso** (love song), **sirventes** (political or satirical song), **tenso** (debate), **planh** (lament) and **alba** (dawn song, in which lovers are warned of daybreak).
+
+At least twenty **trobairitz**, women troubadours, are known by name. The **Comtessa de Dia**'s *A chantar m'er* is the only one of their songs to survive with music. She reproaches a lover who has betrayed her, reversing the usual roles: here the lady speaks, and desires.
+
+## Form and melody
+
+Most cansos are **strophic** and many have the shape **AAB**: a phrase or pair of phrases repeated, then a contrasting close. German poets called this **bar form**, with two *Stollen* and an *Abgesang*. It remains one of the most durable shapes in Western song, found in Lutheran chorales and in Wagner's *Die Meistersinger*.
+
+Ventadorn's *Can vei la lauzeta mover* compares the poet's envy to the flight of a lark, which rises toward the sun, forgets itself with joy and falls. Its Dorian melody unfolds continuously, without repeating phrases, and dips and climbs in long curves. It was famous enough to receive new words in French, German and Latin; such re-texting is called **contrafactum**.
+
+The manuscripts give pitches, not rhythms, and they were copied decades later. Performers must decide: free declamation following the verse, equal syllables, or rhythmic modes. Each choice creates a different piece.
+
+## North, east and south
+
+After the Albigensian Crusade (1209–29) broke the southern courts, the art was already flourishing in northern France among the **trouvères**, writing in Old French. **Thibaut**, count of Champagne and king of Navarre, and **Adam de la Halle** of Arras are among the best known. Adam's *Jeu de Robin et de Marion*, a play with songs, was performed for the French court in Naples in the 1280s.
+
+German **Minnesinger** sang of *Minne*, a more abstract and dutiful love. **Walther von der Vogelweide**'s *Palästinalied* is a crusader's song in bar form. From the 14th to 16th centuries their middle-class successors, the **Meistersinger**, organised guilds with strict rules; **Hans Sachs**, a Nuremberg shoemaker, was the most famous.
+
+In Spain, King **Alfonso X** "the Wise" directed the collection of more than 400 **Cantigas de Santa Maria** (c. 1270–90), songs in Galician-Portuguese telling miracles of the Virgin. Many have refrains, and the illuminated manuscripts show Christian, Jewish and Muslim musicians with dozens of instruments, precious evidence of a shared musical life. In Italy, lay confraternities sang vernacular devotional songs called **laude**.
+
+@ meter=6/8 tempo=72
+D4q E4e F4q G4e | A4q. A4q. | G4q F4e E4q D4e | C4q. D4q.
+^ Illustration in the manner of a cantiga refrain: Dorian, in a lilting long–short rhythm. (Composed for this course.)
+
+## Who performed
+
+Composers and performers might be different people. The **jongleur** (in Occitan *joglar*) was a travelling entertainer who sang, played, juggled and told stories, with low social standing. **Minstrels**, from the 13th century, were more specialised and often in steady service at court; guilds began to protect them. Church writers condemned them regularly, which suggests that they were popular.
+
+## Instruments and dance
+
+Medieval musicians sorted instruments by loudness. **Haut** (loud) ones, such as shawms, trumpets and drums, suited outdoor dance and ceremony; **bas** (soft) ones, such as harp, vielle, lute, psaltery and recorder, suited chambers. The **vielle**, a bowed ancestor of the violin, was considered the most versatile. Several, including the lute (from Arabic *al-'ūd*) and the rebec, came from the Islamic world through Spain and Sicily.
+
+Little dance music was written down. The **estampie** has several sections (*puncta*), each played twice, first with an **open** ending and then with a **closed** one, the origin of our first and second endings. The *carole*, a sung round dance with refrains, was the most popular of all, and survives mostly in descriptions.
+
+T canso :: a troubadour love song, usually strophic
+T trobairitz :: a woman troubadour
+T bar form :: the scheme AAB
+T contrafactum :: a new text set to an existing melody
+T Minnesinger :: a German poet-composer of courtly love songs
+T cantiga :: a medieval Iberian song, especially those collected by Alfonso X
+T estampie :: a medieval instrumental dance in repeated sections with open and closed endings
+T vielle :: the principal bowed string instrument of the Middle Ages
+
+L Bernart de Ventadorn, *Can vei la lauzeta mover* | c. 1170 | phrases that climb and fall like the lark
+L Comtessa de Dia, *A chantar m'er* | late 12th c. | AAB shape; a woman's direct reproach
+L Adam de la Halle, *Robins m'aime* | c. 1285 | rondeau-like refrain, tuneful and light
+L Walther von der Vogelweide, *Palästinalied* | c. 1228 | bar form, Dorian
+L Alfonso X, *Cantigas de Santa Maria* No. 100, *Santa Maria, strela do dia* | c. 1280 | refrain and verses
+L *La quinte estampie real* | 13th c. | open and closed endings
+
+? What is unusual about *A chantar m'er*?
++ It is the only trobairitz song whose melody survives
+- It is the earliest motet
+- It was written by a king
+- It has a notated accompaniment
+? Bar form is…
++ AAB
+- ABA
+- ABACA
+- AABB
+? Why do modern performances of troubadour songs differ so much in rhythm?
++ The manuscripts record pitch but not duration
+- The songs were written for dancing
+- The notation gives three rhythms to choose from
+- Troubadours wrote only the words
+? *Haut* and *bas* classified instruments by…
++ loudness
+- pitch
+- social rank of the player
+- material
+? The open and closed endings of the estampie resemble modern…
++ first and second endings
+- codas
+- key signatures
+- fermatas
+
+% Read a translation of *Can vei la lauzeta mover* while listening to two contrasting performances. In 300–400 words, explain how rhythm and accompaniment affect the speaker's character.
+
+
+# h1-notredame
+
+## Why add a voice?
+
+Monophony was enough for worship; polyphony was decoration, a way to make a feast more splendid, like gold leaf on a manuscript. That explains where it first appears: in the soloists' parts of the most elaborate chants on the greatest days. The choir continued to sing its share in unison.
+
+## From parallel to independent
+
+The 9th-century *Musica enchiriadis* teaches **organum** by example. In its simplest form the added voice, the *vox organalis*, follows the chant, the *vox principalis*, at a fixed fifth or fourth below. At the fourth, tritones arise, so the added voice holds a note until it can move safely. This small correction matters: the voices now begin together, separate and rejoin, and **oblique motion** has entered music.
+
+By 1100 the added voice had usually moved above the chant, and theorists preferred **contrary motion** and a mixture of consonances (unison, fourth, fifth, octave). Each cadence became a meeting of two real melodies. The Winchester Troper (c. 1000) contains over 150 such pieces, though in neumes that are hard to read.
+
+@ nobar tempo=69
+[D4A4]q [C4C5]q [E4B4]q [F4A4]q [E4A4]q [D4D5]h
+^ Free organum, reconstructed as an illustration: mixed consonances, mainly contrary motion.
+
+Two textures emerged in 12th-century Aquitaine. In **florid organum** the lower voice stretches each chant note while the upper sings many notes above it. The lower part, now a foundation rather than a tune, was called the **tenor**, from *tenere*, to hold. In **discant** both voices move at about the same pace. The *Codex Calixtinus* from Santiago de Compostela shows the same techniques, and one conductus with a possible third voice.
+
+## Paris
+
+From 1163 a vast new cathedral rose in Paris, near the schools that were becoming the first northern university. An English student there, known to us only as **Anonymous IV**, wrote around 1280 that Master **Leoninus** was the best maker of organum and made the *Magnus liber organi*, a "great book" for Mass and Office. Master **Perotinus**, he adds, was the best maker of discant, shortened the book and wrote many better clausulae, as well as great four-part pieces, *Viderunt* and *Sederunt*. Without this one paragraph, these composers would be nameless.
+
+## Listening closely: *Viderunt omnes*
+
+Compare three stages of the Gradual for Christmas Day.
+
+1. **The chant.** Soloist sings "Viderunt omnes"; the choir continues.
+2. **Léonin's version**, two voices. Over the first syllable the tenor holds one note for a long time while the duplum winds around it in flexible rhythm. When the chant itself has a melisma, on "Dominus", the tenor also speeds up into a rhythmic pattern: a **discant clausula**. Without that change the piece would never end.
+3. **Pérotin's version**, four voices, probably for Christmas 1198. The tenor holds the single syllable "Vi-" for minutes. Above it three voices in the first rhythmic mode repeat short figures and exchange them, a technique called **voice exchange**. Dissonances crowd the weak beats, and every phrase resolves to open fifths and octaves.
+
+The effect in a resonant building is a wall of moving sound, a parallel to the stained glass and vaulting above it. Many listeners today hear a resemblance to Steve Reich, who has named Pérotin as an influence.
+
+@ meter=6/8 tempo=66
+C5q D5e C5q Bb4e | A4q Bb4e C5q. | A4q Bb4e A4q G4e | F4q G4e A4q.
+^ Voice exchange, illustrated on one line: the phrase that one voice sings in bars 1–2 passes to its neighbour as that voice takes bars 3–4.
+
+## The rhythmic modes at work
+
+Notre Dame rhythm rests on groups of three. In mode 1 (long–short) the singer sees one three-note ligature followed by two-note ligatures, and reads the pattern as a whole. An **ordo** states how many times the pattern occurs before a rest. Modes were mixed and varied: long notes broken into shorter ones, short ones merged.
+
+## Conductus and substitute clausulae
+
+A **conductus** is freshly composed, with no borrowed chant; all voices declaim one rhythmic Latin poem together. Topics range from processions to moral satire.
+
+The Magnus liber contains hundreds of **substitute clausulae**, alternative discant passages that could be swapped into an organum. Because they were self-contained and rhythmically crisp, someone had the idea of adding words to their upper voice. The next chapter follows the result.
+
+T vox principalis :: the voice carrying the chant in early organum
+T florid organum :: a texture with many notes in the upper voice over each held chant note
+T discant :: a texture in which all voices move in measured rhythm at a similar pace
+T clausula :: a self-contained section of organum, usually in discant style
+T tenor :: the voice that holds the chant melody
+T Anonymous IV :: the English writer who named Léonin and Pérotin
+T voice exchange :: two voices swapping phrases of melody
+T conductus :: a newly composed setting of a Latin poem with voices in the same rhythm
+
+L *Rex caeli domine* (from *Musica enchiriadis*) | 9th c. | begins in unison, opens to fourths, closes in unison
+L *Congaudeant catholici* (Codex Calixtinus) | 12th c. | a possible early three-voice piece
+L Léonin, *Viderunt omnes* | c. 1170 | contrast of held-tenor and discant sections
+L Pérotin, *Viderunt omnes* | 1198 | voice exchange over an immense pedal
+L Pérotin, *Sederunt principes* | c. 1199 | how the tenor changes reset the harmony
+L *Ave virgo virginum* (conductus) | 13th c. | all three voices declaim together
+
+? In early parallel organum at the fourth, why does the added voice sometimes stay still?
++ To avoid a tritone with the chant
+- To let the singers breathe
+- To mark the end of a verse
+- Because its notation is damaged
+? Which sections of a chant were set as organum at Notre Dame?
++ Those sung by soloists
+- Those sung by the congregation
+- Those sung by the whole choir
+- The readings
+? In a discant clausula, the tenor…
++ moves in a regular rhythmic pattern
+- falls silent
+- holds a single note throughout
+- sings a different text
+? How do we know the names Léonin and Pérotin?
++ From a treatise by an English student, Anonymous IV
+- From signatures in the Magnus liber
+- From cathedral tombstones
+- From letters by the composers
+? How does a conductus differ from organum?
++ It is not based on existing chant
+- It has only one voice
+- It is purely instrumental
+- It is always in French
+
+% Listen to Pérotin's *Viderunt omnes* and a movement of Reich's *Music for 18 Musicians*. In 400 words, describe how each creates both stillness and motion.
+
+
+# h1-motet
+
+## A new genre by accident
+
+Take a discant clausula: a short tenor melody in a repeating rhythm, with a lively melisma above it. Now add words to the upper voice, one syllable per note. You have a **motet**, named from the French *mot*, "word". The earliest, around 1200, have Latin texts that comment on the word sung by the tenor, as a trope does. Within a generation the upper voices were singing French love poetry, and the tenor had become an abstract foundation that could be played on an instrument.
+
+Voices took names by position: the **tenor**, then the **duplum** (called *motetus* when it has words), **triplum** and **quadruplum**.
+
+## Several texts at once
+
+The typical French motet of about 1250 has a tenor from chant and two upper voices with *different* poems. A listener cannot follow all the words, so what was the point? The audience, according to the theorist **Johannes de Grocheio** (c. 1300), was the educated, "who seek the subtleties of the arts". Texts were read and discussed as well as heard, and the pleasure lay in how they reflect one another. A triplum may be a joyful lover, the motetus a despairing one, while the tenor's sacred word quietly judges both.
+
+Take ***Amours mi font souffrir / En mai, quant rose est florie / Flos filius eius***. The triplum complains of the pains of love; the motetus tells a spring pastoral; the tenor comes from a chant for the Virgin, "the flower is her son". Flower, spring and lady bind the three together, and it stays open whether earthly love is being raised or mocked.
+
+@ meter=6/8 tempo=66
+E5q D5e C5q D5e | E5q. C5q. | D5q C5e B4q A4e | G4q. A4q.
+^ An illustration of a triplum line in rhythmic mode 1. (Composed for this course.)
+
+@ meter=6/8 clef=bass tempo=66
+A3q. A3q. | C4q. A3q re | B3q. A3q. | G3q. A3q.
+^ Beneath it, a tenor in even longs, the fifth rhythmic mode.
+
+## Refrains and quotation
+
+Upper voices often quote **refrains**, scraps of verse and tune that circulated in songs, romances and dances. A motet that splits a refrain between its beginning and end, with new text inserted in the middle, is a *motet enté*, a "grafted" motet. Quotation was a mark of skill, much as sampling is today.
+
+## Speed changes everything
+
+As poets wrote longer texts for the triplum, its notes grew shorter, and the parts separated into layers of speed. **Franco of Cologne**'s notation made this practical. In a **Franconian motet** the triplum patters in breves and semibreves, the motetus moves at a moderate pace, and the tenor moves in longs. **Petrus de Cruce** (late 13th century) went further. He divided the breve into as many as seven semibreves, so that the triplum speaks almost in the rhythm of prose and the beat below has to slow down to make room. In a **Petronian motet** the hierarchy of voices is extreme: a soloist with two accompanying lines.
+
+Scribes responded to the new texture. Instead of aligning the voices in score, they wrote each part in its own area of the page, called **choirbook layout**: triplum on the left, motetus on the right, tenor across the bottom.
+
+## Consonance and dissonance
+
+Franco stated a rule that lasted for centuries: at the start of each perfection (each group of three beats) there must be a consonance; dissonance may appear elsewhere. Unison, octave, fifth and fourth counted as perfect or intermediate. Thirds were imperfect consonances and sixths still dissonant. That is why cadences sound hollow to modern ears, and why passing clashes between phrases can be so sharp: each new voice was composed to fit the tenor, with less care for the other upper voice.
+
+## Where to find them
+
+The **Montpellier Codex**, copied from the late 13th century on, preserves over 300 motets, arranged by type. The **Bamberg Codex** contains 100 more, along with textless pieces in **hocket**, a device in which a melody is split between voices, note by note, so that one rests as the other sings. *Hocket* means hiccup. The effect is easy to try with a friend, and church authorities disliked it.
+
+## England
+
+English composers kept their own preferences: Latin sacred texts, voices of equal activity, and abundant thirds. The most famous English piece of the century, ***Sumer is icumen in***, is a **rota**, a canon for four voices at the unison, sung over a two-voice repeating ground called a **pes**. That makes six parts, a texture without parallel at the time, with a sound close to a major chord throughout.
+
+@ meter=6/8 key=F tempo=76
+F5q E5e D5q E5e | F5q F5e E5q D5e | C5q A4e Bb4q G4e | A4q. F4q.
+^ The opening melody of *Sumer is icumen in*. Try it as a round at two bars' distance.
+
+T motet :: originally a texted discant clausula; polyphony over a chant tenor with words in the upper voices
+T triplum :: the third voice, counting up from the tenor
+T polytextuality :: the simultaneous singing of different texts
+T hocket :: a melody divided note by note between voices, one resting as the other sounds
+T Petronian motet :: a motet with a rapid, speech-like triplum over slow lower voices
+T refrain (13th c.) :: a snatch of text and music quoted from work to work
+T rota :: a medieval English round
+T Montpellier Codex :: the largest manuscript collection of 13th-century motets
+
+L *Factum est salutare / Dominus* | early 13th c. | a clausula given words
+L *Amours mi font souffrir / En mai / Flos filius eius* | mid-13th c. | two French poems over a Marian tenor
+L Adam de la Halle, *De ma dame vient / Dieus, comment porroie / Omnes* | late 13th c. | quotations; layers of speed
+L Petrus de Cruce, *Aucun ont trouvé / Lonc tans / Annuntiantes* | c. 1290 | the triplum's speech-like patter
+L *Sumer is icumen in* | mid-13th c. | four-part canon over a two-voice pes
+L *In seculum longum* (hocket) | 13th c. | notes tossed between voices
+
+? How did the earliest motets come into being?
++ By adding words to the upper voice of discant clausulae
+- By translating psalms
+- By harmonising dance tunes
+- By combining two chants
+? What drove the change to Franconian notation?
++ Syllabic texts made modal ligatures unusable
+- Singers could no longer read Latin
+- Printing required new shapes
+- The Pope ordered it
+? In a Petronian motet, the triplum…
++ sings many short notes in a speech-like rhythm
+- holds the chant
+- is in canon with the tenor
+- has no text
+? In Franco's rule, a consonance is required…
++ at the beginning of each perfection
+- on every note
+- only at the final cadence
+- whenever the tenor rests
+? *Sumer is icumen in* combines a four-voice canon with…
++ a two-voice repeating ground
+- an organ pedal
+- a French triplum
+- an isorhythmic tenor
+
+% Find the translated texts of one 13th-century motet. In 400 words, argue whether the sacred tenor supports, ignores or ironises the poems above it.
+
+
+# hist-arsnova
+
+## A new art
+
+The treatise *Ars nova* (c. 1320), associated with **Philippe de Vitry**, gave notation duple as well as triple divisions and smaller note values, allowing new rhythmic subtlety. Pope John XXII condemned the new style’s busy rhythms in 1324–25 — evidence of how striking it sounded. The satirical *Roman de Fauvel* (1310s) preserves early ars nova motets.
+
+## Isorhythm
+
+In the **isorhythmic motet**, the tenor is organised by a repeating rhythm (the **talea**) and a repeating pitch series (the **color**). Because the two can be different lengths, they overlap in changing alignments — an architectural, almost mathematical design that often symbolised the text or occasion. Isorhythm sometimes spread to all voices (**panisorhythm**).
+
+## Guillaume de Machaut
+
+**Machaut** (c. 1300–1377), poet and composer, oversaw complete manuscripts of his own works — unusual for the time. His **Messe de Nostre Dame** (c. 1360s) is the earliest surviving polyphonic setting of the complete Mass Ordinary by a single composer. His secular songs use the **formes fixes**, poetic forms with musical refrains:
+
+| Forme fixe | Scheme | Notes
+| Ballade | aab + refrain | the most elevated; e.g. *De Fortune*
+| Rondeau | ABaAabAB (capitals = refrain) | e.g. *Rose, liz, printemps, verdure*; *Ma fin est mon commencement* (a retrograde canon)
+| Virelai | A bba A … | dance-like; e.g. *Douce dame jolie* (monophonic)
+
+## Cadences of the period
+
+@ tempo=60
+[D4F#4B4]h^double_leading-tone [C4G4C5]h | B4q:7 A4q:6 C5h:8^“Landini”_cadence
+^ The double leading-tone cadence (sixth to octave, third to fifth) and the Landini cadence (7–6–8 in the top voice).
+
+## Trecento Italy and the Ars subtilior
+
+Fourteenth-century Italy developed its own style: the **madrigal** (not the 16th-century kind), **caccia** (a hunting canon) and **ballata**. **Francesco Landini** (c. 1325–1397), a blind Florentine organist, gave his name to a cadence formula. In Avignon and southern France around 1380–1410 the **ars subtilior** pushed rhythmic complexity to extremes; Baude Cordier’s *Belle, bonne, sage* is notated in the shape of a heart.
+
+L Vitry, *Garrit gallus / In nova fert* | c. 1315 | isorhythmic motet from the *Roman de Fauvel*
+L Machaut, *Messe de Nostre Dame* | c. 1360s | four voices, isorhythm in several movements
+L Machaut, *Douce dame jolie* (virelai) | mid-14th c. | monophonic courtly song
+L Landini, *Non avrà ma’ pietà* | later 14th c. | ballata with Landini cadences
+L Cordier, *Belle, bonne, sage* | c. 1400 | ars subtilior; heart-shaped notation
+
+? In isorhythm, the repeating rhythm is the…
+- color
++ talea
+- cantus firmus
+- ritornello
+? Machaut’s *Messe de Nostre Dame* is notable as…
+- the first opera
++ the earliest surviving complete polyphonic Ordinary by one composer
+- a Lutheran chorale
+- a monophonic chant
+? Which is NOT one of the formes fixes?
+- ballade
+- rondeau
+- virelai
++ madrigal
+? The Landini cadence decorates the top voice with…
++ the 7th–6th–8th scale steps
+- a trill on the 5th
+- a chromatic descent
+- a leap of an octave
+? The ars subtilior is known for…
++ extreme rhythmic complexity
+- simple homophony
+- the first operas
+- polychoral writing
+
+
+# h1-machaut
+
+## A troubled century
+
+The 14th century brought famine (1315–17), the Hundred Years War (from 1337), the Black Death, which killed perhaps a third of Europe in 1347–50, and a papacy first removed to Avignon and then split between rivals. Confidence in authority weakened, and vernacular literature by Dante, Boccaccio and Chaucer flourished. In music, attention shifted from the sacred to the secular and toward display of individual craft.
+
+The satirical *Roman de Fauvel* fits the mood. Fauvel is a horse whose name spells out the vices Flattery, Avarice, Villainy (in the old sense of baseness), Variability, Envy and Cowardice (*Lascheté*), and whom the great of the world line up to groom. A lavish manuscript of about 1317 includes 169 musical pieces, among them motets attributed to **Philippe de Vitry**, some mocking a hated royal minister.
+
+## How isorhythm works
+
+Suppose the tenor's pitches, the **color**, number 28 and its rhythm, the **talea**, has 14 notes. The rhythm is stated twice for each statement of the melody. If the numbers do not divide evenly, melody and rhythm drift apart, and the same pitches return in new rhythms.
+
+@ meter=3/4 clef=bass tempo=84
+F3h G3q | A3h rq | G3h Bb3q | A3h rq | C4h Bb3q | A3h rq | G3h A3q | F3h rq
+^ A miniature: an eight-note-and-rest rhythm (bars 1–4) repeats in bars 5–8 while the pitches continue.
+
+In long motets the last section often repeats the color in halved note values, **diminution**, so the piece accelerates toward its close. The upper voices may share the design, with hockets at the same point of each talea, and these *are* audible: they mark the seams for the listener.
+
+## Guillaume de Machaut
+
+**Machaut** (c. 1300–1377) served John, king of Bohemia, as secretary, travelling as far as Lithuania, and later enjoyed a canonry at Reims Cathedral with royal and noble patrons. He supervised manuscripts of his collected poetry and music, arranged by genre: a new idea of the composer as an author with a body of work. His long poem *Le voir dit* (The True Story) tells, with inserted letters and songs, of an ageing poet's love for a young admirer.
+
+## The Mass
+
+The **Messe de Nostre Dame** was probably written in the early 1360s for a Saturday Mass of the Virgin at Reims, and later sung in memory of Guillaume and his brother Jean. It sets all five Ordinary movements and the dismissal *Ite, missa est* in four voices.
+
+| Movement | Text length | Technique |
+| Kyrie | short | isorhythmic, chant in tenor |
+| Gloria | long | syllabic, chordal, with a melismatic Amen |
+| Credo | long | the same, with "Maria" set in long held chords |
+| Sanctus, Agnus Dei, Ite missa est | short | isorhythmic, chant in tenor |
+
+The principle is practical: short texts can bear elaborate architecture, while long ones need clear declamation. The movements do not share a tenor, and scholars disagree about how far they were planned as a unity. Performers disagree as well: compare a smooth cathedral sound with recordings that use ornamented, chesty voices modelled on Mediterranean folk traditions.
+
+## The songs
+
+Machaut's songs perfected the **formes fixes** in a texture that ruled for a century: a singing **cantus** above a slower tenor and **contratenor**, both usually textless. This **treble-dominated style** reversed the motet's method. He composed the song's melody first, or together with the tenor, and nothing is borrowed.
+
+The rondeau ***Ma fin est mon commencement*** ("My end is my beginning") describes itself. One voice sings the melody forward while another sings it backward, and the third voice, at its midpoint, turns round and retraces its own path. The ballade ***De toutes flours*** uses an image of a garden stripped of all but one rose, and shows typical Machaut rhythm: syncopation, two against three, and phrases that lead into each other. The simple dance-like virelais, many for one voice, such as *Douce dame jolie*, show his other side.
+
+## Sound of the cadence
+
+Fourteenth-century phrases drive toward the **double leading-tone cadence**, in which the two upper voices each rise a semitone to the fifth and octave. The tension of raised notes against an austere open goal gives the style its flavour. The *final* chord has no third; thirds and sixths belong to motion.
+
+T talea :: the repeating rhythmic pattern of an isorhythmic voice
+T color :: the repeating pitch series of an isorhythmic voice
+T diminution :: restating a melody in shorter note values
+T formes fixes :: the ballade, rondeau and virelai
+T contratenor :: a voice in the same range as the tenor that completes the harmony
+T cantus :: the texted top voice of a 14th-century song
+T *Roman de Fauvel* :: a satirical poem about a corrupt horse, whose manuscript includes early ars nova motets
+T treble-dominated style :: a texture with the melody on top and slower supporting voices
+
+L Vitry (attr.), *Garrit gallus / In nova fert / Neuma* | c. 1315 | coloured notes shift the tenor between triple and duple
+L Machaut, *Messe de Nostre Dame*, Kyrie | c. 1360s | isorhythm and hocket
+L Machaut, *Messe de Nostre Dame*, Gloria | c. 1360s | block chords; sudden stillness on "Jesu Christe"
+L Machaut, *Ma fin est mon commencement* | mid-14th c. | a palindrome you can check with the score
+L Machaut, *De toutes flours* | mid-14th c. | the open ending on the second degree
+L Machaut, *Douce dame jolie* | mid-14th c. | a one-voice dance song
+
+? In isorhythm, what happens if color and talea have different lengths?
++ The melody returns in a different rhythm
+- The piece cannot be completed
+- The tenor changes mode
+- The upper voices stop
+? Why did Machaut set the Gloria and Credo chordally?
++ Their long texts needed clear, compact declamation
+- He ran out of chant melodies
+- Isorhythm was banned for them
+- They were sung by the congregation
+? Which song describes and enacts a retrograde?
++ *Ma fin est mon commencement*
+- *Douce dame jolie*
+- *De toutes flours*
+- *Garrit gallus*
+? In Machaut's songs the main melody is usually in the…
++ cantus (top voice)
+- tenor
+- contratenor
+- triplum quoting chant
+? Machaut is unusual among medieval composers because he…
++ oversaw manuscripts of his collected works
+- wrote only sacred music
+- never travelled
+- published printed books
+
+% Follow the Kyrie of Machaut's Mass with a score. Mark each talea in the tenor and describe in 300 words what a listener *without* the score could notice of the plan.
+
+
+# h1-trecento
+
+## Italy's own path
+
+Italian music of the 1300s, the **Trecento**, grew from city-states and courts such as Milan, Verona, Padua and Florence rather than from a cathedral. It had its own notation, described by **Marchetto of Padua**, which divided the breve into groups marked with dots. The system suited florid melody but handled syncopation across the beat poorly, and by the century's end French methods had displaced it. The richest source is the **Squarcialupi Codex** (c. 1410–15), a luxurious anthology of over 350 pieces arranged by composer, each with a portrait.
+
+Boccaccio's *Decameron* shows how music lived. Ten young Florentines, fleeing the plague of 1348, end each day with songs and dances accompanied by lute and vielle. Polyphony was only a small part; most music was improvised or remembered.
+
+## Three genres
+
+| Genre | Text and form | Texture |
+| Madrigal | three-line stanzas to the same music (a), then a two-line ritornello (b) in a new meter | two texted voices, florid upper line |
+| Caccia | a hunt or market scene | two upper voices in canon at the unison over a free tenor |
+| Ballata | refrain, two *piedi*, *volta*, refrain (A bba A) | from the 1360s, two or three voices; later close to the French song |
+
+**Jacopo da Bologna**'s madrigal *Non al suo amante* is the only known setting of a poem by **Petrarch** from the poet's lifetime. In a **caccia**, the word means "hunt" and also "chase", so the canon is a pun: one voice pursues another as hunters call, dogs bark and horns sound in imitation. **Gherardello da Firenze**'s *Tosto che l'alba* is a brilliant example.
+
+@ meter=4/4 tempo=112
+G4q B4q D5h | C5e B4e A4e G4e A4h | B4q G4q rh | D5q D5q D5q rq
+^ An illustration in caccia style: a hunter's call, a scurry, then a horn signal on one note. Sing it as a canon at two bars. (Composed for this course.)
+
+## Francesco Landini
+
+**Landini** (c. 1325–1397), blinded by smallpox as a child, played the portative organ, was famed for memory and philosophy, and won a poetic crown in Venice. Of his surviving works 140 are ballate. ***Non avrà ma' pietà*** shows his mature style: smooth arched melody, melismas on the first and next-to-last syllables of a line with syllabic text between, and constant thirds and sixths that sound warmer than Machaut. At cadences the upper voice drops from the seventh to the sixth before rising to the octave. Although named after him, the **under-third cadence** was common throughout Europe until about 1450.
+
+## Ars subtilior: the "more subtle art"
+
+Around 1380–1415, at the papal court in Avignon and the courts of Foix, Aragon and Milan, a circle of composers explored the outer limits of rhythm. They wrote simultaneous different meters, long chains of syncopation, and notes in red, or hollow, to change their value. The music was made for connoisseurs and for virtuoso singers.
+
+- **Baude Cordier**, *Belle, bonne, sage*: written in the shape of a heart, a pun on his name (Latin *cor*). *Tout par compas* is a perpetual canon drawn as a circle.
+- **Solage**, *Fumeux fume par fumée*: a "smoky" song about the Fumeurs, a circle of literary eccentrics. It sinks to very low notes through sequences of accidentals unmatched until the 16th century.
+- **Johannes Ciconia** (c. 1370–1412): born in Liège and active in Padua. He joined French complexity to Italian melody, and his later songs and motets point to the simpler style of Du Fay.
+
+The **Chantilly** and **Modena** codices preserve most of this repertory. No later music was as rhythmically intricate until the 20th century, when composers such as Elliott Carter and Conlon Nancarrow took an interest in it.
+
+## Notation as an instrument of thought
+
+Why did this complexity appear when it did? Franconian and ars nova notation had been invented to record rhythms that singers used. Once the system existed, composers could invent rhythms *on the page* that no improviser would have found. The ars subtilior is an early case of writing technology changing what can be imagined. Compare it with what sequencers and notation software have done in our own time.
+
+T Trecento :: the Italian 14th century
+T caccia :: an Italian song in canon over a free tenor, often about hunting
+T ballata :: an Italian refrain song with the form A bba A
+T ritornello (Trecento) :: the closing couplet of a 14th-century madrigal, in a contrasting meter
+T Squarcialupi Codex :: a richly illuminated anthology of Trecento polyphony
+T ars subtilior :: a highly complex rhythmic style of the late 14th century
+T under-third cadence :: a cadence in which the top voice falls to the sixth before rising to the octave
+
+L Jacopo da Bologna, *Non al suo amante* | c. 1350 | melismas at the ends of lines; ritornello in a new meter
+L Gherardello da Firenze, *Tosto che l'alba* | c. 1350 | canon, hunting calls and dogs' names
+L Landini, *Non avrà ma' pietà* | later 14th c. | three voices, under-third cadences
+L Solage, *Fumeux fume par fumée* | c. 1390 | very low range, chromatic sequence
+L Baude Cordier, *Belle, bonne, sage* | c. 1400 | shifts of proportion marked by red notes
+L Ciconia, *Una panthera* | c. 1399 | canon-like exchange, a civic compliment to Lucca
+
+? A caccia typically has…
++ two upper voices in canon above a free tenor
+- four voices in block chords
+- a chant tenor in isorhythm
+- three different sacred texts
+? The *Decameron* is useful to music historians because it…
++ describes how and when people made music
+- contains notated songs
+- explains Italian notation
+- lists the works of Landini
+? The form A bba A belongs to both the Italian ballata and the French…
++ virelai
+- rondeau
+- ballade
+- motet
+? What do red or hollow notes show in ars subtilior notation?
++ A change of rhythmic value
+- A louder dynamic
+- An instrumental part
+- Notes to be omitted
+? Which composer linked French rhythmic subtlety with Italian melody and foreshadowed Du Fay?
++ Johannes Ciconia
+- Philippe de Vitry
+- Pérotin
+- Gherardello
+
+% "Complexity for its own sake is a sign of a style's decline." In 400 words, test this claim against the ars subtilior and one later style that you know.
+
+
+# hist-renaissance1
+
+## The “contenance angloise”
+
+English music, rich in full triadic sonorities and smooth consonant thirds and sixths, impressed continental musicians in the early 15th century; the poet Martin le Franc called it the *contenance angloise* (English guise) and credited **John Dunstable** (c. 1390–1453). English **faburden** and continental **fauxbourdon** — chains of parallel 6/3 chords under a chant melody — spread this sweet sound.
+
+@ nobar tempo=76
+[E4G4C5]q [D4F4B4]q [C4E4A4]q [D4F4B4]q [E4G4C5]q [F4A4D5]q [E4G4C5]h
+^ Illustration: fauxbourdon — parallel first-inversion triads, ending on an open sonority.
+
+## Burgundy and Guillaume Du Fay
+
+The dukes of Burgundy maintained one of Europe’s finest chapels. **Gilles Binchois** (c. 1400–1460) wrote exquisite chansons in the formes fixes. **Guillaume Du Fay** (1397–1474), the leading composer of his generation, worked in Italy and Cambrai. His isorhythmic motet **Nuper rosarum flores** was written for the consecration of Florence Cathedral’s dome in 1436; its proportions have been linked (debatably) to the building’s.
+
+## The cyclic Mass
+
+Composers began unifying the five movements of the Ordinary with shared material — the **cyclic Mass**. In the **cantus firmus Mass** every movement is built on the same pre-existing melody placed in the tenor, often in long notes. Du Fay’s **Missa Se la face ay pale** uses the tenor of his own ballade; dozens of composers wrote Masses on the popular song **L’homme armé** (“The armed man”). Four-voice texture became standard, with a new **bass** voice (*contratenor bassus*) beneath the tenor.
+
+## Ockeghem
+
+**Johannes Ockeghem** (c. 1410–1497) wrote long, seamless lines and liked low, dark sonorities and contrapuntal puzzles: his **Missa prolationum** is built entirely of **mensuration canons**, in which voices sing the same melody at different speeds.
+
+L Dunstable, *Quam pulchra es* | early 15th c. | consonant thirds and sixths, declamatory text
+L Binchois, *De plus en plus* | c. 1420s | rondeau, Burgundian chanson
+L Du Fay, *Nuper rosarum flores* | 1436 | isorhythmic motet, two tenors in canon at the fifth
+L Du Fay, *Missa Se la face ay pale* | c. 1450s | cantus firmus cyclic Mass
+L Ockeghem, *Missa prolationum* | later 15th c. | mensuration canons
+
+? The *contenance angloise* refers to…
+- English rhythmic complexity
++ the sweet, consonant English style of Dunstable’s generation
+- English opera
+- the English Reformation
+? Fauxbourdon produces chains of…
+- parallel fifths
++ parallel 6/3 chords
+- diminished sevenths
+- quartal chords
+? In a cantus firmus Mass, the borrowed melody is usually in the…
+- soprano
++ tenor
+- bass continuo
+- organ pedal
+? *Nuper rosarum flores* was written for…
+- the coronation of Charlemagne
++ the consecration of Florence Cathedral (1436)
+- a Venetian carnival
+- the Council of Trent
+? A mensuration canon has voices singing the same melody…
++ at different speeds
+- in different keys
+- backwards
+- in different languages
+
+
+# h1-dufay
+
+## The English sound
+
+In 1415 Henry V won at Agincourt, and for two decades English nobles ruled much of northern France, bringing their chapels with them. Continental musicians heard music in which dissonance was rare and controlled and triads filled the texture. The poet Martin le Franc, writing around 1440, said that Du Fay and Binchois had taken on the *contenance angloise* and followed **Dunstable**. The largest English source, the **Old Hall Manuscript**, contains Mass movements by Leonel Power and even by a "Roy Henry", probably Henry IV or V.
+
+**John Dunstable** (c. 1390–1453), who was also an astronomer, wrote about sixty known works. *Quam pulchra es* sets words from the Song of Songs in three equal voices that declaim together. Nearly every vertical sonority is a triad or a sixth chord, and the few dissonances are brief suspensions or passing notes. Melodies often outline a triad with an added sixth.
+
+## Fauxbourdon
+
+English singers improvised **faburden** by adding parallel voices to a chant. Its continental relative, **fauxbourdon**, was partly written: the chant, decorated, in the top voice, a tenor mostly a sixth below, and an unwritten middle voice a perfect fourth under the top. The result is a stream of 6/3 chords opening to an octave and fifth at cadences.
+
+@ meter=3/4 key=F tempo=84
+[A3C4F4]h [G3Bb3E4]q | [F3A3D4]h [G3Bb3E4]q | [A3C4F4]q [Bb3D4G4]q [A3C4F4]q | [G3B3E4]q [F3C4F4]h
+^ Fauxbourdon in outline: parallel sixth chords, with a cadence opening to fifth and octave.
+
+## Burgundy
+
+The dukes of Burgundy, through marriage and war, held most of the Low Countries, the richest and most urban region of the north. Philip the Good and Charles the Bold moved constantly between palaces, taking a chapel choir and a band of minstrels along. Employment there, and singers' travel to Italy, spread an international style. **Gilles Binchois** served Philip for some thirty years. His rondeau *De plus en plus* shows the Burgundian chanson at its best: a graceful tune in 6/8, tenor and contratenor supporting, and phrases of unequal length that always sound natural.
+
+## A career: Guillaume Du Fay
+
+**Du Fay** (c. 1397–1474), an illegitimate child from near Brussels, was trained as a choirboy at Cambrai. He sang in Rimini, Bologna, the papal chapel and Savoy, and returned to Cambrai as a wealthy canon. He knew every current idiom.
+
+*Nuper rosarum flores* was sung on 25 March 1436, when Pope Eugene IV consecrated Florence Cathedral beneath Brunelleschi's new dome. Two tenors sing the same chant a fifth apart, in staggered rhythm. The four sections have lengths in the ratio 6:4:2:3. Some have connected the numbers with the building; the biblical proportions of Solomon's Temple have been proposed as a better match. Each section begins with a duet for the upper voices and grows to full texture as the tenors enter, so that the grand plan can be heard as waves of sound. It is one of the last great isorhythmic motets.
+
+By contrast, his chanson *Se la face ay pale* ("If my face is pale, the cause is love") is almost a folk tune: triadic, syllabic and clear. Twenty years later he used its tenor to support an entire Mass.
+
+## The cantus-firmus Mass
+
+Why unify the five movements of the Ordinary when they are separated in the service by prayers and readings? The model came from England, in works such as the anonymous *Missa Caput*. A shared tenor could honour a saint, a patron or an occasion, and gave composers a form as long and ambitious as a cathedral.
+
+In ***Missa Se la face ay pale*** the song's tenor appears in each movement in long notes. In the Gloria and Credo it is heard three times, first at triple length, then double, then in its original values, so that the tune becomes recognisable only at the end. The effect is of something hidden being revealed.
+
+Ways of unifying a cyclic Mass:
+
+| Type | Unifying device | Example |
+| Motto Mass | same opening figure in each movement | many English cycles |
+| Cantus-firmus Mass | same borrowed melody in the tenor | Du Fay, *Missa Se la face ay pale* |
+| Paraphrase Mass | borrowed melody elaborated in all voices | Josquin, *Missa Pange lingua* |
+| Imitation (parody) Mass | borrows the whole polyphonic fabric of a model | Palestrina and many others |
+
+## Four voices
+
+The four-voice texture that became the norm dates from this period. The contratenor split into a high part (*contratenor altus*, our **alto**) and a low part (*contratenor bassus*, our **bass**). With an independent voice *below* the tenor, the composer could control the harmony from the lowest note. The bass now leaps by fourths and fifths at cadences, and the sound of dominant to tonic begins to be familiar.
+
+## Ockeghem and Busnoys
+
+**Johannes Ockeghem** served three kings of France for over forty years. Tinctoris praised both him and Antoine **Busnoys**, composer of witty and rhythmically energetic chansons. Ockeghem avoids clear cadences, repetition and imitation; the voices overlap so that the music seems to have no joints. The *Missa prolationum* notates two voices and derives four: each written part is sung by two singers in different mensurations and at intervals that expand from movement to movement, from the unison to the octave. His *Requiem* is the oldest surviving polyphonic example, since Du Fay's is lost.
+
+T contenance angloise :: the consonant English manner admired on the Continent
+T fauxbourdon :: a style with an improvised middle voice producing parallel sixth chords
+T Burgundian chanson :: a three-voice courtly song with the main melody on top
+T cyclic Mass :: a setting of the Ordinary whose movements share musical material
+T cantus firmus :: a pre-existing melody used as the basis of a polyphonic work
+T contratenor bassus :: the low voice beneath the tenor, ancestor of the bass
+T mensuration canon :: a canon in which voices sing the same notation at different speeds
+T motto :: an opening figure shared by the movements of a Mass
+
+L Dunstable, *Quam pulchra es* | early 15th c. | chordal declamation; a held chord on "veni"
+L Binchois, *De plus en plus* | c. 1425 | a rondeau in graceful triple rhythm
+L Du Fay, *Conditor alme siderum* | c. 1430 | chant and fauxbourdon verses alternate
+L Du Fay, *Nuper rosarum flores* | 1436 | duets answered by the full choir with tenors
+L Du Fay, *Se la face ay pale* (chanson), then the Mass's Gloria | 1430s; c. 1450s | hunt for the tune in the tenor
+L Ockeghem, *Missa prolationum*, Kyrie | later 15th c. | one line sung at two speeds
+
+? In fauxbourdon, the unwritten voice sings…
++ a fourth below the top voice
+- an octave above the tenor
+- in canon with the tenor
+- a drone
+? What makes the tenor in Du Fay's *Missa Se la face ay pale* gradually recognisable?
++ It returns in progressively shorter note values
+- It moves to the top voice
+- It is played by trumpets
+- It gains its original words
+? What was the most important result of adding a contratenor bassus?
++ The lowest voice could control the harmony
+- The tenor could be omitted
+- Pieces became shorter
+- Texts became audible
+? *Nuper rosarum flores* was written for…
++ the consecration of Florence Cathedral
+- the Battle of Agincourt
+- a Burgundian wedding
+- the opening of the Sistine Chapel
+? Ockeghem's *Missa prolationum* is remarkable because…
++ four voices are derived from two by singing in different mensurations
+- it borrows a popular song
+- it is entirely homophonic
+- it uses instruments
+
+% Compare the opening two minutes of *Nuper rosarum flores* with the Kyrie of the *Missa Se la face ay pale*. In 400 words, explain how Du Fay's idea of large-scale structure changed.
+
+
+# h1-josquin
+
+## The northerners in Italy
+
+From about 1450 to 1550 the leading composers of Europe came from a small area of what is now northern France and Belgium. Trained as choirboys in cathedral schools, they were recruited by Italian princes, who competed for musicians as they did for painters. The duke of Milan, Galeazzo Sforza, assembled some forty singers; Ferrara and the papal chapel bid against him.
+
+In 1502 an agent advised the duke of Ferrara to hire **Heinrich Isaac** rather than **Josquin**. Isaac, he wrote, is easier to get along with and composes new things more often. Josquin composes better, but only when he wants to, and he asks 200 ducats while Isaac will take 120. The duke hired Josquin. The letter is a landmark: a patron paid more for reputation and for a difficult artistic temperament.
+
+## Imitation
+
+The central technique of the new generation is **imitation**. A phrase of text receives a short, singable subject; voices enter in turn with it; the phrase cadences while the next one begins. All voices are now equal, all carry words, and a composer works on them together instead of adding one to another. A passage built this way is a **point of imitation**.
+
+@ meter=4/4 tempo=92
+G4h C5h | C5q D5q E5h | C5h rh | rw
+^ The rising opening of *Ave Maria … virgo serena*, as sung by the top voice. Each lower voice then enters with the same phrase.
+
+## Close reading: *Ave Maria … virgo serena*
+
+This motet (c. 1485) was later placed first in Petrucci's first book of motets. Its text is a rhymed prayer in seven sections.
+
+1. **Opening salutation.** Four voices enter from top to bottom with the same phrase, spaced so evenly that the texture stays transparent. Only at the end do all four sing together.
+2. **Five strophes**, each recalling an event in Mary's life. Josquin varies scoring for each: a duet answered by a trio, four-voice homophony, and close canon. For "Ave vera virginitas" the meter turns to triple time and soprano and tenor sing a canon so near that it is hardly noticed beneath the chordal surface.
+3. **Final petition.** "O Mater Dei, memento mei" (O Mother of God, remember me) is set in long, bare, simple chords. After so much artifice, one person speaks. The last chord is an open fifth.
+
+Structure, texture and rhetoric are all drawn from the words. This is what humanists meant when they asked that music serve the text.
+
+## The Masses
+
+Josquin wrote about eighteen Masses. In the ***Missa L'homme armé super voces musicales*** the famous tune begins on a different step of the hexachord in each movement. The ***Missa Hercules Dux Ferrariae*** takes its subject from the vowels of the duke's name, *re ut re ut re fa mi re*, a technique called **soggetto cavato**. The late ***Missa Pange lingua*** paraphrases a hymn so freely that phrases of it seep through every voice, and no single part "has" the melody.
+
+@ nobar tempo=88
+D4h:re C4h:ut D4h:re C4h:ut D4h:re F4h:fa E4h:mi D4h:re
+^ The subject carved from the vowels of "Hercules Dux Ferrarie".
+
+## A problem of attribution
+
+Josquin's fame created a market. After his death printers issued so many works under his name that one writer joked that he had composed more since dying than in his lifetime. Modern editors have removed dozens of pieces. The exercise raises a useful question: if a motet you admired turns out to be by someone else, has the music changed?
+
+## Contemporaries
+
+- **Jacob Obrecht** (1457/8–1505): sonorous Masses with bold repetition and sequence.
+- **Heinrich Isaac** (c. 1450–1517): served the Medici and Emperor Maximilian. *Innsbruck, ich muss dich lassen* is a German song in lucid chordal style; the *Choralis Constantinus* sets the Propers for the whole year.
+- **Pierre de la Rue** (c. 1452–1518): dark-hued, low-voiced music for the Habsburg-Burgundian court.
+- **Jean Mouton** and **Antoine de Févin**: smooth motets for the French royal chapel.
+
+## The printed page
+
+**Ottaviano Petrucci** of Venice published the ***Harmonice musices odhecaton A*** in 1501, the first printed anthology of polyphonic music. He used three passes through the press, for staves, notes and text, and the results are beautiful. **Pierre Attaingnant** in Paris used a single impression from about 1528: each piece of type carried a note with its fragment of staff. The staff lines look broken, but costs fell and editions could run to a thousand copies. Print created amateur buyers, standard texts and international reputations, and it gave composers a public they would never meet.
+
+T point of imitation :: a passage in which each voice enters in turn with the same subject
+T soggetto cavato :: a subject made by matching the vowels of words to solmization syllables
+T paraphrase :: elaboration of a borrowed melody, often spread through all voices
+T Petrucci :: the Venetian printer of the *Odhecaton* (1501)
+T Attaingnant :: the Parisian printer who popularised single-impression music printing
+T humanism :: the revival of ancient learning, with its stress on language and rhetoric
+T homophony :: a texture in which all voices declaim together
+T Isaac :: the composer of *Innsbruck, ich muss dich lassen*
+
+L Josquin, *Ave Maria … virgo serena* | c. 1485 | changing textures for each strophe; the bare final prayer
+L Josquin, *Missa Pange lingua*, Kyrie | c. 1515 | the hymn in every voice
+L Josquin, *Mille regretz* (attribution debated) | c. 1520 | grief in four plain voices
+L Josquin, *El grillo* (attribution debated) | c. 1500 | a cricket in rapid chatter
+L Isaac, *Innsbruck, ich muss dich lassen* | c. 1500 | melody on top, chordal harmony
+L Obrecht, *Missa Sub tuum praesidium* | c. 1500 | the number of voices grows movement by movement
+
+? In imitation as practised by Josquin…
++ all voices share the thematic material as equals
+- only the tenor has the melody
+- voices are composed strictly one after another
+- instruments double the soprano
+? What effect does Josquin create at the end of *Ave Maria … virgo serena*?
++ A plain chordal personal prayer after elaborate polyphony
+- A brilliant canon in six voices
+- A return of the opening duet
+- A dance in triple time
+? The subject of the *Missa Hercules Dux Ferrariae* comes from…
++ the vowels of the duke's name
+- a French chanson
+- a hunting call
+- the chant for St Hercules
+? Attaingnant's innovation was…
++ printing staff and notes in one impression
+- printing from engraved copper
+- the first printed book of polyphony
+- coloured notation
+? The 1502 letter to the duke of Ferrara shows that…
++ a composer's individual reputation had a market price
+- Isaac refused to travel
+- singers were unpaid
+- the duke disliked polyphony
+
+% Choose two strophes of *Ave Maria … virgo serena* and explain in 400 words how texture, meter and range express the words. Use bar numbers.
+
+
+# hist-renaissance2
+
+## Pervasive imitation
+
+Around 1500 composers of the Franco-Flemish tradition made **imitation** the core of their style: each phrase of text receives its own melodic idea (a **point of imitation**) that passes through all the voices in turn, overlapping with the next. Textures alternate imitation with **homophony** (voices moving together) for clarity and contrast, and text-setting becomes attentive to meaning and declamation.
+
+## Josquin des Prez
+
+**Josquin** (c. 1450–1521) was celebrated in his lifetime and after as the greatest composer of the age. His motet **Ave Maria … virgo serena** is a model of imitation and clear declamation; his Masses use every technique of the day: cantus firmus (*Missa L’homme armé super voces musicales*), **paraphrase** of a chant in all voices (*Missa Pange lingua*), and **imitation (parody)** Masses that rework a whole polyphonic model. Contemporaries included Heinrich Isaac, Jacob Obrecht and Pierre de la Rue.
+
+## Printing
+
+In 1501 **Ottaviano Petrucci** in Venice published the *Harmonice musices odhecaton*, the first book of polyphonic music printed from movable type. Printing created a market for music, spread composers’ reputations, and fixed repertories across Europe.
+
+## The Reformation
+
+- **Martin Luther** (1483–1546), himself a musician, introduced the **chorale** — a congregational hymn in German (*Ein feste Burg ist unser Gott*). Chorales became the foundation of Lutheran music, up to Bach.
+- **Calvinists** sang only metrical **psalms** in unison, unaccompanied (the *Genevan Psalter*, 1562).
+- In **England**, the Church of England used English **anthems** and **services**; **Thomas Tallis** (c. 1505–1585) and **William Byrd** (c. 1540–1623) served both Catholic and Protestant monarchs. Tallis’s 40-voice *Spem in alium* is a landmark.
+
+## The Counter-Reformation
+
+The **Council of Trent** (1545–63) worried that elaborate polyphony obscured the words. Legend says **Giovanni Pierluigi da Palestrina** (c. 1525–1594) saved polyphony with the **Pope Marcellus Mass**, whose clear text-setting showed it could serve devotion — the story is exaggerated, but Palestrina’s balanced, smooth style became the model for later teaching of **species counterpoint** (Fux, *Gradus ad Parnassum*, 1725). **Tomás Luis de Victoria** brought intense Spanish devotion; **Orlande de Lassus** (1532–1594) wrote over 2,000 works in every genre and language.
+
+L Josquin, *Ave Maria … virgo serena* | c. 1485–95 | points of imitation, duets, homophonic close
+L Josquin, *Missa Pange lingua* | c. 1515 | paraphrase Mass
+L Luther, *Ein feste Burg* | c. 1529 | chorale
+L Palestrina, *Pope Marcellus Mass* | published 1567 | clear declamation, smooth counterpoint
+L Tallis, *Spem in alium* | c. 1570 | 40 independent voices in eight choirs
+L Victoria, *O magnum mysterium* | 1572 | expressive restraint
+L Byrd, *Ave verum corpus* | 1605 | English Catholic devotion
+
+? The first book of polyphony printed from movable type was published by…
++ Petrucci
+- Gutenberg
+- Attaingnant
+- Breitkopf
+= Petrucci’s *Odhecaton* appeared in Venice in 1501.
+? A Mass that reworks all voices of a polyphonic model is a…
+- cantus firmus Mass
+- paraphrase Mass
++ imitation (parody) Mass
+- plainchant Mass
+? The Lutheran congregational hymn is called a…
++ chorale
+- anthem
+- motet
+- psalm tone
+? Palestrina’s style became the model for…
+- opera
++ species counterpoint teaching
+- sonata form
+- twelve-tone technique
+? Tallis’s *Spem in alium* has…
+- 4 voices
+- 12 voices
++ 40 voices
+- no voices
+
+
+# h1-reform
+
+## A question about singing
+
+When **Martin Luther** challenged the Church in 1517, he raised a question that each reform movement had to answer: who should sing in worship, in what language, and how elaborately? The answers created traditions that still shape Christian music.
+
+## Lutheran music
+
+Luther was a trained musician who admired Josquin; he called him the master of the notes, where others are mastered by them. Music, he believed, stands next to theology as a gift of God. He kept much of the Mass, and Latin polyphony where there were choirs to sing it, but wanted the people to take part in German.
+
+The means was the congregational **chorale**, a strophic hymn with a strong tune. Sources were mixed:
+
+- newly written, such as *Ein feste Burg* ("A mighty fortress"), words and probably tune by Luther;
+- adapted from chant: *Nun komm, der Heiden Heiland* from *Veni redemptor gentium*;
+- secular songs with new words: Isaac's *Innsbruck* became *O Welt, ich muss dich lassen*;
+- older devotional songs in German.
+
+Many are in **bar form**, a legacy of Minnesang. The first publications (1524) included the *Achtliederbuch*, a pamphlet with eight songs, and **Johann Walter**'s polyphonic settings for choirs.
+
+@ meter=4/4 key=C nobar tempo=96
+C5q C5q C5q G4e A4e B4q C5e B4e A4q G4q
+^ The first phrase of *Ein feste Burg* in its original, rhythmically lively form.
+
+By 1586 **Lucas Osiander** had moved the tune from the tenor to the soprano, harmonised in plain chords, so the congregation could follow. This **cantional style** leads directly to Bach's four-part chorales.
+
+## Calvin and the psalters
+
+**Jean Calvin** distrusted artifice. In Geneva only biblical texts might be sung, by everyone in unison and unaccompanied. So the psalms were translated into rhyming, metrical verse by Clément Marot and Théodore de Bèze, with tunes largely by **Loys Bourgeois**. The complete **Genevan Psalter** (1562) sold tens of thousands of copies. For use at home, composers such as **Claude Goudimel** harmonised the tunes. The psalm tune known as "Old Hundredth" is still sung everywhere in the English-speaking world, and the first book printed in the English colonies of North America was a metrical psalter, the *Bay Psalm Book* (1640).
+
+@ meter=4/4 key=G nobar tempo=84
+G4h G4q F#4q E4q D4q G4q A4q B4h
+^ The first line of "Old Hundredth", from the Genevan Psalter of 1551.
+
+**Ulrich Zwingli** in Zurich went furthest and removed music from worship altogether; organs were dismantled.
+
+## England
+
+Henry VIII's break with Rome (1534) was political, and Latin services continued. Under Edward VI the *Book of Common Prayer* (1549) required English, and Archbishop **Cranmer** asked for music with "for every syllable a note". Mary I restored Catholicism; Elizabeth I settled on a compromise.
+
+Two English genres emerged. A **Service** sets the fixed texts of Morning and Evening Prayer and Communion; a *Great Service* is elaborate, a *Short Service* plain. An **anthem** is the English counterpart of the motet. The **full anthem** is for choir throughout; the **verse anthem** alternates soloists accompanied by organ or viols with full choir. **Thomas Tallis** (c. 1505–1585) served four monarchs and adjusted to each: compare his plain *If ye love me* with *Spem in alium*, a motet for forty independent voices in eight choirs.
+
+## Catholic reform
+
+The **Council of Trent** (1545–63) discussed music only briefly. Its canon of 1562 asked that everything "lascivious or impure" be avoided, and delegates complained that polyphony hid the words. The final decrees left details to local bishops. A later legend claims that Palestrina's *Pope Marcellus Mass* persuaded the Council not to ban polyphony. No such rescue took place, though a commission of cardinals in Rome did test Masses for intelligibility in 1565, and Palestrina set the long texts of this Mass with exemplary clarity.
+
+Convents deserve notice. The Council tried to enforce strict enclosure on nuns, yet in Milan, Bologna and Ferrara visitors flocked to hear them sing from behind a grille. **Raffaella Aleotti**'s *Sacrae cantiones* (1593) is among the first printed sacred music by a woman.
+
+## The wider map
+
+Reform travelled. Spanish missionaries taught polyphony in Mexico within a decade of the conquest of 1521; Indigenous singers, copyists and instrument makers became so skilled that church authorities tried to limit their numbers. By 1600 cathedral choirs in Mexico City, Puebla, Lima and Goa were singing the same Masses as Seville.
+
+T chorale :: a German congregational hymn of the Lutheran church
+T cantional style :: chordal harmonisation with the tune in the soprano
+T metrical psalm :: a psalm translated into rhymed verse for congregational singing
+T Genevan Psalter :: the complete French psalm collection of 1562
+T verse anthem :: an English anthem alternating soloists and choir with accompaniment
+T Service :: an English setting of the fixed texts of Morning and Evening Prayer and Communion
+T Council of Trent :: the Catholic assembly (1545–63) that asked for clear, dignified church music
+
+L Luther, *Ein feste Burg* (hear the original rhythm, then Bach's version) | c. 1529 | bar form
+L Walter, *Christ lag in Todesbanden* | 1524 | chorale in the tenor
+L Goudimel, *Psalm 42* or *Psalm 100* | 1560s | psalm tune in chords
+L Tallis, *If ye love me* | c. 1549 | one note per syllable; AB B form
+L Tallis, *Spem in alium* | c. 1570 | forty voices entering in turn, then all at once
+L Byrd, *Sing joyfully* | c. 1600 | a full anthem for six voices
+
+? How did Luther's view of music differ from Calvin's?
++ Luther welcomed polyphony and new hymn texts; Calvin allowed only unison biblical song in church
+- Luther banned the organ; Calvin required it
+- Calvin kept the Latin Mass
+- They agreed on all points
+? Osiander's 1586 collection matters because it…
++ placed the chorale tune in the soprano over simple chords
+- was the first printed music
+- translated the psalms into French
+- introduced figured bass
+? Cranmer's wish "for every syllable a note" aimed at…
++ audible words
+- faster services
+- greater virtuosity
+- an end to English texts
+? What did the Council of Trent actually do about polyphony?
++ Asked for clarity and dignity, leaving details to bishops
+- Banned it completely
+- Ordered all Masses to copy Palestrina
+- Required instruments
+? A verse anthem differs from a full anthem in having…
++ solo sections with instrumental accompaniment
+- a Latin text
+- forty voices
+- no choir
+
+% Compare one stanza of a Lutheran chorale, a Genevan psalm and an Edwardian anthem. In 400 words, show how each setting reflects an idea about who worship belongs to.
+
+
+# h1-latesacred
+
+## Four masters
+
+In 1590 a traveller could have heard, in four countries, four composers of roughly the same generation who had carried the imitative style to its fullest development. They share a technique; what differs is temperament.
+
+## Palestrina: balance
+
+**Giovanni Pierluigi da Palestrina** (c. 1525–1594) spent his career in Rome. He wrote 104 Masses and over 300 motets. His style became a textbook: Fux's *Gradus ad Parnassum* (1725) claims to teach it, and students still learn "Palestrina counterpoint". Its marks are:
+
+- melodies that move mostly by step and balance each leap by turning back;
+- dissonance only as passing notes, neighbours and prepared **suspensions**;
+- a rhythm in which each voice has its own accents while the whole flows evenly;
+- full triads, with voices constantly regrouped for colour.
+
+@ meter=4/4 tempo=88
+C4q D4q E4q F4q | G4h. A4q | F4q E4q D4q E4q | C4w
+^ An illustration of a Palestrina-style line: stepwise, a gentle arch, one small leap at once recovered.
+
+In the *Pope Marcellus Mass* (published 1567) the Gloria and Credo are declaimed by changing groups of the six voices, so that repetition of words is unnecessary, while the Kyrie and Agnus return to imitation. The first Agnus Dei builds from a rising fourth and a falling step that has been heard since the Kyrie.
+
+## Lassus: expression
+
+**Orlande de Lassus** (1532–1594), born in Mons, was reputedly kidnapped three times as a boy for his voice. He spent four decades at the Bavarian court in Munich. Fluent in Latin, Italian, French and German, he wrote over 2,000 works in every genre, from drinking songs to penitential psalms. Where Palestrina smooths, Lassus dramatises: he matches short motives and sudden textures to individual words.
+
+In *Tristis est anima mea* ("My soul is sorrowful") the word *tristis* droops through a semitone; when Jesus says "you will take flight", the voices run away in rapid imitation, one after another, eleven entries for the eleven faithful disciples, according to an attractive reading. The *Prophetiae Sibyllarum* sets pagan prophecies in dizzying chromatic chords. His last work, *Lagrime di San Pietro*, is a cycle of twenty spiritual madrigals and a motet on Peter's remorse, in seven voices, finished weeks before he died.
+
+## Victoria: fervour
+
+**Tomás Luis de Victoria** (c. 1548–1611) trained in Rome, possibly with Palestrina, was ordained, and returned to Madrid to serve the Dowager Empress María. He published only sacred music. *O magnum mysterium*, for Christmas, begins with a falling fifth, mysterious and bare, and ends in dancing alleluias. The *Officium defunctorum* (1605), written for the empress's funeral, places slow chant within a six-voice texture of great stillness. Compared with Palestrina he uses more chromatic alteration, more repeated notes for urgency, and a stronger sense of major and minor.
+
+## Byrd: secrecy
+
+**William Byrd** (c. 1540–1623) was a Catholic in Protestant England. Elizabeth I protected him, and granted him and Tallis a monopoly on printing music in 1575. He wrote splendid music for the Anglican Church. His Latin motets of the 1580s, however, set texts about captivity, Babylon and Jerusalem laid waste, which fellow Catholics understood. In ***Civitas sancti tui*** the words "Sion deserta facta est" (Zion is a wilderness) are repeated in low, quiet homophony, as though spoken among friends.
+
+In the 1590s he wrote three Masses, for three, four and five voices, for illegal services in country houses. They were printed without title pages. The settings are concentrated and personal: in the four-voice Mass the final "dona nobis pacem" is a chain of grinding suspensions, a plea for peace by people who could be fined or imprisoned for singing it.
+
+@ meter=4/4 tempo=66
+[G4C5]h [F4C5]q [F4B4]q | [E4B4]q [E4A4]q [D4A4]q [D4G#4]q | [C4A4]w
+^ A chain of suspensions: each upper note is held into a dissonance and resolves down by step.
+
+## The imitation Mass
+
+More than half of Palestrina's Masses, and nearly all of Lassus's, are **imitation** (or "parody") **Masses**. They take an existing polyphonic piece, a motet, chanson or madrigal, and rework its points of imitation. The usual plan opens each movement with the model's beginning and closes it with the model's ending. To modern ears borrowing on this scale sounds like laziness. For the Renaissance it was a rhetorical exercise: take a known subject and show how much more could be said about it.
+
+## Reading the vertical
+
+Look at any page by these composers and count chord roots. Bass motion by fifth is frequent, triads are complete, and cadences on the fifth and first degrees organise the whole. Yet the music is still thought of in modes, and its accidentals serve voice leading. The history of harmony has no single day when "tonality" begins; it emerges here as a habit before anyone names it.
+
+T suspension :: a consonant note held until it becomes dissonant and then resolved down by step
+T imitation Mass :: a Mass that reworks the polyphony of an existing piece
+T Palestrina style :: smooth stepwise counterpoint with strictly controlled dissonance
+T Lassus :: the cosmopolitan master of the Bavarian court, composer of over 2,000 works
+T Victoria :: the Spanish priest-composer of the *Officium defunctorum*
+T Byrd :: the Catholic composer in Elizabethan England who wrote three clandestine Masses
+T recusant :: an English Catholic who refused to attend Anglican services
+
+L Palestrina, *Missa Papae Marcelli*, Kyrie and Credo | c. 1562 | imitative and chordal styles in one work
+L Palestrina, *Sicut cervus* | 1604 (publ.) | balanced lines entering in turn
+L Lassus, *Tristis est anima mea* | c. 1565 | drooping semitone; the disciples' flight
+L Lassus, *Prophetiae Sibyllarum*, prologue | c. 1550s | chromatic chords
+L Victoria, *O magnum mysterium* | 1572 | the falling fifth; triple-time alleluias
+L Victoria, *Officium defunctorum* | 1605 | chant embedded in six voices
+L Byrd, *Mass for Four Voices*, Agnus Dei | c. 1592 | a duet, a trio, then four voices in suspensions
+L Byrd, *Ave verum corpus* | 1605 | a clash between F♯ and F♮ in the opening phrase
+
+? Which feature is typical of Palestrina's style?
++ Leaps are balanced by motion in the opposite direction
+- Frequent unprepared dissonance
+- Continuous homophony
+- Instrumental ritornellos
+? How does Lassus differ from Palestrina?
++ He responds more dramatically to individual words
+- He avoided vernacular texts
+- He wrote only Masses
+- He never used imitation
+? Why did Byrd's motets on Jerusalem's desolation carry a double meaning?
++ Catholics heard in them their own condition in England
+- They mocked the Italians
+- They were commissioned by Lutherans
+- They celebrated a naval victory
+? An imitation Mass borrows…
++ the whole polyphonic texture of a model
+- only a tenor melody
+- only a text
+- only a rhythmic pattern
+? Victoria's *Officium defunctorum* was written for…
++ the funeral of the Dowager Empress María
+- the Council of Trent
+- the wedding of Philip II
+- the Feast of Corpus Christi
+
+% Set two openings side by side: Palestrina's *Sicut cervus* and Byrd's *Civitas sancti tui*. In 400–500 words, describe how melody, spacing and dissonance create their different emotional worlds.
+
+
+# hist-renaissance3
+
+## The Italian madrigal
+
+The 16th-century **madrigal** set serious Italian poetry (Petrarch, Tasso, Guarini) for several solo voices, through-composed, with vivid **word-painting** (madrigalisms): rising lines for “heaven”, sighs, chromaticism for grief. From Arcadelt’s gentle *Il bianco e dolce cigno* (1539) the genre grew ever more expressive: **Luca Marenzio**, the virtuoso court singers of Ferrara (the *concerto delle donne*), the extreme chromaticism of **Carlo Gesualdo** (*Moro, lasso*), and **Claudio Monteverdi**, whose dissonances provoked the critic Artusi (1600) and Monteverdi’s defence of a **seconda prattica** in which “the words are the mistress of the music”.
+
+## The English madrigal and the lute song
+
+Italian madrigals translated in *Musica transalpina* (1588) launched an English vogue: **Thomas Morley**, **Thomas Weelkes** (*As Vesta Was*, from *The Triumphs of Oriana*, 1601) and **John Wilbye** wrote lighter, often witty madrigals, ballets with “fa-la-la” refrains, and canzonets. **John Dowland** (1563–1626) perfected the melancholy **lute song** (*Flow, my tears*).
+
+## The Parisian chanson
+
+The French **chanson** of the 1520s–30s, printed by Pierre Attaingnant, was lighter and more syllabic, often homophonic. **Clément Janequin**’s descriptive chansons imitate birdsong and battle (*La guerre*).
+
+## Venice: polychoral music
+
+At St Mark’s Basilica, Venice, divided choirs (**cori spezzati**) answered each other across the space. **Giovanni Gabrieli** (c. 1554/57–1612) added instruments and specified dynamics in his *Sonata pian’ e forte* (1597), one of the first pieces to do so.
+
+## Instrumental music comes of age
+
+- **Dances** in pairs — a slow duple **pavane** followed by a quick triple **galliard** — and the basse danse, allemande and branle.
+- **Variations** on grounds and popular tunes, especially by English virginalists (Byrd, Bull, Gibbons; the *Fitzwilliam Virginal Book*).
+- Abstract pieces: the imitative **ricercar** and **canzona**, and the improvisatory **toccata** and **prelude**.
+- Instruments in **families** (recorders, viols, shawms, sackbuts) and the lute and keyboard as solo instruments.
+
+L Arcadelt, *Il bianco e dolce cigno* | 1539 | early, mostly homophonic madrigal
+L Gesualdo, *Moro, lasso, al mio duolo* | publ. 1611 | extreme chromaticism
+L Monteverdi, *Cruda Amarilli* | publ. 1605 | dissonances criticised by Artusi
+L Weelkes, *As Vesta Was from Latmos Hill Descending* | 1601 | English word-painting
+L Dowland, *Flow, my tears* | 1600 | lute song
+L Janequin, *La guerre* | c. 1528 | onomatopoeic chanson
+L G. Gabrieli, *Sonata pian’ e forte* | 1597 | polychoral brass, marked dynamics
+
+? Word-painting means…
+- painting the score
++ depicting the meaning of words in the music
+- singing without words
+- improvising ornaments
+? Monteverdi defended the expressive dissonance of the “seconda prattica” against…
++ Artusi
+- Zarlino
+- Fux
+- Rameau
+? Which composer is famous for extreme chromatic madrigals?
+- Arcadelt
++ Gesualdo
+- Morley
+- Janequin
+? *Cori spezzati* are associated with…
+- Paris
++ Venice
+- Vienna
+- London
+? The pavane and galliard form a…
++ slow duple / quick triple dance pair
+- pair of motets
+- theme and variations
+- type of opera
+
+
+# h1-madrigal
+
+## Poetry first
+
+Around 1500 Italian courts, above all Mantua under **Isabella d'Este**, enjoyed the **frottola**: strophic songs with a tuneful top voice over simple chords, often sung with lute. The madrigal arose when composers, many of them northerners trained in imitation, met a literary movement. Cardinal **Pietro Bembo** (1525) urged writers to imitate Petrarch, and praised two qualities of sound in verse: *gravità*, weight, and *piacevolezza*, pleasingness. Composers looked for musical equivalents.
+
+The 16th-century **madrigal** is through-composed: each line of a single poetic stanza gets its own music. It was sung by one voice to a part, by educated people around a table, from part-books. Nobody listened; the singers were the audience.
+
+## Three generations
+
+| Phase | Composers | Marks |
+| 1530s–50s | Verdelot, **Arcadelt**, Willaert | four voices, mostly homophonic, gentle |
+| 1550s–80s | **Cipriano de Rore**, Lassus, Casulana, Wert | five voices, stronger contrasts, chromatic colour |
+| 1580s–1610s | **Marenzio**, **Gesualdo**, Luzzaschi, **Monteverdi** | vivid word-painting, extreme expression, virtuosity |
+
+**Jacques Arcadelt**'s *Il bianco e dolce cigno* (1538) went through dozens of editions. A swan dies singing; the poet too "dies", but happily, and would be content to die a thousand times a day. The erotic pun (death as sexual climax) was well understood. Arcadelt sets it simply. The word *piangendo*, weeping, touches an unexpected flat chord, and "a thousand deaths a day" multiplies into imitation.
+
+@ meter=4/4 key=F tempo=84
+A4h. A4q | A4h G4h | F4h G4q A4q | Bb4h A4h
+^ In the manner of Arcadelt's opening: calm declamation, one harmony per word. (Illustration.)
+
+**Cipriano de Rore**'s *Da le belle contrade d'oriente* (1566) sets a dawn parting. Narrative passages are calm; the lady's direct speech breaks into rests, sighs and chromatic shifts. Monteverdi named Rore as the founder of the new expressive practice.
+
+## Word-painting
+
+**Word-painting** ("madrigalism") makes music picture a word: running notes for *flee*, a rising line for *heaven*, a single voice for *alone*, a dissonance for *cruel*. **Luca Marenzio** was the supreme miniaturist. In *Solo e pensoso* the soprano rises by semitones in long notes, one slow step at a time, from G through more than an octave and back down, while the poet "alone and pensive" measures the deserted fields; the lower voices walk around it. Critics, then and later, thought pictorial detail childish. At its best it does more than illustrate, and turns a poem's images into structure.
+
+## The ladies of Ferrara
+
+In 1580 Duke Alfonso II of Ferrara founded the **concerto delle donne**, a group of highly trained women singers including Laura Peverara, Anna Guarini and Livia d'Arco. They performed for a chosen few, singing ornamented passages in perfect ensemble from memory or part-books. **Luzzasco Luzzaschi** published music for them in 1601 with a written-out keyboard accompaniment. Rival courts imitated them. The consequences were large: professional singers performing to a silent audience, high voices in display, and accompaniment beneath. Baroque texture is near.
+
+Women also composed. **Maddalena Casulana**'s first book (1568) is the first printed music by a woman under her own name. Her dedication declares a wish to show "the foolish error of men" who believe that such gifts belong to them alone.
+
+## Gesualdo
+
+**Carlo Gesualdo**, prince of Venosa, had his wife and her lover killed in 1590, a fact that has coloured hearing of his music ever since. His last madrigals (1611) push to an extreme what others at Ferrara had begun. *Moro, lasso, al mio duolo* opens with slow chords whose roots lie a third apart, C♯ major, A minor, B major, G major, so that every chord brings chromatic motion. When the text turns to "life", the music springs into quick diatonic imitation. The contrast between the two is the form.
+
+@ nobar tempo=44
+[C#3G#3E#4C#5]h [A2A3E4C5]h [B2F#3D#4B4]h [G2G3D4B4]h
+^ The opening harmonies of *Moro, lasso* in outline (voicing simplified): chromatic lines within distant triads.
+
+## England
+
+In 1588 **Nicholas Yonge** published *Musica transalpina*, Italian madrigals in translation. English composers made the style lighter and more tuneful. **Thomas Morley** favoured the strophic **ballett** with "fa la la" refrains, such as *Now is the month of maying*. **Thomas Weelkes** in *As Vesta was from Latmos hill descending* offers a catalogue of word-painting: "two by two", "three by three" and "all alone" are sung by exactly that number of voices, and "long live fair Oriana" uses bass notes of enormous length. **John Wilbye**'s *Draw on, sweet night* is darker and moves between major and minor.
+
+**John Dowland** (1563–1626) wrote **lute songs** for solo voice. *Flow, my tears* is built on the falling fourth that also opens his *Lachrimae* pavans; it became the most famous emblem of melancholy in Europe.
+
+@ meter=4/4 tempo=60
+A4q. G4e F4q E4q | C5q. B4e A4h | G#4h rh
+^ The falling-tear figure at the head of Dowland's *Flow, my tears* (rhythm slightly simplified).
+
+T frottola :: a light, chordal Italian strophic song of around 1500
+T through-composed :: having new music for each line or stanza
+T word-painting :: musical depiction of the meaning of individual words
+T concerto delle donne :: the virtuoso women's ensemble at Ferrara
+T ballett :: a strophic, dance-like madrigal with "fa la" refrains
+T lute song :: an English song for solo voice with lute accompaniment
+T Casulana :: the first woman to publish music under her own name
+T part-book :: a book containing the music for one voice only
+
+L Arcadelt, *Il bianco e dolce cigno* | 1538 | a flat chord on "weeping"; imitation for "a thousand deaths"
+L Rore, *Da le belle contrade d'oriente* | 1566 | narration against broken direct speech
+L Casulana, *Morir non può il mio core* | 1566 | rising lines and sudden chromaticism
+L Marenzio, *Solo e pensoso* | 1599 | the soprano's slow chromatic climb
+L Gesualdo, *Moro, lasso* | 1611 | slow chromatic chords against quick diatonic runs
+L Weelkes, *As Vesta was from Latmos hill descending* | 1601 | find ten word-paintings
+L Dowland, *Flow, my tears* | 1600 | the descending "tear" motive
+
+? What does it mean that a madrigal is through-composed?
++ Each line of text receives new music
+- It repeats the same music for each stanza
+- It is composed over a ground bass
+- It was written in one sitting
+? In *Solo e pensoso*, the poet's slow walk is depicted by…
++ a rising chromatic line in long notes
+- a dotted march rhythm
+- a drone in the bass
+- a canon at the octave
+? The concerto delle donne was historically important because it…
++ encouraged virtuoso solo singing before a listening audience
+- sang only chant
+- was the first opera company
+- banned improvised ornament
+? What is typical of the English ballett?
++ "Fa la la" refrains and strophic form
+- Chromatic harmony throughout
+- Forty voices
+- Latin texts
+? Casulana's dedication of 1568 argued that…
++ men are wrong to think they alone possess musical intellect
+- women should sing only sacred music
+- the madrigal was finished
+- printing harms composers
+
+% Take a short poem in your own language and mark where a madrigalist would paint words. Then, in 300 words, argue whether painting single words helps or harms the sense of the whole poem.
+
+
+# h1-instr
+
+## Music without words
+
+Most Renaissance instrumental music was never written down: dance bands improvised over familiar tenors, and organists elaborated chant. After 1500, print made instrumental music visible. By 1600 it had genres, virtuosos and a literature of its own.
+
+Instruments were built in families of different sizes, a **consort**. A *whole consort* (all viols, all recorders) gave a blended sound; a *broken consort* mixed families. Leading types:
+
+- **viola da gamba** (viol): six strings, frets, held between the legs, the amateur's bowed instrument;
+- **violin** family: from about 1530, louder and livelier, for professional dance musicians;
+- **lute**: the most admired of all, read from **tablature**, which shows finger positions rather than pitches;
+- **cornett** and **sackbut**: a wooden finger-holed instrument with a cup mouthpiece, and the early trombone; they supported church choirs;
+- **organ, harpsichord, clavichord, virginal**.
+
+## Dances
+
+Dances were often paired: a slow one in duple meter, then a quick one in triple, built on the same tune. The **pavane** and **galliard** were the court pair; the *passamezzo* and *saltarello* the Italian; the **allemande** and **courante** came later and entered the Baroque suite. Attaingnant's *Danseries* and Susato's *Danserye* (1551) preserve functional dance music in four parts; **Michael Praetorius**'s *Terpsichore* (1612) gathers more than 300 French dances.
+
+@ meter=4/4 key=G tempo=66
+G4h G4q A4q | B4h B4h | A4q G4q A4q B4q | G4w
+^ A pavane phrase (illustration): stately duple meter.
+
+@ meter=3/4 key=G tempo=144
+G4q G4q A4q | B4h B4q | A4q. G4e A4e B4e | G4h.
+^ The same phrase recast as a galliard. Transforming a tune this way is an early form of variation.
+
+## Variation
+
+**Variation** answers a practical need: dancers want more, so the tune is repeated and players decorate. Spanish vihuelists published sets of **diferencias** from 1538 (Luis de Narváez). Improvisers also shared standard bass patterns, among them the **romanesca**, **passamezzo antico**, **Ruggiero** and **folia**.
+
+In England a brilliant school of keyboard variation grew up around the **virginal**. The *Fitzwilliam Virginal Book*, copied in the early 17th century, contains nearly 300 pieces. Byrd's *John come kiss me now* and **John Bull**'s *Walsingham* variations pass from simple statement to dazzling figuration. **Giles Farnaby** wrote short, characterful pieces.
+
+## Abstract genres
+
+| Genre | Origin | Character |
+| Ricercar | lute preludes, "to seek out" | later a strict imitative piece, ancestor of the fugue |
+| Canzona | instrumental chanson | lively, sectional, often opening long–short–short |
+| Toccata | "touched" | improvisatory runs and chords, free rhythm |
+| Prelude, fantasia | improvisation | free or imitative |
+
+@ meter=4/4 tempo=116
+G4h G4q G4q | C5q B4q A4q G4q | A4h D4h | G4w
+^ The long–short–short opening typical of a canzona.
+
+**Claudio Merulo**'s toccatas alternate brilliant scales with sober imitative passages, a plan that leads to Frescobaldi, Buxtehude and Bach.
+
+## Venice
+
+The basilica of **St Mark's**, the doge's own chapel, employed some of the finest musicians in Europe, and by 1600 a permanent instrumental ensemble. **Adrian Willaert** (chapel master from 1527) popularised **cori spezzati**, "split choirs" that answer each other across the space. His successors **Andrea Gabrieli** and his nephew **Giovanni Gabrieli** (c. 1555–1612) turned this into architecture in sound.
+
+Giovanni's *Sonata pian' e forte* (1597) is famous for two reasons: it specifies the instruments (cornett and three sackbuts against a viola-range violin and three sackbuts), and it marks dynamics, *pian* when one choir plays and *forte* when they join. In ecclesiis, published in 1615, combines soloists, chorus, brass and organ, with a recurring "Alleluia" refrain. The path from here to the concerto is direct, and Gabrieli's pupil **Heinrich Schütz** took the style to Germany.
+
+## Tuning and technique
+
+Players needed workable tunings. Fretted instruments used something near equal temperament; keyboards used **meantone**, in which major thirds are pure or nearly so and fifths slightly narrow. Common keys sound sweet, and remote ones contain a badly mistuned "wolf" fifth. The limits of Renaissance keyboard harmony are partly the limits of its tuning.
+
+Manuals by **Sylvestro Ganassi** (recorder, 1535), **Diego Ortiz** (viol, 1553) and others teach **diminution**, replacing long notes with quick patterns. They are a reminder that the written page was a starting point, and a performer who played only what was there would have seemed untrained.
+
+> Pick a hymn tune. Play it plain, then again with two notes for each quarter, then four. You have just learned the first three lessons of a Renaissance player.
+
+T consort :: a group of instruments, often of one family in several sizes
+T tablature :: notation showing where to place the fingers instead of which pitches to sound
+T pavane :: a stately court dance in duple meter
+T galliard :: a lively dance in triple meter, often paired with the pavane
+T ricercar :: an instrumental piece, later strictly imitative, that leads to the fugue
+T toccata :: a free, virtuosic keyboard piece
+T cori spezzati :: divided choirs that answer one another across a space
+T meantone temperament :: a tuning with pure or nearly pure major thirds and narrowed fifths
+
+L Susato, *Danserye* (selection) | 1551 | paired dances in duple and triple meter
+L Narváez, *Diferencias sobre Guárdame las vacas* | 1538 | variations over the romanesca pattern
+L Byrd, *The Carman's Whistle* | c. 1590 | keyboard variation, growing figuration
+L Merulo, *Toccata* (any) | 1598 | free and imitative sections alternate
+L Giovanni Gabrieli, *Sonata pian' e forte* | 1597 | two choirs; loud when together
+L Giovanni Gabrieli, *In ecclesiis* | 1615 (publ.) | refrain form with soloists, choir and brass
+
+? What two features make the *Sonata pian' e forte* a landmark?
++ Specified instruments and printed dynamics
+- The first use of figured bass and recitative
+- Isorhythm and hocket
+- Equal temperament and pedals
+? Tablature tells the player…
++ where to put the fingers
+- the names of the pitches
+- only the rhythm
+- which ornaments to improvise
+? The pavane and galliard are typically related by…
++ sharing a tune in duple and then triple meter
+- being played simultaneously
+- both being in 5/4
+- contrasting instruments
+? Meantone temperament favours…
++ sweet major thirds in common keys
+- identical intervals in every key
+- pure fifths everywhere
+- quarter-tone scales
+? The ricercar is an ancestor of the…
++ fugue
+- da capo aria
+- recitative
+- rondo
+
+% Imagine you direct a wedding at a Venetian palace in 1590. In 300 words, plan the music for the church, the procession, the banquet and the dancing, naming genres and instruments and giving your reasons.

@@ -10,7 +10,8 @@ export const GLOBAL_DEFAULTS = {
   a4: 440,
   accidentals: 'sharp', // sharp | flat | both
   degreeLabels: 'numbers', // numbers | solfege
-  theme: 'auto',
+  theme: 'auto', // auto | light | dark
+  latency: 0, // ms the user hears sound after it is scheduled, beyond what the browser reports
   voiceRange: 'mid', // low | mid | high
   autoAdvance: true,
   sounds: true,
@@ -27,6 +28,7 @@ export function saveSettings(patch) {
 }
 
 export function getExSettings(id, defaults) { return { ...defaults, ...read('ex.' + id, {}) }; }
+export const hasExSettings = (id) => read('ex.' + id, null) != null;
 export function saveExSettings(id, s) { write('ex.' + id, s); }
 
 // ---------- Stats ----------
@@ -35,10 +37,30 @@ export function getStats() {
   if (!statsCache) statsCache = read('stats', { ex: {}, days: {} });
   return statsCache;
 }
-const today = () => new Date().toISOString().slice(0, 10);
+/** Calendar day in the user's own time zone, as YYYY-MM-DD. */
+export function dayKey(d = new Date()) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
 
-/** Record one answered question. item: key identifying what was asked (e.g. "m3", "♭6"). */
-export function record(exId, item, correct) {
+// ---------- Difficulty levels ----------
+// The exercise on screen says which level it is running at; answers are then also filed under that level.
+let activeLevel = null; // { exId, level } | null
+export function setActiveLevel(exId, level) { activeLevel = level == null ? null : { exId, level }; }
+export const LEVEL_WINDOW = 20;
+export const LEVEL_PASS = 0.85;
+/** {n, acc, passed} for one level of one exercise. */
+export function levelStatus(exId, level) {
+  const l = getStats().ex[exId]?.levels?.[level];
+  if (!l || !l.r.length) return { n: 0, acc: 0, passed: false };
+  return { n: l.r.length, acc: l.r.reduce((a, b) => a + b, 0) / l.r.length, passed: !!l.passed };
+}
+
+const listeners = new Set();
+/** Be told about every recorded answer: fn(exId, item, correct). Returns an unsubscribe function. */
+export function onRecord(fn) { listeners.add(fn); return () => listeners.delete(fn); }
+
+/** Record one answered question. item: key identifying what was asked; given: what was answered instead, if wrong. */
+export function record(exId, item, correct, given = null) {
   const s = getStats();
   const e = (s.ex[exId] ||= { n: 0, c: 0, items: {}, recent: [] });
   e.n++; if (correct) e.c++;
@@ -46,12 +68,26 @@ export function record(exId, item, correct) {
     const it = (e.items[item] ||= { n: 0, c: 0, r: [] });
     it.n++; if (correct) it.c++;
     it.r.push(correct ? 1 : 0); if (it.r.length > 20) it.r.shift();
+    if (!correct && given != null && given !== item) { const w = (it.w ||= {}); w[given] = (w[given] || 0) + 1; }
   }
   e.recent.push(correct ? 1 : 0); if (e.recent.length > 50) e.recent.shift();
-  const d = (s.days[today()] ||= { n: 0, c: 0, ex: {} });
+  if (activeLevel && activeLevel.exId === exId) {
+    const l = ((e.levels ||= {})[activeLevel.level] ||= { r: [] });
+    l.r.push(correct ? 1 : 0); if (l.r.length > LEVEL_WINDOW) l.r.shift();
+    if (l.r.length >= LEVEL_WINDOW && l.r.reduce((a, b) => a + b, 0) / l.r.length >= LEVEL_PASS) l.passed = true;
+  }
+  const d = (s.days[dayKey()] ||= { n: 0, c: 0, ex: {} });
   d.n++; if (correct) d.c++;
   d.ex[exId] = (d.ex[exId] || 0) + 1;
   write('stats', s);
+  listeners.forEach((fn) => fn(exId, item, correct));
+}
+
+/** Most frequent mix-ups: [{asked, given, n}] sorted by count. */
+export function confusions(exId, min = 2) {
+  const items = getStats().ex[exId]?.items || {};
+  return Object.entries(items).flatMap(([asked, it]) => Object.entries(it.w || {}).map(([given, n]) => ({ asked, given, n })))
+    .filter((x) => x.n >= min).sort((a, b) => b.n - a.n);
 }
 
 export function itemAccuracy(exId, item) {
@@ -78,8 +114,8 @@ export function streakDays() {
   const days = getStats().days;
   let n = 0;
   const d = new Date();
-  if (!days[d.toISOString().slice(0, 10)]) d.setDate(d.getDate() - 1);
-  while (days[d.toISOString().slice(0, 10)]) { n++; d.setDate(d.getDate() - 1); }
+  if (!days[dayKey(d)]) d.setDate(d.getDate() - 1);
+  while (days[dayKey(d)]) { n++; d.setDate(d.getDate() - 1); }
   return n;
 }
 
@@ -88,6 +124,56 @@ export function resetStats(exId) {
   if (exId) delete s.ex[exId]; else { statsCache = { ex: {}, days: {} }; }
   write('stats', exId ? s : statsCache);
 }
+
+// ---------- Course progress: chapters read, exam results, today's practice ----------
+export const getProgress = () => read('progress', { read: {}, exams: {} });
+export function markRead(id, on = true) { const p = getProgress(); if (on) p.read[id] = dayKey(); else delete p.read[id]; write('progress', p); }
+/** Keep every attempt (date + percentage) so the transcript can show the best one. */
+export function saveExam(id, pct) { const p = getProgress(); (p.exams[id] ||= []).push({ d: dayKey(), pct }); write('progress', p); }
+export const bestExam = (id) => (getProgress().exams[id] || []).reduce((a, x) => Math.max(a, x.pct), -1);
+export const getToday = () => read('today', null);
+export const saveToday = (t) => write('today', t);
+
+// ---------- Spaced repetition (Leitner boxes) ----------
+export const BOX_DAYS = [0, 1, 3, 7, 16, 35, 90];
+let srsCache = null;
+export function getSrs() { if (!srsCache) srsCache = read('srs', {}); return srsCache; }
+const DAY = 864e5;
+export function srsAnswer(key, correct, now = Date.now()) {
+  const all = getSrs();
+  const c = all[key] || { b: 0, due: 0 };
+  // a miss returns within the session (10 minutes); each success moves the card to a longer interval
+  const b = correct ? Math.min(c.b + 1, BOX_DAYS.length - 1) : 0;
+  all[key] = { b, due: now + (correct ? BOX_DAYS[b] * DAY : 6e5) };
+  write('srs', all);
+  return all[key];
+}
+export const srsDue = (keys, now = Date.now()) => keys.filter((k) => getSrs()[k] && getSrs()[k].due <= now);
+/** Next card: overdue first (longest overdue), then unseen (in order), then whichever falls due soonest. */
+export function srsNext(keys, last = null, now = Date.now()) {
+  const pool = keys.length > 1 ? keys.filter((k) => k !== last) : keys;
+  const s = getSrs();
+  const due = srsDue(pool, now).sort((a, b) => s[a].due - s[b].due);
+  if (due.length) return due[0];
+  const fresh = pool.find((k) => !s[k]);
+  if (fresh) return fresh;
+  return pool.slice().sort((a, b) => s[a].due - s[b].due)[0];
+}
+
+const notes = () => read('notes', {});
+export const getNote = (id) => notes()[id] || '';
+export function saveNote(id, text) { const n = notes(); if (text) n[id] = text; else delete n[id]; write('notes', n); }
+
+// ---------- Backup ----------
+/** Days since the last export (or since first use), and whether a reminder is worthwhile. */
+export function backupStatus(now = Date.now()) {
+  const m = read('backup', null);
+  const answers = Object.values(getStats().ex).reduce((a, e) => a + e.n, 0);
+  if (!m) { write('backup', { at: now, n: 0 }); return { due: false, days: 0 }; }
+  const days = Math.floor((now - m.at) / DAY);
+  return { days, due: days >= 14 && answers - m.n >= 150 };
+}
+export function markBackup(now = Date.now()) { write('backup', { at: now, n: Object.values(getStats().ex).reduce((a, e) => a + e.n, 0) }); }
 
 export function exportAll() {
   const out = {};
@@ -98,6 +184,9 @@ export function exportAll() {
   return out;
 }
 export function importAll(obj) {
-  Object.entries(obj).forEach(([k, v]) => { if (k.startsWith(PREFIX)) localStorage.setItem(k, v); });
-  statsCache = null; globalCache = null;
+  const mine = obj && typeof obj === 'object' ? Object.entries(obj).filter(([k, v]) => k.startsWith(PREFIX) && typeof v === 'string') : [];
+  if (!mine.length) throw new Error('Not an Ear Trainer backup');
+  mine.forEach(([, v]) => JSON.parse(v)); // refuse a damaged file before changing anything
+  mine.forEach(([k, v]) => localStorage.setItem(k, v));
+  statsCache = null; globalCache = null; srsCache = null;
 }

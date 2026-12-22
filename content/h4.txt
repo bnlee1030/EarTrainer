@@ -1,0 +1,1557 @@
+# hist-modern1
+
+## Debussy and Ravel
+
+**Claude Debussy** (1862–1918) rejected Wagnerian rhetoric and German development. In the *Prélude à l’après-midi d’un faune* (1894), *Pelléas et Mélisande* (1902), *La mer* (1905) and the piano *Préludes*, harmony becomes colour: unresolved seventh and ninth chords, **parallel chords** (planing), pentatonic and **whole-tone** scales, modes, and static, shimmering textures. The label “impressionism”, borrowed from painting, Debussy disliked; Symbolist poetry (Mallarmé) is closer to his aims. **Maurice Ravel** (1875–1937) combined similar colours with Classical clarity: *Daphnis et Chloé* (1912), *Boléro* (1928). **Erik Satie** (*Gymnopédies*, 1888) offered ironic simplicity.
+
+@ nobar tempo=80
+C4q D4q E4q F#4q G#4q A#4q C5h
+^ The whole-tone scale: no half steps, no leading tone, no strong pull to any tonic.
+
+## Schoenberg and the Second Viennese School
+
+**Arnold Schoenberg** (1874–1951) followed Wagner and Mahler’s chromaticism (*Verklärte Nacht*, 1899) to **atonality** around 1908 — music without a tonal centre, which he called the “emancipation of the dissonance”. The expressionist *Pierrot lunaire* (1912) uses **Sprechstimme** (speech-song). Seeking a new order, he devised the **twelve-tone method** (early 1920s): a **row** of all twelve pitch classes, used in four forms — prime, inversion, retrograde, retrograde inversion — and their transpositions. His students **Alban Berg** (*Wozzeck*, premiered 1925; Violin Concerto, 1935) and **Anton Webern** (spare, crystalline works such as the *Symphony*, Op. 21, 1928) completed the **Second Viennese School**.
+
+@ nobar tempo=90
+G4q:1 Bb4q:2 D5q:3 F#5q:4 A5q:5 C6q:6 E5q:7 G#5q:8 B5q:9 C#6q:10 Eb5q:11 F5q:12
+^ The row of Berg’s Violin Concerto: rising thirds outline triads, and the last four notes are a whole-tone segment that Berg links to a Bach chorale.
+
+## Stravinsky
+
+**Igor Stravinsky** (1882–1971) wrote three ballets for Diaghilev’s Ballets Russes: *The Firebird* (1910), *Petrushka* (1911, with its bitonal “Petrushka chord”) and **The Rite of Spring** (1913), whose pounding irregular rhythms, ostinatos, dissonant polychords and depiction of pagan sacrifice caused an uproar at the premiere. Later he turned to **neoclassicism** (*Pulcinella*, 1920; *Symphony of Psalms*, 1930; *The Rake’s Progress*, 1951) and, in his last years, to serialism (*Agon*, 1957).
+
+## Bartók and Ives
+
+- **Béla Bartók** (1881–1945) collected thousands of folk songs with **Kodály**, absorbing their modes, irregular meters and rhythms into a modernist language: *Music for Strings, Percussion and Celesta* (1936), six string quartets, *Concerto for Orchestra* (1943), the teaching collection *Mikrokosmos*.
+- **Charles Ives** (1874–1954), an insurance executive in Connecticut, anticipated many modernist techniques — polytonality, collage of hymns and marches, tone clusters, spatial effects — in works such as *The Unanswered Question* (1906) and the *Concord Sonata*.
+
+L Debussy, *Prélude à l’après-midi d’un faune* | 1894 | flute arabesque, fluid tonality
+L Debussy, *Voiles* (Préludes I) | 1909–10 | whole-tone and pentatonic sections
+L Ravel, *Boléro* | 1928 | one melody, ever-changing orchestration
+L Schoenberg, *Pierrot lunaire*: “Mondestrunken” | 1912 | Sprechstimme, atonality
+L Berg, *Wozzeck*, Act III | 1925 (premiere) | expressionist opera
+L Webern, *Symphony* Op. 21 | 1928 | canons, pointillism
+L Stravinsky, *The Rite of Spring*: “Augurs of Spring”, “Sacrificial Dance” | 1913 | irregular accents, ostinato, polychords
+L Bartók, *Music for Strings, Percussion and Celesta* | 1936 | fugal opening, “night music”
+L Ives, *The Unanswered Question* | 1906 | layers in different tempos and keys
+
+? Which scale has no half steps?
+- pentatonic
++ whole-tone
+- octatonic
+- chromatic
+? Sprechstimme is…
++ a kind of speech-song
+- a twelve-tone row
+- a French dance
+- a Baroque ornament
+? The four forms of a twelve-tone row are prime, inversion, retrograde and…
+- augmentation
++ retrograde inversion
+- diminution
+- transposition
+? The premiere of *The Rite of Spring* (1913) is famous for…
++ its riotous reception
+- being cancelled
+- Stravinsky conducting from the piano
+- its choral finale
+? Bartók collected folk music with…
++ Kodály
+- Janáček
+- Grieg
+- Vaughan Williams
+
+
+# h4-debussy
+
+## An ear against rules
+
+**Claude Debussy** (1862–1918) irritated his professors at the Paris Conservatoire by playing chains of parallel chords. Asked what rule he followed, he answered: "My pleasure." He loved and then resisted Wagner, "that old poisoner", and found other teachers: Musorgsky's scores, medieval chant, the Symbolist poets **Mallarmé** and Verlaine, and the **Javanese gamelan** which he heard at the Paris Exposition of 1889, next to which, he wrote, Palestrina's counterpoint seemed child's play.
+
+He disliked the label **impressionism**, taken from Monet's painting. *Symbolism*, the art of suggesting instead of naming, may fit better.
+
+## *Prélude à l'après-midi d'un faune* (1894)
+
+A faun, half awake on a hot afternoon, remembers or imagines two nymphs. The flute begins alone.
+
+@ meter=9/8 key=E tempo=44
+C#5q. C#5e B4s A#4s A4s G#4s G4q A4e | B4e C5e C#5e C#5q. C#5e B4s A#4s A4s G#4s
+^ The flute melody (rhythm simplified): from C♯ down to G♮ and back, a tritone filled chromatically.
+
+What key is it in? The outline is a tritone; no harmony tells us. The orchestra then answers with a chord that resembles Wagner's *Tristan* chord, a harp glissando, and *silence*. When the flute repeats its phrase, the harmony beneath is different, and it differs on each return. The melody does not develop; it is seen in changing light. Pierre Boulez dated the awakening of modern music from this flute.
+
+## The language
+
+| Element | Traditional use | Debussy's use |
+| Chords | functional, must resolve | valued for colour; dissonances may stand still |
+| Voice leading | independent parts | **parallelism (planing)**: whole chords slide |
+| Scales | major and minor | also modes, pentatonic, **whole-tone**, octatonic |
+| Melody | periods with cadences | short arabesques repeated and varied |
+| Form | goal-directed | blocks, waves, mosaics |
+| Dynamics | to underline climaxes | largely soft |
+
+@ nobar tempo=54
+[C4E4G4C5]q [D4F4A4D5]q [E4G4B4E5]q [G4B4D5G5]h [E4G4B4E5]q [D4F4A4D5]h
+^ Parallel triads: the melody is thickened, not harmonised.
+
+The piano prelude ***La cathédrale engloutie*** ("The Sunken Cathedral") evokes a drowned city whose bells sound beneath the sea: open fifths and octaves like medieval organum, a pentatonic mist, then a plain C-major hymn in enormous parallel chords, *sonore sans dureté*. In *Voiles*, the whole-tone scale has no leading tone and no perfect fifth, so the music floats over an unchanging B♭ pedal; a brief passage on the black keys blows through it like a gust.
+
+@ nobar tempo=72
+C5q D5q E5q F#5q G#5q A#5q C6h
+^ The whole-tone scale.
+
+***La mer*** (1905), three "symphonic sketches", is as close as he comes to a symphony. It divides the strings into as many as sixteen parts and builds from motives of a few notes in layers of different speeds.
+
+## Opera and late works
+
+***Pelléas et Mélisande*** (1902) sets Maeterlinck's Symbolist play almost word for word. The singers' lines follow French speech, quietly, with few leaps. When the lovers at last say "I love you", the orchestra is *silent*. It is an anti-*Tristan*.
+
+The ballet *Jeux* (1913) hardly ever repeats, and fascinated the avant-garde of the 1950s. In the war he wrote three sonatas signed "musicien français", clear and strange, before he died of cancer while Paris was being shelled.
+
+## Ravel
+
+**Maurice Ravel** (1875–1937) is often paired with Debussy, but his outlines are sharper. He preferred clear melodies, dance rhythms and Classical forms; Stravinsky is said to have called him a Swiss watchmaker. Orchestration was his supreme gift: *Daphnis et Chloé* opens its second suite with dawn in rippling woodwind and strings.
+
+- *Jeux d'eau* (1901), before Debussy's own water pieces, opens a new sound for the piano.
+- *Gaspard de la nuit* sets out to be harder than any virtuoso piece.
+- *Le tombeau de Couperin* dedicates each Baroque dance to a friend killed in the war.
+- *La valse* takes a Viennese waltz and spins it until it breaks.
+- *Boléro* repeats a melody over one rhythm and one harmony for a quarter of an hour, with only orchestration and volume changing; the sudden shift to E major at the end feels like an earthquake.
+- The *Piano Concerto in G* and *Violin Sonata* admit jazz.
+
+Two other names. **Lili Boulanger** (1893–1918), the first woman to win the Prix de Rome (1913), wrote psalm settings of dark power before dying at twenty-four; her sister **Nadia** would teach half the composers of the century. **Erik Satie** (1866–1925) had written the static *Gymnopédies* in 1888 and mocked every pretension, including that of being a great composer.
+
+T impressionism (music) :: a style of colour, suggestion and blurred outlines, associated with Debussy
+T symbolism :: a literary movement of suggestion that influenced Debussy
+T parallelism (planing) :: moving a chord unchanged up or down
+T arabesque :: a freely curving ornamental melody
+T pentatonic scale :: a five-note scale without semitones in its usual form
+T gamelan :: an Indonesian ensemble of gongs, metallophones and drums
+T pedal point :: a sustained or repeated bass note beneath changing harmony
+
+L Debussy, *Prélude à l'après-midi d'un faune* | 1894 | a new harmony under each flute statement
+L Debussy, *Préludes* I, "Voiles" and "La cathédrale engloutie" | 1910 | whole-tone stasis; organum
+L Debussy, *La mer*, first movement | 1905 | layers moving at different speeds
+L Debussy, *Pelléas et Mélisande*, Act IV, scene 4 | 1902 | silence at the declaration of love
+L Ravel, *Daphnis et Chloé*, Suite No. 2, "Lever du jour" | 1912 | orchestral sunrise
+L Ravel, *Le tombeau de Couperin* | 1917 | Baroque dances, modern harmony
+L Lili Boulanger, *Vieille prière bouddhique* | 1917 | modal choral writing
+
+? What is the interval outlined by the faun's flute theme?
++ A tritone
+- A perfect fifth
+- An octave
+- A minor sixth
+? Parallel chords in Debussy work mainly as…
++ a thickened melody
+- functional progressions
+- a canon
+- a modulation
+? The whole-tone scale sounds rootless because it…
++ lacks perfect fifths and leading tones
+- has seven notes
+- is always played softly
+- contains only semitones
+? In *Pelléas*, how is the declaration of love scored?
++ The orchestra falls silent
+- With full brass
+- Over a waltz
+- By offstage chorus
+? Compared with Debussy, Ravel is usually…
++ clearer in outline and form
+- less interested in orchestration
+- uninterested in dance
+- a pupil of Wagner
+
+% Compare the opening of *Tristan* with that of the *Faune*: melody, first chord, silence, and what comes next. 500 words.
+
+
+# h4-schoenberg
+
+## A conservative revolutionary
+
+**Arnold Schoenberg** (1874–1951), the self-taught son of a Viennese shoemaker, thought of himself as Brahms's and Wagner's heir. *Verklärte Nacht* (1899), for string sextet, is late Romantic music on the edge of its harmonic possibilities. If any chord may follow any other, and no dissonance has to be resolved, what is the function of the key? About 1908 he crossed the line.
+
+He spoke of the **emancipation of the dissonance**. Consonances and dissonances differ in degree, he argued, not in kind; the ear will learn to understand the more distant overtones as it once learned thirds. He rejected the word **atonality**, "without tone", as senseless. It has stuck for music without a tonal centre.
+
+The step came amid private catastrophe: his wife had left him for the painter Richard Gerstl, who killed himself when she returned. The final movement of the **Second String Quartet** adds a soprano, who sings words by Stefan George: "I feel air from another planet." No key signature is written, though the piece ends on a major chord.
+
+## Expressionism
+
+The painters Kandinsky and Kokoschka and the writers of **expressionism** aimed at inner truth, however ugly. Schoenberg, himself a painter, exhibited with them. *Erwartung* (1909), a half-hour monodrama, has a woman searching a forest at night for her lover, whom she finds dead. The music has no themes that return: it is a seismograph of terror, written in seventeen days.
+
+Without tonality, how can music hold together? Three answers:
+
+1. **Text**: a poem gives shape.
+2. **Brevity**: the *Six Little Piano Pieces*, Op. 19 (1911) may last less than a minute.
+3. **Motive cells**: small groups of intervals used as melody and as chord.
+
+@ meter=3/4 tempo=66
+B4q. G#4e G4q | A4h F4q | E4h.
+^ The opening of Op. 11 No. 1 (rhythm simplified). B–G♯–G is set class (014), which pervades the piece.
+
+## *Pierrot lunaire* (1912)
+
+Twenty-one short poems about a moonstruck clown, for a reciter and five players who among them handle eight instruments (piano, flute/piccolo, clarinet/bass clarinet, violin/viola, cello). A different combination for each. This **"Pierrot ensemble"** became a standard formation.
+
+The voice uses ***Sprechstimme***: the performer touches the notated pitch and at once leaves it, rising or falling. It is neither singing nor speaking, a cabaret manner turned uncanny. Older devices give order: "**Nacht**" is a passacaglia on a cell of three notes (E–G–E♭), which appears at many speeds, first in the darkest registers; "Der Mondfleck" is a double canon that runs backward from its middle, as Pierrot turns round to look at the moon-spot on his jacket.
+
+@ nobar clef=bass tempo=50
+E3h G3h Eb3h G3h Bb3h F#3h
+^ The passacaglia cell of "Nacht" and a transposition overlapping it: (014) again, like Op. 11.
+
+In 1913 a concert in Vienna including music by his pupils ended in blows and arrests. He later founded the **Society for Private Musical Performances**, with many rehearsals, no applause and no critics.
+
+## The twelve-tone method
+
+After almost a decade of near-silence he told a pupil in 1921 that he had discovered something that would assure the supremacy of German music for the next hundred years. (Twelve years later Germany drove him out.)
+
+The **method of composing with twelve tones** works as follows. Order the twelve pitch classes as a **row**. From this *prime* derive its **inversion**, **retrograde** and **retrograde inversion**, each on any of twelve levels: up to forty-eight forms. Melodies and chords are drawn from the row in order, in any register, rhythm and instrument. No note gains priority by repetition.
+
+@ nobar tempo=80
+E5q F5q G5q C#5q F#5q D#5q G#5q D5q B4q C5q A4q Bb4q
+^ The row of the Suite for Piano, Op. 25. Its last four notes reversed spell B♭–A–C–B: B–A–C–H.
+
+The row is not a theme, and listeners are not expected to track it. Schoenberg compared it to a hat: whichever way it is turned, we recognise it as the same hat. He used the method to write in *old* forms: the Suite, Op. 25 has a gavotte, a minuet and a gigue. The **Variations for Orchestra**, Op. 31, and the unfinished opera ***Moses und Aron*** show the method at full scale. In the opera Moses, who knows the truth but cannot communicate it, only speaks; his brother Aron, who can persuade but falsifies, sings.
+
+## Exile
+
+Dismissed in 1933 as a Jew, he returned formally to Judaism, and settled in Los Angeles, where he taught at UCLA. John Cage was a pupil. ***A Survivor from Warsaw*** (1947), for narrator, men's chorus and orchestra, tells in seven minutes of prisoners being counted for the gas chamber who break into the *Shema Yisrael*. The chorus sings the prayer in unison, on a twelve-tone row. Technique and testimony cannot be separated.
+
+T atonality :: music without a tonal centre
+T emancipation of the dissonance :: the idea that dissonance need not resolve
+T expressionism :: an artistic movement presenting extreme inner experience
+T Sprechstimme :: a vocal technique between speech and song
+T twelve-tone method :: composing with an ordered series of all twelve pitch classes
+T tone row :: the ordered series on which a twelve-tone work is based
+T retrograde inversion :: the row turned upside down and backward
+T Pierrot ensemble :: flute, clarinet, violin, cello and piano, often with voice
+
+L Schoenberg, *Verklärte Nacht* | 1899 | from D minor to a radiant D major
+L Schoenberg, *Three Piano Pieces*, Op. 11 No. 1 | 1909 | (014) as melody and harmony
+L Schoenberg, *Five Pieces for Orchestra*, Op. 16 No. 3 | 1909 | a chord changing colour (*Klangfarbenmelodie*)
+L Schoenberg, *Pierrot lunaire*, "Mondestrunken", "Nacht", "O alter Duft" | 1912 | Sprechstimme; near-tonal nostalgia at the end
+L Schoenberg, *Suite for Piano*, Op. 25, Gavotte and Musette | 1923 | Baroque dance, twelve-tone notes
+L Schoenberg, *A Survivor from Warsaw* | 1947 | the unison entry of the *Shema*
+
+? What does "emancipation of the dissonance" claim?
++ Dissonances need no resolution to be understood
+- Dissonance should be avoided
+- Only consonances are natural
+- All chords must have twelve notes
+? How did Schoenberg organise short atonal works?
++ By recurring interval cells
+- By key signatures
+- By ground basses only
+- By chance
+? In Sprechstimme the performer…
++ touches a pitch and then leaves it
+- whispers without pitch
+- sings vibrato-less long notes
+- speaks in free rhythm
+? A twelve-tone row and its derivatives give at most…
++ 48 forms
+- 12 forms
+- 24 forms
+- 144 forms
+? What is the irony of the Suite, Op. 25?
++ A new pitch method is used in Baroque dance forms
+- It is written in C major
+- It cannot be played on a piano
+- It has no rhythm
+
+% Schoenberg said, "I am a conservative who was forced to become a radical." In 500 words, discuss this with two works from different periods.
+
+
+# h4-bergwebern
+
+## The Second Viennese School
+
+Of Schoenberg's many pupils two became his equals. They shared his path from late Romanticism through free atonality to the twelve-tone method and arrived at opposite results: **Alban Berg** the dramatist, who let tonality haunt his music, and **Anton Webern** the crystallographer, in whom every note is an event.
+
+## Berg: *Wozzeck*
+
+**Alban Berg** (1885–1935) saw **Georg Büchner**'s fragmentary play about a poor soldier in 1914 and decided at once to set it. Then he served in the war himself. "There is a bit of me in his character," he wrote, "since I have been spending these war years just as dependent on people I hate."
+
+***Wozzeck*** (first performed 1925) has three acts of five scenes each. The soldier earns pennies by submitting to a doctor's experiments, is humiliated by his captain, betrayed by Marie, mother of his child; he murders her and drowns. Each scene is built on a strict form that few listeners notice, by intention:
+
+| Act | Plan |
+| I: five character pieces | suite, rhapsody, military march and lullaby, passacaglia, rondo |
+| II: symphony in five movements | sonata, fantasia and fugue, slow movement, scherzo, rondo |
+| III: six inventions | on a theme, on a note, on a rhythm, on a chord, on a key, on a moving figure |
+
+In Act III scene 2 the invention is on the single note **B**. It lurks in every register while Wozzeck and Marie walk by the pond; as he stabs her, it pounds in the timpani, and then in the interlude the whole orchestra swells on that one note, twice, from inaudible to unbearable. The next scene, in a tavern, is an invention on a *rhythm*, beaten out on an out-of-tune piano: everyone sings and dances to the pattern of his guilt.
+
+@ meter=2/4 tempo=92
+xq xe xe | xe xe xq | xe xe xq
+^ An obsessive rhythm of this kind governs the tavern scene (illustration, not the exact pattern).
+
+After Wozzeck's death comes an orchestral interlude in **D minor**: the composer steps forward and mourns. In the last scene Marie's little boy rides a hobbyhorse. Children tell him that his mother is dead. He goes on, "Hop, hop", and the music simply stops.
+
+## Berg: the late works
+
+The **Lyric Suite** (1926) for quartet hides a love story. In 1977 a score was found with notes by Berg to Hanna Fuchs-Robettin: their initials A–B and H–F (A, B♭, B♮, F) generate themes, and numbers assigned to each of them govern the tempi and lengths.
+
+The **Violin Concerto** (1935) was dedicated "To the memory of an angel", Manon Gropius, dead of polio at eighteen. The twelve-tone row is a chain of triads and whole tones, so it can sound almost tonal:
+
+@ nobar tempo=60
+G3q Bb3q D4q F#4q A4q C5q E5q G#5q B5q C#6q Eb6q F6q
+^ The row: G minor, D major, A minor, E major triads overlap, then a whole-tone tail.
+
+The last four notes match the opening of Bach's chorale *Es ist genug* ("It is enough"), which enters in Bach's own harmonisation, played by clarinets like an organ. A technique supposed to abolish the past here gives it a voice. Berg died in the same year, and never heard the work. His second opera, *Lulu*, was completed by Friedrich Cerha and staged entire in 1979.
+
+## Webern
+
+**Anton Webern** (1883–1945) earned a doctorate with an edition of Isaac's *Choralis Constantinus*, and canon stayed with him. His complete published works fit on a few discs.
+
+The ***Six Bagatelles* for String Quartet**, Op. 9 (1913), last under four minutes in all. Schoenberg wrote in a preface: "to express a novel in a single gesture, a joy in a breath". Each sound has its own colour: harmonics, *sul ponticello*, pizzicato, silence. In **Klangfarbenmelodie**, "tone-colour melody", a line passes from instrument to instrument, so that timbre changes as pitch does. Listen to his orchestration of the ricercar from Bach's *Musical Offering*, in which the king's theme is shared out note by note among brass, horn and harp.
+
+In the **Symphony, Op. 21** (1928) the first movement is a four-voice double canon in which pitches are frozen in fixed registers, symmetrical about a central A. The second is a theme and variations, each a **palindrome**. Its row is symmetrical too: the second half is the first reversed and transposed. The score looks almost empty. This texture of separated points later gave the word **pointillism**.
+
+He was shot by an American soldier in September 1945 during a curfew, stepping outside to smoke. Within a decade young composers at Darmstadt had chosen him, and not Schoenberg, as their father. He had also, to a degree still painful to his admirers, welcomed Hitler's early victories, though the regime banned his music as degenerate.
+
+T Second Viennese School :: Schoenberg, Berg and Webern
+T *Wozzeck* :: Berg's atonal opera built on strict instrumental forms
+T Klangfarbenmelodie :: "tone-colour melody", a line made by changes of timbre
+T pointillism (music) :: a texture of isolated notes in changing registers and colours
+T palindrome :: music that reads the same forward and backward
+T invention (in *Wozzeck*) :: a scene based on a single musical element
+T aphoristic style :: extreme brevity and concentration
+
+L Berg, *Wozzeck*, Act III, scenes 2 to 5 | 1922 | the note B; the rhythm; the D-minor interlude; the abrupt end
+L Berg, *Violin Concerto*, second movement | 1935 | catastrophe, then Bach's chorale
+L Berg, *Lyric Suite*, third movement | 1926 | whispering "Allegro misterioso", which runs backward
+L Webern, *Six Bagatelles*, Op. 9 | 1913 | count the colours in thirty seconds
+L Webern, *Symphony*, Op. 21 | 1928 | canon scattered among instruments
+L Bach–Webern, *Ricercar a 6* | 1935 | a theme divided between timbres
+
+? What governs the murder scene in *Wozzeck*?
++ A single pitch, B
+- A waltz rhythm
+- A chorale
+- A twelve-tone row
+? Berg's Violin Concerto row allows tonal reference because it…
++ contains overlapping triads
+- has only seven notes
+- begins and ends on G
+- is never transposed
+? Klangfarbenmelodie means…
++ melody created by changing instrumental colour
+- a fast folk tune
+- melody over a drone
+- sung speech
+? The D-minor interlude in *Wozzeck* functions as…
++ the composer's own commentary of grief
+- comic relief
+- an entrance march for the Captain
+- the overture
+? Which property marks Webern's Symphony, Op. 21?
++ Canonic and palindromic symmetry
+- A large brass section
+- Folk melodies
+- Continuous crescendo
+
+% Choose one scene of *Wozzeck* and explain in 500 words how its form serves its drama even if the audience is unaware of the form.
+
+
+# h4-stravinsky
+
+## Russians in Paris
+
+**Sergei Diaghilev** understood that Paris wanted an exotic Russia, and from 1909 sold it with the **Ballets Russes**: dancers such as Nijinsky and Karsavina, choreography by Fokine, sets by Bakst and later Picasso. Needing a score in a hurry, he turned to an almost unknown pupil of Rimsky-Korsakov, **Igor Stravinsky** (1882–1971).
+
+- ***The Firebird*** (1910): human characters have diatonic folk songs, magic ones chromatic and octatonic music, as in Rimsky-Korsakov.
+- ***Petrushka*** (1911): a puppet with a soul. His cry is the **Petrushka chord**, C major against F♯ major, both contained in one octatonic scale. In the fairground scenes tunes overlap like competing barrel organs.
+
+@ nobar tempo=72
+[C5E5G5]q [F#4A#4C#5]q [C5E5G5]q [F#4A#4C#5]q [F#4A#4C#5E5G5C6]h
+^ C major and F♯ major triads, alternating and then together.
+
+## *The Rite of Spring*
+
+***Le sacre du printemps***, with choreography by Nijinsky and a scenario by the painter and ethnographer Nicholas Roerich, shows rituals of pagan Russia. A chosen girl dances herself to death. At the première on 29 May 1913 shouting and laughter drowned the music. Dance shocked as much as sound; the performances that followed were calm, and a year later Stravinsky was carried through the streets in triumph after a concert performance.
+
+What was new:
+
+1. **Rhythm as structure.** In "The Augurs of Spring" the strings hammer a single chord in equal eighths, and accents fall where no meter predicts them.
+2. **Changing meter.** The "Sacrificial Dance" rewrites its bar length almost every bar (3/16, 2/16, 3/16, 2/8…).
+3. **Ostinato and layers.** Short repeated patterns of different length are stacked, then cut off. There is no development.
+4. **Blocks.** Sections are juxtaposed, as in cinema editing.
+5. **Folk fragments.** At least one tune, the bassoon's opening solo, comes from a published Lithuanian collection; scholars have found others which he denied.
+
+@ nobar tempo=50
+C5q. B4s C5s G4s E4s B4e A4q. C5e B4s C5s G4s E4s B4e A4q
+^ The opening bassoon solo, in an extremely high register (rhythm approximate).
+
+@ meter=2/4 tempo=100
+xe xe xe xe | xe xe xe xe
+^ "Augurs" as plain eighth notes. Accents land on 10, 12, 18, 21, 25 and 30 of thirty-two: clap the eighths and shout those numbers.
+
+The "Augurs" chord superimposes an E♭ dominant seventh on an F♭ (E) major triad.
+
+@ nobar tempo=60
+[E2B2E3G#3B3]h [G3Bb3Db4Eb4]h [E2G#2B2E3G3Bb3Db4Eb4]h
+^ Lower chord, upper chord, both.
+
+## War and economy
+
+Cut off in Switzerland by the war and by the 1917 Revolution, he wrote for small forces. ***L'histoire du soldat*** (1918), to be "read, played and danced", uses seven players and imitates tango, waltz and ragtime. *Les noces* (1923), a peasant wedding, is scored for voices, four pianos and percussion: hard, ritual and joyful.
+
+## Neoclassicism
+
+Diaghilev asked him to arrange music then attributed to Pergolesi. ***Pulcinella*** (1920) keeps the melodies and basses, but adds "wrong" notes, ostinatos and asymmetric phrases. "It was my discovery of the past," he said later, "the epiphany through which the whole of my late work became possible."
+
+**Neoclassicism** meant irony, clarity, wind sonority, distance from emotion. The ***Octet*** (1923), the oratorio *Oedipus rex* in Latin with a narrator in evening dress, and the ***Symphony of Psalms*** (1930) follow. The last omits violins and violas, sets Latin psalms for choir, and closes with a slow **ostinato** in the bass that turns time to stillness. "Music is, by its very nature, powerless to *express* anything at all," he wrote in 1935, a provocation aimed at Romantics.
+
+@ clef=bass nobar tempo=48
+Eb3h Bb2h F3h Bb2h Eb3h Bb2h F3h Bb2h
+^ The four-note ostinato near the end of the *Symphony of Psalms*, crossing the three-beat bar.
+
+He moved to the United States in 1939. *The Rake's Progress* (1951), with W. H. Auden, is a Mozartian number opera.
+
+## Serialism at seventy
+
+After Schoenberg's death in 1951, encouraged by his assistant **Robert Craft**, he astonished everybody by taking up rows: *Agon* (1957) passes from Baroque dances to twelve-tone writing within one ballet, and the ***Requiem Canticles*** (1966), sparse and bell-like, was played at his own funeral in Venice.
+
+Through every change, certain habits stay: cellular melody that turns on itself, irregular accents, block form, dry, exact sonorities. The scholar Richard Taruskin traced them to Russian folk practice, against the composer's own later denials.
+
+T Ballets Russes :: Diaghilev's company, which commissioned Stravinsky, Ravel, Debussy and Falla
+T Petrushka chord :: C-major and F♯-major triads sounded together
+T polytonality (bitonality) :: the simultaneous use of two or more keys
+T ostinato :: a persistently repeated pattern
+T neoclassicism :: a 20th-century style reusing forms and gestures of earlier music
+T changing meter :: frequent alteration of the time signature
+T block form :: construction by juxtaposed, unlinked sections
+
+L Stravinsky, *Petrushka*, first and second tableaux | 1911 | overlapping fairground music; bitonal cry
+L Stravinsky, *The Rite of Spring* (complete) | 1913 | unpredictable accents; stacked ostinatos
+L Stravinsky, *L'histoire du soldat* | 1918 | violin, percussion and ragtime
+L Stravinsky, *Pulcinella Suite* | 1920 | which notes are not 18th-century?
+L Stravinsky, *Symphony of Psalms*, third movement | 1930 | slow ostinato against changing choir
+L Stravinsky, *Agon* | 1957 | canons, castanets and rows
+
+? What makes the "Augurs" chord passage so disorienting?
++ Irregular accents over even repeated eighths
+- A constantly changing chord
+- A slow tempo with rubato
+- Silence on every downbeat
+? The Petrushka chord consists of…
++ two major triads a tritone apart
+- a stack of fourths
+- a whole-tone cluster
+- two minor triads a fifth apart
+? In *Pulcinella*, Stravinsky…
++ recomposed 18th-century pieces
+- set Russian folk songs only
+- used a twelve-tone row
+- wrote for voices alone
+? What does "block form" avoid?
++ Gradual transition and development
+- Repetition
+- Contrast
+- Percussion
+? What happened after 1951?
++ He adopted serial techniques in his own way
+- He stopped composing
+- He returned to Russia to live
+- He wrote only film music
+
+% Clap or program the accent pattern of the "Augurs" passage. In 400 words, explain what the listener's body expects and how the pattern plays with this.
+
+
+# h4-bartok
+
+## The collector
+
+In the summer of 1904 a young pianist, **Béla Bartók** (1881–1945), overheard a Transylvanian nursemaid, Lidi Dósa, singing. It was not the café "gypsy music" that Liszt and Brahms had taken for Hungarian folk song. With **Zoltán Kodály** he began to travel with a phonograph and wax cylinders. By 1918 he had recorded and transcribed thousands of Hungarian, Romanian, Slovak, Bulgarian, even Arab and later Turkish melodies, with a precision that shows every slide and hesitation. He is one of the founders of **ethnomusicology**.
+
+He found that old peasant tunes were often pentatonic or modal, with flexible *parlando-rubato* rhythm, or dance-like *tempo giusto*, and that peoples had constantly borrowed from each other. "Racial impurity is definitely beneficial", he wrote in 1942, a statement with a political edge.
+
+## Three ways to use folk music
+
+| Method | What it involves | Example |
+| Arrangement | a real tune with accompaniment | *Romanian Folk Dances* |
+| Imitation | an invented tune in folk style | *Evening in Transylvania* |
+| Absorption | neither tune nor imitation, but the atmosphere of the style | *Music for Strings, Percussion and Celesta* |
+
+@ meter=2/4 tempo=84
+D5e E5e F5e E5e | D5q A4q | C5e D5e E5e D5e | C5e B4e A4q
+^ A modal tune in peasant style (illustration): narrow, falling, with short sections.
+
+## His language
+
+- **Modal mixture**: both major and minor third, raised fourth, flat seventh. The **acoustic scale** (C–D–E–F♯–G–A–B♭) occurs in many folk tunes and in the overtone series.
+- **Symmetry**: chords and scales arranged around an **axis** note.
+- **Percussive piano**, tone clusters, the "Bartók pizzicato" that snaps against the fingerboard.
+- **Bulgarian rhythm**: fast unequal groups such as 2+2+2+3 or 4+2+3.
+- **Night music**: slow movements of soft clusters, chirps and distant calls, as of insects and frogs on the plain.
+- **Arch form**: ABCBA.
+
+@ nobar tempo=88
+C5q D5q E5q F#5q G5q A5q Bb5q C6h
+^ The acoustic (Lydian-dominant) scale.
+
+## *Music for Strings, Percussion and Celesta* (1936)
+
+**First movement**: a fugue on a chromatic subject beginning on A. Entries spread upward by fifths and downward by fifths at the same time (A, then E, then D, then B, G…) until both chains meet at E♭, a tritone away and the farthest point, at the loudest moment, with cymbals. Then the music returns, faster and inverted, to A. The whole is one great wave, and the final bars unfold subject and inversion in mirror from A out to E♭ and back.
+
+@ meter=4/4 tempo=56
+re A3e Bb3e C#4e C4e B3e rq | re B3e C4e D4e C#4e C4e Bb3q
+^ The beginning of the fugue subject, simplified: chromatic, within a narrow band.
+
+**Second movement**: two string orchestras in antiphony. **Third**: night music; a xylophone taps a rhythm that accelerates and slows. **Fourth**: a dance, in which the fugue subject returns opened out into a diatonic form, as if the first movement's cramped intervals had been let into daylight. Order (symmetry) and earth (folk dance) meet.
+
+Some analysts find the **golden section** and Fibonacci numbers in his proportions. The evidence is disputed: he left no sketch that mentions them.
+
+## Quartets, stage and teaching
+
+The six **string quartets** (1909–39) are the most important cycle since Beethoven's. No. 4 is an arch of five movements around a slow night piece. The one-act opera ***Bluebeard's Castle*** (1911) opens seven doors, each with its own light and key; the fifth door, Bluebeard's domain, blazes in a C-major chord for full orchestra and organ. The pantomime *The Miraculous Mandarin* was banned after one night in Cologne.
+
+***Mikrokosmos*** contains 153 graded pieces from first steps to concert level; if you play the piano, this is a course in 20th-century technique.
+
+## Kodály
+
+**Kodály** (1882–1967) is remembered for *Háry János*, the Cello Sonata and his teaching concept: every child can become musically literate, first through singing, with relative solfège, rhythm syllables and hand signs, and with the best folk and art music as the child's musical mother tongue. This app's solfège drills are descendants of his ideas.
+
+## Exile
+
+An anti-fascist who forbade broadcasts of his music in Germany and Italy, Bartók left Hungary in 1940. In New York he was poor and ill with leukaemia. The ***Concerto for Orchestra*** (1943) was commissioned by Koussevitzky in his hospital room. It moves from severity to life-assertion, and its fourth movement interrupts a nostalgic melody with a parody of a theme then on every radio, from Shostakovich's Seventh. He died in September 1945, seventeen bars short of finishing the Third Piano Concerto. Those were completed by his pupil Tibor Serly.
+
+T ethnomusicology :: the study of music in its social and cultural setting
+T acoustic scale :: a major scale with raised fourth and lowered seventh
+T Bulgarian rhythm :: fast asymmetrical meters built of twos and threes
+T night music :: Bartók's quiet style evoking sounds of nature at night
+T axis of symmetry :: the pitch around which a passage is balanced in mirror fashion
+T arch form :: a symmetrical plan such as ABCBA
+T parlando-rubato :: a free, speech-like manner of singing in old Hungarian songs
+T Kodály concept :: music education based on singing, folk song and relative solfège
+
+L Bartók, *Romanian Folk Dances* | 1915 | real tunes in changing colours
+L Bartók, *Music for Strings, Percussion and Celesta* | 1936 | the wave of the fugue; the theme opened out in the finale
+L Bartók, *String Quartet No. 4*, movements 3 and 4 | 1928 | night music; all pizzicato
+L Bartók, *Bluebeard's Castle*, Fifth Door | 1911 | an organ-backed C major
+L Bartók, *Concerto for Orchestra*, second and fourth movements | 1943 | instruments in pairs; an interrupted serenade
+L Kodály, *Sonata for Solo Cello*, first movement | 1915 | one player as an entire village band
+
+? What did Bartók discover about "gypsy" café music?
++ It was not the same as old Hungarian peasant song
+- It was older than chant
+- It was all composed by Liszt
+- It was sung in Latin
+? In the fugue of *Music for Strings, Percussion and Celesta*, the climax falls on…
++ E♭, a tritone from the opening A
+- A, the tonic
+- E, the dominant
+- C major
+? Night music typically includes…
++ soft clusters and nature-like calls
+- waltz rhythms
+- loud brass chorales
+- a walking bass
+? Bulgarian rhythm refers to…
++ unequal beats such as 2+2+2+3
+- free unmeasured song
+- constant syncopation in 4/4
+- a Bulgarian national anthem
+? Bartók's third way of using folk music was to…
++ absorb its spirit without quoting or imitating a tune
+- translate the words
+- use only recorded sounds
+- set it for military band
+
+% Take a folk song from your own background. Harmonise its first phrase in three ways: with plain chords, with a drone, and with a mirror-symmetrical accompaniment. Write 200 words on what each does to the tune.
+
+
+# h4-ives
+
+## A bandmaster's son
+
+**Charles Ives** (1874–1954) grew up in Danbury, Connecticut, where his father George, a Civil War bandmaster, conducted experiments: he had two bands march toward each other playing different tunes, tuned glasses to quarter tones, and made his children sing "Swanee River" in one key while he accompanied in another. "You've got to learn to stretch your ears," he told them.
+
+At Yale, Charles studied with **Horatio Parker**, a solid academic composer, and learned to write in the German style. Then he made an unusual decision: rather than live by music and be forced to please, he went into insurance, where he became rich and influential. He composed at night and at weekends, mostly before 1920, and scarcely anyone heard the results. When asked why he wrote music nobody could play, he blamed the players.
+
+## Music of memory
+
+His material is the music of his childhood: hymns, marches, ragtime, parlour songs, fiddle tunes. They do not appear as tidy quotation. They drift, overlap and dissolve like memories. The usual form is **cumulative**: fragments come first, and the full tune emerges only at the end. In classical sonata form a theme is stated and then broken up; Ives reverses it.
+
+In ***Three Places in New England***, "Putnam's Camp" shows a child at a Fourth of July picnic. Two bands play at different speeds. "The Housatonic at Stockbridge" lets a hymn-like melody emerge from mist and water, and vanish.
+
+@ meter=4/4 key=F tempo=60
+C5q | A4h F4q G4q | A4h G4h | F4h D4q F4q | C4h.
+^ A hymn-like tune of the kind Ives wove into his textures (composed for this course).
+
+***The Unanswered Question*** (1908) is his most performed work. Three layers are independent in tempo and place:
+
+1. **Strings**, offstage and very soft, move in slow G-major triads: "the silences of the Druids, who know, see and hear nothing".
+2. A **trumpet** asks "the perennial question of existence", seven times, the same five notes with no key.
+3. **Flutes** try to answer, each time more frantic and dissonant, then give up.
+
+The trumpet asks a last time. Only the strings are left.
+
+@ meter=4/4 tempo=50
+Bb4h. C#4q | E4h Eb5h | C5w
+^ The trumpet's question (rhythm approximate): atonal, over untroubled G major.
+
+It is a piece of philosophy that uses the *relation* between musical styles as its subject. It anticipates spatial music, collage and polytempo by half a century.
+
+## Songs and the *Concord* Sonata
+
+His *114 Songs*, privately printed in 1922, range from sentimental ballads to the fierce *General William Booth Enters into Heaven*. ***Charlie Rutlage*** makes a cowboy's death into spoken-sung melodrama.
+
+The ***Concord Sonata*** (publ. 1920) portrays the Transcendentalists Emerson, Hawthorne, the Alcotts and Thoreau. It mostly lacks bar lines, asks for a strip of wood to press down clusters, quotes Beethoven's Fifth throughout, and offers optional lines for flute and viola. **John Kirkpatrick**'s performance in New York in 1939 brought him fame. The Third Symphony won the Pulitzer Prize in 1947, some forty years after its composition; he gave the money away: "Prizes are for boys. I'm grown up."
+
+Some scholars have questioned his dates, since he revised old works and may have added dissonance later. Study of paper and handwriting supports most early dates while confirming revision. It is a good case for asking why we care so much about being first.
+
+## The ultramodernists
+
+Around 1920–35 a small network, helped by Ives's money, invented an American avant-garde.
+
+- **Henry Cowell** (1897–1965) used forearm **clusters** (*The Tides of Manaunaun*) and played inside the piano: *The Banshee* is performed by sweeping and scraping the strings. His book *New Musical Resources* and his *New Music Quarterly* spread ideas.
+- **Edgard Varèse** (1883–1965), a Frenchman in New York, spoke of **organised sound** and "sound masses". *Ionisation* (1931) is for thirteen percussionists and sirens.
+- **Carl Ruggles** wrote a handful of granite-like dissonant works.
+- **Ruth Crawford Seeger** (1901–1953) wrote one of the great quartets of the century. In the **String Quartet 1931** the slow movement is a "counterpoint of dynamics": the four instruments hold long notes and each swells at a different time, so a melody of loudness passes among them. The finale sets one voice against the other three with a strict plan: the first violin grows from one note to twenty-one and back, the others do the reverse. She then turned to transcribing American folk songs, and to raising four children, one of them the singer Peggy Seeger; she had just returned to composition when she died.
+
+@ nobar tempo=50
+[C4C#4D4]h [C#4D4Eb4]h [D4Eb4E4]h [C#4D4Eb4]h
+^ A slow, close-packed band of notes like that of the Crawford Seeger Quartet's third movement.
+
+T cumulative form :: a form in which the complete theme appears only at the end
+T collage :: the layering of independent musical materials
+T polytempo :: two or more tempos at the same time
+T cluster :: a chord of adjacent notes
+T organised sound :: Varèse's definition of music
+T ultramodernists :: the circle of Cowell, Crawford, Ruggles, Varèse and others
+T dissonant counterpoint :: Charles Seeger's reversal of rules, with dissonance as the norm
+
+L Ives, *The Unanswered Question* | 1908 | three layers that never adjust to each other
+L Ives, *Three Places in New England*, "Putnam's Camp" | c. 1914 | two bands colliding
+L Ives, *Concord Sonata*, "The Alcotts" | c. 1915 | Beethoven at the family piano
+L Cowell, *The Banshee* | 1925 | fingernails along bass strings
+L Varèse, *Ionisation* | 1931 | layers of percussion; piano only at the end
+L Crawford Seeger, *String Quartet 1931*, third movement | 1931 | a melody made of dynamics
+
+? What happens to the strings in *The Unanswered Question*?
++ They continue unaffected by the other parts
+- They answer the trumpet
+- They gradually adopt the flutes' dissonance
+- They stop halfway through
+? In cumulative form…
++ the full theme arrives at the end
+- the theme is stated first and developed
+- a bass is repeated
+- sections occur in random order
+? How did Ives support himself?
++ By running an insurance business
+- By teaching at Yale
+- By conducting a band
+- By writing popular songs
+? What is melodic in the slow movement of Crawford Seeger's quartet?
++ The changing dynamics
+- A folk tune in the viola
+- The rhythm of pizzicato
+- A twelve-tone theme in the cello
+? Varèse preferred to call music…
++ organised sound
+- the universal language
+- sonorous architecture of the spheres
+- expression of feeling
+
+% Make a three-layer sound collage (recorded or described) of the music of your own childhood. In 300 words, explain what overlaps, what is submerged and why.
+
+
+# hist-modern2
+
+## Neoclassicism and Paris
+
+After World War I many composers turned away from late-Romantic excess toward clarity, irony and older forms — **neoclassicism** — with Stravinsky in Paris as its figurehead. **Les Six** (including Poulenc, Milhaud and Honegger, with Germaine Tailleferre), promoted by Jean Cocteau, embraced café music, jazz and wit. **Nadia Boulanger** became the most influential composition teacher of the century (her students included Copland, Carter and Piazzolla); her sister **Lili Boulanger** (1893–1918) was the first woman to win the Prix de Rome (1913).
+
+## Germany and the Soviet Union
+
+- In Weimar Germany, **Paul Hindemith** promoted *Gebrauchsmusik* (music for use), and **Kurt Weill** with Bertolt Brecht created the satirical *Threepenny Opera* (1928).
+- The Nazi regime branded modernist and Jewish composers’ music “degenerate”; many — Schoenberg, Weill, Hindemith, Korngold — emigrated, largely to the US.
+- In the USSR, **Sergei Prokofiev** (*Classical Symphony*, 1917; *Romeo and Juliet*) returned in 1936; **Dmitri Shostakovich** (1906–1975) was denounced in *Pravda* (“Muddle instead of Music”, 1936) over his opera *Lady Macbeth of Mtsensk* and answered with the Symphony No. 5 (1937), whose triumphant finale has been heard as both sincere and ironic. **Socialist realism** demanded accessible, optimistic music.
+
+## The Americas
+
+**George Gershwin** joined jazz and the concert hall (*Rhapsody in Blue*, 1924; the opera *Porgy and Bess*, 1935). **Aaron Copland** (1900–1990) forged an “American” sound of open intervals and folk tunes (*Appalachian Spring*, 1944, quoting the Shaker hymn *Simple Gifts*). **William Grant Still** (*Afro-American Symphony*, 1930) and **Florence Price** (Symphony in E minor, premiered by the Chicago Symphony in 1933 — the first by a Black woman composer played by a major American orchestra) drew on African American traditions. Experimentalists **Henry Cowell** (tone clusters), **Ruth Crawford Seeger** (*String Quartet 1931*) and **Edgard Varèse** (*Ionisation*, 1931, for percussion) pushed boundaries. In Brazil, **Heitor Villa-Lobos** fused Bach and Brazilian music (*Bachianas brasileiras*); in Mexico, **Carlos Chávez**.
+
+## Britten and Messiaen
+
+**Benjamin Britten** (1913–1976) revived English opera with *Peter Grimes* (1945) and wrote the pacifist *War Requiem* (1962). **Olivier Messiaen** (1908–1992), a Catholic mystic and ornithologist, used **modes of limited transposition**, non-retrogradable rhythms and birdsong; he composed the *Quartet for the End of Time* (1941) as a prisoner of war.
+
+L Stravinsky, *Symphony of Psalms*, mvt 1 | 1930 | neoclassical sound, no violins
+L Weill, *The Threepenny Opera*: “Mack the Knife” | 1928 | cabaret style
+L Shostakovich, Symphony No. 5, finale | 1937 | triumph — or irony?
+L Gershwin, *Rhapsody in Blue* | 1924 | jazz in the concert hall
+L Price, Symphony in E minor, mvt 3 (Juba Dance) | 1932–33 | African American dance rhythm
+L Copland, *Appalachian Spring* (Simple Gifts variations) | 1944 | open fifths, Americana
+L Crawford Seeger, *String Quartet 1931*, mvt 3 | 1931 | “dissonant counterpoint”, dynamic waves
+L Britten, *Peter Grimes*: Four Sea Interludes | 1945 | evocative orchestration
+L Messiaen, *Quartet for the End of Time*: “Louange à l’éternité de Jésus” | 1941 | extremely slow, ecstatic
+
+? Neoclassicism generally means…
++ a return to clarity and older forms after Romantic excess
+- imitation of Greek music
+- music for the theatre only
+- electronic music
+? Shostakovich was attacked in *Pravda* in 1936 over…
+- his Fifth Symphony
++ *Lady Macbeth of Mtsensk*
+- *Peter Grimes*
+- his string quartets
+? Which teacher taught Copland and many other Americans in Paris?
++ Nadia Boulanger
+- Arnold Schoenberg
+- Gabriel Fauré
+- Paul Hindemith
+? *Appalachian Spring* quotes the hymn…
+- *Amazing Grace*
++ *Simple Gifts*
+- *Shenandoah*
+- *Ein feste Burg*
+? Messiaen’s *Quartet for the End of Time* was composed…
++ in a prisoner-of-war camp
+- for Diaghilev
+- for Bayreuth
+- in Hollywood
+
+
+# h4-interwar
+
+## After the catastrophe
+
+The First World War killed about ten million soldiers and, for many, the Romantic view of art as well. In 1918 Jean Cocteau published *Le coq et l'arlequin*: "Enough of clouds, waves, aquariums, water-sprites and nocturnal scents; what we need is a music of the earth, everyday music." Radio, gramophone, film and dance bands changed what music was. The watchwords of the 1920s were clarity, wit, speed and distance.
+
+## Paris: Les Six
+
+**Erik Satie** supplied the example. In *Parade* (1917), a ballet with Cocteau and Picasso, a typewriter, pistol and siren join the orchestra. His *Furniture Music* was meant to be ignored.
+
+The critic Henri Collet named **Les Six** in 1920. They were friends more than a school:
+
+- **Francis Poulenc** (1899–1963): charm, then unexpected depth, as in the opera *Dialogues des Carmélites* (1957), in which nuns go singing to the guillotine, one voice fewer at each stroke;
+- **Darius Milhaud** (1892–1974): polytonality and jazz. *La création du monde* (1923) came from his visits to Harlem; *Saudades do Brasil* from diplomatic service in Rio;
+- **Arthur Honegger** (1892–1955): *Pacific 231*, a locomotive in orchestral form;
+- **Germaine Tailleferre** (1892–1983): crystalline concertos and chamber music;
+- **Georges Auric** (film scores) and **Louis Durey**.
+
+@ meter=2/4 tempo=100
+[C5E5]e [D5F5]e [E5G5]q | [D5F5]e [C5E5]e [B4D5]q
+^ A right-hand tune in C. Play G♭ major chords beneath it for instant Milhaud: two keys, each quite simple.
+
+## Germany: the Weimar Republic
+
+In the republic (1919–33), culture was publicly funded, fiercely political and open to everything. **Neue Sachlichkeit**, "new objectivity", demanded sober relevance.
+
+**Kurt Weill** (1900–1950) and the playwright **Bertolt Brecht** wrote ***The Threepenny Opera*** (1928), a version of *The Beggar's Opera* exactly two hundred years later. Brecht's **epic theatre** wanted audiences to think instead of being swept away: placards announce scenes, singers step out of role, and sweet tunes carry brutal words. "Mack the Knife" is a street ballad about murders to a melody that is almost lullaby.
+
+@ meter=4/4 tempo=96
+E4q G4q A4h | A4q. E4e G4q A4q | A4w
+^ The added sixth (A over C major) that colours this kind of song (short outline).
+
+*Rise and Fall of the City of Mahagonny* satirises a city in which everything is allowed except having no money. Weill, Jewish and left-wing, fled in 1933 and began a second career on Broadway (*Street Scene*, *Lost in the Stars*). **Lotte Lenya**, his wife, is the voice of these songs. **Hanns Eisler**, a pupil of Schoenberg, wrote workers' choruses and, in exile, the *Hollywood Songbook*.
+
+**Paul Hindemith** (1895–1963), who could play almost every instrument, promoted **Gebrauchsmusik**, "music for use", written for amateurs, schools and radio, with solo sonatas for nearly every orchestral instrument. His neo-Baroque *Kammermusiken* chug along with motoric rhythm. The opera ***Mathis der Maler*** (completed 1935) asks whether an artist may stand aside in violent times. The Nazis attacked him, and he emigrated in 1938. In *The Craft of Musical Composition* he ranks intervals from most to least stable, deriving them from acoustics. This is what "tonality" could mean after the end of major and minor: every melody has a centre toward which its intervals pull.
+
+Opera could be topical: **Ernst Krenek**'s *Jonny spielt auf* (1927), about a Black jazz violinist, was a hit, though its idea of jazz and race is a European fantasy.
+
+## Nazi policy
+
+From January 1933 Jewish and leftist musicians were dismissed. The **Reichsmusikkammer** controlled the profession. In 1938 the Düsseldorf exhibition "***Entartete Musik***" (Degenerate Music) displayed a poster of a Black saxophonist wearing a Star of David: modernism, jazz and Jews were declared one disease. Hundreds of musicians went into exile, and so changed the musical life of the United States, Britain, Turkey and Palestine.
+
+Many could not leave. In the camp and ghetto of **Terezín** (Theresienstadt), prisoners composed and performed: **Viktor Ullmann**'s opera *Der Kaiser von Atlantis*, in which Death goes on strike, works by **Gideon Klein** and **Pavel Haas**, and **Hans Krása**'s children's opera *Brundibár*, given fifty-five times with a cast that had to be replaced constantly as children were deported. The Nazis used it for a propaganda film. Nearly all of the composers were murdered at Auschwitz in October 1944. Ullmann had written: "By no means did we sit weeping on the banks of the waters of Babylon… our endeavour with respect to arts was commensurate with our will to live."
+
+These works are not to be heard only as documents. But we cannot unknow where they were written.
+
+T Les Six :: a group of French composers named in 1920, including Poulenc, Milhaud and Tailleferre
+T polytonality :: simultaneous use of more than one key
+T epic theatre :: Brecht's theatre of critical distance
+T Gebrauchsmusik :: "music for use", written for practical and amateur purposes
+T Neue Sachlichkeit :: "new objectivity", an anti-Romantic movement of the 1920s
+T Entartete Musik :: "degenerate music", the Nazi label for modernist, Jewish and jazz-influenced music
+T Terezín :: the Nazi ghetto and camp in which many musicians were imprisoned
+
+L Satie, *Parade* | 1917 | the typewriter and pistol
+L Milhaud, *La création du monde* | 1923 | a blues fugue
+L Poulenc, *Dialogues des Carmélites*, final scene | 1957 | voices silenced one by one
+L Weill, *The Threepenny Opera*, "Ballad of Mack the Knife" | 1928 | sweet tune, bitter text
+L Hindemith, *Mathis der Maler Symphony*, "Engelkonzert" | 1934 | a medieval song in a modern tonality
+L Ullmann, *Der Kaiser von Atlantis*, final chorale | 1943 | "Ein feste Burg" transformed
+L Tailleferre, *Piano Trio* or *Violin Sonata No. 1* | 1917–21 | clarity and wit
+
+? Epic theatre aims to…
++ make the audience reflect critically
+- hypnotise the audience with emotion
+- remove all music
+- imitate Wagner's Bayreuth
+? Which pairing is correct?
++ Milhaud: polytonality and jazz
+- Honegger: twelve-tone rows
+- Poulenc: electronic music
+- Satie: grand opera
+? Gebrauchsmusik was intended for…
++ practical use, including amateurs and schools
+- virtuosos only
+- private study by composers
+- the concert hall's canon
+? The poster for the 1938 exhibition combined attacks on…
++ Jews, Black people, jazz and modernism
+- Wagner and Bruckner
+- the Church and organists
+- folk song collectors
+? *Brundibár* is associated with…
++ performances by children at Terezín
+- the Paris Exposition
+- Broadway in the 1940s
+- Les Six
+
+% In 500 words, discuss how a concert of music from Terezín should be presented. What should listeners know, and when?
+
+
+# h4-soviet
+
+## Art and the state
+
+For some years after the 1917 Revolution the Soviet Union tolerated experiment: factory-siren symphonies, conductorless orchestras, **Alexander Mosolov**'s *Iron Foundry*. In 1932 all groups were dissolved into a single Union of Composers. The doctrine was **Socialist Realism**: art should be national in form, socialist in content, optimistic and understandable. Its opposite, **formalism**, could mean almost anything the authorities disliked. A composer received an apartment, commissions and an audience of millions, and could lose all of it, or his life, overnight.
+
+## Shostakovich
+
+**Dmitri Shostakovich** (1906–1975) was world-famous at nineteen for his First Symphony. His opera ***Lady Macbeth of the Mtsensk District*** (1934), about a bored merchant's wife who murders for love, ran for two years with great success. On 26 January 1936 Stalin attended, and left early. Two days later *Pravda* ran the unsigned article "**Muddle Instead of Music**", which warned that this was a game that "may end very badly". Friends and relatives were arrested in the Great Terror. He withdrew his Fourth Symphony and kept a packed suitcase by the door.
+
+The **Fifth Symphony** (1937), described by a journalist as "a Soviet artist's creative response to just criticism", restored him. The audience wept in the Largo and the ovation went on for half an hour. What about the ending? The finale hammers out D major with a repeated A in strings and winds, more than 250 times. Is it triumph, or is it, as *Testimony* has him say, "as if someone were beating you with a stick and saying, 'Your business is rejoicing'"?
+
+@ meter=4/4 clef=bass key=F tempo=132
+A3q | D4h. E4q | F4h. E4q | D4q F4q A4h
+^ The finale's march theme begins in D minor (outline).
+
+***Testimony***, published in 1979 by **Solomon Volkov** as Shostakovich's memoirs, presents him as a secret dissident. Scholars have shown that parts were recycled from earlier articles. How far we can trust it is still disputed. The safest course is to recognise that the music supports more than one reading, and that this was a means of survival.
+
+The **Seventh Symphony, "Leningrad"** (1941) was performed in the besieged city in August 1942 by starving musicians, with loudspeakers aimed at the German lines. The microfilmed score flew via Tehran to the West.
+
+In 1948 **Andrei Zhdanov**'s decree condemned Shostakovich, Prokofiev, Khachaturian and others for formalism. He lost his teaching posts, read speeches written for him and put serious works "in the drawer". After Stalin's death he used the signature **D–S–C–H** (D, E♭, C, B) more openly. The **String Quartet No. 8** (1960), written in three days, is made from this motive and quotations from his own works. Officially it is dedicated to the victims of fascism; to a friend he wrote that it was in memory of himself.
+
+@ nobar tempo=52
+D4h Eb4h C4h B3h
+^ D–S–C–H, the composer's initials in German transliteration.
+
+## Prokofiev
+
+**Sergei Prokofiev** (1891–1953) left Russia in 1918, made a career in America and Paris, and returned for good in 1936, just as the terror began. His five lines, he said, were the classical, the modern, the toccata (motoric), the lyrical and the grotesque. The "**Classical**" **Symphony** (1917) anticipates neoclassicism. His melodies are clear, but slip sideways into distant keys and return as if nothing had happened.
+
+@ meter=4/4 key=D tempo=120
+D5q D5q F#5q F#5q | A5q A5q D6h | C5q C5q E5q E5q | G5h. rq
+^ Prokofiev's sideways slip: D major steps down to C without preparation (illustration).
+
+Soviet years brought *Romeo and Juliet*, *Peter and the Wolf*, the film score *Alexander Nevsky* for Eisenstein, *War and Peace* and the Fifth Symphony. His Spanish-born first wife, Lina, was sent to a labour camp. He died on the same day as Stalin, 5 March 1953; there were no flowers left in Moscow, and the news went unnoticed for days.
+
+## Others
+
+**Aram Khachaturian**, from Armenia, brought Caucasian colour to ballet and concerto. **Mieczysław Weinberg**, a Polish Jew who escaped to the USSR, left 22 symphonies and the opera *The Passenger*, set partly at Auschwitz. **Galina Ustvolskaya**, once a student of Shostakovich, wrote ferocious music of clusters and hammered single notes, for herself alone. **Sofia Gubaidulina** and **Alfred Schnittke**, working from the 1960s on in unofficial circles, combine religious symbolism, improvisation and **polystylism**, in which many historical styles clash within a piece.
+
+## Listening under censorship
+
+How do you interpret music made under threat? Three sources of meaning should be compared: *what the authorities said*, *what witnesses report*, and *what the music does*. Beware of deciding too quickly. The need to have two meanings at once is a feature of the style: **irony**, sudden banality, forced endings, quotations that only some will recognise.
+
+T Socialist Realism :: the official Soviet doctrine of accessible, optimistic, national art
+T formalism :: the Soviet accusation of valuing technique above content for the people
+T D–S–C–H :: Shostakovich's musical signature: D, E♭, C, B
+T Zhdanov decree :: the 1948 resolution condemning leading Soviet composers
+T *Testimony* :: the disputed memoirs of Shostakovich published by Volkov
+T polystylism :: the deliberate mixture of different styles in one work
+
+L Shostakovich, *Lady Macbeth of the Mtsensk District*, Act III police scene | 1932 | satire of authority
+L Shostakovich, *Symphony No. 5*, third and fourth movements | 1937 | the Largo's divided strings; the ending's repeated A
+L Shostakovich, *String Quartet No. 8* | 1960 | find D–S–C–H in each movement
+L Prokofiev, *Symphony No. 1*, "Classical" | 1917 | Haydn with wrong turnings
+L Prokofiev, *Romeo and Juliet*, "Dance of the Knights" | 1935 | heavy dotted arpeggios
+L Weinberg, *Symphony No. 3* or *The Passenger* (excerpt) | 1950; 1968 | folk song and memory
+L Ustvolskaya, *Piano Sonata No. 6* | 1988 | clusters at extreme volume
+
+? What triggered the 1936 attack on Shostakovich?
++ Stalin's visit to *Lady Macbeth of the Mtsensk District*
+- The première of the Fifth Symphony
+- His emigration
+- A quarrel with Prokofiev
+? Formalism, in Soviet usage, was…
++ a flexible accusation against music thought too complex or alien
+- the study of sonata form
+- a school led by Shostakovich
+- a type of folk song arrangement
+? Why should *Testimony* be used with caution?
++ Its authenticity as a memoir is disputed
+- It was written by Stalin
+- It deals only with Prokofiev
+- It exists only in fragments
+? The Eighth Quartet is built from…
++ D–S–C–H and self-quotations
+- a twelve-tone row
+- Armenian dances
+- the *Dies irae* alone
+? Prokofiev's typical harmonic habit is…
++ sudden slips into remote keys and back
+- strict serialism
+- parallel organum
+- constant drones
+
+% In 600 words, assess two opposing interpretations of the ending of Shostakovich's Fifth Symphony, using score markings (including tempo), history and performance.
+
+
+# h4-americas
+
+## Finding a voice
+
+Around 1920 American concert music was run by Europeans or by Americans trained in Europe. A generation later there were several American styles, and they came from at least four sources: Black musical traditions, popular song and jazz, New England hymnody, and Latin American dance.
+
+## The Harlem Renaissance and the symphony
+
+In the 1920s writers such as **Alain Locke** and Langston Hughes encouraged African American artists to use their heritage in the largest forms. Four composers stand out.
+
+**William Grant Still** (1895–1978), oboist, arranger for W. C. Handy and pupil of Varèse, wrote the ***Afro-American Symphony*** (1930), the first symphony by a Black American performed by a major orchestra (Rochester, 1931). Its first movement is based on a **twelve-bar blues** as a sonata theme; a banjo appears in the third.
+
+@ meter=4/4 key=A♭ tempo=66
+re Eb4e Gb4e Ab4e Ab4h | re Eb4e Gb4e Ab4e Cb5e Ab4e Gb4e Eb4e
+^ A blues-type theme (illustration): flat third and seventh over I.
+
+**Florence Price** (1887–1953), trained in Boston, moved to Chicago to escape racial violence in Arkansas. Her **Symphony No. 1 in E minor**, played by the Chicago Symphony in 1933, was the first by a Black woman performed by a major American orchestra. In place of a scherzo she wrote a **Juba dance**, whose rhythm derives from the body percussion of enslaved people. In 1943 she wrote to the conductor Koussevitzky: "I have two handicaps, those of sex and race." He did not perform her. In 2009 dozens of her manuscripts, including two violin concertos, were found in an abandoned house in Illinois, and a revival followed.
+
+@ meter=2/4 key=G tempo=108
+G4s A4s B4e D5e. B4s | A4e B4s G4s E4q | G4s A4s B4e D5e. E5s | D5e B4e G4q
+^ A Juba-like tune, syncopated and pentatonic (illustration).
+
+**William Dawson** (*Negro Folk Symphony*, 1934) and **Margaret Bonds**, Price's pupil and friend (*Three Dream Portraits* on Hughes, *The Ballad of the Brown King*), extended the line.
+
+## Copland
+
+**Aaron Copland** (1900–1990), son of Jewish immigrants in Brooklyn, was one of the first of many Americans to study in France with **Nadia Boulanger**, who taught rigour and told each to find an individual voice. After jazz-influenced and severe modernist works (*Piano Variations*, 1930), the Depression turned him to a wider public: "I felt that it was worth the effort to see if I couldn't say what I had to say in the simplest possible terms."
+
+***Appalachian Spring*** (1944), written for the choreographer **Martha Graham** and thirteen instruments, opens by superimposing two plain triads, A major and E major, note by note. Wide spacing, open fourths and fifths, slow harmonic change and clear wind solos became "the American sound" of films and advertisements. The variations on the Shaker tune *Simple Gifts* add little harmony and much light.
+
+@ meter=4/4 key=G tempo=72
+D4e D4e | G4q G4e A4e B4e G4e B4e C5e | D5q D5e C5e B4q A4e G4e | A4q A4q A4q G4q | A4e B4e A4e F#4e D4q
+^ The Shaker melody *Simple Gifts* (Joseph Brackett, 1848).
+
+That a gay, Jewish, left-wing New Yorker defined the sound of the rural West is part of its meaning. In 1953 he was questioned by Senator McCarthy's committee.
+
+## Gershwin and Barber
+
+**George Gershwin** (1898–1937) crossed from Tin Pan Alley to the concert hall with ***Rhapsody in Blue*** (1924). ***Porgy and Bess*** (1935), set among Black residents of Charleston, calls itself a folk opera. Its songs are loved, its stereotypes disputed, and by the terms of his estate American stagings are cast with Black singers. **Samuel Barber** (1910–1981) stayed Romantic: the *Adagio for Strings* climbs by step in long lines to a silence.
+
+## Latin America
+
+**Heitor Villa-Lobos** (1887–1959) of Brazil absorbed the street musicians' **choro** and forest imagery. The nine ***Bachianas brasileiras*** marry Bach to Brazilian song; No. 5 is for soprano and eight cellos, with a wordless aria over plucked guitar-like bass.
+
+Mexico after its Revolution (1910–20) used public art, murals and music, to build a nation. **Carlos Chávez** led the Orquesta Sinfónica de México and wrote the *Sinfonía india* with Indigenous melodies and percussion. **Silvestre Revueltas** (1899–1940) was rougher and more personal: ***Sensemayá***, after a poem by **Nicolás Guillén** on killing a snake, builds ostinatos in 7/8 to an orgiastic climax.
+
+@ meter=2/4 clef=bass tempo=120
+D3e D3s D3s D3e F3e | D3e D3s D3s Ab3e G3e
+^ A low ostinato of the *Sensemayá* kind, regularised in 2/4 (the original is in seven).
+
+**Alberto Ginastera** (1916–1983) of Argentina grounded *Estancia* in gaucho dance (**malambo**), and later wrote violent serial works. **Amadeo Roldán** and **Alejandro García Caturla** in Cuba put Afro-Cuban percussion into the orchestra; Roldán's *Rítmicas* (1930) contain some of the earliest pieces for percussion ensemble alone.
+
+## Questions of representation
+
+Who may speak for whom? Copland uses Shaker and cowboy tunes, Gershwin African American idioms, Chávez reconstructs an "Aztec" music of which no notes survive. Some of these are acts of respect, some of invention, some of taking. The task for a historian is to ask what was known, who profited, who was performed, and who had to wait until 2009.
+
+T Harlem Renaissance :: the flowering of African American arts in the 1920s and 30s
+T Juba :: an African American dance accompanied by body percussion
+T Nadia Boulanger :: the French teacher of Copland and many other 20th-century composers
+T *Bachianas brasileiras* :: Villa-Lobos's suites uniting Bach and Brazilian music
+T choro :: an instrumental urban style from Rio de Janeiro
+T malambo :: a vigorous Argentine gaucho dance in 6/8 with 3/4 cross-accents
+T Shaker tune :: a melody of the Shaker religious community, such as *Simple Gifts*
+
+L Still, *Afro-American Symphony*, first movement | 1930 | blues as a sonata theme
+L Price, *Symphony No. 1 in E minor*, second and third movements | 1932 | brass hymn; Juba dance
+L Bonds, *Troubled Water* | 1967 | a spiritual as virtuoso piano piece
+L Copland, *Appalachian Spring* | 1944 | the opening chord; variations on *Simple Gifts*
+L Villa-Lobos, *Bachianas brasileiras No. 5*, Aria | 1938 | wordless voice with eight cellos
+L Revueltas, *Sensemayá* | 1938 | tuba ostinato in seven
+L Ginastera, *Estancia*, "Malambo" | 1941 | 6/8 against 3/4
+
+? What replaces the scherzo in Florence Price's First Symphony?
++ A Juba dance
+- A waltz
+- A ragtime march
+- A tango
+? Copland's "open" sound depends largely on…
++ wide spacing with fourths and fifths
+- chromatic saturation
+- dense low brass
+- quarter tones
+? The first theme of Still's *Afro-American Symphony* uses…
++ twelve-bar blues form
+- a Shaker hymn
+- a sonata by Mozart
+- a twelve-tone row
+? *Sensemayá* was inspired by…
++ a poem by Nicolás Guillén
+- an Aztec codex
+- a Shaker dance
+- a painting by Picasso
+? Why were many of Florence Price's works unknown until recently?
++ Racism and sexism limited performance and publication, and manuscripts were lost in an abandoned house
+- She refused to allow performances
+- She wrote only for church use
+- She destroyed them
+
+% Listen to Price's First Symphony beside Dvořák's Ninth. In 600 words, describe what she takes, what she answers, and what only she could have written.
+
+
+# hist-postwar
+
+## Total serialism
+
+After the war young composers at the Darmstadt summer courses — **Pierre Boulez** (*Structures I*, 1952; *Le marteau sans maître*, 1955), **Karlheinz Stockhausen** — extended Webern’s serialism to every parameter: pitch, duration, dynamics and attack (**integral serialism**), following Messiaen’s *Mode de valeurs et d’intensités* (1949). In the US, **Milton Babbitt** pursued a rigorous American serialism (and the provocatively titled essay “Who Cares if You Listen?”, 1958).
+
+## Chance and indeterminacy
+
+**John Cage** (1912–1992), influenced by Zen Buddhism, removed the composer’s choices: the prepared piano (*Sonatas and Interludes*, 1946–48), chance operations using the *I Ching* (*Music of Changes*, 1951), and **4′33″** (1952), in which a performer plays nothing and the music is the ambient sound. **Indeterminate** scores — graphic notation (Morton Feldman, Earle Brown) and open forms — left decisions to performers.
+
+## Electronic music
+
+Pierre Schaeffer’s **musique concrète** in Paris (1948) worked with recorded sounds on tape; the Cologne studio’s **elektronische Musik** built sounds from oscillators. Stockhausen combined both (*Gesang der Jünglinge*, 1956; *Kontakte*, 1960); Varèse’s *Poème électronique* (1958) filled a pavilion at the Brussels World’s Fair. Synthesizers (Moog, Buchla) and computers later made electronic sound universal.
+
+## Texture and sound mass
+
+**György Ligeti** (*Atmosphères*, 1961; *Lux aeterna*, 1966 — both heard in *2001: A Space Odyssey*) wove dense **micropolyphony**; **Krzysztof Penderecki**’s *Threnody to the Victims of Hiroshima* (1960) used clusters and extended techniques; **Iannis Xenakis**, an architect, applied mathematics and probability (*Metastaseis*, 1954).
+
+## Minimalism
+
+In the 1960s American composers turned to steady pulse, consonance and gradual process. **Terry Riley**’s *In C* (1964) has players repeat 53 short figures at will; **Steve Reich** explored **phasing** (*It’s Gonna Rain*, 1965) and pattern music (*Music for 18 Musicians*, 1976); **Philip Glass** wrote additive structures and the opera *Einstein on the Beach* (1976); **John Adams** brought minimalism to opera (*Nixon in China*, 1987). In Estonia, **Arvo Pärt**’s **tintinnabuli** style (*Für Alina*, 1976; *Spiegel im Spiegel*, 1978) pairs a melodic voice with a voice that sounds only notes of the tonic triad.
+
+@ meter=12/8 notime tempo=120 nobar
+D4e A4e B4e E5e A4e D5e B4e A4e E5e D5e A4e B4e
+^ Illustration (an original pattern): phase music repeats a short cell like this while a second player gradually drifts ahead, creating ever-changing combinations.
+
+## Postmodernism and beyond
+
+- **Quotation and collage**: Luciano Berio’s *Sinfonia* (1968–69) layers Mahler, Debussy and texts; **Alfred Schnittke**’s **polystylism** juxtaposes eras.
+- **Spectralism** (Gérard Grisey, Tristan Murail): harmony and form derived from the acoustic spectrum of sounds (*Partiels*, 1975).
+- **New complexity** (Brian Ferneyhough) vs **new simplicity** and neo-Romanticism (George Rochberg, Henryk Górecki’s *Symphony No. 3*, 1976).
+- Contemporary voices: **Kaija Saariaho** (*L’amour de loin*, 2000), **Thomas Adès**, **Unsuk Chin**, **Julia Wolfe** (*Anthracite Fields*), **Caroline Shaw** (*Partita for 8 Voices*, Pulitzer 2013), **Tyshawn Sorey**, crossovers with film, indie rock and electronics.
+
+L Boulez, *Le marteau sans maître* | 1955 | serial pointillism, exotic percussion
+L Cage, *Sonatas and Interludes* (prepared piano) | 1946–48 | gamelan-like timbres from the piano
+L Stockhausen, *Gesang der Jünglinge* | 1956 | voice and electronics
+L Ligeti, *Atmosphères* | 1961 | sound mass, no pulse
+L Penderecki, *Threnody to the Victims of Hiroshima* | 1960 | clusters, extended string techniques
+L Riley, *In C* | 1964 | interlocking repeated cells
+L Reich, *Music for 18 Musicians* | 1976 | pulsing harmonic cycle
+L Pärt, *Spiegel im Spiegel* | 1978 | tintinnabuli
+L Saariaho, *L’amour de loin* | 2000 | luminous spectral harmony
+L Shaw, *Partita for 8 Voices* | c. 2009–11 | extended vocal techniques
+
+? Extending serial control to rhythm, dynamics and attack is called…
+- minimalism
++ integral (total) serialism
+- polystylism
+- spectralism
+? Cage used which book to make chance decisions?
+- the Bible
++ the *I Ching*
+- *Gradus ad Parnassum*
+- the *Odhecaton*
+? Musique concrète is built from…
+- oscillator tones
++ recorded real-world sounds
+- twelve-tone rows
+- folk songs
+? Which piece is a cornerstone of minimalism?
+- *Threnody*
++ *In C*
+- *Structures I*
+- *Sinfonia*
+? Arvo Pärt’s style is called…
++ tintinnabuli
+- micropolyphony
+- sound mass
+- new complexity
+
+
+# h4-serial
+
+## Zero hour
+
+In 1945 European cities lay in ruins and with them a culture that had failed to prevent the camps. For composers in their twenties, rebuilding could not mean continuing as before. At the **Darmstadt** summer courses, founded in 1946 with American support, they heard for the first time music that the Nazis had banned. Beside Webern, one teacher was decisive: **Olivier Messiaen**.
+
+## Messiaen
+
+**Olivier Messiaen** (1908–1992), organist at the church of La Trinité in Paris for sixty years, was a devout Catholic who claimed to see colours when he heard chords. His materials:
+
+- **Modes of limited transposition**: symmetrical scales which after a few transpositions repeat themselves (whole-tone, octatonic and five others);
+- **Non-retrogradable rhythms**: palindromes that are the same backward;
+- **Added values**: a tiny extra duration that unsettles the beat;
+- **Birdsong**, notated in the field with ornithological care;
+- Indian rhythmic patterns taken from a 13th-century treatise.
+
+@ nobar tempo=66
+E5e E5q E5q. E5q E5e
+^ A non-retrogradable rhythm: read it from either end.
+
+***Quatuor pour la fin du temps*** was composed and first performed in January 1941 in a prisoner-of-war camp at Görlitz, before several hundred prisoners and guards, by the clarinet, violin, cello and piano that were available. The title, from Revelation, means "the end of time" in two senses: apocalypse, and the end of *musical* time as regular pulse. In the first movement the cello repeats fifteen durations and the piano a pattern of seventeen durations with twenty-nine chords; these cycles would need hours to coincide. In the last, a violin climbs infinitely slowly above throbbing E-major piano chords.
+
+In 1949 his piano study ***Mode de valeurs et d'intensités*** gave each of thirty-six pitches a fixed duration, loudness and attack. It was meant as an experiment, and set off a revolution.
+
+## Total serialism
+
+**Pierre Boulez** (1925–2016) and **Karlheinz Stockhausen** (1928–2007) concluded that if pitch can be ordered in a row, so can everything else. In **total (integral) serialism** durations, dynamics and attacks are governed by numerical series. Boulez's *Structures Ia* (1952) for two pianos derives every feature from Messiaen's row almost automatically. He called it an experiment in "zero degree" writing and soon left it behind. "Schoenberg is dead", he had proclaimed: the old man had poured new wine into old forms.
+
+***Le marteau sans maître*** (1955), for alto and six instruments (alto flute, viola, guitar, vibraphone, xylorimba, percussion), is more supple. Its glittering, ornamental sound owes something to African and Balinese instruments, and three cycles of settings of poems by René Char are interwoven.
+
+In America, **Milton Babbitt** (1916–2011), a mathematician as well as composer, arrived independently at the serial organisation of rhythm in 1947. His article of 1958, printed by an editor under the title "**Who Cares if You Listen?**", argued that advanced music, like physics, has a right to university support without mass appeal.
+
+@ nobar tempo=72
+C5e F#4q. B4s Bb5h E4e. A4q Eb5s G4q
+^ A pointillist line (illustration): register, length and silence are as individual as pitch.
+
+## Electronics
+
+Tape recorders made a new kind of composition possible, without performers.
+
+| Centre | Approach |
+| Paris (1948), **Pierre Schaeffer**, **Pierre Henry** | **musique concrète**: recorded sounds (trains, voices) cut and transformed |
+| Cologne (1951), Eimert, Stockhausen | **elektronische Musik**: sounds built from electronic generators |
+| Milan (1955), **Berio**, Maderna | both combined; voice experiments |
+| New York (1959), Babbitt, Ussachevsky, **Bülent Arel**, **Pauline Oliveros** and others | RCA synthesizer; tape studio |
+| BBC, London (1958), **Daphne Oram**, **Delia Derbyshire** | radio and television sound |
+
+Stockhausen's ***Gesang der Jünglinge*** (1956) unites the two: a boy's singing voice from the Book of Daniel is broken into syllables and merged with electronic tones, moving among loudspeakers. Varèse's *Poème électronique* (1958) was played over about 350 loudspeakers in the Philips Pavilion in Brussels, designed by Le Corbusier and **Iannis Xenakis**. Babbitt's *Philomel* (1964) sets a live soprano against her own electronically altered voice, in a story of a violated woman turned into a nightingale.
+
+## After strictness
+
+Serialism in practice was never one thing. **Luigi Nono** joined it to anti-fascist politics: *Il canto sospeso* (1956) sets farewell letters of condemned resistance fighters. **Luciano Berio** explored voice and theatre with **Cathy Berberian**. Jean Barraqué wrote on an epic scale. By about 1960 a paradox was apparent: totally ordered music and music made by chance could sound alike to the listener. That paradox opens the next chapter.
+
+T Darmstadt :: the summer courses where the postwar avant-garde met
+T modes of limited transposition :: Messiaen's symmetrical scales that have few distinct transpositions
+T non-retrogradable rhythm :: a palindromic rhythm
+T total serialism :: applying ordered series to duration, dynamics and attack as well as pitch
+T musique concrète :: music made by manipulating recorded sounds
+T elektronische Musik :: music built from electronically generated sounds
+T *Gesang der Jünglinge* :: Stockhausen's 1956 work uniting voice and electronic sound
+
+L Messiaen, *Quatuor pour la fin du temps*, movements 1, 6 and 8 | 1941 | independent cycles; unison dance; ecstasy
+L Messiaen, *Mode de valeurs et d'intensités* | 1949 | each pitch with its own loudness
+L Boulez, *Le marteau sans maître* | 1955 | alto voice among resonant and dry instruments
+L Stockhausen, *Gesang der Jünglinge* | 1956 | words that come in and out of understanding
+L Schaeffer, *Étude aux chemins de fer* | 1948 | trains as rhythm
+L Babbitt, *Philomel* | 1964 | voice answered by itself
+L Nono, *Il canto sospeso* | 1956 | words spread across the choir
+
+? Why was Messiaen's 1949 piano study so influential?
++ It fixed duration, loudness and attack for each pitch
+- It used only birdsong
+- It was the first piece for tape
+- It returned to C major
+? What does "the end of time" refer to in the Quartet?
++ Both the Apocalypse and the end of regular meter
+- The end of the war
+- Its final note only
+- The composer's death
+? Musique concrète starts from…
++ recorded real-world sounds
+- electronic oscillators
+- a twelve-tone row
+- improvisation by the performer
+? Babbitt compared advanced composition with…
++ scientific research
+- popular entertainment
+- religious ritual
+- sport
+? What did Nono set in *Il canto sospeso*?
++ Letters of resistance fighters facing execution
+- Psalms in Hebrew
+- Newspaper advertisements
+- Poems by René Char
+
+% Compose sixteen notes in which pitch, duration, dynamics and register are each ordered by a rule of your own. Perform or program it. In 300 words, say what is audible of your rules.
+
+
+# h4-cage
+
+## A teacher's verdict
+
+**John Cage** (1912–1992) studied with Schoenberg in Los Angeles. When Schoenberg said that without a feeling for harmony he would come up against a wall, Cage answered that he would devote his life to beating his head against it. He started where harmony mattered least: percussion and rhythm. In Seattle in 1940, asked for dance music in a hall with no room for percussion, he put screws, bolts and rubber between the strings of a piano. The **prepared piano** turns one player into a gamelan. The *Sonatas and Interludes* (1948), influenced by Indian aesthetics, are its classic.
+
+@ meter=4/4 tempo=88
+xe xs xs xe xq xe xq | xe xs xs xe xq xe xq
+^ On a prepared piano each key is a different percussion sound. A line like this would be heard as several drums.
+
+## Letting go
+
+Around 1950 he attended lectures on **Zen Buddhism** by D. T. Suzuki and was given the Chinese oracle, the ***I Ching***. If a composer's likes and dislikes are a cage, chance can open it. For *Music of Changes* (1951) he tossed coins thousands of times to determine pitch, duration, dynamics and tempo. The score is fully notated and terribly hard to play, but nobody *intended* it.
+
+Two terms to distinguish:
+
+- **Chance** operations: the *composer* uses random procedures; the result is fixed.
+- **Indeterminacy**: the *performer* is left choices, so that each performance differs.
+
+## 4′33″
+
+On 29 August 1952, in a wooden hall open to the forest in Woodstock, New York, **David Tudor** sat at a piano, closed the lid, and opened and closed it to mark three movements, without playing. During 4 minutes and 33 seconds the audience heard wind, rain on the roof, and themselves walking out.
+
+It is not a joke about nothing. In an **anechoic chamber** at Harvard, Cage had still heard two sounds, his nervous system, he was told, and his blood circulation. Silence does not exist; there are only sounds that we intend and sounds that we don't. *4′33″* is a frame. Whether it is music depends on listening. Friends had shown the way: Robert Rauschenberg's all-white paintings, on which shadows and dust became the image.
+
+> Perform it now. Set a timer for 4:33, close the lid of your piano, and write down everything that you hear.
+
+## The New York School
+
+Cage's circle met painters more than musicians.
+
+- **Morton Feldman** (1926–1987) wrote quiet, floating sounds, on graph paper at first, later in exact notation. His late works, up to six hours, change so slowly that memory fails. *Rothko Chapel* (1971) is the best way in.
+- **Earle Brown**: open form and **graphic notation**. *December 1952* is a page of black rectangles.
+- **Christian Wolff**: rules by which players react to each other.
+- **David Tudor**: pianist without whom none of this could have been played, later a pioneer of live electronics.
+
+The dancer **Merce Cunningham**, Cage's partner, developed a corresponding idea: dance and music occupy the same time and place without any other relation.
+
+## Europe and openness
+
+Cage's visit to Darmstadt in 1958 shook the serialists. Some answered with controlled freedom, which Boulez called **aleatory** music, from Latin *alea*, dice. In Stockhausen's *Klavierstück XI* (1956) the pianist looks at a large sheet with nineteen fragments and plays whichever meets the eye, until one has been reached three times. **Witold Lutosławski** heard Cage on the radio and invented **limited aleatorism**: players repeat notated phrases freely within a fixed time, producing rich textures with controlled harmony.
+
+## Fluxus, happenings and deep listening
+
+Art spilled over into life. At Black Mountain College in 1952 Cage staged what is called the first **happening**. **Fluxus** artists issued event scores: **Yoko Ono**'s *Grapefruit* is a book of instructions; **La Monte Young**'s *Composition 1960 #7* consists of the notes B and F♯ "to be held for a long time".
+
+@ nobar tempo=40
+[B3F#4]w
+^ La Monte Young, *Composition 1960 #7*: hold for a long time.
+
+**Pauline Oliveros** (1932–2016), accordionist and electronic pioneer, wrote *Sonic Meditations* for people with or without training and developed **Deep Listening**: "Walk so silently that the bottoms of your feet become ears."
+
+## Was it a dead end?
+
+Objections are easy to formulate. If all sounds are welcome, what remains of skill or responsibility? If chance decides, why does Cage sign the score? His answer was that he wished to imitate nature "in her manner of operation". The effect reached far beyond concert music, into dance, visual art, sound art, ambient music and the sampling of everyday noise. Even listeners who dislike his works hear the world differently after them, and that may have been the composition.
+
+T prepared piano :: a piano with objects placed on or between its strings
+T chance operations :: random procedures used by a composer in making a fixed work
+T indeterminacy :: leaving aspects of a work to be decided in performance
+T aleatory music :: music in which some elements are left to chance or choice
+T graphic notation :: scores using shapes and images instead of conventional notes
+T limited aleatorism :: Lutosławski's free repetition of notated phrases within controlled harmony
+T Deep Listening :: Pauline Oliveros's practice of attentive, inclusive listening
+
+L Cage, *Sonatas and Interludes*, Sonata V | 1948 | how many "drums" can you hear?
+L Cage, *Music of Changes*, Book I | 1951 | compare with serial piano music
+L Cage, *4′33″* | 1952 | the room
+L Feldman, *Rothko Chapel* | 1971 | soft choir, viola, a sudden simple tune
+L Lutosławski, *Jeux vénitiens* | 1961 | freely repeating wind groups
+L Oliveros, *Bye Bye Butterfly* | 1965 | electronics transforming a Puccini record
+
+? What is the difference between chance and indeterminacy in Cage's usage?
++ Chance is used in composing; indeterminacy leaves choices to performance
+- They mean the same
+- Chance applies only to percussion
+- Indeterminacy requires a computer
+? The point of *4′33″* is closest to…
++ framing the sounds that are already present
+- proving that music is dead
+- resting the pianist
+- a protest against the audience
+? The *I Ching* was used to…
++ determine musical details by tossing coins
+- set religious texts
+- tune the piano
+- choreograph a dance
+? Limited aleatorism combines…
++ free timing of phrases with controlled harmony
+- tape and orchestra
+- jazz and serialism
+- silence and percussion
+? *Composition 1960 #7* asks performers to…
++ hold a perfect fifth for a long time
+- play as fast as possible
+- burn a violin
+- improvise on a folk tune
+
+% Write an event score of no more than five sentences that a group with no musical training could perform. Try it. Describe in 300 words what you controlled and what you did not.
+
+
+# h4-texture
+
+## Sound as mass
+
+Listeners could seldom hear the order in serial music. About 1960 several composers drew the conclusion that what one hears in a dense web is not lines but **texture**: density, register, brightness and movement. Then compose *these* directly. The result is called **sound-mass** composition.
+
+## Xenakis
+
+**Iannis Xenakis** (1922–2001) lost an eye fighting in the Greek resistance, was sentenced to death, and escaped to Paris, where he worked as an engineer for Le Corbusier. Messiaen advised him not to study traditional harmony but to use his mathematics. ***Metastaseis*** (1954) begins with all the strings on one G and spreads them by individual **glissandos** into a huge chord. The graph of these lines looks like the Philips Pavilion he then helped to build.
+
+He criticised serialism in an article of 1955: its complexity destroys itself, producing only a mass. He proposed **stochastic music**: as a hailstorm or a crowd shouting slogans is made of countless events, individually random yet lawful in sum, so probability can shape clouds of sound. *Pithoprakta* and the percussion works *Psappha* and *Rebonds* have elemental force. Later he used computers.
+
+## Penderecki
+
+**Krzysztof Penderecki** (1933–2020) made his name with ***Threnody to the Victims of Hiroshima*** (1960) for 52 strings. Players bow behind the bridge, tap the body, and play as high as possible. Notation shows blocks whose edges are quarter-tone **clusters** and whose length is given in seconds. The original title was the neutral *8′37″*; the dedication to Hiroshima came after he heard a performance, struck by its emotional charge. Should this change our listening? His *St Luke Passion* (1966) and later neo-Romantic symphonies took him elsewhere. Film-makers, from Kubrick on, borrowed the Threnody style for fear.
+
+## Ligeti
+
+**György Ligeti** (1923–2006), a Hungarian Jew who lost his father and brother in the camps, fled Budapest in 1956 after the failed uprising. In ***Atmosphères*** (1961) melody, harmony and rhythm in the usual senses vanish. The opening cluster covers five octaves, held by strings and soft winds; then groups of instruments fade out and in, so that colour moves inside a motionless block. His technique is **micropolyphony**: dozens of canonic lines so close together that none can be heard separately, "a kind of impenetrable texture, like a densely woven cobweb".
+
+@ nobar tempo=50
+[C4C#4D4Eb4E4F4]h [Db4D4Eb4E4F4F#4]h [D4Eb4E4F4F#4G4]h
+^ A cluster creeping upward by the motion of its inner lines: what micropolyphony sounds like in miniature.
+
+*Lux aeterna* for sixteen voices, together with *Atmosphères* and the *Requiem*, became known to millions through *2001: A Space Odyssey* (1968), used at first without his permission. Later he returned to pulse: the **Études** for piano fuse Nancarrow's player-piano canons, Chopin, African polyrhythm and fractals. *Le Grand Macabre* is an opera about the end of the world, opening with car horns.
+
+## Extended voices and instruments
+
+**Extended techniques** widened every instrument: **multiphonics** in winds, key clicks, bowing cymbals, singing while playing.
+
+- **Luciano Berio**, *Sequenza III* (1966), for **Cathy Berberian**: a woman laughs, mutters, coughs and sings scraps of a text.
+- **George Crumb**, *Black Angels* (1970), "in time of war": electric quartet, tuned glasses, gongs and shouted numbers, haunted by Schubert's *Death and the Maiden*.
+- **Helmut Lachenmann**: *musique concrète instrumentale*, music about the physical effort of making sound.
+- **Kaija Saariaho** (1952–2023): electronics and orchestra blended in luminous transformation; the opera *L'amour de loin* (2000).
+
+## Quotation and collage
+
+Others responded to the crowded museum of history by using it. The third movement of Berio's ***Sinfonia*** (1969) takes the scherzo of Mahler's Second Symphony as a river, on which float fragments of Bach, Beethoven, Debussy, Ravel, Strauss and Stravinsky, while eight amplified voices speak lines from Samuel Beckett. **Bernd Alois Zimmermann** thought of time as a sphere in which past, present and future are at once available. **George Rochberg** abandoned serialism after his son died, finding it unable to express grief, and wrote in the manner of late Beethoven and Mahler beside modern passages. The scandal was that it was sincere.
+
+@ meter=3/4 tempo=60 key=E♭
+G4e C5e Eb5e D5e C5e B4e | C5q rq [F#4G4Ab4]q | C5e D5e Eb5e F5e G5e Ab5e
+^ A flowing scherzo figure interrupted by a cluster (illustration of collage).
+
+## How to listen
+
+Use a drawing. Put time on the horizontal axis and register on the vertical. Sketch blocks, wedges, points and lines as they appear; use shading for density. You will find that form emerges with great clarity: *Threnody* and *Atmosphères* are far easier to follow this way than most symphonies.
+
+T sound mass :: a texture perceived as a whole and not as separate lines
+T stochastic music :: Xenakis's music based on probability
+T micropolyphony :: Ligeti's dense web of canons heard as a single texture
+T extended techniques :: unconventional ways of producing sound on instruments or voice
+T multiphonics :: two or more pitches at once on a wind instrument
+T cluster (orchestral) :: a band of adjacent notes sounded together
+T quotation (collage) technique :: building a work from fragments of existing music
+
+L Xenakis, *Metastaseis* | 1954 | one note opening into a mass
+L Penderecki, *Threnody* | 1960 | draw a graph of its shapes
+L Ligeti, *Atmosphères* and *Lux aeterna* | 1961; 1966 | colour moving in stillness
+L Ligeti, *Études*, "Désordre" | 1985 | white keys against black keys, drifting apart
+L Berio, *Sinfonia*, third movement | 1969 | hold on to the Mahler
+L Crumb, *Black Angels* | 1970 | electric insects; a ghostly sarabande
+L Saariaho, *Lichtbogen* or *L'amour de loin* (excerpt) | 1986; 2000 | from pure tone to noise
+
+? What did Xenakis criticise in serial music?
++ Its complexity is heard only as a mass, so mass should be composed directly
+- Its use of folk melody
+- Its excessive simplicity
+- Its lack of notation
+? Micropolyphony is…
++ many canonic voices so dense that they fuse into one texture
+- two voices in small intervals
+- polyphony for solo violin
+- a canon at the octave
+? When did the *Threnody* receive its Hiroshima title?
++ After the composer had heard it performed
+- Before he began writing
+- When it was used in a film
+- After his death
+? What runs through the third movement of Berio's *Sinfonia*?
++ The scherzo of Mahler's Second Symphony
+- A Bach fugue
+- A tone row by Webern
+- Beethoven's "Ode to Joy"
+? Which is an extended technique?
++ Multiphonics on the clarinet
+- A trill on the flute
+- Vibrato on the violin
+- Pedalling on the piano
+
+% Make a one-page graphic listening score of *Threnody* or *Atmosphères*. Add 300 words on its form: where are the main divisions, and what creates them?
+
+
+# h4-minimal
+
+## Starting over
+
+In the early 1960s, some young Americans found European complexity remote from their lives, which were full of jazz, rock, Indian and African music. They reduced materials radically: a drone, a scale, a pattern. **Minimalism**, a term borrowed from visual art, is characterised by
+
+- steady pulse and repetition;
+- slow or no harmonic change, mostly consonant;
+- **process**: gradual change that can be heard as it happens;
+- long duration, without climax in the old sense.
+
+**La Monte Young** began with enormous drones in pure intervals. **Terry Riley**'s ***In C*** (1964) gives any number of players the same fifty-three short phrases. Each repeats a phrase as often as desired and then goes on; a piano pulses on high C. Together they form a shimmering canon that no one controls.
+
+@ meter=4/4 tempo=112
+C4s E4s C4s E4s C4s E4s C4s E4s C4e E4e F4e E4e | rq E4e F4e E4e G4q re
+^ Patterns like those of *In C* (illustration). Any two of them combine.
+
+## Steve Reich
+
+**Steve Reich** (b. 1936) noticed in 1965 that two tape recorders playing the same loop slowly slipped apart. In *It's Gonna Rain* and *Come Out* a few words of speech become canon, then rhythm, then noise. He transferred **phasing** to instruments: in ***Piano Phase*** (1967) two pianists repeat a twelve-note pattern; one gradually accelerates until ahead by one sixteenth, locks in, and repeats this until the parts are again in unison.
+
+@ meter=6/8 tempo=72
+E4s F#4s B4s C#5s D5s F#4s E4s C#5s B4s F#4s D5s C#5s
+^ The pattern of *Piano Phase*. Play it against itself, one note late.
+
+"I am interested in perceptible processes," he wrote in 1968. "I want to be able to hear the process happening throughout the sounding music." After studying drumming in Ghana he wrote *Drumming* (1971). ***Music for 18 Musicians*** (1976) has a pulse for an hour, a cycle of eleven chords, and cues given by a vibraphone, as in a gamelan. *Clapping Music* needs only four hands. ***Different Trains*** (1988) derives string quartet melodies from recorded voices: his governess, a porter and Holocaust survivors. As a child he had crossed America by rail in the war years; as a Jew in Europe he would have been on very different trains.
+
+## Philip Glass
+
+**Philip Glass** (b. 1937) worked with Ravi Shankar and Nadia Boulanger. He applied **additive process**: a figure of five notes becomes six, then seven. His amplified ensemble played in lofts and galleries. ***Einstein on the Beach*** (1976), with the director **Robert Wilson**, is an opera with no story, five hours long, sung on numbers and solfège syllables; the audience may come and go. *Satyagraha*, on Gandhi, in Sanskrit, and *Akhnaten* followed, as did film scores such as *Koyaanisqatsi*. Taxi-driving and plumbing had supported him until he was forty-one.
+
+@ meter=4/4 tempo=120
+A4e C5e E5e C5e A4e C5e E5e C5e | G4e C5e E5e C5e G4e C5e E5e C5e
+^ Arpeggios that alter one voice at a time, a Glass fingerprint (illustration).
+
+## After minimalism
+
+**John Adams** (b. 1947) added Romantic harmony, orchestral drive and surprise: *Shaker Loops*, *Harmonielehre*, *Short Ride in a Fast Machine*. ***Nixon in China*** (1987) put recent history on the opera stage; *The Death of Klinghoffer* brought accusations of anti-Semitism and defences of its humanity; *On the Transmigration of Souls* (2002) commemorates 11 September with recorded names. **Julia Wolfe**, **David Lang** and **Michael Gordon** founded **Bang on a Can** (1987), adding rock's volume; Wolfe's *Anthracite Fields* won the Pulitzer Prize in 2015 for its story of coal miners. **Meredith Monk** built wordless operas from her own voice. **Julius Eastman** (1940–1990), Black, gay and defiant, wrote insistent multi-piano works whose confrontational titles were part of the message; many scores were lost when he was evicted, and his rediscovery is recent.
+
+## Holy minimalism
+
+In Eastern Europe simplicity had a spiritual and political meaning. **Arvo Pärt** (b. 1935) of Estonia, after years of silence and study of chant, devised **tintinnabuli** ("little bells"): one voice moves by step, the other sounds only notes of the tonic triad.
+
+@ meter=3/4 key=C tempo=50
+[A4E5]h. | [B4E5]h. | [C5E5]h. | [D5E5]h. | [C5E5]h. | [B4E5]h. | [A4E5]h.
+^ Tintinnabuli in principle: a stepwise line with a voice restricted to the A-minor triad.
+
+*Cantus in Memory of Benjamin Britten* sends falling A-minor scales at different speeds into a tolling bell. **Henryk Górecki**'s *Symphony of Sorrowful Songs* (1976) sold more than a million copies in the 1990s; its second movement sets words scratched by an eighteen-year-old on the wall of a Gestapo cell. **John Tavener** wrote in England from Orthodox sources.
+
+## Assessment
+
+Critics heard assembly lines and shopping; admirers heard meditation and dance. What is certain is that minimalism restored a wide public to new music, and closed the gap to popular styles: Brian Eno's ambient records, techno, film music. It also re-taught patience. Do not wait for something to happen. Notice what already is.
+
+T minimalism :: music of repetition, steady pulse and gradual process
+T phasing :: two identical patterns moving gradually out of step
+T process music :: music whose gradual procedure is audible as its form
+T additive process :: lengthening a pattern by a note or group at a time
+T tintinnabuli :: Pärt's technique joining a stepwise voice with one confined to a triad
+T postminimalism :: later music that adds other styles and drama to minimalist technique
+T *In C* :: Riley's 1964 work of fifty-three phrases for any group
+
+L Riley, *In C* | 1964 | how the harmony shifts without anyone deciding
+L Reich, *Piano Phase* | 1967 | the moment when the parts lock again
+L Reich, *Music for 18 Musicians* | 1976 | the vibraphone cues
+L Glass, *Einstein on the Beach*, "Knee Play 5" | 1976 | numbers under a love story
+L Adams, *Nixon in China*, "News" aria | 1987 | stuttering excitement
+L Eastman, *Gay Guerrilla* | 1979 | a Lutheran chorale emerges
+L Pärt, *Cantus in Memory of Benjamin Britten* | 1977 | one scale in five speeds
+L Monk, *Dolmen Music* | 1979 | the voice before words
+
+? What principle does Reich insist on?
++ That the process should be audible
+- That the process should be hidden
+- That chance should decide
+- That harmony should be chromatic
+? In *Piano Phase* what creates new patterns?
++ One player shifting ahead against an identical part
+- A change of key
+- Improvised melody
+- Electronic echo
+? Tintinnabuli combines…
++ a stepwise melody and notes of a single triad
+- two rows
+- bells and drums
+- a drone and a rap
+? What is additive process?
++ Gradually lengthening a pattern
+- Adding instruments one by one
+- Adding tempo markings
+- Combining keys
+? *Different Trains* draws its melodies from…
++ recorded speech
+- railway timetables
+- Hasidic songs
+- train whistles only
+
+% Compose a two-minute process piece for clapping or one instrument, with a rule that a listener can discover. Describe the rule and its audible result in 300 words.
+
+
+# h4-now
+
+## No main road
+
+A history of music since 1980 can't be a line. There is no common style; composers move between concert hall, film, club and gallery, and recordings place all music of all times on one shelf. This chapter offers a map of tendencies, with works to try. Expect it to be out of date, and update it yourself.
+
+## Tendencies
+
+**Spectralism.** In Paris in the 1970s **Gérard Grisey** and **Tristan Murail** analysed sounds by computer and used the results as harmony. ***Partiels*** (1975) builds an orchestral chord from the overtones of a low trombone E, each instrument playing one partial, then lets it decay into noise. Harmony and timbre become the same thing.
+
+@ nobar tempo=44
+[E2B3E4G#4B4D5F#5]w
+^ The overtones of a low E, rounded to the piano's tuning (partials 1, 3, 4, 5, 6, 7 and 9).
+
+**New complexity.** **Brian Ferneyhough** writes scores at the limit of the possible, in which the struggle of the performer is part of the expression.
+
+**Neo-Romanticism and new tonality.** **John Corigliano**, **Jennifer Higdon** (*blue cathedral*, 1999), **Ellen Taaffe Zwilich** (in 1983 the first woman to win the Pulitzer Prize in Music), and **Einojuhani Rautavaara** write for orchestra with recognisable harmony.
+
+**Post-genre.** **Caroline Shaw**'s *Partita for 8 Voices*, Pulitzer Prize 2013, combines speech, Tuvan-influenced throat singing, sighs and shape-note harmony within Baroque dances. **Missy Mazzoli**, **Nico Muhly** and **Anna Meredith** move between bands and opera houses. In 2018 the Pulitzer in Music went to rapper **Kendrick Lamar**'s *DAMN.*, the first outside classical music and jazz.
+
+**Improvisation and creative music.** **George Lewis**, **Anthony Braxton** and **Tyshawn Sorey** (Pulitzer Prize 2024) come from Black experimental traditions, notably Chicago's **AACM**, and dissolve the border between composition and improvisation.
+
+## Global voices
+
+| Composer | Background | Work to start with |
+| **Tōru Takemitsu** (1930–1996) | Japan | *November Steps*, for biwa, shakuhachi and orchestra |
+| **Unsuk Chin** (b. 1961) | Korea, Berlin | *Alice in Wonderland*; Violin Concerto |
+| **Tan Dun** (b. 1957) | China, New York | *Water Passion*; *Ghost Opera* |
+| **Chen Yi** (b. 1953) | China, USA | *Momentum* |
+| **Osvaldo Golijov** (b. 1960) | Argentina, USA | *La Pasión según San Marcos* |
+| **Gabriela Lena Frank** (b. 1972) | USA, Peruvian heritage | *Leyendas: An Andean Walkabout* |
+| **Tania León** (b. 1943) | Cuba, USA | *Stride* (Pulitzer Prize 2021) |
+| **Anna Thorvaldsdottir** (b. 1977) | Iceland | *Metacosmos* |
+| **Raven Chacon** (b. 1977) | Diné (Navajo) | *Voiceless Mass* (Pulitzer Prize 2022) |
+
+Takemitsu once avoided anything Japanese, which to him meant wartime nationalism, until Cage's interest led him to hear it anew. In *November Steps* he does not blend the instruments; he sets them apart and lets their silences differ. The Japanese concept ***ma***, the charged interval between events, is as real in the score as the notes.
+
+## Opera today
+
+New operas take up recent history and overlooked lives: **Kaija Saariaho**'s *Innocence* (2021), about a school shooting; **Terence Blanchard**'s *Fire Shut Up in My Bones*, in 2021 the first opera by a Black composer at the Metropolitan Opera; **George Benjamin**'s *Written on Skin* (2012); **Du Yun**'s *Angel's Bone* (2016) about human trafficking; **Rhiannon Giddens** and **Michael Abels**'s *Omar* (2022), after the autobiography of Omar ibn Said, an enslaved Muslim scholar.
+
+## Technology
+
+Personal computers put a studio on every desk. Composers use **live electronics** (Max, developed at IRCAM), **fixed media**, sensors, video and games. Orchestras play film and video-game scores for full houses. Streaming services pay by the play and choose by algorithm. Since the 2020s generative artificial intelligence can produce passable music from a sentence, trained on human works, usually without consent. Questions of authorship, livelihood and meaning, which the printing press and the gramophone raised in their time, are open once more.
+
+## Whose canon?
+
+Orchestras now programme more music by women and composers of colour than a generation ago, though surveys still show a large majority of works by a few dead men. Two positions are common: that a canon is the tested judgement of time, and that it is the record of who had access. You have now read enough history to know that both contain truth. Performers, listeners and teachers decide by what they choose next.
+
+@ meter=4/4 tempo=66
+[G3D4B4]h [A3E4C#5]h | [F#3C#4A4]h [G3D4B4]h
+^ Triads again, not used as they once were: parallel, still, chosen. (Illustration.)
+
+> Build a list: ten living composers from five countries. Listen to one work each week and write three sentences about it.
+
+T spectralism :: composition based on analysis of the overtone content of sounds
+T new complexity :: a style of extremely intricate notation, associated with Ferneyhough
+T post-genre :: music that disregards boundaries between classical, popular and other styles
+T ma :: the Japanese concept of meaningful interval or space
+T live electronics :: electronic processing of sound during performance
+T IRCAM :: the Paris institute for music and acoustics founded by Boulez
+T AACM :: the Association for the Advancement of Creative Musicians, founded in Chicago in 1965
+
+L Grisey, *Partiels* | 1975 | a trombone note reborn as an orchestra
+L Takemitsu, *November Steps* | 1967 | two traditions, not blended
+L Caroline Shaw, *Partita for 8 Voices* | 2012 | everything a voice can do
+L Unsuk Chin, *Violin Concerto*, first movement | 2001 | open strings and gleaming percussion
+L Tania León, *Stride* | 2020 | brass calls inspired by Susan B. Anthony and by the composer's grandmother
+L Anna Thorvaldsdottir, *Metacosmos* | 2017 | dark mass and emerging lyricism
+L Raven Chacon, *Voiceless Mass* | 2021 | organ and space in a cathedral, with no voices
+L Terence Blanchard, *Fire Shut Up in My Bones*, "Peculiar Grace" | 2019 | jazz harmony in operatic form
+
+? Spectral composers derive harmony from…
++ the overtones of analysed sounds
+- folk song modes
+- twelve-tone rows
+- random numbers
+? In *November Steps* the Japanese instruments…
++ are contrasted with the orchestra and keep their own character
+- are hidden within the strings
+- play Western scales
+- are electronically imitated
+? What was notable about the 2018 Pulitzer Prize in Music?
++ It went to a hip-hop album
+- It was not awarded
+- It went to a film composer
+- It went to a serial work
+? *Ma* refers to…
++ the expressive interval between events
+- a type of drum
+- a vocal register
+- a pentatonic scale
+? What do both views of the canon in this chapter have in common?
++ Each explains part of how repertory was formed
+- Each is entirely false
+- Each concerns only opera
+- Each was invented in 2018
+
+% Design a concert of about seventy minutes with one work from before 1900 and at least three by living composers. In 600 words, explain the connections, the order, and whom you hope to reach.

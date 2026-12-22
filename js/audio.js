@@ -22,20 +22,22 @@ export function ac() {
 
 export function setVolume(v) { if (master) master.gain.value = v; }
 export const now = () => ac().currentTime + 0.06;
+/** Seconds between scheduling a sound and the user hearing it. */
+export const outputDelay = () => (ctx ? (ctx.outputLatency || 0) + (ctx.baseLatency || 0) : 0) + getSettings().latency / 1000;
 export const playingUntil = () => busy;
 const mark = (t) => { if (t > busy) busy = t; };
 
 const freqOf = (midi) => getSettings().a4 * Math.pow(2, (midi - 69) / 12);
 
 // ---------- Piano samples (Salamander Grand, CC-BY) ----------
-const SAMPLE_BASE = 'https://tonejs.github.io/audio/salamander/';
+const SAMPLE_BASE = 'audio/piano/';
 const SAMPLE_PC = { C: 0, Ds: 3, Fs: 6, A: 9 };
 const samples = new Map(); // midi -> {buf, loading}
 const sampleDefs = [];
 for (let oct = 0; oct <= 8; oct++) {
   for (const [n, pc] of Object.entries(SAMPLE_PC)) {
     const midi = (oct + 1) * 12 + pc;
-    if (midi >= 21 && midi <= 108) sampleDefs.push({ midi, file: `${n}${oct}.mp3` });
+    if (midi >= 24 && midi <= 99) sampleDefs.push({ midi, file: `${n}${oct}.mp3` });
   }
 }
 let samplesFailed = false;
@@ -202,7 +204,7 @@ function synthGeneric(midi, t, dur, vel, kind) {
 }
 
 /** Play one note. midi may be fractional (microtonal). Returns note end time. */
-export function playNote(midi, t = now(), dur = 0.8, vel = 0.8, instrument) {
+export function playNote(midi, t = now(), dur = 0.8, vel = 0.8, instrument = null) {
   ac();
   const inst = instrument || getSettings().instrument;
   if (inst === 'piano') {

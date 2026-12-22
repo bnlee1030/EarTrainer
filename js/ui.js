@@ -131,18 +131,18 @@ export function runQuiz(root, def, s) {
   const T = timers();
   const score = scoreBar();
   const session = { count: 0, data: {} };
-  let q = null, part = 0, partOk = [], done = false, choiceEls = new Map();
+  let q = null, part = 0, partOk = [], firstWrong = [], done = false, choiceEls = new Map();
 
   const promptEl = h('div', { class: 'prompt' });
   const visualEl = h('div', { class: 'visual' });
   const slotsEl = h('div', { class: 'slots' });
-  const feedbackEl = h('div', { class: 'feedback' });
+  const feedbackEl = h('div', { class: 'feedback', role: 'status', 'aria-live': 'polite' });
   const controls = h('div', { class: 'controls' });
   const choicesEl = h('div', { class: 'choices' });
 
-  const replayBtn = h('button', { class: 'btn', onclick: () => q && q.play() }, 'Replay');
+  const replayBtn = h('button', { class: 'btn', onclick: (e) => { if (e.detail) e.currentTarget.blur(); if (q) q.play(); } }, 'Replay');
   const refBox = h('span', { class: 'refs' });
-  const nextBtn = h('button', { class: 'btn primary', onclick: () => next() }, 'Next');
+  const nextBtn = h('button', { class: 'btn primary', onclick: (e) => { if (e.detail) e.currentTarget.blur(); next(); } }, 'Next');
 
   controls.append(replayBtn, refBox, nextBtn);
   root.append(h('div', { class: 'quiz' }, score.el, promptEl, visualEl, slotsEl, controls, feedbackEl, choicesEl));
@@ -164,7 +164,7 @@ export function runQuiz(root, def, s) {
     currentChoices = def.choices(s, q, part);
     choicesEl.style.setProperty('--cols', def.cols ? def.cols(s, currentChoices) : Math.min(4, currentChoices.length));
     currentChoices.forEach((c, i) => {
-      const b = h('button', { class: 'choice', onclick: () => answer(c.value) },
+      const b = h('button', { class: 'choice', onclick: (e) => { if (e.detail) e.currentTarget.blur(); answer(c.value); } },
         h('span', { class: 'choice-label' }, c.label), c.sub ? h('span', { class: 'choice-sub' }, c.sub) : null,
         i < 9 ? h('kbd', {}, i + 1) : null);
       choiceEls.set(c.value, b);
@@ -176,15 +176,21 @@ export function runQuiz(root, def, s) {
     T.clear(); stopAll();
     q = def.makeQuestion(s, session);
     session.count++;
-    part = 0; partOk = []; done = false;
+    part = 0; partOk = []; firstWrong = []; done = false;
     promptEl.textContent = q.prompt || '';
     clear(visualEl); if (q.visual) visualEl.append(q.visual);
-    clear(refBox); (q.refs || []).forEach((r) => refBox.append(h('button', { class: 'btn', onclick: r.fn }, r.label)));
+    clear(refBox); (q.refs || []).forEach((r) => refBox.append(h('button', { class: 'btn', onclick: (e) => { if (e.detail) e.currentTarget.blur(); r.fn(); } }, r.label)));
     feedbackEl.textContent = ''; feedbackEl.className = 'feedback';
     nextBtn.textContent = 'Skip';
     renderChoices(); renderSlots();
     replayBtn.style.display = q.noReplay ? 'none' : '';
     (q.start || q.play)();
+  }
+
+  // File the answer; on a miss, also what was chosen first, so the Progress page can show mix-ups.
+  function save(i) {
+    if (q.onAnswer) q.onAnswer(partOk[i]);
+    record(def.id, q.item(i), partOk[i], partOk[i] || !q.itemFor ? null : q.itemFor(firstWrong[i], i));
   }
 
   function answer(v) {
@@ -195,17 +201,18 @@ export function runQuiz(root, def, s) {
     if (v === correct) {
       if (partOk[part] === undefined) partOk[part] = true;
       if (btn) { btn.classList.add('good'); setTimeout(() => btn.classList.remove('good'), 350); }
-      record(def.id, q.item(part), partOk[part]);
+      save(part);
       part++;
       if (part >= q.parts) finish();
       else { if (def.perPart) renderChoices(); renderSlots(); if (q.onPart) q.onPart(part); }
     } else {
       partOk[part] = false;
+      if (firstWrong[part] === undefined) firstWrong[part] = v;
       if (btn) { btn.classList.add('bad'); setTimeout(() => btn.classList.remove('bad'), 500); }
       if (getSettings().sounds && !q.playChoice) blip(false);
       if (q.playChoice) q.playChoice(v, part);
       if (s.onWrong === 'reveal') {
-        record(def.id, q.item(part), false);
+        save(part);
         feedbackEl.textContent = `It was ${partLabel(part)}.`;
         part++;
         if (part >= q.parts) finish(); else { if (def.perPart) renderChoices(); renderSlots(); }
@@ -231,7 +238,9 @@ export function runQuiz(root, def, s) {
   }
 
   const onKey = (e) => {
-    if (e.target.closest('input,select,textarea') || document.querySelector('.modal-wrap')) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,select,textarea') || document.querySelector('.modal-wrap')) return;
+    // a focused button or link keeps its own Enter/Space behaviour
+    if ((e.key === ' ' || e.key === 'Enter') && e.target.closest('button,a,summary')) return;
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (done) next(); else q && q.play(); }
     else if (e.key === 'r' || e.key === 'R') q && q.play();
     else if (/^[1-9]$/.test(e.key)) { const c = currentChoices[Number(e.key) - 1]; if (c) answer(c.value); }
