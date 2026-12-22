@@ -18,13 +18,13 @@ export function keyboard({ lo = 48, hi = 72, onPress, marks = {}, labels = 'c' }
   };
   whites.forEach((m, i) => {
     const lab = labels === 'all' || (labels === 'c' && m % 12 === 0) ? noteName(m, getSettings().accidentals, m % 12 === 0) : '';
-    const el = h('div', { class: 'wkey' + (marks[m] ? ' ' + marks[m] : '') }, h('span', {}, lab));
+    const el = h('div', { class: 'wkey' + (marks[m] ? ' ' + marks[m] : ''), 'data-midi': m }, h('span', {}, lab));
     el.addEventListener('pointerdown', press(m, el));
     keys.set(m, el);
     root.append(el);
     const b = m + 1;
     if (b <= hi && BLACK.includes(b % 12)) {
-      const bel = h('div', { class: 'bkey' + (marks[b] ? ' ' + marks[b] : ''), style: { left: `calc(${((i + 1) / whites.length) * 100}% - (100% / var(--n)) * 0.3)` } });
+      const bel = h('div', { class: 'bkey' + (marks[b] ? ' ' + marks[b] : ''), 'data-midi': b, style: { left: `calc(${((i + 1) / whites.length) * 100}% - (100% / var(--n)) * 0.3)` } });
       bel.addEventListener('pointerdown', press(b, bel));
       keys.set(b, bel);
       root.append(bel);

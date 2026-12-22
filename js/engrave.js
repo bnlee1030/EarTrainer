@@ -214,9 +214,11 @@ export function engrave(opts) {
 
     // draw each event
     const lyricsAt = [];
+    const aboveAt = [];
     placed.forEach((p) => {
       const e = p.e;
       const col = e.color || null;
+      if (e.above != null) aboveAt.push({ x: p.slotStart, text: e.above, col: e.aboveColor || null });
       if (e.placeholder) {
         g.push(`<rect x="${fmt(p.slotStart + 0.2 * sp)}" y="${fmt(lineCount === 5 ? 0.4 * sp : -1.6 * sp)}" width="${fmt(p.slotEnd - p.slotStart - 0.8 * sp)}" height="${fmt(lineCount === 5 ? 3.2 * sp : 3.2 * sp)}" rx="${fmt(0.3 * sp)}" class="ph${e.current ? ' cur' : ''}"/>`);
         return;
@@ -346,6 +348,20 @@ export function engrave(opts) {
       maxY = ly + (lyricsAt.some((l) => l.l2 != null) ? 2.5 : 0.7) * sp;
     }
 
+    // text above the staff (chord symbols, roman numerals)
+    if (aboveAt.length) {
+      const ay = Math.min(-3 * sp, minY - 1 * sp);
+      aboveAt.forEach((a) => g.push(`<text x="${fmt(a.x)}" y="${fmt(ay)}" class="above" font-size="${fmt(1.75 * sp)}"${a.col ? ` style="fill:${a.col}"` : ''}>${esc(a.text)}</text>`));
+      track(ay - 1.8 * sp);
+    }
+    // tap targets
+    if (opts.clickable) {
+      placed.forEach((p) => {
+        if (p.e.placeholder || (p.e.rest && opts.clickable !== 'all')) return;
+        g.push(`<rect class="hit" data-gi="${p.e.gi}" x="${fmt(p.slotStart - 0.4 * sp)}" y="${fmt(minY)}" width="${fmt(Math.max(2.4 * sp, p.slotEnd - p.slotStart))}" height="${fmt(maxY - minY)}"/>`);
+      });
+    }
+
     const top = minY - 0.5 * sp;
     out.push({ g, top, bottom: maxY + 0.5 * sp });
   });
@@ -376,6 +392,7 @@ export function scoreEl(opts) {
   const d = document.createElement('div');
   d.className = 'score-wrap';
   d.innerHTML = engrave({ width: pageWidth(), ...opts });
+  if (opts.onTap) d.addEventListener('click', (ev) => { const r = ev.target.closest('[data-gi]'); if (r) opts.onTap(Number(r.dataset.gi)); });
   return d;
 }
 

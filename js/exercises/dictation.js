@@ -1,28 +1,68 @@
-// Melodic dictation: hear a melody in a key and enter it on a keyboard.
+// Melodic dictation: hear a melody (optionally with rhythm) and write it down.
 import { h, clear, scoreBar, timers } from '../ui.js';
-import { tonicNear, spellInKey, mod } from '../theory.js';
-import { playSeq, playNote, now, stopAll, ac } from '../audio.js';
+import { tonicNear, mod, pick } from '../theory.js';
+import { playNote, click, now, stopAll, ac } from '../audio.js';
 import { record, getSettings } from '../storage.js';
-import { withDisplayAccidentals } from '../staff.js';
+import { withDisplayAccidentals, measuresWithAccidentals } from '../staff.js';
 import { scoreEl } from '../engrave.js';
-import { keyboard } from '../keyboard.js';
 import { generateMelody } from '../melody.js';
+import { METERS, generateRhythm } from '../rhythm.js';
+import { melodyEntry, keyboardRange, compareRhythmic } from '../entry.js';
+import { LEVELS } from './rhythmdict.js';
 import { KEY_FIELDS, sessionKey, playCadence, degLabel } from './common.js';
+
+/** A tonal melody with rhythm: returns target events [{midi|null, ticks, ...spelling}] and bar capacities. */
+export function rhythmicMelody(key, tonic, meter, level, nMeasures, pitchOpts) {
+  const m = METERS[meter];
+  const body = generateRhythm(meter, level, Math.max(1, nMeasures - 1), { restWeight: 0.2 });
+  const bars = nMeasures > 1 ? [...body, [{ d: [m.beats * 12] }]] : body;
+  const durs = bars.flatMap((b) => b.flatMap((c) => c.d));
+  const n = durs.filter((d) => d > 0).length;
+  const pitches = generateMelody(key, tonic, { ...pitchOpts, length: n });
+  let k = 0;
+  const events = durs.map((d) => (d < 0 ? { midi: null, ticks: -d } : { ...pitches[k++], ticks: d }));
+  return { events, caps: bars.map(() => m.beats * 12), meter };
+}
+
+/** Engraving measures from flat events + bar capacities. */
+export function toMeasures(events, caps, extra = () => ({})) {
+  const out = caps.map(() => []);
+  let t = 0, bi = 0, acc = 0;
+  events.forEach((e, i) => {
+    while (bi < caps.length - 1 && t >= acc + caps[bi]) { acc += caps[bi]; bi++; }
+    out[bi].push({ ...(e.midi == null ? { rest: true } : e), ticks: e.ticks, ...extra(e, i) });
+    t += e.ticks;
+  });
+  return out;
+}
+
+/** Schedule a melody with an optional one-bar count-in. Returns end time. */
+export function playEvents(events, bpm, { meter = null, countIn = false, at = now() } = {}) {
+  const beat = 60 / bpm, tick = beat / 12;
+  let t = at;
+  if (countIn && meter) { const b = METERS[meter].beats; for (let i = 0; i < b; i++) click(at + i * beat, i === 0, 0.5); t = at + b * beat; }
+  events.forEach((e) => { if (e.midi != null) playNote(e.midi, t, e.ticks * tick * 0.93); t += e.ticks * tick; });
+  return t;
+}
 
 const ex = {
   id: 'dictation',
   title: 'Melodic Dictation',
   icon: '',
   category: 'Dictation',
-  desc: 'Hear a melody after a cadence and write it down on the keyboard; see it on the staff.',
-  defaults: { mode: 'major', keyChoice: 'random', changeEvery: 1, length: 5, motion: 'stepwise', range: 'octave', chromatic: false, tempo: 80, firstGiven: true, cadence: true, showDegrees: true },
+  desc: 'Hear a melody after a cadence and write it down — pitches only, or pitches and rhythm.',
+  defaults: { mode: 'major', keyChoice: 'random', changeEvery: 1, rhythm: false, meter: '4/4', level: 2, measures: 2, length: 5, motion: 'stepwise', range: 'octave', chromatic: false, tempo: 80, firstGiven: true, cadence: true, showDegrees: true },
   settings: [
     ...KEY_FIELDS,
-    { key: 'length', label: 'Notes', type: 'number', min: 3, max: 16 },
+    { key: 'rhythm', label: 'Include rhythm', type: 'toggle', help: 'Write durations, rests and barlines as well as pitches.' },
+    { key: 'meter', label: 'Time signature', type: 'seg', options: [['2/4', '2/4'], ['3/4', '3/4'], ['4/4', '4/4'], ['6/8', '6/8'], ['mixed', 'Mixed']], when: (s) => s.rhythm },
+    { key: 'level', label: 'Rhythmic difficulty', type: 'select', options: LEVELS, when: (s) => s.rhythm },
+    { key: 'measures', label: 'Measures', type: 'number', min: 2, max: 8, when: (s) => s.rhythm },
+    { key: 'length', label: 'Notes', type: 'number', min: 3, max: 16, when: (s) => !s.rhythm },
     { key: 'motion', label: 'Motion', type: 'seg', options: [['stepwise', 'Stepwise'], ['small', 'Small leaps'], ['leaps', 'Larger leaps']] },
-    { key: 'range', label: 'Range', type: 'seg', options: [['narrow', '1 – 5'], ['octave', 'Octave'], ['wide', 'Wide (5̣ – 3̇)']] },
+    { key: 'range', label: 'Range', type: 'seg', options: [['narrow', '1 – 5'], ['octave', 'Octave'], ['wide', 'Wide']] },
     { key: 'chromatic', label: 'Chromatic passing/neighbour notes', type: 'toggle' },
-    { key: 'tempo', label: 'Tempo (bpm)', type: 'number', min: 40, max: 160, step: 5 },
+    { key: 'tempo', label: 'Tempo (beats per minute)', type: 'number', min: 40, max: 160, step: 5 },
     { key: 'cadence', label: 'Play cadence before melody', type: 'toggle' },
     { key: 'firstGiven', label: 'Give the first note', type: 'toggle' },
     { key: 'showDegrees', label: 'Show scale degrees under your notes', type: 'toggle' },
@@ -31,96 +71,79 @@ const ex = {
     const T = timers();
     const score = scoreBar();
     const session = { count: 0, data: {} };
-    let key, tonic, melody, input, checked, kb;
+    let key, tonic, target, caps, meter, entry, checked;
 
     const promptEl = h('div', { class: 'prompt' });
     const controls = h('div', { class: 'controls' });
-    const staffBox = h('div', { class: 'visual' });
-    const answerBox = h('div', { class: 'visual' });
+    const entryBox = h('div');
     const feedbackEl = h('div', { class: 'feedback' });
-    const kbBox = h('div', { class: 'kbd-box' });
-    const actions = h('div', { class: 'controls' });
-    root.append(h('div', { class: 'quiz' }, score.el, promptEl, controls, staffBox, feedbackEl, answerBox, kbBox, actions));
-
-    const playMelody = (t = now()) => playSeq(melody.map((n) => n.midi), t, 60 / s.tempo, (60 / s.tempo) * 0.92);
+    const answerBox = h('div', { class: 'visual' });
+    const actions = h('div', { class: 'controls center' });
+    root.append(h('div', { class: 'quiz' }, score.el, promptEl, controls, entryBox, feedbackEl, answerBox, actions));
     const btn = (label, fn, cls = '') => h('button', { class: 'btn ' + cls, onclick: fn }, label);
-
-    function drawInput() {
-      const notes = input.map((m, i) => {
-        const sp = spellInKey(key, m);
-        let color = null;
-        if (checked) color = m === melody[i]?.midi ? 'var(--good)' : 'var(--bad)';
-        return { ...sp, ticks: 12, mi: 0, color, lyric: s.showDegrees ? degLabel(mod(m - tonic, 12)) : null };
-      });
-      const disp = withDisplayAccidentals(key, notes);
-      for (let i = input.length; i < melody.length; i++) disp.push({ ticks: 12, placeholder: true, current: i === input.length && !checked });
-      clear(staffBox).append(scoreEl({ key, clef: 'treble', measures: [disp], barlines: false, endBar: input.length >= melody.length ? 'final' : 'none' }));
-    }
+    const play = (evs = target, at) => playEvents(evs, s.tempo, { meter, countIn: s.rhythm, at });
 
     function newQuestion() {
       T.clear(); stopAll();
       const k = sessionKey(s, session); key = k.key;
       session.count++;
       tonic = tonicNear(key, 62);
-      melody = generateMelody(key, tonic, { length: s.length, motion: s.motion, range: s.range, chromatic: s.chromatic });
-      input = s.firstGiven ? [melody[0].midi] : [];
+      const pitchOpts = { motion: s.motion, range: s.range, chromatic: s.chromatic };
+      if (s.rhythm) {
+        meter = s.meter === 'mixed' ? pick(['2/4', '3/4', '4/4', '6/8']) : s.meter;
+        const r = rhythmicMelody(key, tonic, meter, s.level, s.measures, pitchOpts);
+        target = r.events; caps = r.caps;
+      } else {
+        meter = null; caps = null;
+        target = generateMelody(key, tonic, { ...pitchOpts, length: s.length }).map((n) => ({ ...n, ticks: 12 }));
+      }
       checked = false;
-      promptEl.textContent = `${k.changed ? 'New key: ' : 'Key: '}${key.label} · ${s.length} notes`;
+      promptEl.innerHTML = '';
+      promptEl.append(`${k.changed ? 'New key: ' : ''}${key.label}`, h('small', {}, s.rhythm ? ` — ${meter}, ${s.measures} bars; choose a note value, then press a key` : ` — ${s.length} notes`));
       clear(feedbackEl); feedbackEl.className = 'feedback';
       clear(answerBox);
       clear(controls).append(
-        btn('Melody', () => { stopAll(); playMelody(); }),
+        btn('Melody', () => { stopAll(); play(); }),
         btn('Cadence', () => { stopAll(); playCadence(key); }),
         btn('Tonic', () => { stopAll(); playNote(tonic, now(), 1); }),
       );
-      const loM = Math.min(tonic, ...melody.map((n) => n.midi));
-      const hiM = Math.max(tonic + 12, ...melody.map((n) => n.midi));
-      const kLo = loM - mod(loM, 12) + (mod(loM, 12) >= 5 ? 5 : 0);
-      const kHi = hiM - mod(hiM, 12) + (mod(hiM, 12) >= 5 ? 12 : 4);
-      const marks = {};
-      for (let m = kLo; m <= kHi; m++) if (mod(m - tonic, 12) === 0) marks[m] = 'tonic';
-      kb = keyboard({ lo: kLo, hi: kHi, marks, onPress: (m) => {
-        playNote(m, now(), 0.6);
-        if (checked || input.length >= melody.length) return;
-        input.push(m); drawInput(); updateActions();
-      } });
-      clear(kbBox).append(kb.el);
+      const notes = target.filter((e) => e.midi != null);
+      entry = melodyEntry({
+        key, tonic, meter, caps, count: target.length,
+        given: s.firstGiven ? [{ midi: target[0].midi, ticks: target[0].ticks }] : [],
+        range: keyboardRange(notes.map((n) => n.midi), tonic),
+        lyric: s.showDegrees ? (midi) => degLabel(mod(midi - tonic, 12)) : null,
+        onChange: updateActions,
+      });
+      clear(entryBox).append(entry.el);
       updateActions();
-      drawInput();
       stopAll();
-      if (s.cadence) { const t = playCadence(key); playMelody(t + 0.6); } else playMelody();
+      if (s.cadence) { const t = playCadence(key); play(target, t + 0.6); } else play();
     }
 
     function updateActions() {
       clear(actions);
       if (checked) { actions.append(btn('Next', newQuestion, 'primary')); return; }
-      actions.append(
-        btn('Undo', () => { if (input.length > (s.firstGiven ? 1 : 0)) { input.pop(); drawInput(); updateActions(); } }),
-        btn('Clear', () => { input = s.firstGiven ? [melody[0].midi] : []; drawInput(); updateActions(); }),
-        h('button', { class: 'btn primary', disabled: input.length < melody.length, onclick: check }, 'Check'),
-      );
+      actions.append(h('button', { class: 'btn primary', disabled: !entry.complete(), onclick: check }, 'Check'));
     }
 
     function check() {
       checked = true;
-      let right = 0;
-      melody.forEach((n, i) => {
-        const ok = input[i] === n.midi;
-        if (ok) right++;
-        if (!(s.firstGiven && i === 0)) record(ex.id, `${key.mode}:${n.semis}`, ok);
-      });
-      const all = right === melody.length;
+      const answer = entry.events();
+      const res = compareRhythmic(target.map((e) => ({ midi: e.midi ?? null, ticks: e.ticks })), answer);
+      target.forEach((e, i) => { if (e.midi != null && !(s.firstGiven && i === 0)) record(ex.id, `${key.mode}:${e.semis}`, !!res.perTarget[i]); });
+      const all = res.right === res.notes && answer.length === target.length;
       score.add(all);
-      drawInput();
+      entry.lock(res.colors);
       feedbackEl.className = 'feedback ' + (all ? 'good' : 'bad');
-      feedbackEl.textContent = all ? 'Perfect.' : `${right} of ${melody.length} notes correct. The melody was:`;
+      feedbackEl.textContent = all ? 'Perfect.'
+        : s.rhythm ? `${res.right} of ${res.notes} notes fully right — pitch ${res.pitchRight}/${res.notes}, rhythm ${res.rhythmRight}/${res.notes}. Brown = right pitch, wrong duration. The melody was:`
+          : `${res.right} of ${res.notes} notes correct. The melody was:`;
       if (!all) {
-        const notes = withDisplayAccidentals(key, melody.map((n) => ({ ...n, ticks: 12, mi: 0, lyric: degLabel(n.semis) })));
-        clear(answerBox).append(scoreEl({ key, clef: 'treble', measures: [notes], barlines: false }));
-        clear(controls).append(
-          btn('Hear melody', () => { stopAll(); playMelody(); }),
-          btn('Hear yours', () => { stopAll(); playSeq(input, now(), 60 / s.tempo); }),
-        );
+        const lyr = (e) => (e.midi != null ? { lyric: degLabel(e.semis) } : {});
+        const measures = s.rhythm ? measuresWithAccidentals(key, toMeasures(target, caps, lyr)) : [withDisplayAccidentals(key, target.map((e) => ({ ...e, mi: 0, ...lyr(e) })))];
+        clear(answerBox).append(scoreEl({ key, clef: 'treble', time: s.rhythm ? METERS[meter].sig : null, measures, barlines: !!s.rhythm }));
+        clear(controls).append(btn('Hear melody', () => { stopAll(); play(); }), btn('Hear yours', () => { stopAll(); play(answer); }));
       }
       updateActions();
       if (all && getSettings().autoAdvance) T.set(newQuestion, 1800);

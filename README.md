@@ -6,17 +6,23 @@ An all-in-one ear training web app, styled like a printed music edition. The not
 
 | Area | Exercise | What it trains |
 |---|---|---|
-| Functional hearing | **Scale Degrees** | A cadence sets the key, then you name the degree of each note (Functional Ear Trainer style). Covers major/minor, diatonic or chromatic degrees, 1–6 notes per question, 1–3 octaves, a resolution to the tonic after each answer, and key changes every N questions. When you pick a wrong answer, it plays the note you picked. |
-| Functional hearing | **Chord Progressions** | Roman-numeral dictation in a key, using diatonic, 7th, borrowed (iv, ♭VI, ♭VII, ♭II) and secondary-dominant chords. Progressions are generated with functional harmony and voice-led. |
-| Dictation | **Melodic Dictation** | A cadence, then a tonal melody. You enter it on a piano keyboard and see your answer next to the correct one on a staff. |
-| Dictation | **Rhythmic Dictation** | A count-in, then a rhythm. You rebuild it beat by beat from rhythm cells. Supports 2/4, 3/4, 4/4, 6/8, 9/8 and 12/8, with six difficulty levels up to syncopation and triplets. |
-| Intervals & chords | **Intervals** | Ascending, descending and harmonic intervals, up to two octaves. |
-| Intervals & chords | **Chord Qualities** | Triads, sus chords, eleven kinds of 7th chord, 6ths and extensions. Can also ask you to name the inversion. |
-| Intervals & chords | **Scales & Modes** | 31 scales: the modes, harmonic and melodic minor, the melodic-minor modes, pentatonics and blues, symmetric scales and exotic scales. |
-| Rhythm | **Rhythm Tapping** | Read a rhythm (or echo one you heard) and tap it. You're graded per note, with your average early/late offset and how consistent you were. |
-| Singing | **Sight Singing** | The microphone grades you live as you sing melodies from notation, scale degrees, intervals or matched pitches. Shows a tuner needle and a pitch trace. |
-| Pitch | **Note Names** | Absolute-pitch training. Start with two notes and add more. Optional "wash" notes between questions and several timbres. |
-| Pitch | **Pitch Discrimination** | Higher or lower? It adapts down to a few cents. |
+| Functional hearing | **Scale Degrees** | A cadence sets the key, then you name the degree of each note (Functional Ear Trainer style). |
+| Functional hearing | **Chord Progressions** | Roman numerals in a key: diatonic, borrowed and secondary-dominant chords. |
+| Functional hearing | **Harmonic Dictation** | Five modes: numerals *with inversions* (I⁶, V⁶₅, cadential ⁶₄…); notate the bass line; notate soprano *and* bass; identify cadences (authentic, half, plagal, deceptive); identify modulations (to V, IV, the relative minor). |
+| Functional hearing | **Harmonize a Melody** | Choose a chord for each bar (or half-bar) of a real tune. The app marks clashes, plays your harmonization, and compares it with a suggested one. |
+| Sight singing | **Progressive Sight Singing** | A 13-unit course after Carol Krueger's *Progressive Sight Singing*. See below. |
+| Sight singing | **Vocal Drills** | Sing scale degrees, intervals, matched pitches or melodies, plus **chord roots or the bass line** while a progression plays. All graded through the microphone. |
+| Dictation | **Melodic Dictation** | Pitches only, or **pitch and rhythm**: pick note values from a palette, and bars fill with barlines and rests. Graded separately for pitch and rhythm. |
+| Dictation | **Rhythmic Dictation** | A count-in, then a rhythm you rebuild beat by beat. Simple and compound meters, up to syncopation and triplets. |
+| Dictation | **Error Detection** | Follow the engraved score while it's played with mistakes, and tap the notes that were wrong in pitch or in rhythm. |
+| Playing by ear | **Play by Ear** | 18 public-domain tunes, phrase by phrase. Find each phrase on the keyboard; it checks every note instantly and offers hints. The title can stay hidden until you finish (name that tune). |
+| Playing by ear | **Transposition** | Hear a tune or a generated melody in one key, then play it back in another key, starting on the note given. |
+| Intervals, chords & scales | **Intervals / Chord Qualities / Scales & Modes** | Melodic and harmonic intervals to two octaves, 31 chord types with inversions, and 31 scales. |
+| Intervals, chords & scales | **Voicing & Texture** | Which chord member is on top, which is in the bass, close vs open spacing, and the tension on a dominant 7th (♭9, 9, ♯9, ♯11, ♭13, 13). |
+| Rhythm, form & style | **Rhythm Tapping** | Read or echo a rhythm and tap it, with Takadimi syllables and millisecond timing. |
+| Rhythm, form & style | **Form & Meter** | Generated pieces with accompaniment: name the meter, the phrase form (AABA, AABB, ABAB, ABAC, AAAB), or the mode over a drone. |
+| Pitch & intonation | **Note Names / Pitch Discrimination** | Absolute-pitch training, and higher-or-lower judgements down to a few cents. |
+| Pitch & intonation | **Intonation** | Sing degrees against a drone and get a cents readout against equal temperament or just intonation, plus a table of your sharp and flat tendencies. |
 
 You can change each exercise's settings with the ⚙ button. Your choices are saved.
 

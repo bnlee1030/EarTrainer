@@ -94,11 +94,11 @@ main#app { flex: 1; }
 .toc a { display: block; padding: 7px 0 8px; border-bottom: 1px solid transparent; }
 .toc a:hover .toc-title { text-decoration: underline; text-underline-offset: 3px; }
 .toc-line { display: flex; align-items: baseline; gap: 6px; }
-.toc-num { font-weight: 700; min-width: 2.6em; }
+.toc-num { font-weight: 700; min-width: 3.3em; }
 .toc-title { white-space: nowrap; }
 .toc-dots { flex: 1; border-bottom: 1.5px dotted var(--ink-2); transform: translateY(-4px); min-width: 20px; }
 .toc-pct { font-variant-numeric: oldstyle-nums tabular-nums; min-width: 2.4em; text-align: right; }
-.toc-desc { font-style: italic; font-size: 14px; color: var(--ink-2); padding-left: 2.6em; margin-top: 1px; }
+.toc-desc { font-style: italic; font-size: 14px; color: var(--ink-2); padding-left: 3.3em; margin-top: 1px; }
 .toc-pct.good { color: var(--good); } .toc-pct.bad { color: var(--bad); }
 
 /* ---------- buttons ---------- */
@@ -173,6 +173,9 @@ svg.engraving .mno { font-family: var(--serif); font-style: italic; fill: var(--
 svg.engraving .lyric { font-family: var(--serif); font-style: italic; fill: var(--ink); }
 svg.engraving .lyric2 { font-family: var(--serif); fill: var(--ink-2); letter-spacing: .02em; }
 svg.engraving .hl { fill: var(--hl); }
+svg.engraving .above { font-family: var(--serif); fill: var(--ink); }
+svg.engraving .hit { fill: transparent; cursor: pointer; }
+svg.engraving .hit:hover { fill: var(--hl); }
 svg.engraving .ph { fill: none; stroke: var(--faint); stroke-dasharray: 3 3; }
 svg.engraving .ph.cur { stroke: var(--ink); stroke-dasharray: none; stroke-width: 1.2; }
 .caption { font-style: italic; font-size: 14px; color: var(--ink-2); }
@@ -310,3 +313,13 @@ section.card h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
   .frontis h1 { font-size: 31px; }
   .big-target { font-size: 54px; }
 }
+
+/* note-value palette for melody entry */
+.entry { display: flex; flex-direction: column; gap: 10px; }
+.durs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.dur { min-width: 42px; height: 44px; border: 1px solid var(--faint); background: var(--paper); cursor: pointer; padding: 0 6px; font-variant: small-caps; letter-spacing: .05em; }
+.dur.on { border: 1.5px solid var(--ink); background: var(--paper-2); }
+.dur:disabled { opacity: .35; }
+.mglyph { font-family: var(--music); font-size: 30px; line-height: 1; display: inline-block; transform: translateY(6px); font-style: normal; }
+.wkey.bad { background: #f0c9c4; } .bkey.bad { background: var(--bad); }
+.wkey.hint { background: #e8dcb8; } .bkey.hint { background: #8a5a00; }

@@ -35,8 +35,10 @@ export function sessionKey(s, session) {
 }
 
 export function playCadence(key, type = 'I-IV-V-I', t = now(), step = 0.75) {
-  const ids = CADENCES[type][key.mode];
-  const prog = voiceProgression(key, ids, 64);
+  // modes borrow the cadence of the major or minor key on the same tonic (enough to establish the tonic)
+  const k = key.mode === 'major' || key.mode === 'minor' ? key : makeKey(key.name, key.scale[2] === 3 ? 'minor' : 'major');
+  const ids = CADENCES[type][k.mode];
+  const prog = voiceProgression(k, ids, 64);
   return playVoicedProgression(prog, t, step);
 }
 

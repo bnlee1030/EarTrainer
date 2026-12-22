@@ -225,7 +225,7 @@ export const SCALES = {
 // ---------- Harmony / voice leading ----------
 
 /** Choose an upper-structure voicing for chord pcs closest to previous voicing. */
-export function voiceChord(pcs, prev, lo = 55, hi = 77) {
+export function voiceChord(pcs, prev, lo = 55, hi = 77, topPc = null) {
   const uniq = [...new Set(pcs.map((p) => mod(p, 12)))];
   const candidates = [];
   const pool = [];
@@ -253,8 +253,10 @@ export function voiceChord(pcs, prev, lo = 55, hi = 77) {
     if (span > 14) s += (span - 14) * 2;
     return s + Math.random() * 0.5;
   };
-  candidates.sort((a, b) => score(a) - score(b));
-  return candidates[0];
+  let pool2 = candidates;
+  if (topPc != null) { const f = candidates.filter((v) => mod(v[v.length - 1], 12) === mod(topPc, 12)); if (f.length) pool2 = f; }
+  pool2.sort((a, b) => score(a) - score(b));
+  return pool2[0];
 }
 
 /** Bass note for a root pc, in a register near `center`. */
@@ -337,3 +339,55 @@ export const CADENCES = {
   'I-V-I': { major: ['I', 'V', 'I'], minor: ['i', 'V', 'i'] },
   'I': { major: ['I'], minor: ['i'] },
 };
+
+// ---------- Inversions & figured-bass labels ----------
+const FIGS = ['64', '65', '43', '42', '6'];
+const FIG_INV = { '6': 1, '64': 2, '65': 1, '43': 2, '42': 3 };
+const FIG_TXT = { '': '', '6': '⁶', '64': '⁶₄', '65': '⁶₅', '43': '⁴₃', '42': '⁴₂', '7': '⁷' };
+
+/** Parse a chord id with optional figure (I6, V65, ii⁶…) → {base numeral, inv, id}. */
+export function parseChord(mode, id) {
+  const direct = numeralById(mode, id);
+  if (direct) return { ...direct, inv: 0, id };
+  for (const f of FIGS) {
+    if (!id.endsWith(f)) continue;
+    const stem = id.slice(0, -f.length);
+    const base = ['65', '43', '42'].includes(f) ? numeralById(mode, stem + '7') : numeralById(mode, stem);
+    if (base) return { ...base, inv: FIG_INV[f], id, stem, fig: f };
+  }
+  return null;
+}
+
+/** Display label with stacked figures: V65 → V⁶₅, I64 → I⁶₄, V7 → V⁷. */
+export function chordLabel(id) {
+  for (const f of FIGS) if (id.endsWith(f) && !/\d$/.test(id.slice(0, -f.length))) return id.slice(0, -f.length) + FIG_TXT[f];
+  if (id.endsWith('7') && !id.includes('/')) return id.slice(0, -1) + FIG_TXT['7'];
+  return id.replace(/7\//, '⁷/');
+}
+
+/**
+ * Voice a chord sequence that may change key: items [{key, id}] (ids may carry inversion figures).
+ * opts.topPcLast: force the final soprano pitch class. Returns [{key, id, bass, upper, soprano}].
+ */
+export function voiceSequence(items, opts = {}) {
+  const out = [];
+  let prev = null, prevBass = null;
+  items.forEach((it, i) => {
+    const c = parseChord(it.key.mode, it.id);
+    const root = it.key.tonicPc + c.root;
+    const iv = CHORDS[c.q].iv;
+    const pcs = iv.map((x) => root + x);
+    const bassPc = mod(root + iv[c.inv % iv.length], 12);
+    let bass;
+    if (prevBass == null) bass = bassFor(bassPc, 45);
+    else {
+      bass = prevBass - 6; while (mod(bass, 12) !== bassPc) bass++;
+      if (bass < 38) bass += 12; if (bass > 57) bass -= 12;
+    }
+    const top = i === items.length - 1 ? opts.topPcLast ?? null : (opts.tops && opts.tops[i] != null ? opts.tops[i] : null);
+    const upper = voiceChord(pcs, prev, 57, 78, top);
+    prev = upper; prevBass = bass;
+    out.push({ key: it.key, id: it.id, bass, upper, soprano: upper[upper.length - 1] });
+  });
+  return out;
+}

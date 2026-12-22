@@ -1,9 +1,10 @@
 // Offline support: app shell cached on install; samples & fonts cached at runtime.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png',
   'fonts/Bravura.woff2', 'fonts/OldStandard-Regular.woff2', 'fonts/OldStandard-Italic.woff2', 'fonts/OldStandard-Bold.woff2',
-  'js/engrave.js', 'js/syllables.js', 'js/curriculum.js', 'js/exercises/progressive.js',
+  'js/engrave.js', 'js/syllables.js', 'js/curriculum.js', 'js/exercises/progressive.js', 'js/entry.js', 'js/tunes.js',
+  'js/exercises/harmony.js', 'js/exercises/harmonize.js', 'js/exercises/earplay.js', 'js/exercises/voicing.js', 'js/exercises/form.js', 'js/exercises/intonation.js', 'js/exercises/errors.js',
   'js/app.js', 'js/ui.js', 'js/audio.js', 'js/storage.js', 'js/theory.js', 'js/staff.js', 'js/keyboard.js', 'js/melody.js', 'js/pitch.js', 'js/rhythm.js',
   'js/exercises/common.js', 'js/exercises/degrees.js', 'js/exercises/intervals.js', 'js/exercises/chords.js', 'js/exercises/scales.js',
   'js/exercises/progressions.js', 'js/exercises/notenames.js', 'js/exercises/pitchdiff.js', 'js/exercises/dictation.js',

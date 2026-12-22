@@ -1,7 +1,8 @@
 // Sight singing & vocal exercises with live pitch detection.
 import { h, clear, scoreBar, timers, toast } from '../ui.js';
-import { tonicNear, noteName, INTERVALS, DIATONIC_SEMIS, pick, randInt, mod } from '../theory.js';
-import { playSeq, playNote, now, stopAll, ac } from '../audio.js';
+import { tonicNear, noteName, INTERVALS, DIATONIC_SEMIS, pick, randInt, mod, voiceSequence, parseChord, chordLabel } from '../theory.js';
+import { generateProgression } from './harmony.js';
+import { playSeq, playNote, playChord, now, stopAll, ac } from '../audio.js';
 import { record, getSettings, adaptivePick } from '../storage.js';
 import { withDisplayAccidentals } from '../staff.js';
 import { scoreEl } from '../engrave.js';
@@ -19,11 +20,14 @@ const ex = {
   desc: 'Sing scale degrees, intervals, matched pitches or short melodies; graded through the microphone.',
   defaults: {
     task: 'melody', mode: 'major', keyChoice: 'random', changeEvery: 1, length: 5, motion: 'stepwise', range: 'octave', chromatic: false,
-    degreeSet: 'diatonic', intervals: [2, 3, 4, 5, 7, 12], ivDir: 'mixed', octaveFree: true, tolerance: 35, hold: 300, cadence: true, showDegrees: false,
+    rootsWhat: 'root', rootsPool: 'basic', rootsLen: 4, degreeSet: 'diatonic', intervals: [2, 3, 4, 5, 7, 12], ivDir: 'mixed', octaveFree: true, tolerance: 35, hold: 300, cadence: true, showDegrees: false,
   },
   settings: [
-    { key: 'task', label: 'Exercise', type: 'seg', options: [['melody', 'Read melody'], ['degree', 'Sing degree'], ['interval', 'Sing interval'], ['match', 'Match pitch']] },
-    ...KEY_FIELDS.map((f) => ({ ...f, when: (s) => (s.task === 'melody' || s.task === 'degree') && (!f.when || f.when(s)) })),
+    { key: 'task', label: 'Exercise', type: 'select', options: [['melody', 'Read a melody'], ['degree', 'Sing a scale degree'], ['interval', 'Sing an interval'], ['match', 'Match a pitch'], ['roots', 'Sing chord roots / bass line']] },
+    { key: 'rootsWhat', label: 'Sing', type: 'seg', options: [['root', 'The root of each chord'], ['bass', 'The bass note']], when: (s) => s.task === 'roots' },
+    { key: 'rootsPool', label: 'Chords', type: 'seg', options: [['basic', 'I ii IV V vi'], ['inversions', 'With inversions & V⁷']], when: (s) => s.task === 'roots' },
+    { key: 'rootsLen', label: 'Chords per progression', type: 'number', min: 3, max: 8, when: (s) => s.task === 'roots' },
+    ...KEY_FIELDS.map((f) => ({ ...f, when: (s) => ['melody', 'degree', 'roots'].includes(s.task) && (!f.when || f.when(s)) })),
     { key: 'length', label: 'Melody length', type: 'number', min: 2, max: 16, when: (s) => s.task === 'melody' },
     { key: 'motion', label: 'Motion', type: 'seg', options: [['stepwise', 'Stepwise'], ['small', 'Small leaps'], ['leaps', 'Larger leaps']], when: (s) => s.task === 'melody' },
     { key: 'range', label: 'Range', type: 'seg', options: [['narrow', '1 – 5'], ['octave', 'Octave'], ['wide', 'Wide']], when: (s) => s.task === 'melody' },
@@ -120,7 +124,36 @@ const ex = {
       };
     }
 
+    function rootsTask() {
+      const { key, changed } = sessionKey(s, session);
+      const pool = s.rootsPool === 'basic' ? (key.mode === 'major' ? ['I', 'ii', 'IV', 'V', 'vi'] : ['i', 'iv', 'V', 'VI', 'III']) : (key.mode === 'major' ? ['I', 'I6', 'ii6', 'IV', 'V', 'V7', 'V65', 'vi'] : ['i', 'i6', 'iv', 'V', 'V7', 'V65', 'VI']);
+      const ids = generateProgression(key.mode, pool, s.rootsLen);
+      const voiced = voiceSequence(ids.map((id) => ({ key, id })));
+      const c = voiceCenter();
+      const near = (pc) => { let m = pc + 36; while (m < c - 6) m += 12; return m; };
+      const notes = voiced.map((v, i) => {
+        const ch = parseChord(key.mode, ids[i]);
+        const pc = s.rootsWhat === 'bass' ? mod(v.bass, 12) : mod(key.tonicPc + ch.root, 12);
+        return { midi: near(pc), id: ids[i] };
+      });
+      const playChordAt = (i, t = now()) => { const v = voiced[i]; playChord([v.bass, ...v.upper], t, 1.3, 0.6); };
+      return {
+        kind: 'roots', key, notes, i: 0, results: [],
+        prompt: `${changed ? 'New key: ' : ''}${key.label} — after each chord, sing its ${s.rootsWhat === 'bass' ? 'bass note' : 'root'}`,
+        target() { return this.notes[this.i]; },
+        intro: () => { const t = s.cadence ? playCadence(key) + 0.5 : now(); playChordAt(0, t); },
+        onStep: (i) => playChordAt(i, now() + 0.35),
+        refs: [['Chord again', () => { if (task.i < notes.length) playChordAt(task.i); }], ['Whole progression', () => voiced.forEach((v, i) => playChord([v.bass, ...v.upper], now() + i * 1.1, 1.05, 0.6))], ['Hint', () => { if (task.i < notes.length) playNote(notes[task.i].midi, now(), 1); }]],
+        item: (n) => `root:${key.mode}:${n.id}`,
+      };
+    }
+
     function drawTask() {
+      if (task.kind === 'roots') {
+        clear(visual).append(h('div', { class: 'solf-line' }, task.notes.map((n, i) => [i ? ' – ' : '', h('span', { class: task.results[i] === true ? 'done' : task.results[i] === false ? 'miss' : i === task.i ? 'cur' : '' }, i <= task.i || task.i >= task.notes.length ? chordLabel(n.id) : '?')])));
+        big.textContent = '';
+        return;
+      }
       if (task.kind === 'melody') {
         const disp = withDisplayAccidentals(task.key, task.notes.map((n, i) => ({
           ...n,
@@ -139,7 +172,7 @@ const ex = {
     function newTask() {
       T.clear(); stopAll();
       session.count++;
-      task = { melody: melodyTask, degree: degreeTask, interval: intervalTask, match: matchTask }[s.task]();
+      task = { melody: melodyTask, degree: degreeTask, interval: intervalTask, match: matchTask, roots: rootsTask }[s.task]();
       task.started = performance.now();
       window.__etTask = task; // test hook
       holdStart = null; needRelease = false; trace = [];
@@ -147,7 +180,7 @@ const ex = {
       clear(feedbackEl); feedbackEl.className = 'feedback';
       clear(controls).append(...task.refs.map(([l, fn]) => btn(l, () => { stopAll(); fn(); })));
       clear(actions).append(
-        btn(task.kind === 'melody' ? 'Skip note' : 'Give up', () => advance(false)),
+        btn(task.kind === 'melody' ? 'Skip note' : task.kind === 'roots' ? 'Skip chord' : 'Give up', () => advance(false)),
         btn('New', newTask, 'primary'),
       );
       drawTask();
@@ -165,6 +198,7 @@ const ex = {
       needRelease = task.i < task.notes.length && task.notes[task.i].midi === prev;
       if (!ok) { stopAll(); playNote(n.midi, now(), 0.8); }
       if (task.i >= task.notes.length) finish();
+      else if (task.onStep) task.onStep(task.i);
       drawTask();
     }
 
@@ -174,9 +208,9 @@ const ex = {
       score.add(all);
       feedbackEl.className = 'feedback ' + (all ? 'good' : 'bad');
       const secs = ((performance.now() - task.started) / 1000).toFixed(1);
-      feedbackEl.textContent = task.kind === 'melody' ? `${good} of ${task.notes.length} notes, in ${secs} s.` : all ? `In tune. ${task.reveal || ''}` : `The note was ${task.reveal || 'this one'}.`;
+      feedbackEl.textContent = task.kind === 'melody' || task.kind === 'roots' ? `${good} of ${task.notes.length} ${task.kind === 'roots' ? 'chords' : 'notes'}, in ${secs} s.` : all ? `In tune. ${task.reveal || ''}` : `The note was ${task.reveal || 'this one'}.`;
       if (all && task.kind === 'melody') { stopAll(); playSeq(task.notes.map((n) => n.midi), now() + 0.2, 0.45); }
-      T.set(newTask, all ? (task.kind === 'melody' ? 3200 : 1100) : 2400);
+      T.set(newTask, all ? (task.kind === 'melody' || task.kind === 'roots' ? 3200 : 1100) : 2400);
     }
 
     // ---------- pitch handling ----------

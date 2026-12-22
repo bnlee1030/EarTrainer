@@ -297,3 +297,14 @@ export function unlockAudio() {
   try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { /* ignore */ }
   ac();
 }
+
+/** Sustained organ drone that does NOT gate the microphone (for singing against it). Returns stop(). */
+export function drone(midis, vel = 0.35) {
+  ac();
+  const t = ctx.currentTime + 0.05;
+  const before = busy;
+  midis.forEach((m, i) => synthGeneric(m, t, 3600, vel * (i === 0 ? 1 : 0.7), 'organ'));
+  busy = before; // synthGeneric does not mark, but keep the gate untouched regardless
+  const mine = [...voices].slice(-midis.length);
+  return () => mine.forEach((v) => v.stop());
+}

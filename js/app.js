@@ -1,7 +1,7 @@
 import { h, clear, openExSettings, settingsForm, toast } from './ui.js';
 import { getSettings, saveSettings, getExSettings, getStats, streakDays, resetStats, exportAll, importAll } from './storage.js';
 import { preloadPiano, setVolume, unlockAudio, pianoStatus, playChord, now } from './audio.js';
-import { DEGREE_NUM, INTERVALS, CHORDS, SCALES } from './theory.js';
+import { DEGREE_NUM, INTERVALS, CHORDS, SCALES, chordLabel } from './theory.js';
 import { mountTools } from './exercises/tools.js';
 import { cellLabel } from './rhythm.js';
 import { UNITS } from './curriculum.js';
@@ -18,19 +18,27 @@ import rhythmdict from './exercises/rhythmdict.js';
 import rhythmtap from './exercises/rhythmtap.js';
 import singing from './exercises/singing.js';
 import progressive from './exercises/progressive.js';
+import harmony from './exercises/harmony.js';
+import harmonize from './exercises/harmonize.js';
+import earplay, { transpose } from './exercises/earplay.js';
+import voicing from './exercises/voicing.js';
+import form from './exercises/form.js';
+import intonation from './exercises/intonation.js';
+import errors from './exercises/errors.js';
 
 // Order = numbering in the table of contents.
 const PARTS = [
-  ['Functional Hearing', [degrees, progressions]],
+  ['Functional Hearing', [degrees, progressions, harmony, harmonize]],
   ['Sight Singing', [progressive, singing]],
-  ['Dictation', [dictation, rhythmdict]],
-  ['Intervals, Chords & Scales', [intervals, chords, scales]],
-  ['Rhythm', [rhythmtap]],
-  ['Pitch', [notenames, pitchdiff]],
+  ['Dictation', [dictation, rhythmdict, errors]],
+  ['Playing by Ear', [earplay, transpose]],
+  ['Intervals, Chords & Scales', [intervals, chords, voicing, scales]],
+  ['Rhythm, Form & Style', [rhythmtap, form]],
+  ['Pitch & Intonation', [notenames, pitchdiff, intonation]],
 ];
 const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII'];
 
 const app = document.getElementById('app');
 const backBtn = document.getElementById('back');
@@ -118,6 +126,12 @@ function itemLabel(exId, key) {
   if (exId === 'rhythmdict') return cellLabel(key);
   if (exId === 'rhythmtap') return 'Level ' + String(key).slice(1);
   if ((exId === 'degrees' || exId === 'dictation') && b != null) return `${DEGREE_NUM[Number(b)]} (${a})`;
+  if (exId === 'harmony') { if (['PAC', 'IAC', 'HC', 'PC', 'DC'].includes(key)) return { PAC: 'Perfect authentic cadence', IAC: 'Imperfect authentic cadence', HC: 'Half cadence', PC: 'Plagal cadence', DC: 'Deceptive cadence' }[key]; if (['none', 'V', 'IV', 'vi'].includes(key)) return { none: 'No modulation', V: 'Modulation to V', IV: 'Modulation to IV', vi: 'Modulation to vi' }[key]; return `${a === 'bass' || a === 'soprano' ? a + ': ' : ''}${chordLabel(b || a)}${a === 'major' || a === 'minor' ? ` (${a})` : ''}`; }
+  if (exId === 'harmonize') return chordLabel(key);
+  if (exId === 'intonation') return `Degree ${DEGREE_NUM[Number(b)]}`;
+  if (exId === 'voicing' || exId === 'form') return b ? `${{ top: 'Top note', bass: 'Bass note', t: 'Tension', meter: 'Meter', form: 'Form', mode: 'Mode' }[a] || a}: ${b}` : key;
+  if (exId === 'errors') return key === 'pitch' ? 'Pitch mistakes' : 'Pitch & rhythm mistakes';
+  if (exId === 'singing' && a === 'root') return `Chord root ${chordLabel(String(key).split(':')[2])}`;
   if (exId === 'progressive') {
     if (a === 'deg') return `Melody note ${DEGREE_NUM[Number(b)]}`;
     if (a === 'unit') return `Unit ${ROMAN[Number(b)]}: ${UNITS[Number(b)]?.title}`;
