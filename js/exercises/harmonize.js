@@ -151,7 +151,7 @@ const ex = {
       const flat = measures.flat();
       const hi = curAnchor ? tune.measures.flat().indexOf(curAnchor) : -1;
       void flat;
-      clear(staffBox).append(scoreEl({
+      staffBox.replaceChildren(scoreEl({
         key: tune.key, clef: 'treble', time: METERS[tune.meter].sig, measures: measuresWithAccidentals(tune.key, measures), highlight: hi,
         clickable: true, onTap: (gi) => { const e = tune.measures.flat()[gi]; const si = segs.findIndex((sg) => sg.mi === e.mi && e.start >= sg.offset && e.start < sg.offset + sg.ticks); if (si >= 0 && !checked) { cur = si; draw(); } },
       }));

@@ -476,6 +476,7 @@ export function pageWidth() {
   return Math.max(260, Math.floor(w - pad - 4));
 }
 
+/** Measures the page, so build it before emptying the old score: an emptied page is shorter and loses its scroll position. */
 export function scoreEl(opts) {
   const d = document.createElement('div');
   d.className = 'score-wrap';

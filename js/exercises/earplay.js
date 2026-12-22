@@ -40,8 +40,9 @@ function runEarPlay(root, s, mode, exId) {
   const staffBox = h('div', { class: 'visual' });
   const feedbackEl = h('div', { class: 'feedback' });
   const kbBox = h('div', { class: 'kbd-box' });
+  const dock = h('div', { class: 'kbd-dock' }, feedbackEl, kbBox); // stays on screen while the music scrolls
   const actions = h('div', { class: 'controls center' });
-  root.append(h('div', { class: 'quiz' }, score.el, promptEl, titleEl, controls, staffBox, feedbackEl, kbBox, actions));
+  root.append(h('div', { class: 'quiz' }, score.el, promptEl, titleEl, controls, staffBox, dock, actions));
   const btn = (label, fn, cls = '') => h('button', { class: 'btn ' + cls, onclick: fn }, label);
   const bpm = () => s.tempo;
 
@@ -129,7 +130,18 @@ function runEarPlay(root, s, mode, exId) {
       if (e.entered) return { ...e, color: e.miss ? 'var(--bad)' : null };
       return { ticks: e.ticks, placeholder: true, current: gi === pos, mi: e.mi };
     })).filter((_, mi) => show.has(mi) || done);
-    clear(staffBox).append(scoreEl({ key: tune.key, clef: 'treble', time: METERS[tune.meter].sig, measures: measuresWithAccidentals(tune.key, measures), endBar: done ? 'final' : 'none' }));
+    staffBox.replaceChildren(scoreEl({ key: tune.key, clef: 'treble', time: METERS[tune.meter].sig, measures: measuresWithAccidentals(tune.key, measures), endBar: done ? 'final' : 'none' }));
+    follow();
+  }
+
+  /** Scroll only when the note to play next is off screen or behind the docked keyboard. */
+  function follow() {
+    const cur = staffBox.querySelector('.ph.cur');
+    if (!cur || getComputedStyle(dock).position !== 'sticky') return;
+    const r = cur.getBoundingClientRect(), bottom = dock.getBoundingClientRect().top, room = 24;
+    if (r.top >= room && r.bottom <= bottom - room) return;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollBy({ top: (r.top + r.bottom - bottom) / 2, behavior: calm ? 'auto' : 'smooth' });
   }
 
   function press(midi) {

@@ -105,7 +105,7 @@ const ex = {
         return null;
       };
       const measures = toMeasures(written, caps, (e, i) => ({ color: colorOf(i), above: checked && wrong.has(i) && played[i].midi !== e.midi ? (played[i].midi > e.midi ? '↑' : '↓') : checked && wrong.has(i) ? '♩?' : null }));
-      clear(staffBox).append(scoreEl({
+      staffBox.replaceChildren(scoreEl({
         key, clef: 'treble', time: METERS[meter].sig, measures: measuresWithAccidentals(key, measures), clickable: true,
         onTap: (gi) => { if (checked) return; const i = gi; if (written[i].midi == null) return; if (picked.has(i)) picked.delete(i); else picked.add(i); draw(); },
       }));

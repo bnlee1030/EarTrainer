@@ -160,7 +160,7 @@ const ex = {
           color: task.results[i] === true ? 'var(--good)' : task.results[i] === false ? 'var(--bad)' : null,
           lyric: s.showDegrees ? degLabel(n.semis) : null,
         })));
-        clear(visual).append(scoreEl({ key: task.key, clef, measures: [disp], barlines: false, highlight: task.i < task.notes.length ? task.i : -1 }));
+        visual.replaceChildren(scoreEl({ key: task.key, clef, measures: [disp], barlines: false, highlight: task.i < task.notes.length ? task.i : -1 }));
         big.textContent = '';
       } else {
         clear(visual);

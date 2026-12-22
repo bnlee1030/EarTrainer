@@ -80,7 +80,7 @@ export function melodyEntry(opts) {
       }
       measures = measures.map((mm) => withDisplayAccidentals(opts.key, mm));
     }
-    clear(staffBox).append(scoreEl({ key: opts.key, clef: opts.clef || 'treble', time: metered ? m.sig : null, measures, barlines: metered, endBar: complete() ? 'final' : 'none' }));
+    staffBox.replaceChildren(scoreEl({ key: opts.key, clef: opts.clef || 'treble', time: metered ? m.sig : null, measures, barlines: metered, endBar: complete() ? 'final' : 'none' }));
     if (metered) {
       clear(palette);
       values.forEach(([ticks, glyph, name]) => palette.append(h('button', { class: 'dur' + (dur === ticks ? ' on' : ''), title: name, 'aria-label': name, disabled: locked, onclick: () => { dur = ticks; render(); } }, h('span', { class: 'mglyph' }, glyph))));
