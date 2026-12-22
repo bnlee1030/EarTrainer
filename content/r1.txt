@@ -31,7 +31,14 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Bach: Prelude in C, *Well-Tempered Clavier* I
+The numbers match the ranking above.
+
+### 1. Beethoven: Sonata “Pathétique”, Op. 13, first movement
+- **Form**: sonata form with a slow introduction (*Grave*) that comes back before the development and again before the end, so it belongs to the drama. The fast part has an agitated first theme, a second group, a short development and a full recapitulation.
+- **Melody**: the *Grave* works with a short rising dotted figure that keeps falling back in a sigh. The *Allegro* theme shoots upward over a drumming bass octave.
+- **Harmony**: C minor. The second theme arrives in E♭ **minor** instead of the expected major, which comes only later. In the recapitulation it starts in F minor before reaching C minor. Diminished sevenths carry the shocks.
+
+### 2. Bach: Prelude in C, *Well-Tempered Clavier* I
 - **Form**: one unbroken span of thirty-five bars in one pattern. There are no themes and no repeats; harmony alone shapes it. It moves from C to a cadence in G (bar 11), returns to C (bar 19), then waits over a long dominant pedal.
 - **Melody**: none in the ordinary sense. The ear follows the top note of each bar as a slow line that sinks through an octave.
 - **Harmony**: each bar holds one chord. Suspended sevenths and diminished chords raise the tension over the pedal G, and the last bars rest on a pedal C.
@@ -40,20 +47,35 @@ In order of importance to the player and to the history of the instrument. The o
 [C4E4G4C5E5]w [C4D4A4D5F5]w [B3D4G4D5F5]w [C4E4G4C5E5]w
 ^ The first four bars as block chords: I, ii⁷ over C, V⁷ with B in the bass, I.
 
-### Beethoven: Sonata “Pathétique”, Op. 13, first movement
-- **Form**: sonata form with a slow introduction (*Grave*) that comes back before the development and again before the end, so it belongs to the drama. The fast part has an agitated first theme, a second group, a short development and a full recapitulation.
-- **Melody**: the *Grave* works with a short rising dotted figure that keeps falling back in a sigh. The *Allegro* theme shoots upward over a drumming bass octave.
-- **Harmony**: C minor. The second theme arrives in E♭ **minor** instead of the expected major, which comes only later. In the recapitulation it starts in F minor before reaching C minor. Diminished sevenths carry the shocks.
-
-### Chopin: Ballade No. 1 in G minor, Op. 23
+### 3. Chopin: Ballade No. 1 in G minor, Op. 23
 - **Form**: a free relative of sonata form. The two themes return in reverse order, second before first, giving an arch, and a furious new coda in duple time ends it.
 - **Melody**: the first theme is a hesitant waltz built from one rising and sighing figure. The second is a wide, calm song that returns transfigured, *fortissimo*, in A major.
 - **Harmony**: it opens on the **Neapolitan**, A♭ major, a chord outside the home key, and reaches G minor only at bar 8. The second theme is in E♭, a third below and not in the usual relative major. The Neapolitan comes back in the coda.
 
-### Debussy: “La cathédrale engloutie”, *Préludes* I
+### 4. Mozart: Piano Concerto No. 20 in D minor, K. 466
+- **Form**: concerto-sonata form; a *Romance* in rondo form with a stormy G-minor episode; a rondo finale. Mozart left no cadenzas, and Beethoven’s are often played.
+- **Melody**: the orchestra opens without a tune, only throbbing syncopations and growls in the bass. The soloist enters with a new, lonely melody that the orchestra never plays. The *Romance* is pure song.
+- **Harmony**: D minor, with a second area in F major that turns back to the minor in the recapitulation. The slow movement is in B♭. The finale ends by swinging to D **major**, as in an opera buffa.
+
+### 5. Liszt: Sonata in B minor
+- **Form**: one movement that can be heard in two ways at once: as a huge sonata form, and as four movements (allegro, slow movement, fugal scherzo, finale).
+- **Melody**: three ideas on the first page do nearly everything: a slowly falling scale, a leaping octave theme, and a hammering repeated-note figure. That last figure later becomes a tender love song, a model of **thematic transformation**.
+- **Harmony**: the opening scales are modal and hide the key. B minor meets a grand D major, the slow part is in F♯ major, and the fugue starts a half step low, in B♭ minor. The end is a quiet B major.
+
+### 6. Schumann: *Fantasie* in C, Op. 17
+- **Form**: three movements: a passionate, free sonata form with a central episode “in the manner of a legend”; a march; a slow finale. Ending with the slow movement was new.
+- **Melody**: a falling five-note line stands for Clara. Only on the last page of the first movement does its source appear, a phrase from Beethoven’s *An die ferne Geliebte*.
+- **Harmony**: the first movement is in C, but starts over a restless dominant and avoids a firm tonic until its close. The march is in E♭. The finale returns to C by moving through chords a third apart.
+
+### 7. Debussy: “La cathédrale engloutie”, *Préludes* I
 - **Form**: an arch of rise and submersion. Mist, emergence, the full cathedral in C major, a darker middle, then the same chorale heard from under water.
 - **Melody**: rising pentatonic shapes, then a chorale tune in block chords.
 - **Harmony**: chords move in **parallel** like medieval organum, coloured by modes and held in the pedal. Dominant function almost disappears; a deep C pedal replaces it at the climax.
+
+### 8. Ligeti: Étude No. 1, “Désordre”
+- **Form**: a process: a folk-like tune is repeated in cycles while the hands drift apart, climb to the edges of the keyboard, and start again.
+- **Melody**: irregular accents, in groups of five and three, pick out the melody in octaves inside a stream of quick notes. One hand soon drops a note per cycle, so the accents no longer agree.
+- **Harmony**: the right hand plays only **white** keys and the left only **black**. Each is modal or pentatonic in itself; together they give all twelve notes.
 
 ## A graded path
 
@@ -146,7 +168,14 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Bach: Passacaglia and Fugue in C minor, BWV 582
+The numbers match the ranking above.
+
+### 1. Bach: Prelude and Fugue in E♭, BWV 552 (*Clavier-Übung III*)
+- **Form**: the prelude alternates three kinds of music: French overture, echoing dance, and running fugato. The fugue has three sections, each with its own subject, and the first subject returns in the later ones. Three flats, three themes, three sections: the Trinity is generally seen behind it.
+- **Melody**: the first fugue subject is a calm, vocal line like those of old church polyphony. (By chance it resembles the hymn tune “St Anne”.) The next subjects run and then dance.
+- **Harmony**: E♭ major with strong moves to the dominant and to minor keys in the fugato parts. Metre changes from 4/2 to 6/4 to 12/8, so that the energy rises while the pulse stays related.
+
+### 2. Bach: Passacaglia and Fugue in C minor, BWV 582
 - **Form**: an eight-bar theme alone in the pedal, twenty variations over it, then without a break a fugue whose subject is the first half of the theme, joined to a constant countersubject.
 - **Melody**: the theme rises a fifth, climbs to the sixth degree, and sinks to the low tonic. In some variations it moves to the soprano or dissolves in arpeggios.
 - **Harmony**: the repeated bass fixes the frame, and Bach varies density and rhythm above it. The fugue stops dramatically on a **Neapolitan sixth** chord just before the major-key ending.
@@ -155,15 +184,35 @@ In order of importance to the player and to the history of the instrument. The o
 C3q | G3h Eb3q | F3h G3q | Ab3h F3q | G3h D3q | Eb3h Bn2q | C3h F2q | G2h. | C2h
 ^ The passacaglia theme. Its first half becomes the fugue subject.
 
-### Bach: Toccata and Fugue in D minor, BWV 565
-- **Form**: free toccata, fugue, free close, the three-part plan of the northern school. (Some scholars doubt that the work is Bach’s, or that it was first written for organ.)
-- **Melody**: a mordent on A and a plunge down the scale. The fugue subject circles round a repeated A, a figure natural to the violin.
-- **Harmony**: bold diminished sevenths piled up note by note over a pedal D. The final cadence is **plagal** and stays in the minor, which is rare in Bach.
+### 3. Bach: *Goldberg Variations*
+- **Form**: aria, thirty variations, aria. They go in threes: a character piece, a virtuoso piece for two manuals, and a **canon** whose interval widens each time. Variation 16, a French overture, opens the second half. Variation 30 combines popular songs.
+- **Melody**: the ornate melody of the aria is never varied. Each variation invents its own on the same foundation.
+- **Harmony**: a thirty-two-bar **bass line** and its chords, in two halves: G to D, then through E minor back to G. Three variations are in G minor, and No. 25 is the most chromatic and sorrowful.
 
-### Couperin: “Les baricades mistérieuses”
+### 4. Couperin: “Les baricades mistérieuses”
 - **Form**: a *rondeau*. The refrain returns between three episodes (*couplets*), and the third is the longest.
 - **Melody**: hidden within the texture; four low voices enter one after another and none is clearly on top.
 - **Harmony**: B♭ major throughout, made magical by suspensions. Each voice ties its note over the change of chord, so that consonance always comes a moment late.
+
+### 5. Franck: Chorale No. 3 in A minor
+- **Form**: a toccata-like opening, a chorale, a central *Adagio*, and a return in which both main ideas sound together.
+- **Melody**: restless figuration first, then a plain hymn in blocks. The *Adagio* has a long, sinuous solo that keeps returning to one note and pressing beyond it.
+- **Harmony**: chromatic chords change by one voice at a time, so distant keys follow smoothly. A minor yields to A major in the middle, and the end reaches a major chord.
+
+### 6. Messiaen: “Dieu parmi nous”, *La Nativité*
+- **Form**: the last of nine meditations. Themes are presented one after another, developed, and crowned by a brilliant toccata.
+- **Melody**: a massive plunge in the pedals, picturing God’s descent to earth; a tender theme of love; and a joyful birdlike line.
+- **Harmony**: his **modes of limited transposition** give bright, unresolved chords. The toccata finally affirms E major with an added sixth.
+
+### 7. Buxtehude: Praeludium in G minor, BuxWV 149
+- **Form**: free, fugue, free, fugue, free. Improvisatory sections alternate with strict ones. The opening unfolds over a repeating bass figure.
+- **Melody**: rapid manual figures at first; then a grave fugue subject in repeated notes, and a later one in triple time.
+- **Harmony**: G minor, with sudden silences and daring dissonances in the free parts.
+
+### Also: Bach: Toccata and Fugue in D minor, BWV 565
+- **Form**: free toccata, fugue, free close, the three-part plan of the northern school. (Some scholars doubt that the work is Bach’s, or that it was first written for organ.)
+- **Melody**: a mordent on A and a plunge down the scale. The fugue subject circles round a repeated A, a figure natural to the violin.
+- **Harmony**: bold diminished sevenths piled up note by note over a pedal D. The final cadence is **plagal** and stays in the minor, which is rare in Bach.
 
 ## Skills particular to these players
 
@@ -241,20 +290,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Bach: Chaconne, Partita No. 2 in D minor
+The numbers match the ranking above.
+
+### 1. Bach: Chaconne, Partita No. 2 in D minor
 - **Form**: continuous variations on a four-bar pattern through more than 250 bars. Three large parts: D minor, D **major**, D minor, the first about as long as the other two together. The opening returns at the end.
 - **Melody**: one line implies several. Chords, scales, arpeggios and repeated-note *bariolage* take turns, building in waves.
 - **Harmony**: the frame is a bass descending from tonic to dominant, often made chromatic. Triple metre leans on the second beat, as in a sarabande.
 
-### Beethoven: Violin Concerto in D, first movement
+### 2. Beethoven: Violin Concerto in D, first movement
 - **Form**: sonata form with a full orchestral exposition and a second one led by the soloist, who enters with quiet octaves rising like a question. The slow movement is a set of variations, and it runs straight into a rondo finale.
 - **Melody**: nearly all themes are plain stepwise lines, given first to the winds. The violin mostly embroiders them. Five soft **drum taps** at the start become the most important motive.
 - **Harmony**: broad, simple tonic and dominant areas, disturbed at bar 10 by an unexplained D♯. In the development a long passage in G minor stands still in sadness.
 
-### Mendelssohn: Violin Concerto in E minor
+### 3. Brahms: Violin Concerto in D
+- **Form**: a symphonic sonata form with double exposition; an ABA *Adagio*; a Hungarian-style rondo. The first movement leaves room for the soloist’s own cadenza, and Joachim’s is usual.
+- **Melody**: the opening theme simply walks up and down the D-major triad. The oboe, not the violin, sings the *Adagio*’s melody. The soloist only varies it.
+- **Harmony**: D major, but the soloist storms in with D **minor**. The second key area is A major with much shading to minor. The slow movement is in F, a third away.
+
+### 4. Mendelssohn: Violin Concerto in E minor
 - **Form**: three movements joined together. The soloist begins at once, and the cadenza, written out, stands **before** the recapitulation instead of after it, so that its arpeggios go on as the orchestra brings back the theme.
 - **Melody**: an arching, urgent first theme high on the E string. The calm second theme is played by winds while the violin holds its lowest open string.
 - **Harmony**: E minor to G major in the exposition; a single bassoon B, held over, leads to C major for the Andante. The finale turns to E major.
+
+### 5. Mozart: Concerto No. 5 in A, K. 219
+- **Form**: sonata-concerto form; an *Adagio*; a rondo in minuet time interrupted by a noisy “Turkish” episode in 2/4.
+- **Melody**: a surprise: the soloist’s first entry is a slow, dreamlike *Adagio*, before the quick tempo resumes with a new tune sailing over the orchestra’s theme.
+- **Harmony**: A major to E; the slow movement in E. The “Turkish” music is in A minor, with chromatic swells and cellos and basses striking strings with the wood of the bow.
+
+### 6. Sibelius: Violin Concerto in D minor
+- **Form**: the first movement has three theme groups, and its large **cadenza takes the place of the development**. A slow *Adagio* and a dance-like finale follow.
+- **Melody**: a long, cold, wandering line begins on a dissonant note above the shimmering strings. The finale’s theme stamps in dotted rhythm; a critic called it a polonaise for polar bears.
+- **Harmony**: D minor, coloured by the Dorian mode. Harmony moves slowly over long pedals. The *Adagio* is in B♭, the finale in D major.
+
+### 7. Berg: Violin Concerto
+- **Form**: two movements, each in two parts: prelude and scherzo with a folk tune, then a violent cadenza and an *Adagio* of variations on a chorale. The plan suggests a portrait, then death and farewell.
+- **Melody**: the violin opens on its own open strings. A Carinthian folk song and **Bach’s chorale** “Es ist genug” come in as quotations.
+- **Harmony**: the twelve-tone row is made of minor and major triads linked together, ending with four notes a whole step apart. These four notes are the start of the chorale. The last chord is close to B♭ major with an added sixth.
+
+### 8. Paganini: Caprice No. 24 in A minor
+- **Form**: theme, eleven variations and a finale.
+- **Melody**: a tune of one short rhythmic cell, sequenced. Each variation shows one technique: arpeggios, octaves, thirds and tenths, left-hand pizzicato, very high positions.
+- **Harmony**: the simplest possible: tonic and dominant, then a chain by falling fifths (A, D, G, C) back to A minor. That clarity is why Brahms, Rachmaninoff and Lutosławski could build on it.
 
 ## A graded path
 
@@ -344,20 +420,42 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Mozart: *Sinfonia concertante*, second movement
+The numbers match the ranking above.
+
+### 1. Mozart: *Sinfonia concertante*, second movement
 - **Form**: a slow movement in two large halves, exposition and altered recapitulation, with a written cadenza for both soloists.
 - **Melody**: the violin sings a lament in C minor. The viola answers not with the same phrase but by leading it to the major. They then exchange ever shorter fragments.
 - **Harmony**: C minor to E♭ major and back. In the second half everything stays in the minor, so what was consoled the first time is not consoled now.
 
-### Clarke: Viola Sonata
+### 2. Bartók: Viola Concerto (completed by Serly)
+- **Form**: three linked movements: a sonata-like *Moderato*, a brief *Adagio religioso*, and a fast finale. The sketches were left unordered, so editions differ considerably.
+- **Melody**: the viola starts almost alone, with a winding line that gradually fills in the chromatic scale. The finale is a whirl in the spirit of Romanian folk dance.
+- **Harmony**: free chromatic tonality with centres on C and A. The *Adagio* sets hymn-like calm chords against a pained middle part.
+
+### 3. Walton: Viola Concerto
+- **Form**: slow, fast, moderate, the reverse of custom. The finale ends by bringing the first movement’s theme back over its own.
+- **Melody**: a long, wistful line in 9/8 that rarely rests on a strong beat. The scherzo is full of syncopation, near to jazz.
+- **Harmony**: its signature is the clash of major and minor third, C♯ against C♮ above A. This false relation, never resolved, is also the final sound.
+
+### 4. Brahms: Sonata in F minor, Op. 120 No. 1
+- **Form**: four movements: a passionate sonata form, a slow song in ABA, a gentle *Ländler* in place of a scherzo, and a cheerful rondo.
+- **Melody**: the piano’s four-bar introduction, in bare octaves, supplies the motives. The viola’s first theme leaps over wide intervals.
+- **Harmony**: F minor with a second area that touches D♭ major and C minor. The movements move from dark to light: F minor, A♭, A♭, F **major**.
+
+### 5. Clarke: Viola Sonata
 - **Form**: three movements. *Impetuoso* is a sonata form, *Vivace* a light scherzo with harmonics and pizzicato, and the *Adagio* leads to a finale which recalls the opening: a **cyclic** plan.
 - **Melody**: a fanfare call opens the work over a held chord. The second theme is chromatic and withdrawn. The Adagio starts with an unaccompanied, folk-like tune in the piano.
 - **Harmony**: modal and pentatonic lines meet whole-tone and octatonic colours in the neighbourhood of Debussy and Ravel. Open fifths give the frame.
 
-### Walton: Viola Concerto
-- **Form**: slow, fast, moderate, the reverse of custom. The finale ends by bringing the first movement’s theme back over its own.
-- **Melody**: a long, wistful line in 9/8 that rarely rests on a strong beat. The scherzo is full of syncopation, near to jazz.
-- **Harmony**: its signature is the clash of major and minor third, C♯ against C♮ above A. This false relation, never resolved, is also the final sound.
+### 6. Hindemith: *Der Schwanendreher*
+- **Form**: three movements, each on old German folk songs. The finale is a set of variations on the title song about a man who turns swans on a spit.
+- **Melody**: the composer imagines a minstrel who plays before merry company and decorates the tunes from far away. The first movement begins with the viola alone.
+- **Harmony**: tonal centres without ordinary major and minor, and chords of fourths and fifths. There are no violins or violas in the orchestra, so the soloist is never covered.
+
+### 7. Shostakovich: Viola Sonata, Op. 147
+- **Form**: slow, fast, slow. The last movement is the longest.
+- **Melody**: it opens with open strings plucked alone. The scherzo reuses music from his unfinished opera *The Gamblers*. The finale recalls the rhythm and arpeggios of Beethoven’s “**Moonlight**”.
+- **Harmony**: bare textures, twelve-note melodies and simple triads side by side. The final pages thin out to a still C major.
 
 ## A graded path
 
@@ -438,7 +536,9 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Bach: Suite No. 1 in G, Prelude
+The numbers match the ranking above.
+
+### 1. Bach: Suite No. 1 in G, Prelude
 - **Form**: a free prelude in two waves. The first moves out and comes to rest on a held D in the middle; the second climbs over a dominant pedal to the final chord.
 - **Melody**: a broken-chord figure whose highest notes trace a slow tune. Scales then replace chords, until in the last bars a line rises by half steps against a repeated open string.
 - **Harmony**: the first four bars, over a held G, give I, IV, vii° and I. Later the bass leaves the tonic and the dominant is stretched out for about ten bars.
@@ -447,15 +547,35 @@ In order of importance to the player and to the history of the instrument. The o
 [G2D3B3]w [G2E3C4]w [G2F#3C4]w [G2D3B3]w
 ^ The first four bars as chords: everything rests on the open G string.
 
-### Dvořák: Concerto in B minor, first movement
+### 2. Dvořák: Concerto in B minor, first movement
 - **Form**: sonata form with a full orchestral opening. The recapitulation is unusual: it **begins with the second theme**, in a blaze of B major, and the first comes afterwards.
 - **Melody**: the first theme, for low clarinet, is a narrow, dark march. The second, for solo horn, is a pentatonic-flavoured song.
 - **Harmony**: B minor to D major. In the development the march is slowed down into a lament in the distant key of A♭ (G♯) minor. At the end of the finale Dvořák quotes his own song “Leave Me Alone”, in memory of his sister-in-law Josefina.
 
-### Elgar: Concerto in E minor
+### 3. Beethoven: Sonata in A, Op. 69
+- **Form**: sonata form; a syncopated scherzo whose trio comes twice; a brief *Adagio* leading into a sonata-form finale.
+- **Melody**: the cello begins **alone** with a broad, low phrase. The piano finishes it, and later the roles are exchanged: equality is the subject of the movement.
+- **Harmony**: A major, with A minor already breaking in after the opening. The second theme is in E, and the scherzo is in A minor and major.
+
+### 4. Elgar: Concerto in E minor
 - **Form**: four movements in two pairs: a lyrical moderato linked to a scherzo, then an adagio leading to the finale. The opening recitative returns at the end.
 - **Melody**: the main theme sways in 9/8 and sinks through the scale. The adagio is one unbroken melody in short, breathing phrases.
 - **Harmony**: E minor often hesitates between mode and key. The adagio lies in B♭, as far away as possible, and ends on its dominant, unfinished. It returns chromatic and anguished just before the close.
+
+### 5. Haydn: Concerto in C
+- **Form**: three movements, all based on sonata or ritornello plans. The style stands between Baroque and Classical.
+- **Melody**: a stately, dotted first theme that the soloist takes over in full chords. In the *Adagio* and the finale the cello steals in on one long held note while the orchestra carries the tune.
+- **Harmony**: C major to G and back with sequences in the Baroque manner; the *Adagio* is in F. The finale spins brilliant scales over simple chords.
+
+### 6. Shostakovich: Concerto No. 1 in E♭
+- **Form**: four movements, of which the third is a huge written-out **cadenza**. Its material comes from the slow movement and accelerates into the finale.
+- **Melody**: a mocking four-note motive opens the work, related to his signature DSCH, and it rules the first movement and returns at the end. A solo **horn** acts as partner and rival.
+- **Harmony**: E♭ in name, constantly undercut by foreign notes. The slow movement, centred on A minor, ends with cello harmonics and celesta.
+
+### 7. Kodály: Sonata for Solo Cello, Op. 8
+- **Form**: three large movements: a rhapsodic sonata form, a nocturnal *Adagio*, and a folk-dance finale.
+- **Melody**: speech-like Hungarian laments and quick peasant dances. The player must suggest bagpipe, zither and fiddle band.
+- **Harmony**: the two lower strings are **tuned down a half step**, to B and F♯. This makes B minor chords resonate and allows melody, drone and plucked accompaniment together.
 
 ## A graded path
 
@@ -536,17 +656,34 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Schubert: “Trout” Quintet, fourth movement
-- **Form**: theme and variations on his song “Die Forelle”. The theme is for strings alone. In the first three variations the tune stays nearly unchanged and travels, piano, viola, then cello and bass; the fourth is a storm in D minor; the fifth wanders; an *Allegretto* closes.
-- **Melody**: a tune in regular phrases with playful dotted upbeats. Only at the end does the song’s own rippling accompaniment appear, as if the source had been kept secret.
-- **Harmony**: D major, plain at first. The fifth variation starts in B♭ and passes through remote keys to find its way back. The bass gives the depth that frees the cello to sing.
+The numbers match the ranking above.
 
-### Koussevitzky: Concerto in F♯ minor
+### 1. Bottesini: Concerto No. 2 in B minor
+- **Form**: three movements: a compact sonata-type opening, an *Andante*, and a lively finale. The orchestra stays in the background, as in bel canto opera.
+- **Melody**: vocal melodies in the style of Donizetti and Bellini, placed high in the thumb positions and often in harmonics, with arpeggios linking the phrases.
+- **Harmony**: B minor and D major for the first movement; the *Andante* is in G. Chords are simple, and appoggiaturas supply the emotion.
+
+### 2. Koussevitzky: Concerto in F♯ minor
 - **Form**: three movements played without a break. The last begins with the opening of the first, so that the work reads as one large arch.
 - **Melody**: broad Russian cantilena, near to Tchaikovsky, that uses the upper strings like a cello or a baritone voice.
 - **Harmony**: late Romantic and conservative. The slow movement’s A major gives relief, and dominant sevenths and ninths heighten each climax.
 
-### Miles Davis: “So What” (Paul Chambers, bass)
+### 3. Dittersdorf: Concerto No. 2 in E
+- **Form**: three movements with short orchestral ritornellos. Cadenzas are added by the player.
+- **Melody**: triads, runs and sighing *galant* figures. The slow movement is a simple aria.
+- **Harmony**: E major in today’s solo version, A major for the slow movement. The arpeggios were written for a bass **tuned in thirds and fourths**, where they lie under one hand; modern players need shifts instead.
+
+### 4. Schubert: “Trout” Quintet, fourth movement
+- **Form**: theme and variations on his song “Die Forelle”. The theme is for strings alone. In the first three variations the tune stays nearly unchanged and travels, piano, viola, then cello and bass; the fourth is a storm in D minor; the fifth wanders; an *Allegretto* closes.
+- **Melody**: a tune in regular phrases with playful dotted upbeats. Only at the end does the song’s own rippling accompaniment appear, as if the source had been kept secret.
+- **Harmony**: D major, plain at first. The fifth variation starts in B♭ and passes through remote keys to find its way back. The bass gives the depth that frees the cello to sing.
+
+### 5. Hindemith: Sonata (1949)
+- **Form**: a short *Allegretto*, a scherzo, and a slow finale that includes a free recitative and ends with a light, song-like section.
+- **Melody**: dry, humorous figures with wide intervals. The piano stays high and thin so that the bass can be heard.
+- **Harmony**: tonal centres built from fourths and fifths. Dissonances loosen into plain intervals at phrase endings.
+
+### 6. Miles Davis: “So What” (Paul Chambers, bass)
 - **Form**: thirty-two bars, AABA, each section of eight.
 - **Melody**: the bass asks with a rising phrase, and the horns and piano answer with two chords, “so what”. The usual roles are reversed.
 - **Harmony**: just two modes, **D Dorian** for A and E♭ Dorian for B. The answer chord is made of three fourths with a third on top.
@@ -554,6 +691,11 @@ In order of importance to the player and to the history of the instrument. The o
 @ key=C nobar tempo=80
 [E3A3D4G4B4]h. [D3G3C4F4A4]q
 ^ The two “So What” chords: stacked fourths and a third on top.
+
+### 7. Mingus: “Haitian Fight Song”
+- **Form**: an unaccompanied bass introduction, a riff theme, and solos over twelve-bar **blues** choruses.
+- **Melody**: a stubborn bass riff on which the horns enter one after another in imitation, until the whole band is shouting.
+- **Harmony**: G minor blues, with hardly any chord movement in the riff. Tension comes from density, volume and changes to double time, rather than from harmony.
 
 ## Jazz lineage
 
@@ -643,20 +785,42 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Rodrigo: *Concierto de Aranjuez*, Adagio
+The numbers match the ranking above.
+
+### 1. Bach: Prelude, Fugue and Allegro in E♭, BWV 998 (played in D)
+- **Form**: three movements. The fugue is an unusual **ABA**, with its first part repeated complete after a flowing middle. The *Allegro* is binary.
+- **Melody**: the prelude rolls in calm triplets. The fugue subject is plain and hymnlike, in even steps. The finale is unbroken sixteenth notes.
+- **Harmony**: major throughout, with moves to dominant and relative minor. The prelude halts on an unexpected dissonant chord before its close.
+
+### 2. Rodrigo: *Concierto de Aranjuez*, Adagio
 - **Form**: a dialogue in alternating statements, then two solo cadenzas, the second growing into the full orchestral statement, and a quiet close.
 - **Melody**: a lament like the Andalusian *saeta*, circling round a few notes with sobbing ornaments. The cor anglais sings it first, and the guitar answers with richer decoration.
 - **Harmony**: B minor over strummed, steady chords. Modal turns and added notes darken it; the great climax comes in F♯ minor. The end dissolves upward in B major.
 
-### Sor: Introduction and Variations on a Theme of Mozart, Op. 9
+### 3. Villa-Lobos: Prelude No. 1 in E minor
+- **Form**: ABA.
+- **Melody**: a cello-like song on the lower strings with chords above it, reaching upward by wide leaps to a held note. The middle section imitates the folk *viola* with quick arpeggios.
+- **Harmony**: E minor, then E major in the middle. Chords arise when a fixed hand shape slides along the neck beneath ringing open strings, his personal route to new harmony.
+
+### 4. Britten: *Nocturnal after John Dowland*
+- **Form**: **variations in reverse**: eight character pieces come first (“Musingly”, “Restless”, “Dreaming”…), the last a passacaglia, and only then the theme, Dowland’s song “Come, heavy sleep”.
+- **Melody**: fragments of the song drift by, distorted as in a dream. The passacaglia repeats a falling scale figure against ever wilder replies.
+- **Harmony**: ambiguous, with clashing keys close together. When Dowland’s simple **E major** appears, it feels like finally falling asleep, and it breaks off unfinished.
+
+### 5. Sor: Introduction and Variations on a Theme of Mozart, Op. 9
 - **Form**: slow introduction, theme, five variations and a coda.
 - **Melody**: a simplified version of the bells’ tune “Das klinget so herrlich” from *Die Zauberflöte*. The variations use scales, slurred ornaments, thirds and triplet arpeggios in turn.
 - **Harmony**: the introduction is in E **minor**, so that the theme in E major smiles on arrival. The second variation goes back to the minor. Harmony stays almost wholly tonic and dominant, while figuration does the work.
 
-### Villa-Lobos: Prelude No. 1 in E minor
-- **Form**: ABA.
-- **Melody**: a cello-like song on the lower strings with chords above it, reaching upward by wide leaps to a held note. The middle section imitates the folk *viola* with quick arpeggios.
-- **Harmony**: E minor, then E major in the middle. Chords arise when a fixed hand shape slides along the neck beneath ringing open strings, his personal route to new harmony.
+### 6. Barrios: *La Catedral*
+- **Form**: *Preludio saudade*, *Andante religioso*, *Allegro solemne*. (The prelude was added years after the others.)
+- **Melody**: a high, sad line over arpeggios; then broad chords in dotted rhythm, like an organist playing Bach; finally streams of sixteenth notes, the crowd in the street.
+- **Harmony**: B minor, with chordal suspensions in the *Andante*. The *Allegro* moves by sequences and diminished chords, and returns like a refrain.
+
+### 7. Tárrega: *Recuerdos de la Alhambra*
+- **Form**: two main sections, each repeated, and a coda.
+- **Melody**: a slow melody made continuous by **tremolo**: three fingers repeat each note while the thumb plays the accompaniment. One player sounds like two.
+- **Harmony**: A minor for the first part and A **major** for the second, with a deep pedal A. The coda alternates tonic and minor subdominant, fading like fountains.
 
 ## Beyond the concert hall
 
@@ -753,20 +917,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Ravel: *Introduction and Allegro*
+The numbers match the ranking above.
+
+### 1. Mozart: Concerto for Flute and Harp, K. 299
+- **Form**: concerto-sonata form; an *Andantino* for strings and soloists alone; a gavotte-like *Rondo*. All three have cadenzas for both.
+- **Melody**: generous: theme follows theme. The flute sings, and the harp answers in broken chords and scales written much as for piano.
+- **Harmony**: C major, moving to G. The *Andantino* is in F. The harp of 1778 had single-action pedals, so Mozart stays close to home.
+
+### 2. Ravel: *Introduction and Allegro*
 - **Form**: a short slow introduction that sets out the themes, then a sonata-form Allegro begun by the harp alone. A **cadenza** stands before the recapitulation, as in a concerto.
 - **Melody**: a rising figure in the winds and an answering, falling one in the strings furnish nearly all the material. The introduction’s themes come back at double speed.
 - **Harmony**: G♭ major, a key where many harp strings ring freely with pedals up. Added sixths, sevenths and ninths, arpeggios and glissandi make harmony and colour one thing.
 
-### Debussy: *Danse sacrée* and *Danse profane*
+### 3. Debussy: *Danse sacrée* and *Danse profane*
 - **Form**: two linked dances, each in a loose ABA with returning refrains.
 - **Melody**: the sacred dance moves in solemn, even chords with a pentatonic, archaic outline. The profane is a supple waltz.
 - **Harmony**: the first uses parallel modal chords. The second is in D major with a raised fourth, G♯, a **Lydian** colour, over an ostinato bass.
 
-### Handel: Harp Concerto in B♭, first movement
+### 4. Handel: Harp Concerto in B♭, first movement
 - **Form**: ritornello form in miniature. Harp and strings alternate, the solo passages growing longer.
 - **Melody**: light dotted and repeated figures over two-bar phrases, each often echoed.
 - **Harmony**: B♭ to F, a touch of the relative minor, and home. The following Larghetto in G minor gives the shade.
+
+### 5. Ginastera: Harp Concerto
+- **Form**: fast, slow, and a long solo **cadenza** that explodes into the finale.
+- **Melody**: short, rhythmic cells from Argentine dance, especially the *malambo*. The slow movement is a night scene of fragments.
+- **Harmony**: pentatonic and modal shapes, chords of fourths, and the open strings of the guitar (E–A–D–G–B–E) as a harmony. The clash of 6/8 and 3/4 drives the outer movements.
+
+### 6. Fauré: *Impromptu* in D♭, Op. 86
+- **Form**: a free ABA with contrasting themes, and a brilliant close.
+- **Melody**: a proud chordal theme, then a floating melody over arpeggios. The two are later brought together.
+- **Harmony**: D♭ major, with the enharmonic shifts typical of Fauré. A chord is respelled on the pedals and opens into a new key.
+
+### 7. Britten: Suite for Harp, Op. 83
+- **Form**: five short movements: *Overture*, *Toccata*, *Nocturne*, *Fugue*, and *Hymn* with variations.
+- **Melody**: clear ideas, each from one gesture: majestic chords, running notes, a song over a repeated bass. The *Hymn* is the Welsh tune “St Denio”, for the Welsh harpist Osian Ellis.
+- **Harmony**: centred on C, with simple triads placed in unexpected order.
+
+### 8. Hindemith: Harp Sonata
+- **Form**: moderate, lively, very slow. The last movement follows a poem by Hölty about a dead harper whose harp sounds by itself; the words are printed in the score.
+- **Melody**: the first movement evokes a cathedral square; the second, children at play; the last is a wordless song.
+- **Harmony**: centred on G♭, warm in sound for Hindemith, with fourths and fifths and clear final triads.
 
 ## A graded path
 
@@ -846,20 +1037,42 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Debussy: *Syrinx*
-- **Form**: about thirty-five bars in a free ABA. The opening idea returns lower, then at pitch, and fades.
-- **Melody**: the first gesture winds chromatically round B♭. The middle part is quicker, more **pentatonic**, with grace notes and trills. Silence and breath are part of the line.
-- **Harmony**: with no accompaniment, harmony is only suggested. B♭ and D♭ act as centres and the five-flat signature hints at a key that is never confirmed. The end sinks through a **whole-tone** scale to D♭.
+The numbers match the ranking above.
 
-### Bach: Partita in A minor, Allemande
+### 1. Bach: Partita in A minor, Allemande
 - **Form**: binary, both halves repeated, the first ending in E minor.
 - **Melody**: unbroken sixteenth notes from start to finish. Leaps separate two or three registers, which the ear joins as bass, middle and top.
 - **Harmony**: A minor, clearly outlined by broken chords in circle-of-fifths sequences. The player must show where phrases end although there is no rest. The last arpeggio climbs to a high A, extreme for the time.
 
-### Poulenc: Flute Sonata
+### 2. Mozart: Flute Concerto in G, K. 313
+- **Form**: concerto-sonata form; an *Adagio* with muted strings; a *Rondo* in minuet time. Cadenzas are left to the player.
+- **Melody**: a proud, dotted opening theme, then graceful scales and leaps that change register mid-phrase. The *Adagio* is an aria.
+- **Harmony**: G to D major, with a development through minor keys. The *Adagio* is in D, where flutes replace the oboes in the orchestra.
+
+### 3. Debussy: *Syrinx*
+- **Form**: about thirty-five bars in a free ABA. The opening idea returns lower, then at pitch, and fades.
+- **Melody**: the first gesture winds chromatically round B♭. The middle part is quicker, more **pentatonic**, with grace notes and trills. Silence and breath are part of the line.
+- **Harmony**: with no accompaniment, harmony is only suggested. B♭ and D♭ act as centres and the five-flat signature hints at a key that is never confirmed. The end sinks through a **whole-tone** scale to D♭.
+
+### 4. Prokofiev: Sonata in D, Op. 94
+- **Form**: four movements: a sonata form with repeated exposition, a scherzo, an *Andante* in ABA, and a rondo-like finale.
+- **Melody**: a serene falling theme, a second one in dotted rhythm, and bright scales up to the highest D. The *Andante* has a jazz-tinted middle.
+- **Harmony**: D major with sudden **side-steps** to distant keys and back within a phrase. The slow movement is in F.
+
+### 5. Poulenc: Flute Sonata
 - **Form**: three movements. *Allegro malinconico* is ABA with a contrasting middle, the *Cantilena* one long song, and the *Presto giocoso* recalls the first movement just before the end.
 - **Melody**: the opening tumbles down through a minor arpeggio after a quick flourish. The *Cantilena* is sustained in simple long notes over pulsing chords.
 - **Harmony**: E minor, B♭ minor, A major. Clear keys, spiced with sevenths and ninths and abrupt side-steps between phrases.
+
+### 6. Nielsen and Ibert: the two concertos
+- **Form**: Nielsen writes two movements, the second changing character several times. Ibert has the usual three, ending in a virtuoso *Allegro scherzando*.
+- **Melody**: Nielsen sets the refined flute against a clumsy **bass trombone**, which at last finds the tune. Ibert’s *Andante* is a long, sad melody over muted strings.
+- **Harmony**: Nielsen’s keys compete: the opening is unstable, and E major is won only at the end (**progressive tonality**). Ibert is brilliant and polytonal in the quick movements, and warm D♭ major in the slow one.
+
+### 7. Varèse: *Density 21.5*, and Berio: *Sequenza I*
+- **Form**: both are single unbroken spans that grow from their first few notes. Berio’s original notation gives durations by spacing.
+- **Melody**: Varèse begins with a three-note cell of a half step and a whole step and expands it to tritones and extreme registers. Berio moves so quickly among registers that one flute seems polyphonic.
+- **Harmony**: Varèse’s **tritones** divide the octave and avoid a key. Berio uses the whole chromatic field. Key clicks in the one and multiphonics in the other extend the sound.
 
 ## A graded path
 
@@ -948,20 +1161,52 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Marcello: Concerto in D minor, Adagio
-- **Form**: one continuous melody in two spans over a repeated accompaniment, with a short frame for strings.
-- **Melody**: long notes joined by ornaments. The score has little more than an outline, and Bach’s keyboard version shows how such a line may be decorated.
-- **Harmony**: repeated chords enter one voice at a time, building a dissonance before the solo begins. **Sequences by falling fifths** and suspensions carry the grief forward.
+The numbers match the ranking above.
 
-### Strauss: Oboe Concerto
+### 1. Mozart: Oboe Concerto in C, K. 314
+- **Form**: concerto-sonata form; an *Adagio non troppo*; a rondo. Mozart later arranged it in D for flute.
+- **Melody**: the soloist enters with a run and then holds one high C for four bars while the orchestra plays the theme. The rondo tune resembles an aria in *Die Entführung aus dem Serail*.
+- **Harmony**: C to G; slow movement in F. Harmony is light, and wit lies in the dialogue and in delayed cadences.
+
+### 2. Bach: “Ich will bei meinem Jesu wachen”, *St Matthew Passion*
+- **Form**: a free da capo plan in which the tenor’s watch is answered throughout by a soft choir.
+- **Melody**: the oboe opens with a rising call like that of a night watchman. The voice takes it over, and long melismas depict keeping awake.
+- **Harmony**: C minor. When the choir sings of sins falling asleep, the bass becomes still and the harmony softens to the major.
+
+### 3. Strauss: Oboe Concerto
 - **Form**: three movements without a pause and an extra fast epilogue in 6/8. Two cadenzas act as bridges.
 - **Melody**: the soloist enters after two bars of a murmuring four-note cello figure and spins out a line of more than fifty bars almost without rest. The cello figure links all the movements.
 - **Harmony**: D major, then B♭ for the Andante. Phrases look Mozartian, but they slip without notice into distant keys and are home again by the cadence.
 
-### Poulenc: Oboe Sonata
+### 4. Mozart: Oboe Quartet in F, K. 370
+- **Form**: three movements: a sonata form, a short *Adagio*, and a *Rondeau*.
+- **Melody**: a cheerful, concerto-like oboe line. The *Adagio* is an operatic lament of only thirty-seven bars. In the finale the oboe plays in 4/4 against the strings’ 6/8.
+- **Harmony**: F major; the *Adagio* is in D minor. In the first movement the second key area reuses the first theme in imitation, in Haydn’s manner.
+
+### 5. Britten: *Six Metamorphoses after Ovid*
+- **Form**: six miniatures for oboe alone, each a character: Pan, Phaeton, Niobe, Bacchus, Narcissus, Arethusa.
+- **Melody**: gesture tells the story. Pan pauses freely as on his pipe; Phaeton’s chariot gallops and falls; Narcissus speaks with his **reflection**, quieter and inverted, until the two merge.
+- **Harmony**: each piece outlines a clear centre, such as D for Pan, through its broken chords and repeated notes.
+
+### 6. Schumann: *Three Romances*, Op. 94
+- **Form**: three songs without words, each in ABA.
+- **Melody**: long, vocal phrases with few rests, a real test of breathing. The first muses, the second is simple and heartfelt, and the third hesitates between two tempos.
+- **Harmony**: A minor, A major, A minor. The piano shares the melody, and its inner voices carry the chromatic changes.
+
+### 7. Poulenc: Oboe Sonata
 - **Form**: slow, fast, slow, the reverse of the usual order: *Élégie*, *Scherzo*, *Déploration*.
 - **Melody**: four unaccompanied notes, then a gentle, swaying line. The scherzo has the bite of Prokofiev, to whose memory the work is dedicated. The last movement moves like a chant, in the highest and the lowest registers.
 - **Harmony**: G major shaded by the minor, a brilliant B♭ minor, and a close in modal darkness without consolation.
+
+### 8. Berio: *Sequenza VII*
+- **Form**: time is divided into a grid of thirteen lines and thirteen columns, whose lengths shrink. The piece grows from one note.
+- **Melody**: everything begins with the note **B**, repeated with changing fingerings, so that its colour varies. Other pitches are added gradually until the line leaps across the whole range.
+- **Harmony**: the same B is sustained by a hidden sound source from beginning to end, and each note is heard as near to it or far from it.
+
+### Also: Marcello: Concerto in D minor, Adagio
+- **Form**: one continuous melody in two spans over a repeated accompaniment, with a short frame for strings.
+- **Melody**: long notes joined by ornaments. The score has little more than an outline, and Bach’s keyboard version shows how such a line may be decorated.
+- **Harmony**: repeated chords enter one voice at a time, building a dissonance before the solo begins. **Sequences by falling fifths** and suspensions carry the grief forward.
 
 ## A graded path
 
@@ -1055,20 +1300,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Mozart: Clarinet Concerto in A
+The numbers match the ranking above.
+
+### 1. Mozart: Clarinet Concerto in A
 - **Form**: first movement in concerto-sonata form with no place for a full cadenza; *Adagio* in ABA; *Rondo* in 6/8 with shadowed episodes.
 - **Melody**: the first theme falls gently by a third and is repeated in variation. The soloist leaps from the high register to the lowest and holds a dialogue with itself. The *Adagio* is an eight-bar hymn, each phrase answered by the orchestra.
 - **Harmony**: A major, with turns to A minor and F♯ minor that appear and vanish in a bar. The *Adagio*, in D, uses scarcely more than tonic, subdominant and dominant, and is one of the most moving pages he wrote.
 
-### Brahms: Clarinet Quintet in B minor
+### 2. Brahms: Clarinet Quintet in B minor
 - **Form**: sonata form; an *Adagio* in ABA with a rhapsodic middle; an intermezzo; variations. In the last bars the work’s **opening returns**.
 - **Melody**: two violins circle in thirds and sixths, a figure from which most later themes grow. In the *Adagio*’s middle section the clarinet improvises like a Hungarian band leader.
 - **Harmony**: the first bars could be **D major or B minor**, and the uncertainty colours everything. The *Adagio* is in B major. The end sinks back to B minor, with one loud chord and then a soft one.
 
-### Copland: Clarinet Concerto
+### 3. Mozart: Clarinet Quintet in A, K. 581
+- **Form**: sonata form; *Larghetto* in ABA; a minuet with **two** trios, the first for strings alone; variations as finale.
+- **Melody**: the strings state a quiet chorale and the clarinet answers with an arpeggio. The *Larghetto* is a duet between clarinet and first violin. The variation theme is like a folk tune.
+- **Harmony**: A major, E minor at the second theme’s shadowed repetition, D major for the *Larghetto*. One trio and one variation are in A minor.
+
+### 4. Brahms: Sonata in E♭, Op. 120 No. 2
+- **Form**: three movements: a lyrical sonata form marked *Allegro amabile*, a stormy scherzo, and variations.
+- **Melody**: the first theme flows down and up through the clarinet’s registers as one long thought. The last movement’s theme is square and gentle, and each variation divides it into smaller values.
+- **Harmony**: E♭ major; the scherzo is in E♭ minor with a hymn-like trio in B major. One late variation turns to the minor before the brilliant end.
+
+### 5. Weber: Concerto No. 1 in F minor
+- **Form**: a dramatic first movement, an *Adagio*, and a jaunty *Rondo*.
+- **Melody**: cellos whisper the first theme, and the clarinet enters with a lament. In the *Adagio* it sings with three **horns** as if in a chorale. The finale is comic opera.
+- **Harmony**: F minor, brightened to A♭ and D♭; the *Adagio* is in C major, the *Rondo* in F major. Weber heightens entries by long dominants and silence.
+
+### 6. Debussy: *Première rhapsodie*
+- **Form**: a gradual accumulation: dreamy beginning, themes passing by, and an ever livelier second half to a flashing end.
+- **Melody**: a rising three-note motive starts it. Later comes a teasing, scherzo-like figure. Themes return in new speeds rather than being developed.
+- **Harmony**: the opening floats on F and the main lyrical theme is in G♭ (D♭ also has weight). Whole-tone and parallel ninth chords let keys glide.
+
+### 7. Copland: Clarinet Concerto
 - **Form**: two movements joined by a long **cadenza** that introduces the jazz ideas of the second. The second is a free rondo.
 - **Melody**: a slow waltz of wide, quiet leaps. Later short, syncopated riffs, some from Brazilian popular music.
 - **Harmony**: open, clean tenths and added-note chords around C major. Bitonal clashes sharpen the fast part, and a clarinet glissando lands on C.
+
+### 8. Stravinsky: *Three Pieces*
+- **Form**: three miniatures: slow, free, fast.
+- **Melody**: the first stays in the low register, close to Russian chant. The second, without bar lines, sounds improvised, and falls to soft low notes in the middle. The third jumps with accents out of **ragtime** and tango.
+- **Harmony**: lines circle a few fixed notes, so a centre is felt without chords. The rapid changes of metre replace harmonic tension.
 
 ## A graded path
 
@@ -1149,20 +1421,42 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Mozart: Bassoon Concerto in B♭, K. 191
+The numbers match the ranking above.
+
+### 1. Mozart: Bassoon Concerto in B♭, K. 191
 - **Form**: concerto-sonata form; an *Andante ma adagio* in a short sonata form without development; a *Rondo* in the time of a minuet.
 - **Melody**: the first theme exploits **leaps** of more than an octave and repeated notes, as only a bassoon can do them with such ease. The slow movement’s opening resembles the later “Porgi, amor” of *Figaro*.
 - **Harmony**: B♭ to F and back, with a brief, more minor development. The *Andante* in F has muted strings. All of it is clear, so intonation and phrasing are exposed.
 
-### Weber: Bassoon Concerto in F
+### 2. Stravinsky: *The Rite of Spring*, opening
+- **Form**: an introduction in which one wind instrument after another adds its own layer, until all stop and the bassoon is alone again, a half step lower.
+- **Melody**: a Lithuanian folk melody of only a few notes, ornamented and rhythmically free, returning always to C and A.
+- **Harmony**: the tune suggests **A minor**, but the horn answers with a C♯ and clarinets slide down in parallel fourths. Centres multiply from the second bar.
+
+### 3. Weber: Bassoon Concerto in F
 - **Form**: sonata-type first movement, song-like *Adagio*, *Rondo*.
 - **Melody**: the soloist enters with a dotted, military swagger, then contradicts it with tender lines. In the *Adagio* two horns accompany the bassoon in a trio. The rondo theme is a sly joke that appears each time in a new disguise.
 - **Harmony**: F major, with the *Adagio* in B♭. Chromatic passing notes and diminished sevenths supply theatre, and long dominants prepare each entry.
 
-### Saint-Saëns: Bassoon Sonata in G
+### 4. Vivaldi: Concerto in E minor, RV 484
+- **Form**: fast, slow, fast. The outer movements are in **ritornello** form, and the solos grow freer each time.
+- **Melody**: strings start with a restless, quiet figure. The bassoon leaps between low and high registers, so that one line sounds like a dialogue. The *Andante* is a plain aria.
+- **Harmony**: E minor, moving to G and B minor. Sequences by falling fifths drive the solos.
+
+### 5. Saint-Saëns: Bassoon Sonata in G
 - **Form**: *Allegretto moderato*, *Allegro scherzando*, and an extended *Molto adagio* that breaks into a brief, fast ending.
 - **Melody**: a floating first theme over rippling piano. The scherzo is wry and rhythmic. The *Adagio* sings over a wide range with dotted ornaments.
 - **Harmony**: transparent G major with modal side-glances, E minor for the scherzo. Few notes, all well placed: the economy of a man of eighty-five.
+
+### 6. Telemann: Sonata in F minor
+- **Form**: four movements, slow–fast–slow–fast, the plan of the church sonata: *Triste*, *Allegro*, *Andante*, *Vivace*.
+- **Melody**: the *Triste* sighs in short phrases broken by rests. The fast movements spin motives in sequence between solo and bass.
+- **Harmony**: F minor, a key associated with grief. Diminished sevenths and suspensions mark the *Triste*; quicker movements turn to A♭ major.
+
+### 7. Gubaidulina: Concerto for Bassoon and Low Strings
+- **Form**: five movements, conceived like scenes with a leading actor. Cellos and basses form the hostile or seductive crowd.
+- **Melody**: the bassoon speaks, pleads, laughs and cries out. Glissandos, trills and multiphonics are a vocabulary of the voice.
+- **Harmony**: no key. The dark register of the strings, clusters and sudden consonance create the tension between individual and mass.
 
 ## In the orchestra
 
@@ -1252,17 +1546,29 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Glazunov: Concerto in E♭
+The numbers match the ranking above.
+
+### 1. Glazunov: Concerto in E♭
 - **Form**: one movement with three connected parts: a sonata-like opening, a slow section, and after a cadenza a lively **fugato** finale in triplet rhythm that brings themes back.
 - **Melody**: broad and Russian. The strings announce a theme that the soloist varies, and later ideas are derived from it.
 - **Harmony**: late Romantic, with rich chromatic part-writing for strings. The slow section sinks to a remote flat key; the ending is a firm E♭.
 
-### Coleman Hawkins: “Body and Soul” (1939)
+### 2. Ibert: *Concertino da camera*
+- **Form**: two movements, the second beginning with a *Larghetto*, so that one hears fast–slow–fast. Only eleven instruments accompany.
+- **Melody**: a syncopated, athletic first theme is followed by a long lyrical one. The *Larghetto* opens with the saxophone alone.
+- **Harmony**: bright, with bitonal spice and parallel chords, not far from Ravel and early jazz.
+
+### 3. Coleman Hawkins: “Body and Soul” (1939)
 - **Form**: a short piano introduction and two choruses of an AABA song of thirty-two bars.
 - **Melody**: he paraphrases the tune for a few bars and then leaves it. New lines grow in density, height and volume to a climax near the end of the second chorus.
 - **Harmony**: D♭ major. The **bridge** moves up a half step to D major and then to C before slipping back. Hawkins outlines each chord with arpeggios, adds passing chords and tritone substitutes.
 
-### Coltrane: “Giant Steps”
+### 4. Charlie Parker: “Ko-Ko” (1945)
+- **Form**: a unison and solo introduction, two choruses of alto, a drum solo, and the introduction again. Each chorus has sixty-four bars.
+- **Melody**: there is no theme: the improvisation itself is the piece. Arpeggios, chromatic approaches and shifting accents pour out at about three hundred beats a minute.
+- **Harmony**: the chords of “**Cherokee**”. Its bridge passes through a chain of ii–V progressions, each a whole step lower, starting from a distant key.
+
+### 5. Coltrane: “Giant Steps”
 - **Form**: sixteen bars, repeated as the basis for solos.
 - **Melody**: long notes in large, falling leaps, sequenced exactly.
 - **Harmony**: three keys, **B, G and E♭**, divide the octave into equal major thirds. Each is entered through its own V⁷ or ii–V.
@@ -1270,6 +1576,26 @@ In order of importance to the player and to the history of the instrument. The o
 @ key=C nobar tempo=88
 [B3D#4F#4]h [D4F#4A4C5]h [G3B3D4]h [Bb3D4F4Ab4]h [Eb4G4Bb4]w
 ^ The opening changes: B, D⁷, G, B♭⁷, E♭.
+
+### 5. Coltrane: *A Love Supreme*
+- **Form**: a suite in four parts: “Acknowledgement”, “Resolution”, “Pursuance”, “Psalm”.
+- **Melody**: the four-note bass motive F–A♭–F–B♭ grows into the first part, where the saxophone carries it through **all twelve keys** before voices chant it. “Psalm” declaims a poem without words.
+- **Harmony**: modal, over pedals and stacked fourths. “Pursuance” is a fast minor blues, and “Psalm” rests on a C-minor drone.
+
+### 6. Creston: Saxophone Sonata, Op. 19
+- **Form**: three movements, marked “With vigor”, “With tranquility”, “With gaiety”.
+- **Melody**: energetic, shifting lines with irregular accents; a broad song in 5/4; a light finale of running notes.
+- **Harmony**: tonal but thick with sevenths, ninths and added notes. The slow movement’s chords come close to jazz ballads.
+
+### 7. Denisov: Saxophone Sonata
+- **Form**: three movements: a tense *Allegro*, a free *Lento* mostly for saxophone alone, and a jazz-driven finale.
+- **Melody**: pointed, jagged lines in the first; multiphonics and quarter tones in the second; walking and riff figures in the third.
+- **Harmony**: twelve-tone technique, but his row includes the D–E♭–C–B of **Shostakovich’s** signature. In the finale the serial notes swing.
+
+### 8. Debussy: *Rapsodie*
+- **Form**: one continuous span, slow and then lively, returning to calm. The orchestration was completed by Roger-Ducasse.
+- **Melody**: the saxophone winds a sinuous, oriental-sounding arabesque, and often colours the orchestra instead of leading it.
+- **Harmony**: modal, with Spanish or Moorish touches: augmented seconds, drones, and a habanera-like rhythm.
 
 ## The jazz lineage
 
@@ -1363,20 +1689,42 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Mozart: Concerto No. 4 in E♭, K. 495
+The numbers match the ranking above.
+
+### 1. Mozart: Concerto No. 4 in E♭, K. 495
 - **Form**: concerto-sonata form; a *Romance* in simple rondo form; a hunting **rondo** in 6/8.
 - **Melody**: made largely from notes of the harmonic series, with hand-stopped notes for expression. The finale’s theme repeats notes like a hunting call and gallops up the triad.
 - **Harmony**: E♭ to B♭. The *Romance* is in B♭ with a turn to G minor, and an episode of the finale lies in C minor. The natural horn’s limits keep modulation close to home.
 
-### Strauss: Concerto No. 1 in E♭
+### 2. Brahms: Horn Trio, Op. 40
+- **Form**: a gentle first movement that is not in sonata form, but alternates two ideas (ABABA), alone among his chamber works; scherzo; *Adagio mesto*; hunting finale.
+- **Melody**: the first theme is made for the natural horn’s open notes. Near the end of the *Adagio* a folk-like tune is hinted at, and the finale turns it into its galloping main theme.
+- **Harmony**: E♭ throughout as home, with the *Adagio* in E♭ minor. This movement is thought to mourn his mother.
+
+### 3. Strauss: Concerto No. 1 in E♭
 - **Form**: three movements without a pause. The first avoids full sonata form, and the finale’s theme is a lively version of the opening **fanfare**, which binds the whole.
 - **Melody**: a call in fourths, fifths and triads, answered by a broad song. The *Andante* is one long cantilena over a repeated triplet figure.
 - **Harmony**: Classical in outline, close to Mendelssohn and Schumann. The *Andante* is in A♭ **minor**, and enharmonic notation takes its middle part to E major.
 
-### Brahms: Horn Trio, Op. 40
-- **Form**: a gentle first movement that is not in sonata form, but alternates two ideas (ABABA), alone among his chamber works; scherzo; *Adagio mesto*; hunting finale.
-- **Melody**: the first theme is made for the natural horn’s open notes. Near the end of the *Adagio* a folk-like tune is hinted at, and the finale turns it into its galloping main theme.
-- **Harmony**: E♭ throughout as home, with the *Adagio* in E♭ minor. This movement is thought to mourn his mother.
+### 4. Britten: *Serenade* for tenor, horn and strings
+- **Form**: six English poems on evening and night, framed by a *Prologue* and *Epilogue* for horn alone.
+- **Melody**: the horn echoes, hunts and mourns. In the “Elegy” its line slides by **half steps** from major to minor. In the “Dirge” the tenor repeats one theme high above a fugue.
+- **Harmony**: the frame uses **natural harmonics**, some sounding out of tune to our ears. Tonal chords are clouded by one foreign note, the “worm” in Blake’s rose.
+
+### 5. Strauss: Concerto No. 2 in E♭
+- **Form**: three movements, the first linked to the second, with a light rondo as finale.
+- **Melody**: the horn begins alone with a leaping, rhapsodic arpeggio. The *Andante* is led by the winds. The rondo chatters in 6/8 and ends with all the horns joining.
+- **Harmony**: E♭ major, a relaxed late style with quick, effortless modulations. The *Andante* is in A♭ major.
+
+### 6. Schumann: *Adagio and Allegro*, Op. 70
+- **Form**: two parts: a slow song and a fiery rondo with quieter episodes that recall the *Adagio*.
+- **Melody**: horn and piano exchange phrases in close dialogue. Half steps throughout the *Adagio* show off the new **valves**. The *Allegro* leaps upward in triplets.
+- **Harmony**: A♭ major with rich chromatic suspensions. An episode moves to B major, enharmonically a third away.
+
+### 7. Ligeti: Trio for violin, horn and piano
+- **Form**: four movements: a free ABA, a fast dance, a march, and a *Lamento* in the form of a passacaglia. It is subtitled “Hommage à Brahms”.
+- **Melody**: the violin’s opening is a distorted version of **horn fifths**, a bent memory of Beethoven’s “Les adieux”. The last movement sinks by half steps, a sigh repeated.
+- **Harmony**: tuning systems collide, for natural horn harmonics rub against the tempered piano. Triads appear in odd company. In the second movement the eight beats divide as 3+3+2.
 
 ## In the orchestra
 
@@ -1458,20 +1806,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Haydn: Trumpet Concerto in E♭
+The numbers match the ranking above.
+
+### 1. Haydn: Trumpet Concerto in E♭
 - **Form**: concerto-sonata form; a short *Andante* in ABA; a finale that mixes **sonata and rondo**.
 - **Melody**: the soloist’s theme rises by step, E♭–F–G, in the low register where a natural trumpet has no scale. The very plainness was the sensation. Half-step descents show off the new keys.
 - **Harmony**: E♭ to B♭. The *Andante* is in A♭ and makes a surprising excursion to C♭ major in its middle, impossible on any earlier trumpet. The finale plays with silences and distant harmonies before the end.
 
-### Hindemith: Trumpet Sonata
+### 2. Hummel: Trumpet Concerto in E
+- **Form**: concerto-sonata form; an *Andante*; a glittering *Rondo*.
+- **Melody**: a march-like fanfare opens it, close to Mozart’s “Haffner”. The *Andante* is one long line over triplets, beginning with a held trill. The finale plays with repeated notes and chromatic runs.
+- **Harmony**: E major (often played in E♭), with a sudden shift to C in the first movement. The *Andante* begins in A minor and turns to the major. The rondo quotes a march by Cherubini.
+
+### 3. Bach: *Brandenburg Concerto* No. 2 in F
+- **Form**: ritornello form with four unlike soloists: trumpet, recorder, oboe, violin. The slow movement omits the trumpet, and the finale is a **fugue**.
+- **Melody**: a short, triadic ritornello theme from which every solo grows. The trumpet announces the last movement’s subject alone, high in the *clarino* register.
+- **Harmony**: F major, circling through C, D minor, B♭ and others so that every soloist has the theme in a suitable key. The middle movement is in D minor.
+
+### 4. Armstrong: “West End Blues” (1928)
+- **Form**: free cadenza, five twelve-bar choruses, coda. Trumpet, trombone, a duet of clarinet and wordless voice, piano, then the full band.
+- **Melody**: the cadenza combines arpeggios and blue notes in shifting time. In the last chorus he holds one high B♭ for almost four bars, then releases it in cascading phrases.
+- **Harmony**: a blues in E♭ with added passing chords. The solos state the chords so clearly that one could write them down from the melody alone.
+
+### 5. Hindemith: Trumpet Sonata
 - **Form**: “With strength”, a moderate middle movement with a lively contrast, and *Trauermusik* (funeral music), closed by a chorale.
 - **Melody**: wide, assertive fourths and fifths. At the end the trumpet plays the chorale “Alle Menschen müssen sterben”, “All people must die”, in 1939.
 - **Harmony**: centred on B♭ without ordinary major or minor. Chords built of fourths and fifths sharpen or relax tension, following his own theory.
 
-### Armstrong: “West End Blues” (1928)
-- **Form**: free cadenza, five twelve-bar choruses, coda. Trumpet, trombone, a duet of clarinet and wordless voice, piano, then the full band.
-- **Melody**: the cadenza combines arpeggios and blue notes in shifting time. In the last chorus he holds one high B♭ for almost four bars, then releases it in cascading phrases.
-- **Harmony**: a blues in E♭ with added passing chords. The solos state the chords so clearly that one could write them down from the melody alone.
+### 6. Miles Davis: “Blue in Green”, *Kind of Blue*
+- **Form**: a **ten-bar** circular form without a clear beginning. Players run through it at normal, double and quadruple speed.
+- **Melody**: muted trumpet with long notes, placed on the colourful upper parts of the chords, and silence around them.
+- **Harmony**: minor and major sevenths with ninths, elevenths and altered dominants, circling round D minor and never quite resting. Bill Evans had a large share in it.
+
+### 7. Tomasi and Jolivet: the French concertos
+- **Form**: Tomasi writes three movements, with a long cadenza over snare drum in the first, a *Nocturne*, and a finale. Jolivet’s *Concertino* (1948) is one movement of variations; his Second Concerto (1954) has three.
+- **Melody**: Tomasi varies one fanfare figure, now proud, now seductive with mutes. Jolivet uses incantation, blues inflection, growls and flutter-tongue.
+- **Harmony**: Tomasi: colourful, near to Ravel and film music. Jolivet: harsher, with modal drones and percussion.
+
+### 8. Arutiunian: Trumpet Concerto in A♭
+- **Form**: one movement with a sonata-like outline: a rhapsodic introduction, a quick theme, a lyrical middle, a return, a cadenza and a coda.
+- **Melody**: declamatory calls and ornamental turns taken from the manner of Armenian *ashugh* singers. The slow middle melody is played with mute.
+- **Harmony**: A♭ with lowered second and sixth degrees and augmented seconds, over warm Romantic chords.
 
 ## The jazz lineage
 
@@ -1563,20 +1938,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### David: *Concertino* in E♭
+The numbers match the ranking above.
+
+### 1. David: *Concertino* in E♭
 - **Form**: three linked sections. The outer ones share material, so that the whole resembles one sonata movement with a slow movement in place of the development.
 - **Melody**: a heroic theme of dotted rhythms and triads, a lyrical second idea, and a **funeral march** in the middle.
 - **Harmony**: E♭ major, early Romantic, near to Weber and Mendelssohn. The march is in C minor.
 
-### Hindemith: Trombone Sonata
+### 2. Vaughan Williams: Tuba Concerto
+- **Form**: *Prelude* with cadenza, *Romanza* in ABA, and a quick *Rondo alla tedesca* with a second cadenza.
+- **Melody**: the *Prelude* lumbers in sharp rhythm. The *Romanza* is a true folk-like song, also published for cello or euphonium, and it changed ideas about what a tuba might do.
+- **Harmony**: F minor outer movements with pentatonic and modal shapes; the *Romanza* glows in D major with soft parallel chords.
+
+### 3. Hindemith: Trombone Sonata
 - **Form**: four sections without a break. The first theme returns in the last, and the third is entitled “Swashbuckler’s Song”.
 - **Melody**: bold leaps of fourths and fifths over a busy piano. Trombone and piano rarely share material; they are opponents who come to terms at the end.
 - **Harmony**: centred on F without conventional keys. Quartal chords and hard dissonances settle on open fifths and plain triads at the main joints.
 
-### Vaughan Williams: Tuba Concerto
-- **Form**: *Prelude* with cadenza, *Romanza* in ABA, and a quick *Rondo alla tedesca* with a second cadenza.
-- **Melody**: the *Prelude* lumbers in sharp rhythm. The *Romanza* is a true folk-like song, also published for cello or euphonium, and it changed ideas about what a tuba might do.
-- **Harmony**: F minor outer movements with pentatonic and modal shapes; the *Romanza* glows in D major with soft parallel chords.
+### 3. Hindemith: Tuba Sonata
+- **Form**: *Allegro pesante*, a short scherzo-like *Allegro assai*, and variations with a free recitative in the middle.
+- **Melody**: heavy, wide steps against a rhythmically independent piano, partly in different metres. The finale starts with an all-twelve-note melody.
+- **Harmony**: centred on B♭, with quartal chords and clear endings.
+
+### 4. Mozart: “Tuba mirum”, Requiem
+- **Form**: a chain of solos: trombone, bass, tenor, alto, soprano, and finally the quartet together.
+- **Melody**: the trombone, the last trumpet, calls down and up the B♭ triad. The bass singer imitates it, and then the trombone weaves a flowing line beneath.
+- **Harmony**: B♭ major to F minor and G minor as the text turns to fear; the quartet restores B♭.
+
+### 5. Berio: *Sequenza V*
+- **Form**: two parts. In the first the player gestures outwardly; then he says “**Why?**”, sits, and turns inward. Written in memory of the clown Grock.
+- **Melody**: not a tune but actions: inhaling and exhaling through the instrument, singing while playing, opening and closing the plunger mute as if forming vowels.
+- **Harmony**: singing and playing at once creates intervals and beats. Pitch, noise and speech form one scale.
+
+### 6. Tomasi: Trombone Concerto
+- **Form**: *Andante et Scherzo*, *Nocturne*, *Final (Tambourin)*.
+- **Melody**: a solo call that recurs, smooth lines influenced by Tommy Dorsey, and a finale driven by the Provençal drum.
+- **Harmony**: rich ninth and eleventh chords, blues colouring in the *Nocturne*, and sudden shifts of key for each repetition.
+
+### 7. Wagner and Mahler: two orchestral scenes
+- **Form**: in the “Ride of the Valkyries” one theme is repeated in blocks of growing force. In the first movement of Mahler’s Third the trombone’s long solo is a recitative inside a gigantic march.
+- **Melody**: Wagner builds on a galloping broken triad in 9/8. Mahler’s solo has the tone of a funeral oration, on repeated notes and falling phrases.
+- **Harmony**: Wagner moves from B minor to B major, with augmented triads for the wild cries. Mahler hovers around D minor over drum rolls, while the movement itself ends in F major.
 
 ## A graded path
 
@@ -1657,12 +2059,9 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Varèse: *Ionisation*
-- **Form**: ninety-one bars in connected blocks, often compared to sonata form: a quiet introduction, a main theme, contrasting blocks, a return, and a coda.
-- **Melody**: in place of tune, the snare drum’s crisp **rhythmic theme**, answered by bongos. Sirens draw curves instead of steps.
-- **Harmony**: replaced by layers of **timbre**: skin, wood, metal, noise. Real pitches from piano clusters, bells and glockenspiel are held back until the coda, where they sound like a new world.
+The numbers match the ranking above.
 
-### Bartók: Sonata for Two Pianos and Percussion
+### 1. Bartók: Sonata for Two Pianos and Percussion
 - **Form**: a slow introduction and a large sonata form; a slow movement of **night music** in ABA; a dance-like rondo-sonata. (Claims that he used the golden section here are well known and disputed.)
 - **Melody**: a creeping chromatic figure starts it. The finale’s theme, for xylophone, is a bright folk-like scale.
 - **Harmony**: chromatic darkness moves toward C. The last theme uses the **acoustic scale**, major with raised fourth and lowered seventh, and the work dissolves on a quiet C-major sound over snare and cymbal.
@@ -1671,10 +2070,40 @@ In order of importance to the player and to the history of the instrument. The o
 C5e D5e E5e F#5e G5e A5e Bb5e C6e
 ^ The acoustic scale on C, close to the lower part of the harmonic series.
 
-### Reich: *Drumming*
+### 2. Varèse: *Ionisation*
+- **Form**: ninety-one bars in connected blocks, often compared to sonata form: a quiet introduction, a main theme, contrasting blocks, a return, and a coda.
+- **Melody**: in place of tune, the snare drum’s crisp **rhythmic theme**, answered by bongos. Sirens draw curves instead of steps.
+- **Harmony**: replaced by layers of **timbre**: skin, wood, metal, noise. Real pitches from piano clusters, bells and glockenspiel are held back until the coda, where they sound like a new world.
+
+### 3. Reich: *Drumming*
 - **Form**: four linked parts: tuned drums; marimbas with voices; glockenspiels with whistling and piccolo; all together.
 - **Melody**: one rhythm in twelve-eight for the whole work. Singers imitate **resulting patterns** that listeners may hear among the drums.
 - **Harmony**: a handful of pitches that remain nearly fixed. Change comes from **phasing**, and from building the pattern beat by beat, replacing rests by strokes.
+
+### 4. Xenakis: *Psappha* and *Rebonds*
+- **Form**: blocks of increasing complexity. *Rebonds* has two parts, A and B, playable in either order: A thickens steadily from a few strokes, and B layers a steady pulse and a slow melody.
+- **Melody**: *Psappha* fixes only the rhythm, on a grid, and leaves the choice of instruments to the player. It draws on the metres of the poet **Sappho**.
+- **Harmony**: contrast of skin, wood and metal takes the place of harmony. Accents move between layers, and long silences or single heavy strokes articulate the form.
+
+### 5. Cage: *First Construction (in Metal)*
+- **Form**: **square-root form**: sixteen units of sixteen bars, with small phrases and large sections divided in the same proportion, 4:3:2:3:4. Time, and not key, holds the piece together.
+- **Melody**: short rhythmic motives on bells, thunder sheets, anvils, brake drums and gongs, which recur and combine.
+- **Harmony**: none in the usual sense. A pianist’s assistant slides a metal bar along the strings, so pitch itself bends.
+
+### 6. Stockhausen: *Zyklus*
+- **Form**: a **circle**. The spiral-bound score may be started on any page, read in either direction, and ends where it began. The player stands inside a ring of instruments.
+- **Melody**: groups of strokes, from strictly written to freely chosen. Graphic signs show duration by space and loudness by size.
+- **Harmony**: tension comes from the balance between order and freedom, and from families of timbre that take turns at the front.
+
+### 7. Abe: *Dream of the Cherry Blossoms*
+- **Form**: a free fantasy that grows and fades in a single arc.
+- **Melody**: fragments of the Japanese song “**Sakura**” appear within an even flow of repeated notes, often in one hand while the other sustains a pulse.
+- **Harmony**: the song’s pentatonic scale with half steps. A repeated central note acts as a drone, and four mallets add soft clusters.
+
+### 8. Ravel: *Boléro*
+- **Form**: two melodies of sixteen bars, each played twice in turn, repeated through the whole orchestra. The snare drum’s two-bar pattern sounds from the first bar to nearly the last.
+- **Melody**: the first tune is even and diatonic; the second has jazz-like flattened notes and syncopation. Neither is ever developed.
+- **Harmony**: a C-major bass for some fifteen minutes. Shortly before the end the harmony jumps to **E major** for a few bars, and the effect is overwhelming just because nothing had moved.
 
 ## Drum set
 
@@ -1761,17 +2190,14 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Purcell: “When I am laid in earth”
-- **Form**: a five-bar **ground bass** played eleven times. Above it the voice sings two strains, each repeated, and the strings conclude alone.
-- **Melody**: phrases overlap the joins of the bass, so singer and ground seldom breathe together. “Remember me” is almost bare repeated notes, then rises to the top of the line.
-- **Harmony**: G minor. The bass falls by half steps from tonic to dominant and then cadences. Appoggiaturas on “laid” and “trouble” grind against it.
+The numbers match the ranking above.
 
-### Schubert: “Gretchen am Spinnrade”
-- **Form**: a refrain, “My peace is gone”, returns between freely developing verses, each driving to a higher climax than the last.
-- **Melody**: short, breathless two-bar phrases that begin in the middle register and climb. At the word “kiss” the voice reaches a peak and stops.
-- **Harmony**: D minor over a turning piano figure. The verses rise by step through one key after another as her excitement grows. At the kiss the wheel **halts** on a diminished seventh, and only haltingly starts again. The song ends with the refrain’s first words, unfinished.
+### 1. Schubert: *Winterreise*
+- **Form**: twenty-four songs in two halves. Most are strophic in origin, but altered as the traveller’s mind changes. There is almost no outward story.
+- **Melody**: walking eighth notes run through the cycle from “Gute Nacht” on. Melodies often begin by falling. In the last song, “Der Leiermann”, the voice repeats bare phrases against the hurdy-gurdy.
+- **Harmony**: mostly minor keys. **Major** stands for dream and memory, as in “Der Lindenbaum” and “Frühlingstraum”, and hurts more. “Der Leiermann” never leaves the open-fifth drone on its tonic.
 
-### Schumann: “Im wunderschönen Monat Mai”, *Dichterliebe*
+### 2. Schumann: “Im wunderschönen Monat Mai”, *Dichterliebe*
 - **Form**: two identical verses with piano prelude, interlude and postlude.
 - **Melody**: each line climbs a little in longing. The voice stops on an open note, and the piano goes on.
 - **Harmony**: the piano suggests F♯ minor, the voice cadences in A major, and neither is confirmed. The song ends on an unresolved **C♯⁷**, the dominant seventh of the key we never hear.
@@ -1779,6 +2205,41 @@ In order of importance to the player and to the history of the instrument. The o
 @ key=A nobar tempo=52
 [B3D4F#4]h [C#4E#4G#4B4]h [B3D4F#4]h [C#4E#4G#4B4]w
 ^ The alternation that opens and closes the song (reduced): iv and V⁷ of F♯ minor, without the tonic.
+
+### 3. Mozart: “Dove sono”, *Le nozze di Figaro*
+- **Form**: recitative, then a two-part aria: a slow *Andantino* in ABA whose return is broken off, and a quick *Allegro* of new resolve.
+- **Melody**: an even, noble line in short phrases, shadowed by oboe and bassoon. The *Allegro* rises to high A as the Countess decides to act.
+- **Harmony**: C major. The middle turns to G and touches the minor on her bitter questions. The recitative before it wanders through several keys, like her thoughts.
+
+### 4. Bach: “Erbarme dich”, *St Matthew Passion*
+- **Form**: a modified da capo. A long violin solo opens, frames and accompanies the alto after Peter’s denial.
+- **Melody**: a **siciliano** in 12/8. The upward sixth at the start and the ornaments are like sobs. The voice has a simpler version of the violin’s line, as if unable to sing it all.
+- **Harmony**: B minor over a plucked, steady bass. The bass begins by sinking step by step, an old sign of lament.
+
+### 5. Purcell: “When I am laid in earth”
+- **Form**: a five-bar **ground bass** played eleven times. Above it the voice sings two strains, each repeated, and the strings conclude alone.
+- **Melody**: phrases overlap the joins of the bass, so singer and ground seldom breathe together. “Remember me” is almost bare repeated notes, then rises to the top of the line.
+- **Harmony**: G minor. The bass falls by half steps from tonic to dominant and then cadences. Appoggiaturas on “laid” and “trouble” grind against it.
+
+### 6. Verdi: “Sempre libera” scene, *La traviata*, and Puccini: “Un bel dì”, *Madama Butterfly*
+- **Form**: Verdi keeps the traditional double aria, slow *cantabile* and fast *cabaletta*, but Alfredo’s offstage voice breaks in. Puccini lets a ternary song turn into the acting out of an imagined scene.
+- **Melody**: Violetta’s coloratura is forced gaiety. Butterfly begins on a high, soft note and descends, and that phrase returns at full power.
+- **Harmony**: Verdi goes from F minor and major to a feverish A♭. Puccini stays in **G♭ major**, doubling the voice in octaves and avoiding strong cadences until the end.
+
+### 7. Berg: “Nacht”, *Seven Early Songs*
+- **Form**: ABA with a climax in the middle, when the landscape opens to view.
+- **Melody**: veiled, hovering phrases, then a great rise at “O gib acht!”.
+- **Harmony**: the outer parts use the **whole-tone** scale, so there is no point of rest: mist. The middle breaks into a radiant A major. It shows Debussy, Strauss and Schoenberg meeting.
+
+### 8. Schoenberg: “Nacht”, *Pierrot lunaire*
+- **Form**: a **passacaglia**. The motive of three notes appears in every part at different speeds. All the poems of the cycle have thirteen lines, with the first returning as seventh and last.
+- **Melody**: *Sprechstimme*: the pitch is touched and left at once. Dark moths blot out the sun, sinking to the lowest register.
+- **Harmony**: atonal. The cell E–G–E♭, a rising minor third and a falling major third, gives lines and chords alike.
+
+### Also: Schubert: “Gretchen am Spinnrade”
+- **Form**: a refrain, “My peace is gone”, returns between freely developing verses, each driving to a higher climax than the last.
+- **Melody**: short, breathless two-bar phrases that begin in the middle register and climb. At the word “kiss” the voice reaches a peak and stops.
+- **Harmony**: D minor over a turning piano figure. The verses rise by step through one key after another as her excitement grows. At the kiss the wheel **halts** on a diminished seventh, and only haltingly starts again. The song ends with the refrain’s first words, unfinished.
 
 ## The recital
 
@@ -1865,20 +2326,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Palestrina: *Sicut cervus*
-- **Form**: three **points of imitation**, one for each phrase of the text, overlapping so that the music never stops: “As the hart longs”, “for springs of water”, “so longs my soul”.
-- **Melody**: the first subject rises, leaps, and descends by step, an arch like that of longing itself. All four voices sing it.
-- **Harmony**: modal, resembling major. Dissonance is confined to passing notes and prepared suspensions, and cadences are softened by a voice entering elsewhere.
+The numbers match the ranking above.
 
-### Brahms: *A German Requiem*
+### 1. Bach: “Crucifixus” and “Et resurrexit”, Mass in B minor
+- **Form**: the “Crucifixus” is a **ground bass** heard thirteen times. Without pause follows the “Resurrexit”, a concerto-like chorus with orchestral ritornellos.
+- **Melody**: sighing, separate entries on falling half steps; then a triadic leap upward and flying triplets.
+- **Harmony**: E minor over a chromatic descent. The last statement turns to **G major**, as the body is laid to rest. D major with trumpets then bursts in.
+
+### 2. Handel: “Hallelujah”, *Messiah*
+- **Form**: linked sections, each with its own text and texture: chordal calls, unison, fugato, and rising sustained notes. They are combined at the end.
+- **Melody**: a one-bar rhythm on the word itself, and a broad unison line for “for the Lord God omnipotent reigneth”, which later sounds against it.
+- **Harmony**: D major, the trumpets’ key, with mostly tonic, subdominant and dominant. “King of Kings” climbs step by step over repeated shouts. A silence precedes the final **plagal** cadence.
+
+### 3. Brahms: *A German Requiem*
 - **Form**: seven movements in an **arch**. The first and last both begin with “Blessed”, are in F major and share music at the close. The gentle fourth, “How lovely is thy dwelling place”, stands at the centre, and great fugues end the third and sixth.
 - **Melody**: a motive of a third followed by a step (F–A–B♭) runs through the work. The second movement’s melody is a slow unison march, although it is in triple time.
 - **Harmony**: diatonic, warm, with long **pedal points**. The third movement’s fugue is anchored on a D that never moves for some thirty-six bars.
 
-### Bruckner: *Locus iste*
+### 4. Palestrina: *Sicut cervus*
+- **Form**: three **points of imitation**, one for each phrase of the text, overlapping so that the music never stops: “As the hart longs”, “for springs of water”, “so longs my soul”.
+- **Melody**: the first subject rises, leaps, and descends by step, an arch like that of longing itself. All four voices sing it.
+- **Harmony**: modal, resembling major. Dissonance is confined to passing notes and prepared suspensions, and cadences are softened by a voice entering elsewhere.
+
+### 5. Stravinsky: *Symphony of Psalms*
+- **Form**: three movements without a break: a prayer, a double **fugue**, and a hymn of praise with slow framing sections.
+- **Melody**: the first movement chants on two neighbouring notes, E and F. The fugue has one subject for winds and another for voices. The final “Laudate” circles over a four-note bass ostinato.
+- **Harmony**: a short, dry E-minor chord punctuates the opening. **Octatonic** scales link distant thirds. E♭ and C contend, and the close is a bare, timeless C major.
+
+### 6. Bruckner: *Locus iste*
 - **Form**: ABA with a brief coda, only forty-eight bars.
 - **Melody**: calm triadic phrases for “This place was made by God”. The middle part, “beyond reproach”, has its steps narrowed to half steps.
 - **Harmony**: C major, plain and Mozartian, against a **chromatic** middle without the basses. A full bar of silence before the final words is as expressive as any chord.
+
+### 7. Tallis: *Spem in alium*
+- **Form**: forty independent parts in eight choirs of five. Voices enter one by one and pass the music round the circle, choirs answer each other, and at a few great moments **all forty** sing together.
+- **Melody**: simple motives, mainly stepwise, since the splendour lies in the mass. At the word “respice” (“look upon”) all enter at once after a silence.
+- **Harmony**: slow-changing chords in a mode close to G major, with false relations of the English kind. After the silence the harmony shifts unexpectedly.
+
+### 8. Hogan: “Elijah Rock”, and Dawson: “Ezekiel Saw de Wheel”
+- **Form**: refrain and verses, growing by layers toward the end.
+- **Melody**: **call and response**, blue notes and syncopation. Dawson represents the wheels by repeated syllables turning in the lower voices.
+- **Harmony**: minor-pentatonic tunes over ostinatos. Hogan stacks the parts into thick chords; Dawson moves his “wheel” through different keys and voices.
 
 ## Living traditions
 
@@ -1974,20 +2462,47 @@ In order of importance to the player and to the history of the instrument. The o
 
 ## Analysis: form, melody and harmony
 
-### Holst: First Suite in E♭
+The numbers match the ranking above.
+
+### 1. Holst: First Suite in E♭
 - **Form**: *Chaconne*, *Intermezzo*, *March*. The chaconne repeats an eight-bar theme about fifteen times, moving it from the bass to the top and through every section. The march ends by combining its two tunes.
 - **Melody**: the theme starts E♭–F–C. The Intermezzo and March take their tunes from this shape, and the March’s first theme **inverts** it.
 - **Harmony**: E♭ major. In the middle of the chaconne the inverted theme brings a hushed C minor. A long dominant pedal prepares the broad ending.
 
-### Mozart: *Gran Partita*, Adagio
+### 2. Grainger: *Lincolnshire Posy*
+- **Form**: six short settings, each repeating its tune with new scoring, as a singer varies each verse.
+- **Melody**: real folk songs, with their irregular bars kept. “Rufford Park Poachers” is a canon in shifting metres; in “Lord Melbourne” the conductor gives free, unmeasured beats.
+- **Harmony**: modal tunes against chromatic, sometimes harsh chords and sliding inner parts. Harmony comments on the story instead of supporting it politely.
+
+### 3. Mozart: *Gran Partita*, Adagio
 - **Form**: a compact ternary form.
 - **Melody**: over a gently pulsing accompaniment the oboe enters on one long, high note. Clarinet and basset horn take the line from it in turn, so that three singers share one breath.
 - **Harmony**: E♭ major. Bass arpeggios and off-beat chords do not cease, while the harmony changes slowly. The middle turns through the minor before the calm returns.
 
-### Grainger: *Lincolnshire Posy*
-- **Form**: six short settings, each repeating its tune with new scoring, as a singer varies each verse.
-- **Melody**: real folk songs, with their irregular bars kept. “Rufford Park Poachers” is a canon in shifting metres; in “Lord Melbourne” the conductor gives free, unmeasured beats.
-- **Harmony**: modal tunes against chromatic, sometimes harsh chords and sliding inner parts. Harmony comments on the story instead of supporting it politely.
+### 4. Hindemith: Symphony in B♭ for Concert Band
+- **Form**: three movements: sonata-like with a contrapuntal recapitulation; a slow duet joined to a quick section, both then combined; and a double **fugue**.
+- **Melody**: cornets and trumpets announce a wide, muscular theme. An alto saxophone and a cornet share the slow movement. In the finale the first movement’s theme returns over the two fugue subjects.
+- **Harmony**: B♭ as centre, with dissonance graded by his own theory, and a brilliant major chord to end.
+
+### 5. Husa: *Music for Prague 1968*
+- **Form**: four movements: *Introduction and Fanfare*, *Aria*, *Interlude* for percussion alone, and *Toccata and Chorale*.
+- **Melody**: a fifteenth-century **Hussite war song**, hinted at by timpani at the beginning, is proclaimed in unison at the end. A piccolo solo stands for a bird, the symbol of freedom.
+- **Harmony**: twelve-tone lines, clusters and quarter tones, set against the bare unison of the hymn. The song is left incomplete, like the hope it carries.
+
+### 6. Stravinsky: *Symphonies of Wind Instruments*
+- **Form**: **blocks** of different material and tempo, cut and interleaved without transitions. The tempos are related by simple ratios.
+- **Melody**: bell-like calls, folk-like fragments for flutes and for bassoons, and a chorale that is announced in pieces and then takes over. It was written in memory of Debussy.
+- **Harmony**: each block keeps its own fixed harmony. The final chorale moves through dense, widely spaced chords and comes to rest above C.
+
+### 7. Schwantner: *…and the mountains rising nowhere*
+- **Form**: one continuous movement, a sequence of sound pictures suggested by a poem of Carol Adler.
+- **Melody**: little melody in the normal sense. Amplified piano figures, bursts from a large percussion group, and players who also whistle, sing, and stroke **tuned glasses**.
+- **Harmony**: resonance is the harmony: struck chords are caught and prolonged by winds and glass. Bright, open sonorities return as landmarks.
+
+### 8. Sousa: “The Stars and Stripes Forever”
+- **Form**: the American march plan: short introduction, two repeated strains, **trio** in a new key, a stormy “dogfight” interlude, and the trio again, louder each time.
+- **Melody**: crisp, syncopated opening strains, and then a broad singing tune. In its repetitions the piccolos add a famous **countermelody**, and at last the low brass another.
+- **Harmony**: E♭ major, with the trio in A♭, the subdominant, where it stays. The interlude builds tension by chromatic descents and dominant chords.
 
 ## Three to know well
 
