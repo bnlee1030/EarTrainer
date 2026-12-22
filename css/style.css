@@ -353,3 +353,4 @@ a.xref { text-decoration: underline; text-underline-offset: 3px; text-decoration
 .toc-entry { padding-bottom: 2px; }
 .toc-lesson { display: block; padding-left: 3.3em; font-size: 13px; font-style: italic; color: var(--ink-2); margin: -4px 0 6px; }
 @media (max-width: 440px) { .tabbar a { font-size: 12.5px; letter-spacing: .04em; padding-left: 2px; padding-right: 2px; } }
+.center-link { text-align: center; padding-left: 0; font-size: 15px; margin-top: 10px; }

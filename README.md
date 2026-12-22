@@ -42,6 +42,24 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 - Movable-do solfège, conducting and a sight-singing routine (after Krueger)
 - Voicing, intonation (equal temperament vs just intonation) and musical form
 
+**Jazz**
+
+- **Jazz Theory**, a nine-chapter course in the Lessons section. Examples play with a bass line, and with swing where it fits.
+  1. Chord symbols and extensions
+  2. The ii–V–I and guide tones
+  3. Voicings: shell, rootless A/B, drop 2, quartal
+  4. Chord–scale theory, including the melodic-minor modes
+  5. Tritone subs, secondary dominants, backdoor and passing diminished chords
+  6. The blues
+  7. Forms, turnarounds and rhythm changes
+  8. Swing and comping
+  9. Improvisation basics: guide-tone lines, enclosures and the bebop scale
+- **Jazz Harmony**, an ear-training study with four modes:
+  - Name jazz chord qualities, played as rootless voicings over the bass.
+  - Tell major from minor ii–V–Is, and spot the tritone sub, the backdoor and the deceptive ii–V.
+  - Name the turnaround.
+  - Hear swung vs straight eighths.
+
 **Also included**
 - Adaptive practice: items you miss come up more often.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.

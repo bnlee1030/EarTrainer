@@ -27,6 +27,8 @@ import voicing from './exercises/voicing.js';
 import form from './exercises/form.js';
 import intonation from './exercises/intonation.js';
 import errors from './exercises/errors.js';
+import jazz from './exercises/jazz.js';
+import { JAZZ } from './lessons-jazz.js';
 
 // Order = numbering in the table of contents.
 const PARTS = [
@@ -37,6 +39,7 @@ const PARTS = [
   ['Intervals, Chords & Scales', [intervals, chords, voicing, scales]],
   ['Rhythm, Form & Style', [rhythmtap, form]],
   ['Pitch & Intonation', [notenames, pitchdiff, intonation]],
+  ['Jazz', [jazz]],
 ];
 const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
@@ -101,6 +104,7 @@ function renderHome() {
     sec.append(toc);
     app.append(sec);
   }
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/jazz-symbols' }, `Jazz Theory — ${JAZZ.length} chapters, from chord symbols to improvisation ›`)));
   app.append(h('p', { class: 'caption center', style: { marginTop: '22px' } }, 'Figures at the right show your recent accuracy in each study.'));
 }
 
@@ -137,6 +141,7 @@ function itemLabel(exId, key) {
   if (exId === 'harmonize') return chordLabel(key);
   if (exId === 'intonation') return `Degree ${DEGREE_NUM[Number(b)]}`;
   if (exId === 'voicing' || exId === 'form') return b ? `${{ top: 'Top note', bass: 'Bass note', t: 'Tension', meter: 'Meter', form: 'Form', mode: 'Mode' }[a] || a}: ${b}` : key;
+  if (exId === 'jazz') return { q: 'Chord', c: 'Cadence', t: 'Turnaround', s: 'Feel' }[a] + ': ' + b;
   if (exId === 'errors') return key === 'pitch' ? 'Pitch mistakes' : 'Pitch & rhythm mistakes';
   if (exId === 'singing' && a === 'root') return `Chord root ${chordLabel(String(key).split(':')[2])}`;
   if (exId === 'progressive') {
@@ -211,7 +216,21 @@ function renderSettings() {
   app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano (CC-BY 3.0).'));
 }
 
+function renderJazzChapter(ci) {
+  const c = JAZZ[ci];
+  pageno.textContent = 'J' + (ci + 1);
+  backBtn.hidden = false;
+  app.append(titleBlock(`Jazz Theory · ${ROMAN[ci]}.`, c.title, c.subtitle, h('a', { href: '#/learn/jazz' }, 'All jazz chapters ›')));
+  app.append(renderLesson(h('div', { class: 'lesson' }), c.blocks));
+  const nav = h('div', { class: 'lesson-nav' });
+  nav.append(ci > 0 ? h('a', { href: '#/learn/' + JAZZ[ci - 1].id }, `‹ ${ROMAN[ci - 1]}. ${JAZZ[ci - 1].title}`) : h('span'));
+  nav.append(ci < JAZZ.length - 1 ? h('a', { href: '#/learn/' + JAZZ[ci + 1].id }, `${ROMAN[ci + 1]}. ${JAZZ[ci + 1].title} ›`) : h('a', { href: '#/ex/jazz' }, 'Practise jazz harmony ›'));
+  app.append(nav);
+}
+
 function renderLessonPage(id) {
+  const ci = JAZZ.findIndex((c) => c.id === id);
+  if (ci >= 0) { renderJazzChapter(ci); return; }
   const ex = byId[id];
   const lesson = LESSONS[id];
   if (!ex || !lesson) { location.hash = '#/learn'; return; }
@@ -243,6 +262,15 @@ function renderLessonIndex() {
     sec.append(toc);
     app.append(sec);
   }
+  app.append(jazzToc());
+}
+
+function jazzToc() {
+  const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, 'Jazz Theory'));
+  const toc = h('div', { class: 'toc' });
+  JAZZ.forEach((c, i) => toc.append(h('a', { href: '#/learn/' + c.id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, ROMAN[i] + '.'), h('span', { class: 'toc-title' }, c.title), h('span', { class: 'toc-dots' }), h('span', { class: 'toc-pct' }, '')), h('div', { class: 'toc-desc' }, c.subtitle))));
+  sec.append(toc);
+  return sec;
 }
 
 function renderTools() {
