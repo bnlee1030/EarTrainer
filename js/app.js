@@ -29,6 +29,9 @@ import intonation from './exercises/intonation.js';
 import errors from './exercises/errors.js';
 import jazz from './exercises/jazz.js';
 import { JAZZ } from './lessons-jazz.js';
+import histreview from './exercises/histreview.js';
+import { HISTORY, HISTORY_UNITS } from './history.js';
+import { renderCurriculum } from './curriculum-page.js';
 
 // Order = numbering in the table of contents.
 const PARTS = [
@@ -40,6 +43,7 @@ const PARTS = [
   ['Rhythm, Form & Style', [rhythmtap, form]],
   ['Pitch & Intonation', [notenames, pitchdiff, intonation]],
   ['Jazz', [jazz]],
+  ['Music History', [histreview]],
 ];
 const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
@@ -104,7 +108,10 @@ function renderHome() {
     sec.append(toc);
     app.append(sec);
   }
+  app.append(h('div', { class: 'contents-h', style: { marginTop: '30px' } }, 'Readings'));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/history' }, `Music History — ${HISTORY.length} chapters, from chant to the present ›`)));
   app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/jazz-symbols' }, `Jazz Theory — ${JAZZ.length} chapters, from chord symbols to improvisation ›`)));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — the whole app as a four-year degree ›')));
   app.append(h('p', { class: 'caption center', style: { marginTop: '22px' } }, 'Figures at the right show your recent accuracy in each study.'));
 }
 
@@ -142,6 +149,7 @@ function itemLabel(exId, key) {
   if (exId === 'intonation') return `Degree ${DEGREE_NUM[Number(b)]}`;
   if (exId === 'voicing' || exId === 'form') return b ? `${{ top: 'Top note', bass: 'Bass note', t: 'Tension', meter: 'Meter', form: 'Form', mode: 'Mode' }[a] || a}: ${b}` : key;
   if (exId === 'jazz') return { q: 'Chord', c: 'Cadence', t: 'Turnaround', s: 'Feel' }[a] + ': ' + b;
+  if (exId === 'histreview') { const c = HISTORY.find((x) => x.id === a); return c ? `${c.title}, question ${Number(b) + 1}` : key; }
   if (exId === 'errors') return key === 'pitch' ? 'Pitch mistakes' : 'Pitch & rhythm mistakes';
   if (exId === 'singing' && a === 'root') return `Chord root ${chordLabel(String(key).split(':')[2])}`;
   if (exId === 'progressive') {
@@ -228,7 +236,49 @@ function renderJazzChapter(ci) {
   app.append(nav);
 }
 
+function renderHistoryChapter(ci) {
+  const c = HISTORY[ci];
+  pageno.textContent = 'H' + (ci + 1);
+  backBtn.hidden = false;
+  const unit = HISTORY_UNITS.find(([, ids]) => ids.includes(c.id))[0];
+  app.append(titleBlock(`Music History · ${ROMAN[ci]}.`, c.title, c.subtitle, h('a', { href: '#/learn/history' }, 'All history chapters ›')));
+  app.append(h('p', { class: 'era' }, `${unit} — ${c.era}`));
+  app.append(renderLesson(h('div', { class: 'lesson' }), c.blocks));
+  const nav = h('div', { class: 'lesson-nav' });
+  nav.append(ci > 0 ? h('a', { href: '#/learn/' + HISTORY[ci - 1].id }, `‹ ${ROMAN[ci - 1]}. ${HISTORY[ci - 1].title}`) : h('span'));
+  nav.append(ci < HISTORY.length - 1 ? h('a', { href: '#/learn/' + HISTORY[ci + 1].id }, `${ROMAN[ci + 1]}. ${HISTORY[ci + 1].title} ›`) : h('a', { href: '#/ex/histreview' }, 'Review all history ›'));
+  app.append(nav);
+}
+
+function historyToc() {
+  const wrap = h('div');
+  for (const [unit, ids] of HISTORY_UNITS) {
+    const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, unit));
+    const toc = h('div', { class: 'toc' });
+    ids.forEach((id) => {
+      const i = HISTORY.findIndex((c) => c.id === id);
+      const c = HISTORY[i];
+      toc.append(h('a', { href: '#/learn/' + id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, ROMAN[i] + '.'), h('span', { class: 'toc-title' }, c.title), h('span', { class: 'toc-dots' }), h('span', { class: 'toc-pct' }, '')), h('div', { class: 'toc-desc' }, `${c.era} · ${c.subtitle}`)));
+    });
+    sec.append(toc);
+    wrap.append(sec);
+  }
+  return wrap;
+}
+
+function renderHistoryIndex() {
+  pageno.textContent = 'H';
+  backBtn.hidden = false;
+  app.append(titleBlock('', 'Music History', 'a survey from antiquity to the present, with listening lists'));
+  app.append(h('p', { class: 'lesson-nudge' }, 'Each chapter ends with self-check questions; ', h('a', { href: '#/ex/histreview' }, 'History Review'), ' drills them all with spaced repetition.'));
+  app.append(historyToc());
+}
+
 function renderLessonPage(id) {
+  if (id === 'history') { renderHistoryIndex(); return; }
+  if (id === 'curriculum') { pageno.textContent = 'C'; backBtn.hidden = false; renderCurriculum(app, { titleBlock, EXERCISES, ROMAN }); return; }
+  const hi = HISTORY.findIndex((c) => c.id === id);
+  if (hi >= 0) { renderHistoryChapter(hi); return; }
   const ci = JAZZ.findIndex((c) => c.id === id);
   if (ci >= 0) { renderJazzChapter(ci); return; }
   const ex = byId[id];
@@ -263,6 +313,9 @@ function renderLessonIndex() {
     app.append(sec);
   }
   app.append(jazzToc());
+  app.append(h('div', { class: 'contents-h', style: { marginTop: '34px' } }, 'Music History'));
+  app.append(historyToc());
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — a four-year plan through all of this ›')));
 }
 
 function jazzToc() {

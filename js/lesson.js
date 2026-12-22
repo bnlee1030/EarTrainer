@@ -87,6 +87,7 @@ export function markup(text) {
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
     .replace(/\*(.+?)\*/g, '<i>$1</i>')
     .replace(/\{(r?[whqes]\.?|sharp|flat|natural|gclef|fclef)\}/g, (m0, g) => (GLYPH[g] ? `<span class="mglyph inl${g.startsWith('r') ? ' rest' : ''}">${GLYPH[g]}</span>` : m0))
+    .replace(/\[\[ex:([a-z0-9-]+)\|([^\]]+)\]\]/g, '<a class="xref" href="#/ex/$1">$2</a>')
     .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, '<a class="xref" href="#/learn/$1">$2</a>');
 }
 
@@ -115,6 +116,20 @@ export function renderLesson(root, blocks) {
           h('button', { class: 'btn play-btn', onclick: () => playExample(measures, { bpm: mu.tempo || 80, arpeggiate: mu.arpeggiate, countIn: mu.countIn ? mu.meter : null, swing: mu.swing, bass: mu.bass }) }, '▸ Listen'),
           mu.caption ? h('span', { html: ' ' + markup(mu.caption) }) : null));
       root.append(fig);
+    } else if (b.quiz) {
+      const box = h('section', { class: 'lesson-quiz' }, h('div', { class: 'quiz-h' }, 'Check your understanding'));
+      b.quiz.forEach((item, qi) => {
+        const fb = h('p', { class: 'quiz-fb' });
+        const opts = h('div', { class: 'quiz-opts' });
+        item.o.forEach((opt, oi) => opts.append(h('button', { class: 'quiz-opt', onclick: (ev) => {
+          const ok = oi === item.a;
+          opts.querySelectorAll('.quiz-opt').forEach((x, k) => { x.disabled = true; if (k === item.a) x.classList.add('right'); });
+          if (!ok) ev.currentTarget.classList.add('wrong');
+          fb.innerHTML = (ok ? '<b>Right.</b> ' : '<b>Not quite.</b> ') + markup(item.why || '');
+        } }, h('span', { html: markup(opt) }))));
+        box.append(h('div', { class: 'quiz-q' }, h('p', { html: `<b>${qi + 1}.</b> ` + markup(item.q) }), opts, fb));
+      });
+      root.append(box);
     } else if (b.practice) {
       root.append(h('p', { class: 'lesson-practice' }, h('a', { class: 'btn primary', href: '#/ex/' + b.practice }, b.label || 'Practise now')));
     }

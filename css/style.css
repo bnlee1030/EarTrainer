@@ -354,3 +354,20 @@ a.xref { text-decoration: underline; text-underline-offset: 3px; text-decoration
 .toc-lesson { display: block; padding-left: 3.3em; font-size: 13px; font-style: italic; color: var(--ink-2); margin: -4px 0 6px; }
 @media (max-width: 440px) { .tabbar a { font-size: 12.5px; letter-spacing: .04em; padding-left: 2px; padding-right: 2px; } }
 .center-link { text-align: center; padding-left: 0; font-size: 15px; margin-top: 10px; }
+.lesson-quiz { border: 1.5px solid var(--ink); padding: 12px 14px 4px; margin: 24px 0; }
+.quiz-h { font-variant: small-caps; letter-spacing: .14em; font-weight: 700; text-align: center; margin-bottom: 8px; }
+.quiz-q { margin-bottom: 14px; }
+.quiz-q > p { margin: 0 0 6px; }
+.quiz-opts { display: flex; flex-direction: column; gap: 5px; }
+.quiz-opt { text-align: left; border: 1px solid var(--faint); background: var(--paper); padding: 6px 10px; cursor: pointer; font-size: 15.5px; }
+.quiz-opt:hover:not(:disabled) { border-color: var(--ink); }
+.quiz-opt.right { border: 1.5px solid var(--ink); background: var(--paper-2); font-weight: 700; }
+.quiz-opt.wrong { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.quiz-opt:disabled { cursor: default; }
+.quiz-fb { font-style: italic; font-size: 15px; margin: 6px 0 0; min-height: 0; }
+.era { text-align: center; font-style: italic; color: var(--ink-2); margin: -10px 0 14px; }
+.hist-q { text-align: center; }
+.hist-q-text { font-size: 20px; font-weight: 700; line-height: 1.35; margin: 4px 0 0; }
+.choices .choice { min-height: 48px; }
+.lesson-table.plan th { font-variant: small-caps; letter-spacing: .1em; font-size: 15px; }
+.lesson-table.plan .plan-k { width: 7.5em; font-weight: 700; white-space: nowrap; }

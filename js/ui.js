@@ -183,6 +183,7 @@ export function runQuiz(root, def, s) {
     feedbackEl.textContent = ''; feedbackEl.className = 'feedback';
     nextBtn.textContent = 'Skip';
     renderChoices(); renderSlots();
+    replayBtn.style.display = q.noReplay ? 'none' : '';
     (q.start || q.play)();
   }
 

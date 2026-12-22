@@ -60,6 +60,22 @@ Every study has a lesson: an illustrated reading page with engraved examples you
   - Name the turnaround.
   - Hear swung vs straight eighths.
 
+**Music history**
+
+A 20-chapter survey at the level of an undergraduate music-history sequence, grouped by era. It runs through:
+- Antiquity and chant
+- Medieval polyphony and the ars nova
+- Three Renaissance chapters and three Baroque chapters
+- The Classical era and Beethoven
+- Romanticism and nineteenth-century opera
+- Modernism, between the wars, and music since 1945
+- Jazz and American vernacular music
+- Musics of the world (an introduction to ethnomusicology)
+
+Each chapter has context, key genres and composers, engraved illustrations of the defining techniques, a listening list (about 150 works in all) and self-check questions. **History Review** drills all 98 questions with spaced repetition.
+
+**Course of Study** lays out the whole app as a four-year degree plan, term by term, across theory, aural skills, sight singing and history.
+
 **Also included**
 - Adaptive practice: items you miss come up more often.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.
