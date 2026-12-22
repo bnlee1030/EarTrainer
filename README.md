@@ -50,16 +50,17 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 
 ## Courses
 
-Twenty-one courses, 255 chapters and about 155,000 words of reading, with 370 engraved examples you can play. Every chapter ends with a self-check and an assignment.
+Twenty-three courses, 289 chapters and about 175,000 words of reading, with 390 engraved examples you can play. Every chapter ends with a self-check and an assignment.
 
 | Group | Courses |
 |---|---|
 | Music History | I: antiquity to 1600 · II: 1600 to 1800 · III: the nineteenth century · IV: 1890 to the present · American music and jazz · Musics of the world |
 | Composers | 109 biographies in seven sets: medieval & Renaissance · Baroque · Classical · Romantic · 1890 to 1945 · since 1945 · jazz, stage & screen |
+| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: core works, studies, excerpts and a graded path |
 | Music Theory | I: diatonic harmony · II: chromatic harmony · III: counterpoint · IV: form and analysis · V: post-tonal theory · Jazz theory |
 | Musicianship | Orchestration · Applied musicianship (acoustics, keyboard skills, conducting, performance practice, composition, research, practice, teaching, technology, career) |
 
-- **Composers** stand in order of importance within each period (a judgement, following common surveys). One page lists all of them, by importance, by birth or A to Z, with a search box. Each has a life, style, key works, listening list, questions and an assignment, and links to and from the history chapters. They are electives, outside the four-year plan.
+- **Composers** stand in order of importance within each period (a judgement, following common surveys). One page lists all of them, by importance, by birth or A to Z, with a search box. Each has a life, style, key works, listening list, questions and an assignment, and links to and from the history chapters. The composer, genre and repertoire courses are electives, outside the four-year plan.
 - **Course Review** turns the questions and glossary terms of the chapters you've read into cards on a spaced schedule: a miss comes back in ten minutes, a success after 1, 3, 7, 16, 35 and then 90 days.
 - **Examinations**: 40 questions drawn from the whole course. 70% passes, and your best result goes on a transcript.
 - **Course of Study** lays everything out as a four-year plan, term by term, with the reading, the exams and the ear-training level to reach.

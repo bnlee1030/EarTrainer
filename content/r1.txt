@@ -1,0 +1,1291 @@
+# r-piano
+
+## The instrument and its history
+
+**Bartolomeo Cristofori** of Florence built the first pianos around 1700: hammers strike the strings and fall away, so that touch controls loudness. Viennese instruments of Mozart’s time were light and clear. The iron frame, crossed strings and double escapement of the 19th century produced today’s range of eighty-eight keys and enormous power. Music makes more sense when you know which piano it was written for.
+
+## Core repertoire
+
+| Period | Works to know |
+| Baroque (written for harpsichord or clavichord) | Bach *Well-Tempered Clavier*, Partitas; Scarlatti sonatas |
+| Classical | sonatas of Haydn, Mozart, Beethoven |
+| Early Romantic | Schubert sonatas and impromptus, Chopin, Schumann, Liszt |
+| Late Romantic | Brahms, Musorgsky *Pictures*, Rachmaninoff preludes, Albéniz *Iberia* |
+| Modern | Debussy, Ravel, Prokofiev, Bartók, Schoenberg Op. 11, 19 and 25 |
+| Since 1945 | Messiaen *Vingt regards*, Cage *Sonatas and Interludes*, Ligeti Études |
+| Concertos | Mozart K. 466, Beethoven Nos. 3–5, Chopin, Schumann, Brahms, Tchaikovsky, Ravel, Prokofiev No. 3 |
+
+## A graded path
+
+- **Beginning**: *Notebook for Anna Magdalena Bach*, Bartók *For Children*, Schumann *Album for the Young*, Kabalevsky.
+- **Intermediate**: Bach Two-Part Inventions, Clementi sonatinas, easier Chopin waltzes and preludes, Grieg *Lyric Pieces*.
+- **Early advanced**: Bach Three-Part Sinfonias and preludes and fugues, Mozart and Haydn sonatas, Beethoven Op. 14, Debussy *Children’s Corner*.
+- **Advanced**: Beethoven Op. 53 onward, Chopin études and ballades, Ravel.
+
+**Studies**: Czerny, Cramer, Chopin Op. 10 and 25, Debussy, Ligeti.
+
+@ nobar tempo=100
+E5e D#5e E5e D#5e E5e B4e Dn5e C5e A4q
+^ Beethoven, “Für Elise”.
+
+## A typical recital
+
+A balanced programme often moves through three or four styles: a Bach work, a Classical sonata, a large Romantic piece, something from the last hundred years. Consider key relations and energy between the works, and include voices outside the usual list: [[c-hensel|Hensel]], [[c-schumann-clara|Clara Schumann]], [[c-price|Price]], Chaminade, Margaret Bonds, Nikolai Kapustin.
+
+## Great pianists on record
+
+Artur Schnabel (Beethoven), Alfred Cortot and Arthur Rubinstein (Chopin), Vladimir Horowitz, Sviatoslav Richter, Glenn Gould (Bach), Martha Argerich, Alicia de Larrocha (Spanish music), Mitsuko Uchida, András Schiff.
+
+L Bach, Prelude and Fugue in C, Book I | 1722 | two ideas of order
+L Beethoven, Sonata Op. 109 | 1820 | variations as farewell
+L Chopin, Ballade No. 4 | 1842 | counterpoint in a story
+L Albéniz, *Iberia* | 1905–08 | the piano as guitar and dance
+L Ligeti, “Automne à Varsovie” | 1985 | layered tempos
+
+T double escapement :: Érard’s mechanism allowing a key to repeat before it has fully risen
+
+? Who built the first pianos?
++ Cristofori
+- Steinway
+- Broadwood
+- Silbermann’s son
+? Which is a suitable early step before Bach’s fugues?
++ The Two-Part Inventions
+- Ravel’s “Scarbo”
+- Chopin’s Études
+- Ligeti’s Études
+? The iron frame chiefly allowed…
++ greater string tension and power
+- quarter tones
+- silent practice
+- fewer keys
+
+% Plan a sixty-minute recital at your own future level. Justify order, keys, contrast and one unfamiliar work.
+
+# r-organ
+
+## Two ancestors of the keyboard
+
+The **harpsichord** plucks its strings; touch does not change loudness, so expression comes from timing, articulation and ornament. The **clavichord** strikes very softly and permits shading. The **organ** sustains as long as a key is held, and changes its character by **stops**, ranks of pipes at different pitches. Eight-foot (8′) stops sound as written, 16′ an octave lower, 4′ an octave higher.
+
+National types matter. North German organs with separate divisions and strong pedals suit [[c-bach|Bach]]. The French Classical organ has reeds and named registrations (*plein jeu*, *tierce en taille*). **Cavaillé-Coll** in 19th-century Paris built symphonic organs with smooth crescendos for Franck and Widor.
+
+## Organ repertoire
+
+| School | Composers and works |
+| Before Bach | Sweelinck, Frescobaldi *Fiori musicali*, Buxtehude praeludia, de Grigny |
+| Bach | trio sonatas, preludes and fugues, Passacaglia, *Orgelbüchlein*, *Clavier-Übung III* |
+| Romantic | Mendelssohn sonatas, Franck chorales, Liszt on B-A-C-H, Reger, Widor and Vierne symphonies |
+| Modern | Messiaen, Alain *Litanies*, Duruflé, Ligeti *Volumina* |
+
+## Harpsichord repertoire
+
+- **England**: [[c-byrd|Byrd]], Bull, Gibbons.
+- **France**: Louis and [[c-couperin|François Couperin]], Jacquet de La Guerre, [[c-rameau|Rameau]].
+- **Germany**: Froberger, Bach’s suites, *Italian Concerto*, *Goldberg Variations*.
+- **Iberia and Italy**: Frescobaldi, [[c-scarlatti|Scarlatti]], Soler.
+- **Modern revival**: Wanda Landowska prompted Falla’s and Poulenc’s concertos; later came Ligeti’s *Continuum*.
+
+## Skills particular to these players
+
+Organists must play **hymns** and lead a congregation’s breathing, improvise, transpose and read three staves. Harpsichordists live by **figured bass**, realised freely from numbers. For both, legato and separation are the chief means of accent: a tiny silence before a note makes it sound stronger.
+
+## A graded path
+
+Begin organ after some years of piano: manuals-only pieces by Pachelbel and Zipoli, then pedal exercises (Gleason or Ritchie & Stauffer), the *Eight Little Preludes and Fugues* once attributed to Bach, the *Orgelbüchlein*, Mendelssohn, then the larger Bach works and Franck. On the harpsichord start with Purcell’s suites and easy Couperin, together with his *L’art de toucher*.
+
+L Buxtehude, Praeludium in G minor, BuxWV 149 | late 17th century | free and fugal sections alternate
+L Bach, Passacaglia in C minor, BWV 582 | c. 1710 | twenty variations and a fugue
+L Franck, Chorale No. 3 in A minor | 1890 | his last works
+L Messiaen, *La Nativité du Seigneur* | 1935 | “Dieu parmi nous”
+L Couperin, “Les baricades mistérieuses” | 1717 | sound held in the hand
+L Ligeti, *Continuum* | 1968 | speed becomes stillness
+
+T organ stop :: a set of pipes controlled together, labelled by pitch such as 8′ or 4′
+T registration :: the choice and combination of stops
+
+? A 4′ stop sounds…
++ an octave higher than written
+- as written
+- an octave lower
+- a fourth higher
+? On the harpsichord accents are made mainly by…
++ timing and articulation
+- striking harder
+- the sustaining pedal
+- vibrato
+? Who built the symphonic organs of 19th-century Paris?
++ Cavaillé-Coll
+- Silbermann
+- Schnitger
+- Cristofori
+
+% Compare one Bach chorale prelude on a North German and a French symphonic organ. Which lines become clearer or vanish?
+
+# r-violin
+
+## The instrument
+
+Violin making reached its height in Cremona with the Amati, **Stradivari** and Guarneri families. The strings are tuned in fifths. Around 1800 a longer, angled neck, a higher bass bar and the concave **Tourte** bow gave more power; players of early music return to gut strings and older bows.
+
+@ nobar tempo=60
+G3h D4h A4h E5h [G3D4]h [D4A4]h [A4E5]h
+^ Open strings, then pairs as one tunes them.
+
+## Core repertoire
+
+| Type | Works |
+| Solo | Bach Sonatas and Partitas; Paganini 24 Caprices; Ysaÿe Six Sonatas; Bartók Sonata |
+| Baroque with continuo | Corelli Op. 5; Biber *Rosary* Sonatas; Handel; Tartini “Devil’s Trill” |
+| Sonatas with piano | Mozart; Beethoven Nos. 5 and 9; Brahms; Franck; Debussy; Prokofiev |
+| Concertos | Bach; Mozart Nos. 3–5; Beethoven; Mendelssohn; Bruch; Brahms; Tchaikovsky; Sibelius; Berg; Shostakovich No. 1 |
+| Shorter pieces | Kreisler; Sarasate; Vaughan Williams *The Lark Ascending*; Pärt *Fratres* |
+
+## A graded path
+
+- **First years**: Suzuki books or a similar method, folk tunes, Rieding and Seitz student concertos.
+- **Intermediate**: Vivaldi in A minor, Bach in A minor, Handel sonatas, Accolay.
+- **Early advanced**: Mozart No. 3, Bruch in G minor, Bach solo movements such as the Gigue in D minor.
+- **Advanced**: Mendelssohn, then Mozart Nos. 4–5 for auditions, Sibelius, Tchaikovsky, Brahms.
+
+**Studies** in order: Wohlfahrt, Kayser, Mazas, **Kreutzer** (the common core), Rode, Dont, Paganini. Scales by Flesch or Galamian.
+
+## In the orchestra
+
+Auditions nearly always ask for a Mozart concerto and excerpts. Prepare Mozart Symphony No. 39 (finale), Mendelssohn’s *Midsummer Night’s Dream* scherzo, Brahms Symphony No. 4, Strauss *Don Juan* (first page) and Beethoven Symphony No. 9 (slow movement). They test, in turn, clean passage work, off-the-string bowing, sound, brilliance and phrasing.
+
+## Violinists to hear
+
+Fritz Kreisler, Jascha Heifetz, David Oistrakh, Yehudi Menuhin, Ginette Neveu, Itzhak Perlman, Anne-Sophie Mutter, Gidon Kremer, Hilary Hahn. Outside the concert hall: Stéphane Grappelli in jazz, and L. Subramaniam in the South Indian tradition, where the violin has been at home for two centuries.
+
+L Biber, *Rosary* Sonatas | c. 1676 | altered tunings for each mystery
+L Bach, Partita No. 3: Preludio | 1720 | perpetual motion
+L Beethoven, “Kreutzer” Sonata | 1803 | partners and rivals
+L Paganini, Caprice No. 24 | by 1817 | variations as a catalogue of technique
+L Sibelius, Violin Concerto | 1905 | the opening over muted strings
+L Ysaÿe, Sonata No. 2 | 1923 | Bach haunted by the *Dies irae*
+
+T Tourte bow :: the concave modern bow perfected around 1785
+T scordatura :: tuning strings to notes other than the usual ones
+
+? In which intervals is the violin tuned?
++ Fifths
+- Fourths
+- Thirds
+- Octaves
+? Which études are a common core for violinists?
++ Kreutzer’s
+- Czerny’s
+- Arban’s
+- Popper’s
+? What is scordatura?
++ Tuning the strings differently from normal
+- Playing with the wood of the bow
+- A mute
+- A fast bow stroke
+
+% Compare three recordings of the opening of Bach’s Chaconne from different decades: tempo, vibrato, chords and bow.
+
+# r-viola
+
+## The middle voice
+
+Tuned a fifth below the violin, the viola would have to be about half as large again for ideal resonance, and nobody could then hold it. The compromise gives it its veiled, dark tone. For a long time it was given to weaker violinists and filled in harmonies. Composers themselves loved it: Bach, Mozart, Dvořák and [[c-britten|Britten]] all played it by choice.
+
+@ clef=bass nobar tempo=60
+C3h G3h D4h A4h
+^ Open strings, an octave above the cello. Players read mainly the alto clef.
+
+## Core repertoire
+
+| Type | Works |
+| Baroque and Classical | Telemann Concerto in G; Bach *Brandenburg* No. 6; Stamitz and Hoffmeister concertos; Mozart *Sinfonia concertante* |
+| Romantic | Schumann *Märchenbilder*; Berlioz *Harold en Italie*; Brahms Sonatas Op. 120 (also for clarinet) |
+| 20th-century sonatas | Rebecca Clarke; Hindemith Op. 11 No. 4; Shostakovich Op. 147 |
+| 20th-century concertos | Walton; Hindemith *Der Schwanendreher*; Bartók; Schnittke; Gubaidulina |
+| Unaccompanied | Bach Cello Suites transcribed; Hindemith; Reger; Ligeti Sonata |
+
+The change came in the 20th century with great players: **Lionel Tertis**, **William Primrose**, for whom Bartók wrote, Paul Hindemith himself, and later Yuri Bashmet, Kim Kashkashian and Tabea Zimmermann.
+
+**Rebecca Clarke’s** Sonata (1919) tied for first place in a competition with a piece by Ernest Bloch, who was given the prize. Some of the judges and press doubted that a woman could have written it.
+
+## A graded path
+
+Many begin on the violin. Start with transposed violin studies (Wohlfahrt, Kayser), Telemann’s concerto and easy sonatas by Marcello. Continue with Bach Suites 1–3, the “J. C. Bach” concerto in C minor (in truth by Henri Casadesus) and Bruch’s *Romanze*. Advanced students take Stamitz or Hoffmeister, Brahms, Clarke, Hindemith and Walton. **Studies**: Kreutzer in transcription, Campagnoli Caprices, Fuchs.
+
+## Orchestral excerpts
+
+- Mendelssohn, *Midsummer Night’s Dream* scherzo: light bouncing bow.
+- Strauss, *Don Juan*: leaps and fire.
+- Beethoven, Fifth Symphony, second movement: warm melody with the cellos.
+- Brahms, *Haydn* Variations: quick, quiet crossing of strings.
+- Berlioz, *Roman Carnival*: a long singing line.
+
+L Mozart, *Sinfonia concertante*, K. 364 | 1779 | the viola tuned up a half step for brilliance
+L Berlioz, *Harold en Italie* | 1834 | commissioned by Paganini, who found too many rests
+L Brahms, Sonata in F minor, Op. 120 No. 1 | 1894 | autumn colours
+L Clarke, Viola Sonata | 1919 | a pentatonic call
+L Walton, Viola Concerto | 1929 | bittersweet sixths
+L Shostakovich, Viola Sonata | 1975 | his last work, with the “Moonlight” remembered
+
+T alto clef :: the clef placing middle C on the middle line, the viola’s normal clef
+
+? In which clef do violists mainly read?
++ Alto
+- Bass
+- Tenor
+- Soprano
+? For which violist did Bartók write his concerto?
++ William Primrose
+- Lionel Tertis
+- Rebecca Clarke
+- Yuri Bashmet
+? The viola’s size is a compromise because…
++ an ideally proportioned one could not be held under the chin
+- wood was expensive
+- orchestras had no space
+- its strings were weak
+
+% Follow the viola part in the slow movement of Mozart’s K. 364 and list moments when it leads.
+
+# r-cello
+
+## From bass line to singer
+
+For its first century the cello mostly played bass. Around 1700 in Bologna **Domenico Gabrielli** wrote the first solo pieces, and [[c-bach|Bach’s]] six suites followed about 1720. In the 18th century **Boccherini**, a virtuoso, exploited **thumb position**. The adjustable endpin came into general use in the late 19th century.
+
+@ clef=bass meter=4/4 key=G tempo=66
+G2s D3s B3s A3s B3s D3s B3s D3s G2s D3s B3s A3s B3s D3s B3s D3s
+^ The most famous bar of the repertoire: Suite No. 1.
+
+## Core repertoire
+
+| Type | Works |
+| Solo | Bach Six Suites; Kodály Sonata; Britten three suites; Ligeti Sonata |
+| Sonatas | Beethoven five; Mendelssohn; Brahms two; Chopin; Rachmaninoff; Debussy; Shostakovich; Britten |
+| Concertos | Vivaldi; Haydn C and D; Schumann; Saint-Saëns No. 1; Dvořák; Elgar; Shostakovich No. 1; Prokofiev *Symphony-Concerto*; Lutosławski |
+| Shorter | Fauré *Élégie*; Tchaikovsky *Rococo Variations*; Bloch *Schelomo*; Saint-Saëns “The Swan” |
+
+Two players shaped the modern repertoire. **Pablo Casals** found an edition of the Bach suites in a Barcelona shop at thirteen and practised them for a dozen years before daring to play one in public. **Mstislav Rostropovich** inspired well over a hundred works, by Shostakovich, Prokofiev, Britten, Lutosławski and Dutilleux among others. Haydn’s C-major Concerto was found only in 1961, in Prague.
+
+## A graded path
+
+- **First years**: Suzuki or similar, Dotzauer’s first studies, simple Baroque movements.
+- **Intermediate**: Vivaldi and Marcello sonatas, Bréval, Bach Suite No. 1, Goltermann.
+- **Early advanced**: Saint-Saëns No. 1, Fauré *Élégie*, Haydn in C, Bach Nos. 2–3, Beethoven sonatas.
+- **Advanced**: Haydn in D, Dvořák, Schumann, *Rococo Variations*, Bach Nos. 4–6.
+
+**Studies**: Dotzauer, Duport, **Popper** *High School of Cello Playing*, Piatti Caprices.
+
+## Orchestral excerpts
+
+Beethoven Fifth (second movement and trio of the third), Brahms Second (second movement), Mozart *Figaro* overture, Debussy *La mer* (divided cellos), Strauss *Don Juan*. Solos: Rossini *Guillaume Tell* overture, Brahms Piano Concerto No. 2.
+
+L Bach, Suite No. 5: Sarabande | c. 1720 | no chords at all
+L Beethoven, Sonata in A, Op. 69 | 1808 | the cello begins alone
+L Dvořák, Cello Concerto | 1895 | the return of a song
+L Elgar, Cello Concerto | 1919 | Jacqueline du Pré made it popular
+L Kodály, Solo Sonata | 1915 | altered tuning and folk drama
+
+T thumb position :: using the thumb as a movable stop on the string for high cello passages
+
+? Who revived Bach’s Cello Suites as concert works?
++ Pablo Casals
+- Boccherini
+- Popper
+- Rostropovich
+? Which concerto was rediscovered in 1961?
++ Haydn’s in C
+- Elgar’s
+- Dvořák’s
+- Schumann’s
+? Thumb position is used to…
++ reach high passages
+- mute the string
+- hold the bow
+- tune the C string
+
+% Choose one Bach sarabande. Compare a period and a modern performance, and mark the implied bass notes in the score.
+
+# r-bass
+
+## Foundation and rhythm
+
+The double bass descends partly from the viol family, which explains its sloping shoulders and tuning in **fourths**. It sounds an octave below its notation. Some instruments have an extension or fifth string down to C or B. Two bow grips coexist, French (from above) and German (from the side).
+
+@ clef=bass nobar tempo=60
+E2h A2h D3h G3h
+^ Open strings as written. They sound an octave lower.
+
+## Classical repertoire
+
+| Type | Works |
+| Concertos | Dittersdorf; Vanhal; Bottesini; Koussevitzky; Hoffmeister |
+| Sonatas and solo | Hindemith Sonata; Eccles (transcribed); Bach Suites (transcribed); Henze; Hans Fryba *Suite in the Olden Style* |
+| Chamber | Schubert “Trout”; Dvořák Quintet Op. 77; Beethoven Septet; Prokofiev Quintet; Stravinsky *Soldier’s Tale* |
+| New music | Berio *Sequenza XIVb*; Jacob Druckman *Valentine*; Gubaidulina sonata |
+
+**Domenico Dragonetti** impressed Beethoven by playing a cello sonata on the bass. **Giovanni Bottesini**, the “Paganini of the double bass”, also conducted the premiere of *Aida*. **Serge Koussevitzky** began as a bass virtuoso before conducting. In the 20th century Gary Karr and Edgar Meyer built solo careers.
+
+## Jazz lineage
+
+Here the bass rose to partner and soloist.
+
+- **Jimmy Blanton** with [[c-ellington|Ellington]] (1939–41): solos like a horn’s.
+- **Oscar Pettiford**, **Ray Brown**, **Paul Chambers**: walking lines and bowed solos.
+- **[[c-mingus|Charles Mingus]]**: leader and composer.
+- **Scott LaFaro** with Bill Evans: conversation in place of accompaniment.
+- **Ron Carter**, **Charlie Haden**, **Dave Holland**, **Esperanza Spalding**.
+
+A **walking bass** plays quarter notes that name the harmony on strong beats and lead by step into the next chord. The electric bass (James Jamerson, Jaco Pastorius) grew from the same function.
+
+## A graded path
+
+**Simandl’s** *New Method* and 30 Études form the classical basis; Rabbath offers a freer system using pivots. Follow with Marcello sonatas, Capuzzi’s concerto, Dittersdorf, then Bottesini and Koussevitzky. Jazz players transcribe Paul Chambers and learn standards in all keys.
+
+## Orchestral excerpts
+
+Beethoven Fifth (third-movement trio), Beethoven Ninth (recitatives of the finale), Mozart Symphony No. 35 and No. 40, Brahms Second, Strauss *Ein Heldenleben*. Solo: Mahler First, third movement.
+
+L Beethoven, Symphony No. 9: finale | 1824 | basses speak before the singer does
+L Schubert, “Trout” Quintet | 1819 | freeing the cello to sing
+L Bottesini, Concerto No. 2 in B minor | mid-19th century | opera on low strings
+L Ellington and Blanton, “Jack the Bear” | 1940 | bass as front-line voice
+L Bill Evans Trio, *Sunday at the Village Vanguard* | 1961 | three equals
+
+T walking bass :: a line in steady quarter notes that outlines the chords and connects them by step
+T Simandl method :: the standard position system for classical double bass
+
+? How does the bass sound relative to its notation?
++ An octave lower
+- As written
+- A fifth lower
+- An octave higher
+? Which bassist changed the role of the instrument in Ellington’s band?
++ Jimmy Blanton
+- Scott LaFaro
+- Jaco Pastorius
+- Gary Karr
+? In which intervals is it normally tuned?
++ Fourths
+- Fifths
+- Thirds
+- Octaves
+
+% Write a twelve-bar walking bass on a blues in F. Mark chord tones on strong beats and approach notes.
+
+# r-guitar
+
+## A large family
+
+Plucked instruments with frets have led musical life for centuries. The **lute** was the noblest instrument of the Renaissance. Spain preferred the **vihuela**. The small five-course Baroque guitar became fashionable at court with Gaspar Sanz and Robert de Visée. Around 1800 came six single strings, and around 1860 **Antonio de Torres** in Spain fixed the size and fan bracing of the modern classical guitar.
+
+@ nobar tempo=60
+E3q A3q D4q G4q B4q E5q
+^ Open strings as written. The guitar sounds an octave lower.
+
+## Classical repertoire
+
+| Period | Composers |
+| Renaissance lute and vihuela | Milán, Narváez, Francesco da Milano, Dowland |
+| Baroque | Sanz, de Visée, Weiss, Bach lute works and transcriptions |
+| Classical | Sor, Giuliani, Aguado, Carcassi |
+| Romantic and Spanish | Mertz, Tárrega, transcriptions of Albéniz and Granados |
+| 20th century | Villa-Lobos, Ponce, Turina, Barrios, Castelnuovo-Tedesco, Rodrigo, Britten *Nocturnal*, Brouwer, Takemitsu |
+
+**Andrés Segovia** carried the guitar into the world’s concert halls and asked composers to write for it. **Julian Bream** prompted Britten, Walton and others, and led a revival of the lute. **John Williams** brought Barrios to wide notice. Rodrigo’s *Concierto de Aranjuez* (1939) is the best-known concerto.
+
+## Beyond the concert hall
+
+- **Flamenco**: Ramón Montoya, Sabicas, Paco de Lucía.
+- **Blues**: Robert Johnson, Memphis Minnie, B. B. King.
+- **Jazz**: Django Reinhardt, Charlie Christian, Wes Montgomery, Pat Metheny.
+- **Rock**: Sister Rosetta Tharpe, Chuck Berry, Jimi Hendrix, who made feedback and distortion musical materials.
+- **Latin America and Africa**: João Gilberto’s bossa nova pattern, Ali Farka Touré in Mali.
+
+## A graded path
+
+- **Beginning**: Sagreras or a similar method, Carulli, easy Sor studies.
+- **Intermediate**: Carcassi Op. 25, Tárrega “Lágrima”, Sanz, Brouwer *Études simples*.
+- **Early advanced**: Sor studies in Segovia’s selection, [[c-villa-lobos|Villa-Lobos]] Preludes, Bach *Prelude* in D minor, BWV 999.
+- **Advanced**: Bach suites, Giuliani sonata, Villa-Lobos Études, Barrios *La Catedral*, Britten.
+
+Read in positions early. Guitarists who learn by tablature alone are cut off from ensembles.
+
+L Dowland, *Lachrimae* | c. 1595 | tears on gut strings
+L Sor, Variations on a Theme of Mozart | 1821 | an air from *Die Zauberflöte*
+L Barrios, *La Catedral* | 1921 | bells and crowds
+L Rodrigo, *Concierto de Aranjuez* | 1939 | the Adagio with cor anglais
+L Britten, *Nocturnal after John Dowland* | 1963 | variations before the theme
+L Paco de Lucía, “Entre dos aguas” | 1973 | flamenco meets rumba
+
+T tablature :: notation showing string and fret instead of pitch
+T vihuela :: the Spanish guitar-shaped instrument of the 16th century, tuned like a lute
+
+? Who fixed the design of the modern classical guitar?
++ Antonio de Torres
+- Andrés Segovia
+- Leo Fender
+- Fernando Sor
+? How does the guitar sound compared with its notation?
++ An octave lower
+- As written
+- A fourth higher
+- An octave higher
+? In Britten’s *Nocturnal* the theme by Dowland…
++ appears at the end
+- opens the work
+- is never heard
+- is sung
+
+% Arrange an eight-bar chorale phrase for guitar. Which notes did you omit or move, and why?
+
+# r-harp
+
+## Strings and pedals
+
+Harps are among the oldest of instruments, known in Mesopotamia and Egypt. They are central in Ireland and Wales, in West Africa in the related **kora**, and in Paraguay and Venezuela. The concert harp has seven pedals, one for each note name. Érard’s **double action** (1810) lets each raise its strings by one or two half steps, so that every key is possible, though only seven different note names can sound at one time.
+
+| Pedal position | Effect |
+| Up | flat |
+| Middle | natural |
+| Down | sharp |
+
+This explains the harp’s magic. By setting two strings to the same pitch, for example B♯ and C, a **glissando** contains only the notes of a chosen chord.
+
+@ key=C nobar tempo=100
+C4e D#4e Eb4e F#4e Gb4e A4e B#4e C5e
+^ Pedals set to C, D♯, E♭, F♯, G♭, A, B♯: seven strings, but only the four pitches of a diminished seventh chord.
+
+Harpists play with four fingers of each hand and not the fifth.
+
+## Core repertoire
+
+| Type | Works |
+| Concertos and with orchestra | Handel in B♭; Mozart for flute and harp; Boieldieu; Debussy *Danses*; Ravel *Introduction and Allegro*; Ginastera |
+| Solo | Fauré *Impromptu*; Hindemith Sonata; Tailleferre Sonata; Salzedo; Britten Suite; Berio *Sequenza II* |
+| Chamber | Debussy Sonata for flute, viola and harp; Bax; Takemitsu |
+| With voices | Britten *A Ceremony of Carols* |
+
+**Carlos Salzedo** extended its technique and founded a leading American school. **Marcel Grandjany** represents the French one. **Henriette Renié**, a virtuoso and composer, helped establish the double-action harp as a solo instrument. In jazz Dorothy Ashby and [[c-coltrane|Alice Coltrane]] found it a new voice.
+
+## A graded path
+
+Start on a **lever harp** with folk tunes and Bochsa’s first studies; go on to Nadermann sonatinas, Grandjany’s easier pieces and the Handel concerto; then Fauré, Debussy, Hindemith and Ginastera. **Studies**: Bochsa, Larivière, Salzedo’s *Conditioning Exercises*.
+
+## Orchestral passages
+
+Tchaikovsky’s ballet cadenzas (*Nutcracker*, “Waltz of the Flowers”), Berlioz *Symphonie fantastique* (the ball), Wagner’s Magic Fire Music, Bartók *Concerto for Orchestra*, Mahler’s Adagietto, Britten *Young Person’s Guide*. Composers often write passages that only a harpist can make playable; editing is part of the profession.
+
+L Handel, Harp Concerto in B♭ | 1736 | written for a performance of *Alexander’s Feast*
+L Mozart, Concerto for Flute and Harp | 1778 | for a duke and his daughter
+L Ravel, *Introduction and Allegro* | 1905 | commissioned by Érard
+L Debussy, *Danses sacrée et profane* | 1904 | written for Pleyel’s rival chromatic harp
+L Ginastera, Harp Concerto | 1956 | percussive and rhythmic
+L Dorothy Ashby, *Afro-Harping* | 1968 | the harp in soul jazz
+
+T double-action harp :: a harp whose pedals can raise each string by two successive half steps
+
+? How many pedals does a concert harp have?
++ Seven
+- Three
+- Five
+- Twelve
+? What does a pedal in the middle position give?
++ The natural
+- The flat
+- The sharp
+- A harmonic
+? Which finger is not used on the harp?
++ The fifth
+- The thumb
+- The second
+- The third
+
+% Set the pedals for a whole-tone and a pentatonic glissando. Write each as seven note names.
+
+# r-flute
+
+## From wood to silver
+
+One-keyed wooden flutes (the *traverso*) had a soft, uneven tone in which each key had its own colour. **Theobald Boehm** redesigned the instrument by 1847: a cylindrical tube, large holes placed by acoustics, and a system of keys. Today’s metal flute has a range of three octaves and more from C4. The family includes piccolo, alto flute in G and bass flute.
+
+## Core repertoire
+
+| Period | Works |
+| Baroque | Bach sonatas and Partita in A minor; Telemann Fantasias; Handel sonatas; Quantz |
+| Classical | C. P. E. Bach Sonata in A minor; Mozart Concertos in G and D, quartets |
+| Romantic | Schubert Variations; Reinecke “Undine”; Taffanel; Doppler; Chaminade *Concertino* |
+| French 20th century | Debussy *Syrinx*; Fauré *Fantaisie*; Ibert Concerto; Poulenc Sonata; Dutilleux Sonatine; Messiaen *Le merle noir* |
+| Other modern | Nielsen Concerto; Prokofiev Sonata; Varèse *Density 21.5*; Berio *Sequenza I*; Takemitsu *Voice* |
+
+Works for the **Paris Conservatoire’s** annual examination, commissioned by Paul Taffanel and his successors, form a large part of the French repertoire.
+
+[[c-debussy|Debussy’s]] *Syrinx* (1913) was written to be played offstage in a play. Varèse’s *Density 21.5* is named after the density of platinum, the metal of the flute for which it was made; its key clicks were among the first extended techniques.
+
+@ key=E meter=9/8 tempo=44
+C#5q. B4s A#4s A4s G#4s G4s A4s B4e C#5q
+^ The best-known flute solo in the orchestra: *Prélude à l’après-midi d’un faune* (rhythm simplified).
+
+## A graded path
+
+- **Beginning**: a tutor such as Trevor Wye’s, folk tunes, easy Baroque movements.
+- **Intermediate**: Handel sonatas, Telemann, Godard, Fauré *Sicilienne*, Gariboldi studies.
+- **Early advanced**: Bach sonatas, Mozart in G, Chaminade, Poulenc.
+- **Advanced**: Ibert, Nielsen, Prokofiev, Dutilleux, Berio.
+
+**Daily work**: Moyse *De la sonorité* for tone; Taffanel & Gaubert for scales; Andersen for studies.
+
+## Orchestral excerpts
+
+Debussy *Faune*; Mendelssohn *Midsummer Night’s Dream* scherzo; Beethoven *Leonore* No. 3; Brahms Symphony No. 4 (finale); Ravel *Daphnis et Chloé*; Prokofiev “Classical” Symphony; Saint-Saëns “Volière”. Piccolo: Shostakovich symphonies, Rossini *Semiramide*.
+
+## Players to hear
+
+Marcel Moyse, Jean-Pierre Rampal, James Galway, Emmanuel Pahud, Claire Chase for new music, and Eric Dolphy and Hubert Laws in jazz. Look also beyond Europe: the Japanese **shakuhachi** and the Indian **bansuri** of Hariprasad Chaurasia.
+
+L Bach, Partita in A minor | c. 1720 | where does one breathe?
+L Mozart, Concerto in G, K. 313 | 1778 | from a man who claimed he could not bear the flute
+L Debussy, *Syrinx* | 1913 | monologue
+L Prokofiev, Sonata in D | 1943 | also adapted for violin
+L Varèse, *Density 21.5* | 1936 | registers as space
+
+T Boehm system :: the key mechanism and bore for the flute developed by Theobald Boehm
+
+? Who designed the modern flute?
++ Boehm
+- Taffanel
+- Quantz
+- Rampal
+? What does the title *Density 21.5* refer to?
++ The density of platinum
+- The tempo
+- The number of notes
+- A room number
+? *Syrinx* was composed as…
++ offstage music for a play
+- an exam piece
+- a concerto movement
+- a film score
+
+% Mark possible breaths in the Allemande of Bach’s Partita. Explain what each does to the implied harmony.
+
+# r-oboe
+
+## Reed and character
+
+The oboe grew out of the loud shawm in mid-17th-century France. Two blades of cane vibrate against each other; players spend a good part of their lives making **reeds**, and too much air is more often the problem than too little. The range is B♭3 to about A6. The **cor anglais** sounds a fifth lower; the oboe d’amore a minor third.
+
+The orchestra tunes to its A, since the pitch is steady and easily heard.
+
+## Core repertoire
+
+| Period | Works |
+| Baroque | Handel sonatas; Telemann; Vivaldi and Alessandro Marcello concertos; Albinoni Op. 9; Bach obbligatos |
+| Classical | Mozart Concerto in C and Quartet, K. 370 |
+| Romantic | Schumann *Three Romances*; Kalliwoda; Pasculli’s operatic fantasies |
+| 20th century | Saint-Saëns, Poulenc and Hindemith sonatas; Strauss and Vaughan Williams concertos; Britten *Six Metamorphoses after Ovid* and *Phantasy* |
+| Since 1950 | Berio *Sequenza VII*; Dutilleux Sonata; Carter Quartet; Holliger |
+
+The richest treasure lies in [[c-bach|Bach’s]] **cantatas and Passions**, where the oboe is a partner to the voice in dozens of arias.
+
+The Strauss concerto (1945) owes its existence to an American soldier, John de Lancie, first oboist in Pittsburgh, who visited the old man and asked if he had ever thought of writing one. He said no, and wrote it months later.
+
+**Heinz Holliger** widened the instrument’s vocabulary more than anyone, with multiphonics, double trills and circular breathing.
+
+## A graded path
+
+Begin with a tutor (Hinke, or Barret’s progressive exercises later) and simple Baroque adagios. Continue with Telemann and Handel sonatas, the Marcello concerto and Schumann’s Romances. Advanced: Mozart, Saint-Saëns, Poulenc, Britten, then Strauss. **Studies**: Barret, **Ferling’s** 48 Studies, Gillet for virtuosity.
+
+## Orchestral excerpts
+
+- Brahms, Violin Concerto, second movement: the long solo before the violin enters.
+- Tchaikovsky, Symphony No. 4, second movement: plain and even.
+- Beethoven, *Eroica*, funeral march.
+- Ravel, *Le tombeau de Couperin*, Prélude: agility.
+- Rossini, *La scala di seta* overture: articulation.
+- Cor anglais: Dvořák *New World*; Berlioz *Roman Carnival*; Wagner *Tristan*, Act III; Sibelius *Swan of Tuonela*.
+
+@ key=D♭ meter=4/4 tempo=52
+F4e. Ab4s Ab4q F4e. Eb4s Db4q | Eb4e. F4s Ab4e. F4s Eb4h
+^ The cor anglais in the *New World* (sounding pitch).
+
+L Marcello, Oboe Concerto in D minor | c. 1715 | Bach ornamented its Adagio
+L Bach, *St Matthew Passion*: “Ich will bei meinem Jesu wachen” | 1727 | a watchman’s oboe
+L Mozart, Oboe Quartet | 1781 | two metres at once in the finale
+L Britten, *Six Metamorphoses after Ovid* | 1951 | Pan, Narcissus and others
+L Strauss, Oboe Concerto | 1945 | a first phrase that hardly allows a breath
+L Poulenc, Oboe Sonata | 1962 | in memory of Prokofiev
+
+T cor anglais :: the alto oboe, sounding a fifth below its written pitch
+
+? The cor anglais sounds…
++ a fifth lower than written
+- a fifth higher than written
+- as written
+- an octave lower than written
+? Who suggested an oboe concerto to Richard Strauss?
++ The American oboist John de Lancie
+- Heinz Holliger
+- Benjamin Britten
+- Pauline de Ahna
+? The oboe’s ancestor is the…
++ shawm
+- recorder
+- cornett
+- chalumeau
+
+% Compare the use of the oboe in two Bach arias. Does it echo, comment on or contradict the voice?
+
+# r-clarinet
+
+## Three voices in one
+
+Around 1700 **Johann Christoph Denner** of Nuremberg improved the *chalumeau*. Because a cylindrical tube closed at one end overblows at the **twelfth**, the clarinet has distinct registers: dark *chalumeau*, singing *clarion*, piercing *altissimo*. Players usually own instruments in B♭ and A. The family runs from the shrill E♭ to the bass and contrabass. The French (**Boehm**) and German (Oehler) systems differ in key work and tone.
+
+@ nobar tempo=72
+C5h D5h E5h rh Bb4h C5h D5h
+^ Written notes for the B♭ clarinet, then as they sound, a whole step lower.
+
+## Core repertoire
+
+| Period | Works |
+| Classical | Stamitz concertos; Mozart Concerto, Quintet and “Kegelstatt” Trio |
+| Early Romantic | Weber concertos, *Concertino*, *Grand Duo*; Spohr; Schumann *Fantasiestücke* |
+| Late Romantic | Brahms Sonatas Op. 120, Trio and Quintet; Reger; Saint-Saëns Sonata |
+| 20th century | Debussy *Première rhapsodie*; Stravinsky *Three Pieces*; Berg Op. 5; Nielsen, Copland and Hindemith concertos; Poulenc; Bartók *Contrasts* |
+| Since 1945 | Messiaen “Abîme des oiseaux” (1941); Boulez *Domaines*; Berio *Sequenza IXa*; Adams *Gnarly Buttons* |
+
+Few instruments owe so much to individual players. **Anton Stadler** inspired [[c-mozart|Mozart]], **Heinrich Baermann** [[c-weber|Weber]], **Richard Mühlfeld** [[c-brahms|Brahms]], **Benny Goodman** Bartók and [[c-copland|Copland]].
+
+Mozart’s concerto was composed for Stadler’s **basset clarinet**, with extra low notes. The autograph is lost; the usual version is an adaptation, and reconstructions restore the depths.
+
+## Other traditions
+
+**Klezmer** (Naftule Brandwein, Dave Tarras, Giora Feidman) lets the clarinet laugh and sob. In **jazz** it led in New Orleans and in swing, with Sidney Bechet, Goodman and Artie Shaw, then gave way to the saxophone. Turkish and Balkan bands use it with bends and microtones.
+
+## A graded path
+
+- **Beginning**: a tutor, Lefèvre’s sonatas, folk songs; cross the **break** early and calmly.
+- **Intermediate**: Weber *Concertino*, Finzi *Five Bagatelles*, Schumann.
+- **Advanced**: Mozart, Weber concertos, Brahms, Debussy, Poulenc, then Nielsen and Françaix.
+
+**Studies**: Rose 32 and 40 Studies, Klosé, Baermann, Cavallini, Uhl.
+
+## Orchestral excerpts
+
+Beethoven Sixth and Eighth; Mendelssohn scherzo; Rimsky-Korsakov *Capriccio espagnol*; Rachmaninoff Second, Adagio; Respighi *Pines of Rome*; Gershwin *Rhapsody in Blue*. E♭ clarinet: Berlioz *Symphonie fantastique*, Strauss *Till Eulenspiegel*.
+
+L Mozart, Clarinet Concerto | 1791 | his last completed large work
+L Weber, Concerto No. 1 | 1811 | an opera without words
+L Brahms, Clarinet Quintet | 1891 | sorrow recalled
+L Stravinsky, *Three Pieces* | 1918 | the last with jazz accents
+L Copland, Clarinet Concerto | 1948 | a cadenza as bridge to jazz
+L Messiaen, “Abîme des oiseaux” | 1941 | sound from nothing
+
+T chalumeau register :: the lowest register of the clarinet, named after its ancestor
+T overblowing at the twelfth :: the clarinet’s jump of an octave plus a fifth to its second register
+
+? The clarinet overblows at the…
++ twelfth
+- octave
+- fifth
+- tenth
+? Which player inspired Brahms’s late clarinet works?
++ Mühlfeld
+- Stadler
+- Baermann
+- Goodman
+? A written C on the B♭ clarinet sounds…
++ B♭
+- C
+- D
+- A
+
+% Compare two recordings of Mozart’s concerto, one with a basset clarinet. List passages that change.
+
+# r-bassoon
+
+## The bass with many moods
+
+The bassoon developed in the 17th century from the one-piece dulcian. Its folded tube is about two and a half metres long, and the range runs from B♭1 to E5 or so. The German **Heckel** system is standard almost everywhere; the French instrument is lighter and more vocal. Its fingering is notoriously irregular, with up to nine keys for the left thumb. Like oboists, bassoonists make reeds. The **contrabassoon** sounds an octave lower.
+
+Its reputation as a clown is half true. It can be comic, but also mournful, sinister and lyrical.
+
+## Core repertoire
+
+| Period | Works |
+| Baroque | Vivaldi thirty-nine concertos; Telemann Sonata in F minor; Boismortier; Fasch |
+| Classical | Mozart Concerto, K. 191; Devienne; Hummel |
+| Romantic | Weber Concerto and *Andante e rondo ongarese*; Berwald; Elgar *Romance* |
+| 20th century | Saint-Saëns Sonata; Hindemith Sonata; Jolivet Concerto; Tansman; Dutilleux *Sarabande et cortège*; Villa-Lobos *Ciranda das sete notas* |
+| Since 1960 | Berio *Sequenza XII*; Gubaidulina Concerto; Williams *The Five Sacred Trees* |
+
+That [[c-vivaldi|Vivaldi]] wrote more concertos for the bassoon than for anything but the violin says much about his players at the Pietà.
+
+## In the orchestra
+
+Bassoonists learn that they are chiefly **chamber players in a crowd**: they bind cellos and winds, double melodies an octave below, and provide the light staccato bass.
+
+@ nobar tempo=50
+C5q. B4s C5s G4s E4s B4s A4q
+^ *The Rite of Spring* begins with a bassoon in so high a register that early listeners did not recognise it.
+
+**Excerpts to prepare**: Stravinsky *Rite* and *Firebird* (Berceuse); Mozart *Figaro* overture; Beethoven Fourth (finale); Tchaikovsky Fourth, Fifth and Sixth; Ravel *Boléro* and Piano Concerto in G; Rimsky-Korsakov *Scheherazade*; Dukas *Sorcerer’s Apprentice*. Contrabassoon: Brahms First, Ravel “Beauty and the Beast”.
+
+## A graded path
+
+Young players often start with a small “mini-bassoon” or after another wind instrument. **Weissenborn’s** method and studies are the shared foundation. Then come Galliard sonatas, Telemann, the easier Vivaldi concertos and Elgar’s *Romance*. Advanced students play Mozart, which appears at nearly every audition, Weber, Saint-Saëns, and the French competition pieces. **Studies**: Weissenborn, Milde *Concert Studies*, Jancourt, Bozza.
+
+Players to hear: Archie Camden, Maurice Allard, Klaus Thunemann, Milan Turković, Judith LeClair, Sergio Azzolini on Baroque bassoon.
+
+L Vivaldi, Concerto in E minor, RV 484 | c. 1730s | restless leaps
+L Mozart, Bassoon Concerto | 1774 | wit and song at eighteen
+L Weber, Bassoon Concerto | 1811 | a stage character
+L Saint-Saëns, Bassoon Sonata | 1921 | one of his last three works
+L Stravinsky, *The Rite of Spring* | 1913 | the opening
+L Gubaidulina, Concerto for Bassoon and Low Strings | 1975 | one person against the dark
+
+T Heckel system :: the German bassoon design in general use today
+T contrabassoon :: the lowest bassoon, sounding an octave below its notation
+
+? For which instrument besides the violin did Vivaldi write the most concertos?
++ Bassoon
+- Oboe
+- Trumpet
+- Harpsichord
+? What is unusual about the bassoon at the start of the *Rite*?
++ Its very high register
+- It is muted
+- It plays multiphonics
+- Three play in canon
+? Which method is the common foundation of bassoon teaching?
++ Weissenborn
+- Arban
+- Simandl
+- Kreutzer
+
+% Find four orchestral passages in which the bassoon is comic, tragic, sinister and lyrical. What do register and articulation contribute?
+
+# r-saxophone
+
+## A late arrival
+
+The Belgian **Adolphe Sax** patented the saxophone in Paris in 1846: a conical brass tube with a single reed, meant to unite the strength of brass with the flexibility of woodwind. Military bands took it up at once, orchestras hardly. All sizes share fingering and written range, so a player can change among them.
+
+| Size | Key | Written C5 sounds |
+| Soprano | B♭ | B♭4 |
+| Alto | E♭ | E♭4 |
+| Tenor | B♭ | B♭3 |
+| Baritone | E♭ | E♭3 |
+
+## Classical repertoire
+
+Around 1900 the American amateur **Elise Hall** commissioned works, among them Debussy’s *Rapsodie*. From the 1930s **Marcel Mule** in Paris and **Sigurd Raschèr**, active in Germany, Scandinavia and later America, created a concert tradition.
+
+- **Concertos**: Glazunov, Ibert *Concertino da camera*, Tomasi, Husa; Milhaud *Scaramouche*.
+- **Sonatas**: Creston, Heiden, Hindemith (for alto horn or saxophone), Denisov, Albright.
+- **Solo**: Berio *Sequenzas VIIb and IXb*, Lauba *Balafon*, Noda *Improvisations*.
+- **Quartet**: Glazunov, Desenclos, Françaix, [[c-glass|Glass]], [[c-xenakis|Xenakis]] *XAS*.
+
+In the orchestra: Bizet *L’Arlésienne*, Ravel *Boléro* and his *Pictures*, Prokofiev *Romeo and Juliet*, Rachmaninoff *Symphonic Dances*, Berg *Lulu*.
+
+## The jazz lineage
+
+This is where the instrument found its identity.
+
+- **Coleman Hawkins** (“Body and Soul”, 1939): the tenor as harmonic thinker.
+- **Lester Young**: lightness and melody.
+- **Johnny Hodges** and **Benny Carter**: the alto’s song.
+- **[[c-parker|Charlie Parker]]**: bebop.
+- **Sonny Rollins**: thematic improvisation.
+- **[[c-coltrane|John Coltrane]]**: the instrument at its limits, and the soprano restored.
+- **Ornette Coleman**, **Wayne Shorter**, **Michael Brecker**, **Melissa Aldana**.
+
+Rhythm and blues, funk (Maceo Parker) and rock belong here too.
+
+## A graded path
+
+- **Beginning**: long tones, scales, a tutor such as Rubank, blues melodies by ear.
+- **Intermediate**: 48 Studies by Ferling (from the oboe), Klosé, Eccles Sonata, *Tableaux de Provence* by Paule Maurice.
+- **Advanced classical**: Creston, Glazunov, Ibert, Denisov; Londeix and Raschèr on the top register.
+- **Advanced jazz**: transcribe one solo a month by ear, singing it before playing, in several keys.
+
+Tone concepts differ: classical players seek an even, blended sound; jazz players a personal one. Mouthpieces and reeds differ accordingly.
+
+L Glazunov, Saxophone Concerto | 1934 | late Romantic warmth
+L Ibert, *Concertino da camera* | 1935 | Parisian brilliance
+L Debussy, *Rapsodie* | from 1901 | a reluctant commission
+L Coleman Hawkins, “Body and Soul” | 1939 | two choruses, hardly the tune
+L Sonny Rollins, “St. Thomas” | 1956 | three notes developed
+L Denisov, Sonata | 1970 | serialism and jazz
+
+T conical bore :: a tube that widens steadily, letting the saxophone overblow at the octave
+
+? A written C on the alto saxophone sounds…
++ E♭
+- B♭
+- C
+- F
+? Who invented the instrument?
++ Adolphe Sax
+- Marcel Mule
+- Theobald Boehm
+- Sigurd Raschèr
+? Coleman Hawkins’s 1939 recording is famous for…
++ improvising on the harmony with little reference to the tune
+- being the first classical sonata
+- a strict performance of the melody
+- using four saxophones
+
+% Transcribe eight bars of Lester Young and eight of Coleman Hawkins over similar chords. Compare chord tones, rhythm and length of phrase.
+
+# r-horn
+
+## Out of the forest
+
+The hunting horn entered the orchestra around 1700. Without valves it plays only the **harmonic series**, so the player changed key by exchanging **crooks**. Hand in the bell, players found that they could bend the pitch to fill the gaps: **hand-stopping**, the technique for which Mozart wrote. **Valves** came about 1815. Today’s **double horn** in F and B♭ is notated in F and sounds a fifth lower than written.
+
+@ nobar tempo=72
+C4q E4q G4q Bb4q C5q D5q E5q G5h
+^ Part of the harmonic series, the natural horn’s only open notes. The seventh harmonic (written here B♭) is noticeably flat.
+
+The notes lie close together in the high register. This explains the horn’s reputation for accidents, and the courage of those who play it.
+
+## Core repertoire
+
+| Period | Works |
+| Classical | Mozart four concertos and Quintet; Haydn; Rosetti; Beethoven Sonata, Op. 17 |
+| Romantic | Schumann *Adagio and Allegro*, *Konzertstück* for four horns; Weber *Concertino*; Brahms Trio; Saint-Saëns; Strauss Concerto No. 1 |
+| 20th century | Dukas *Villanelle*; Strauss No. 2; Hindemith Sonata and Concerto; Glière; Poulenc *Élégie*; Britten *Serenade* |
+| Since 1970 | Messiaen “Appel interstellaire”; Ligeti Trio and *Hamburg Concerto*; Knussen |
+
+[[c-mozart|Mozart]] wrote for his friend **Joseph Leutgeb** and scribbled teasing remarks in the solo part. **Dennis Brain**, who died in a car crash at thirty-six in 1957, set a new standard and inspired Britten and Hindemith. Barry Tuckwell, Hermann Baumann, Radovan Vlatković and Sarah Willis followed.
+
+## In the orchestra
+
+Four players form the normal section: traditionally first and third play high, second and fourth low. Excerpts: Beethoven *Eroica* (trio) and Seventh; Brahms First, Second and Third; Tchaikovsky Fifth (second movement); Strauss *Till Eulenspiegel* and *Ein Heldenleben*; Mahler; Shostakovich Fifth (low tutti); Ravel *Pavane*; Wagner’s Siegfried call.
+
+## A graded path
+
+Start with much singing and buzzing, since the ear must know the note first. **Methods and studies**: Farkas *The Art of French Horn Playing*, Kopprasch, Maxime-Alphonse, Gallay for the natural horn. Pieces: Saint-Saëns *Romance*, Mozart No. 3 then 2 and 4, Beethoven, Dukas, Strauss No. 1, Schumann.
+
+L Mozart, Horn Concerto No. 4, K. 495 | 1786 | the hunting finale
+L Brahms, Horn Trio | 1865 | composed for natural horn, in memory of his mother
+L Schumann, *Konzertstück* | 1849 | four soloists with new valves
+L Britten, *Serenade* | 1943 | a prologue on natural harmonics
+L Strauss, Concerto No. 1 | 1883 | from the son of a horn player
+L Ligeti, *Hamburg Concerto* | 1998–2003 | pure and impure harmonics
+
+T hand-stopping :: altering pitch and tone by moving the hand in the horn’s bell
+T crook :: an interchangeable length of tube that alters the key of a natural brass instrument
+
+? How does the horn in F sound?
++ A fifth lower than written
+- A fourth lower than written
+- As written
+- A second lower than written
+? How did natural-horn players obtain notes outside the series?
++ By moving the hand in the bell
+- With a slide
+- By singing
+- With finger holes
+? For whom did Mozart write his horn concertos?
++ Leutgeb
+- Stadler
+- Brain
+- Punto alone
+
+% Write a two-horn passage using natural harmonics only. Notice how “horn fifths” arise by themselves.
+
+# r-trumpet
+
+## From signal to song
+
+For centuries the trumpet meant war and kings, and its players belonged to privileged guilds. The long **natural trumpet** plays a scale only in its highest register, where the harmonics lie close together: the *clarino* art, which [[c-bach|Bach]] demanded in *Brandenburg* No. 2. Around 1800 this skill faded. **Anton Weidinger** built a keyed trumpet for which Haydn and Hummel wrote their concertos. Valves arrived after 1815.
+
+Today’s students play the B♭ trumpet; orchestral players often use C, and piccolo trumpets for Baroque music.
+
+@ key=C nobar tempo=100
+C4e C4e G4h C4e C4e G4h G4e E4e C4e E4e G4q
+^ Everything a bugle needs: notes of the harmonic series (an invented signal).
+
+## Core repertoire
+
+| Period | Works |
+| Baroque | Torelli; Telemann in D; Handel “Let the Bright Seraphim”; Bach cantata 51 |
+| Classical | Haydn (1796); Hummel (1803) |
+| 19th century | cornet solos by Arban; Glinka and Donizetti in opera; Böhme Concerto |
+| 20th century | Enescu *Légende*; Honegger *Intrada*; Hindemith Sonata; Kennan; Arutiunian; Tomasi; Jolivet; Shostakovich Piano Concerto No. 1 |
+| New | Berio *Sequenza X*; Maxwell Davies Sonata; Zimmermann *Nobody Knows de Trouble I See*; Gruber *Aerial* |
+
+**Maurice André** made it a popular solo instrument. Later players include Håkan Hardenberger, Alison Balsom, and **Wynton Marsalis**, who won Grammy awards in classical music and jazz in the same year.
+
+## The jazz lineage
+
+[[c-armstrong|Louis Armstrong]] – Bix Beiderbecke – Roy Eldridge – **Dizzy Gillespie** – **Clifford Brown** – [[c-davis|Miles Davis]] – Lee Morgan – Freddie Hubbard – Woody Shaw. Listen in order and you hear how range, harmony and personality grow. Add mariachi, Cuban *son* (Arsenio Rodríguez’s bands) and Balkan brass.
+
+## A graded path
+
+**Arban’s** *Complete Method* (1864) is still called the trumpeter’s Bible. Rest as much as you play. Warm up softly with **Clarke’s** Technical Studies and lip slurs. Pieces: folk songs and carols, Goedicke *Concert Étude*, Kennan, Haydn, Hummel, Arutiunian, Enescu. **Studies**: Getchell, Concone (songs without words), Brandt, Charlier.
+
+## Orchestral excerpts
+
+Musorgsky/Ravel *Pictures* (Promenade; “Samuel Goldenberg”), Mahler Fifth (opening), Beethoven *Leonore* No. 3 (offstage call), Stravinsky *Petrushka*, Bartók *Concerto for Orchestra*, Respighi *Pines of Rome* (offstage), Strauss *Ein Heldenleben*, Gershwin Concerto in F.
+
+L Bach, *Brandenburg* No. 2 | by 1721 | the clarino register
+L Haydn, Trumpet Concerto | 1796 | half steps in the low register, new then
+L Hummel, Trumpet Concerto | 1803 | a march and a glittering rondo
+L Mahler, Symphony No. 5 | 1902 | a summons alone
+L Clifford Brown, “Joy Spring” | 1954 | warmth and logic
+L Arutiunian, Concerto | 1950 | Armenian melody
+
+T clarino :: the art of playing in the high register of the natural trumpet
+T Arban method :: the standard trumpet and cornet method, published in 1864
+
+? Haydn’s concerto was written for…
++ a keyed trumpet
+- a valved trumpet
+- the natural trumpet
+- the cornett
+? Why was melody on the natural trumpet restricted to the high register?
++ Only there do the harmonics lie close together
+- Low notes were forbidden
+- It had only high keys
+- Lower notes were too loud
+? Who won classical and jazz Grammys in the same year?
++ Wynton Marsalis
+- Maurice André
+- Miles Davis
+- Alison Balsom
+
+% Transcribe four bars each of Armstrong and Gillespie. Compare range, chord tones and rhythm.
+
+# r-lowbrass
+
+## Trombone
+
+The trombone is almost unchanged since the 15th century, when it was called the **sackbut**: a slide with seven positions gives every chromatic note. It was the voice of church and of town. [[c-schutz|Schütz]] and the Gabrielis used it with singers. In opera it stood for the underworld, as in *Orfeo* and *Don Giovanni*. Beethoven brought it into the symphony in 1808 for the finale of the Fifth.
+
+| Type | Works |
+| Early | Wagenseil and Albrechtsberger (alto trombone) |
+| Romantic | David *Concertino*; Rimsky-Korsakov Concerto; Guilmant *Morceau symphonique*; Saint-Saëns *Cavatine* |
+| 20th century | Hindemith Sonata; Martin *Ballade*; Tomasi; Creston *Fantasy*; Larsson *Concertino* |
+| New | Berio *Sequenza V*; Xenakis *Keren*; Rouse Concerto; Sandström *Motorbike Concerto* |
+
+In jazz: Kid Ory, **Jack Teagarden**, Tommy Dorsey’s legato, **J. J. Johnson**, who brought bebop agility, Slide Hampton, and Melba Liston, also a fine arranger. Salsa has Willie Colón.
+
+**Studies**: Rochut’s arrangements of Bordogni vocalises for legato, Arban, Kopprasch, Blazhevich clefs.
+
+**Excerpts**: Mozart Requiem “Tuba mirum”, Brahms First (chorale), Wagner “Ride of the Valkyries”, Ravel *Boléro*, Mahler Third (solo), Strauss *Till Eulenspiegel*, Saint-Saëns “Organ” Symphony. Bass trombone: Haydn *Creation*.
+
+## Tuba and euphonium
+
+The tuba, patented in Berlin in **1835**, replaced the serpent and ophicleide. Its solo literature is young: **Vaughan Williams’s** Concerto (1954), Hindemith’s Sonata, Gregson, Penderecki’s *Capriccio*, John Williams’s Concerto. **Arnold Jacobs** of Chicago influenced all wind teaching with his motto “song and wind”: imagine the sound, and let the air move.
+
+The **euphonium** sings in wind and brass bands, for example in Holst’s suites. Joseph Horovitz’s concerto (1972) is a favourite.
+
+Tuba excerpts: Wagner *Meistersinger* prelude and *Ride*, Berlioz *Symphonie fantastique* (ophicleide parts), Mahler First, Prokofiev Fifth, Ravel’s “Bydło” (often on euphonium).
+
+@ clef=bass nobar tempo=60
+Bb2q F3q Bb3q D4q F4h rq E2q B2q E3q G#3q B3h
+^ Trombone: some harmonics in first position, then in seventh. The slide lowers everything by a tritone.
+
+## A graded path
+
+Trombone: tutor and carols; Rochut from early on; *Morceau symphonique*; Hindemith; David, asked for at nearly all auditions; Tomasi. Tuba: Bernstein (*Waltz for Mippy III*), Capuzzi (arranged), Gregson, Hindemith, Vaughan Williams. Brass quintet, from Ewald to modern commissions, is the best school of all.
+
+L Gabrieli, *Canzoni* | 1597–1615 | choirs of brass across a church
+L Mozart, Requiem: “Tuba mirum” | 1791 | trombone and bass voice
+L David, *Concertino* | 1837 | the audition standard
+L Berio, *Sequenza V* | 1966 | a clown asks “why?”
+L Vaughan Williams, Tuba Concerto | 1954 | a Romanza for tuba
+L J. J. Johnson, “Blue Trombone” | 1957 | bebop with a slide
+
+T sackbut :: the Renaissance and Baroque trombone
+T ophicleide :: a keyed bass brass instrument of the 19th century, replaced by the tuba
+
+? How many slide positions has the tenor trombone?
++ Seven
+- Three
+- Five
+- Twelve
+? Which symphony by Beethoven first uses trombones?
++ The Fifth
+- The First
+- The *Eroica*
+- The Eighth
+? Which phrase sums up Arnold Jacobs’s teaching?
++ Song and wind
+- Press and hold
+- Fingers first
+- Slide and glide
+
+% Trace the trombone from sacred symbol to jazz voice in six recordings with a comment on each.
+
+# r-percussion
+
+## A hundred instruments, one musician
+
+Percussionists learn four fields at least: **snare drum**, **timpani**, **mallet keyboards** and **drum set**, together with cymbals, triangle, tambourine, and much from Africa, Asia and Latin America. For most of Europe’s history only timpani belonged to the orchestra. The section grew with Berlioz, Mahler and Stravinsky.
+
+@ meter=4/4 notime tempo=88
+xe xs xs xe xe xs xs xs xs xq
+^ A snare-drum pattern: count “1 and-a, 2 and, 3 e and a, 4”. Say it before you play it.
+
+## The percussion ensemble
+
+Music for percussion alone is a creation of the 20th century: Varèse *Ionisation* (1931) for thirteen players, with sirens; Roldán *Rítmicas* (1930); [[c-cage|Cage]] *Constructions*; Chávez *Toccata*; [[c-reich|Reich]] *Drumming*; [[c-xenakis|Xenakis]] *Pléïades*.
+
+## Solo repertoire
+
+| Instrument | Works |
+| Multiple percussion | Stockhausen *Zyklus*; Xenakis *Psappha*, *Rebonds*; Lang *The Anvil Chorus* |
+| Marimba | Creston *Concertino*; Tanaka *Two Movements*; Abe *Michi*, *Dream of the Cherry Blossoms*; Séjourné Concerto; Bach transcriptions |
+| Vibraphone | Friedman studies; Donatoni *Omar* |
+| Timpani | Carter *Eight Pieces* |
+| Snare drum | Cirone, Delécluse *Douze études* |
+| Concertos | Milhaud; MacMillan *Veni, Veni, Emmanuel*; Higdon |
+
+**Keiko Abe** transformed the marimba by developing the five-octave instrument and its literature. **Evelyn Glennie**, profoundly deaf since childhood, was the first to make a full-time career as a solo percussionist, and speaks of hearing with the whole body.
+
+## Drum set
+
+Baby Dodds – Chick Webb – Gene Krupa – **Jo Jones** – **Kenny Clarke**, who moved the time to the ride cymbal – **Max Roach** – Art Blakey – Elvin Jones – Tony Williams. In funk: Clyde Stubblefield and Zigaboo Modeliste; in rock: Ringo Starr, John Bonham. Cindy Blackman Santana and Terri Lyne Carrington are leading players of today.
+
+## World traditions
+
+Study with teachers of the tradition itself: West African **djembe** and Ewe drumming, Indian **tabla** with its spoken syllables, Cuban congas and clave, Brazilian samba *bateria*, Middle Eastern **darbuka**, Balinese gamelan. See the course on the world’s musics.
+
+## A graded path
+
+*Stick Control* (George Lawrence Stone, 1935) and rudiments; Goldenberg’s mallet and snare books; Friese and Lepak for timpani; four-mallet technique (Stevens or Burton grip); then ensemble works.
+
+**Excerpts**: snare Rimsky-Korsakov *Scheherazade*, Ravel *Boléro*, Prokofiev *Lieutenant Kijé*; xylophone Gershwin *Porgy and Bess*; glockenspiel Dukas, Mozart *Zauberflöte*; timpani Beethoven Seventh and Ninth, Bartók *Concerto for Orchestra*; cymbals Tchaikovsky *Romeo and Juliet*.
+
+L Varèse, *Ionisation* | 1931 | form without pitch until the end
+L Bartók, Sonata for Two Pianos and Percussion | 1937 | full equality
+L Reich, *Drumming* | 1971 | from skins to wood to metal
+L Xenakis, *Psappha* | 1975 | the player chooses the instruments
+L Abe, *Dream of the Cherry Blossoms* | 1984 | a rolling marimba
+L Max Roach, *Drums Unlimited* | 1966 | drums as melody
+
+T rudiments :: the standard sticking patterns of snare drumming, such as the paradiddle and flam
+
+? What was new in *Ionisation*?
++ A concert work almost wholly for percussion
+- The first use of timpani
+- A concerto for drum set
+- A piece for marimba choir
+? Who shaped the modern five-octave marimba and its repertoire?
++ Keiko Abe
+- Evelyn Glennie
+- Max Roach
+- Steve Reich
+? Kenny Clarke’s innovation was to…
++ keep time on the ride cymbal
+- invent brushes
+- remove the bass drum
+- play with four sticks
+
+% Write a one-minute solo for three household objects. Notate it so that another person could play it.
+
+# r-voice
+
+## The instrument inside
+
+Two small folds of tissue vibrate, and the throat, mouth and head shape the sound. Voices are classed by **range**, **tessitura** (where they sit comfortably), colour and weight. The German *Fach* system sorts opera roles by these. Voices mature late: heavy roles belong after thirty, and any teacher who hurries a young singer does harm.
+
+| Voice | Approximate range | Typical role |
+| Soprano | C4–C6 | Mozart’s Countess, Violetta |
+| Mezzo-soprano | A3–A5 | Carmen, Cherubino |
+| Contralto | F3–F5 | Erda |
+| Countertenor | G3–E5 | Handel’s Caesar, Britten’s Oberon |
+| Tenor | C3–C5 | Tamino, Rodolfo |
+| Baritone | A2–A4 | Figaro, Rigoletto |
+| Bass | E2–E4 | Sarastro, Boris |
+
+These descriptions refer to voices and not to gender; trans and non-binary singers work in every category.
+
+## First repertoire
+
+The **Italian songs and arias** of the 17th and 18th centuries, usually learned from Parisotti’s collection (Caccini “Amarilli”, Giordani “Caro mio ben”), teach line and pure vowels. Look for modern editions, since the old ones add much that is Romantic.
+
+Add folk song settings by Vaughan Williams, Britten and Copland; Purcell, Quilter and Schubert’s simpler songs; Fauré’s “Lydia”; spirituals arranged by Burleigh and Hall Johnson.
+
+## The recital
+
+A traditional programme covers at least four languages: Italian, German, French, English. Group songs by poet, theme or composer. See the [[g-song|history of the song]] for the great cycles. Singers should also know Spanish, Russian and Czech repertoire, and living composers such as Libby Larsen, Jake Heggie, Ricky Ian Gordon and Errollyn Wallen.
+
+## Opera and oratorio
+
+Begin with [[c-mozart|Mozart]], who is healthy for young voices, and with Baroque arias. Auditions for opera usually demand **five arias** in contrasting styles and languages. In oratorio learn Handel, Bach, Haydn, Mendelssohn, and the Mozart, Fauré and Brahms Requiems, which bring the first professional engagements.
+
+## Text first
+
+Translate every word. Speak the text in rhythm. Know the **International Phonetic Alphabet**, in which each sign stands for one sound.
+
+> Practise order: speak, speak in rhythm, sing on one vowel, then combine.
+
+**Vocalises**: Vaccai, Concone, Marchesi, Panofka.
+
+## Singers to hear
+
+Maria Callas, Leontyne Price, Joan Sutherland, Kathleen Ferrier, Janet Baker, Marian Anderson, Luciano Pavarotti, Dietrich Fischer-Dieskau, Jessye Norman, Cecilia Bartoli, Lawrence Brownlee; and Ella Fitzgerald, Sarah Vaughan, Umm Kulthum and Lata Mangeshkar for other ideals of beauty.
+
+L Purcell, “Music for a While” | 1692 | snakes that drop one by one
+L Mozart, “Porgi, amor” | 1786 | an entrance aria in slow long lines
+L Schubert, “Der Hirt auf dem Felsen” | 1828 | soprano, clarinet and piano
+L Verdi, “Ella giammai m’amò” | 1867 | the bass as tragic hero
+L Berg, *Seven Early Songs* | 1905–08 | between two worlds
+L Barber, *Hermit Songs* | 1953 | first performed by Leontyne Price
+
+T tessitura :: the part of the range in which a voice or piece mostly lies
+T Fach :: the German system of classifying operatic voices and roles
+
+? Tessitura means…
++ the region where a part mostly lies
+- the highest note
+- the loudness of a voice
+- the vibrato
+? Why is the Italian repertoire often taught first?
++ It trains line and pure vowels
+- It needs no translation
+- It has no high notes
+- It is the oldest music
+? What does *Fach* classify?
++ Voices and roles by range, weight and colour
+- Songs by key
+- Languages
+- Opera houses
+
+% Plan a forty-minute recital in four languages for one voice type. Give reasons for the order and translate one text.
+
+# r-choir
+
+## The oldest ensemble
+
+Choirs range from one voice to a part to choral societies of hundreds. The usual layout is **SATB**; sections often divide. The conductor must think about breath, vowels, blend and tuning in addition to notes. Unaccompanied singing is called ***a cappella***, “in the manner of the chapel”.
+
+## Core repertoire
+
+| Period | Works |
+| Renaissance | Josquin *Ave Maria*; Palestrina *Sicut cervus*; Tallis *If ye love me* and the forty-part *Spem in alium*; Byrd; Victoria; madrigals |
+| Baroque | Monteverdi Vespers; Schütz; Bach motets, cantatas, Passions; Handel; Vivaldi *Gloria* |
+| Classical | Haydn Masses and *Creation*; Mozart *Ave verum* and Requiem |
+| Romantic | Mendelssohn *Elijah*; Brahms *Requiem* and motets; Bruckner motets; Verdi *Requiem*; Rachmaninoff *Vigil* |
+| 20th century | Stravinsky *Symphony of Psalms*; Poulenc *Gloria*, *Figure humaine*; Britten; Orff *Carmina Burana*; Martin Mass; Duruflé |
+| Recent | Pärt; Tavener; Lauridsen; Whitacre; Caroline Shaw *Partita*; Gjeilo |
+
+## Living traditions
+
+- **African American**: concert spirituals from the Fisk Jubilee Singers to William Dawson, Moses Hogan; **gospel** choirs from Thomas Dorsey onward; Undine Smith Moore, Rosephanye Powell.
+- **English cathedral**: daily evensong, boys’ and now girls’ voices.
+- **Baltic song festivals**: tens of thousands singing, a force in the “Singing Revolution” of 1987–91.
+- **South Africa**: *isicathamiya* (Ladysmith Black Mambazo), *Nkosi sikelel’ iAfrika*.
+- **Latin America**: Ramírez *Misa Criolla*, Alberto Grau.
+- **Georgia and Bulgaria**: polyphony with seconds sung as sweet.
+
+@ key=C nobar tempo=56
+[C4E4G4]w [C4F4A4]w [B3F4G4]w [C4E4G4]w
+^ A warm-up progression. Sustain each chord on one vowel, tune the outer notes first and place the third last.
+
+## Choosing repertoire
+
+Ask of each piece: range and tessitura, divisions, language, difficulty of *hearing* the entries, text and its meaning for these singers, and what it will teach. Build a programme that has one work the choir can sing beautifully after two weeks and one that stretches it. Approach music from traditions other than your own with research, and if possible with a guest from it.
+
+## Skills for singers
+
+Sight-reading by degree, holding a part against a neighbour, matching vowels, staggered breathing, and watching. The studies in this app for [[ex:singing|sight-singing]] and [[ex:degrees|scale degrees]] serve this directly.
+
+L Tallis, *Spem in alium* | c. 1570 | forty voices, eight choirs
+L Bach, *Singet dem Herrn* | c. 1727 | a double choir as orchestra
+L Brahms, *Warum ist das Licht gegeben* | 1878 | “why?”, asked again and again
+L Rachmaninoff, *All-Night Vigil* | 1915 | basses to low B♭
+L Poulenc, *Figure humaine* | 1943 | secret music of the Resistance, ending on “Liberté”
+L Moses Hogan, “Elijah Rock” | 1994 | layered rhythm
+L Caroline Shaw, *Partita for 8 Voices* | 2012 | speech, breath and throat singing
+
+T a cappella :: singing without instrumental accompaniment
+T staggered breathing :: breathing at different moments so that the section’s sound never breaks
+
+? *Spem in alium* is written for…
++ forty voices
+- four voices
+- eight voices
+- a boys’ duet
+? What does *a cappella* mean today?
++ Without instruments
+- With organ
+- In a chapel only
+- For men’s voices
+? What is a good order for tuning a chord?
++ Root and fifth, then the third
+- The third, then the rest
+- Loudest voice first
+- From top to bottom always
+
+% Plan a forty-five-minute concert for an amateur choir of forty with few tenors. Give rehearsal weeks for each work.
+
+# r-wind
+
+## From parade to concert hall
+
+Bands of winds played for soldiers, gardens and town squares long before they gave concerts. The French Revolution required music for outdoor festivals, and Gossec and others provided it. In 19th-century America touring bands under Patrick Gilmore and **John Philip Sousa** brought serious and popular music to towns that had never seen an orchestra. Schools and universities then made the band the largest ensemble movement in the country.
+
+**Frederick Fennell** founded the **Eastman Wind Ensemble** in 1952: one player to a part, chosen for each piece as in an orchestra. Composers now had a flexible instrument.
+
+| Ensemble | Make-up |
+| Concert or symphonic band | many players on each part |
+| Wind ensemble | one to a part |
+| Brass band (British) | cornets, tenor horns, baritones, euphoniums, trombones, basses, percussion |
+| Marching band, drum corps | outdoor, with choreography |
+
+## Core repertoire
+
+| Period | Works |
+| Before 1900 | Mozart *Gran Partita*; Beethoven marches; Mendelssohn Overture for Winds; Berlioz *Grande symphonie funèbre et triomphale*; Dvořák and Strauss serenades |
+| British classics | Holst Suites in E♭ and F, *Hammersmith*; Vaughan Williams *English Folk Song Suite*, *Toccata marziale* |
+| Mid-century | Grainger *Lincolnshire Posy*; Milhaud *Suite française*; Schoenberg Theme and Variations, Op. 43a; Hindemith Symphony in B♭; Persichetti Symphony No. 6; Schuman *George Washington Bridge* |
+| Later 20th century | Husa *Music for Prague 1968*; Schwantner *…and the mountains rising nowhere*; Stravinsky *Symphonies of Wind Instruments* (1920) |
+| Recent | Mackey; Maslanka Symphony No. 4; Whitacre; Omar Thomas; Viet Cuong; Bryant |
+
+## Three to know well
+
+**Holst’s First Suite in E♭** (1909) opens with a chaconne whose theme of a few notes runs through the whole work and is also turned upside down. **Grainger’s *Lincolnshire Posy*** (1937) sets six folk songs as he had recorded them from singers, with all their free rhythm; he called it a “bunch of musical wildflowers”. **Husa’s *Music for Prague 1968*** answers the Soviet invasion of his homeland with a Hussite hymn, bells and Morse-like signals.
+
+@ key=E♭ meter=3/4 clef=bass tempo=88
+Eb3h F3q | C4h
+^ The first three notes of Holst’s chaconne, E♭–F–C. All three movements grow from them.
+
+## Playing in winds
+
+The band has no strings to hide behind. Tune to the low instruments, listen across the section and balance upward from the tuba. Breathe in tempo together. Clarinets carry the role of violins, and doublings must be weighed by the conductor.
+
+L Mozart, *Gran Partita*, K. 361 | c. 1781–84 | the oboe’s entry in the Adagio
+L Holst, Suite No. 1 in E♭ | 1909 | chaconne, intermezzo, march
+L Grainger, *Lincolnshire Posy* | 1937 | “Rufford Park Poachers” in free canon
+L Sousa, “The Stars and Stripes Forever” | 1896 | the piccolo’s descant
+L Husa, *Music for Prague 1968* | 1968 | protest in sound
+L Schwantner, *…and the mountains rising nowhere* | 1977 | amplified piano and glass
+
+T wind ensemble :: a group of winds and percussion with one player to a part
+T chaconne :: a set of continuous variations on a repeated bass or harmonic pattern
+
+? What was new about Fennell’s Eastman Wind Ensemble?
++ One player to each part
+- The use of strings
+- Playing only marches
+- Rehearsing without conductor
+? What does *Music for Prague 1968* respond to?
++ The Soviet-led invasion of Czechoslovakia
+- A royal wedding
+- The moon landing
+- The death of Dvořák
+? *Lincolnshire Posy* is based on…
++ folk songs collected from singers
+- hymns by Holst
+- jazz standards
+- opera arias
+
+% Compare Holst’s chaconne theme with its inversion later in the Suite, and chart each of its statements by scoring and dynamic.

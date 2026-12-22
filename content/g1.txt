@@ -1,0 +1,884 @@
+# g-symphony
+
+## Before the symphony had a name
+
+In the 17th century *sinfonia* meant any instrumental piece that opened something larger. The Italian opera overture, fast–slow–fast, proved so attractive that by the 1730s it was being played alone. **Giovanni Battista Sammartini** in Milan wrote independent symphonies for concerts. In **Mannheim** Johann Stamitz and a famously disciplined orchestra added the long crescendo, the rising “rocket” theme, and a minuet as third movement of four.
+
+## Haydn, Mozart, Beethoven
+
+[[c-haydn|Haydn]] wrote more than a hundred over almost forty years, and the genre grew up with him: slow introduction, sonata-form first movement, lyrical second, minuet, brilliant finale. Audiences in Paris and London made the symphony the main event of a concert. [[c-mozart|Mozart]] gave it operatic song and, in the last three of 1788, new weight and counterpoint.
+
+[[c-beethoven|Beethoven]] changed the stakes. The *Eroica* doubled the length, the scherzo replaced the minuet, and the four movements became one story that points towards the finale. The Ninth brought in voices.
+
+@ key=D meter=4/4 tempo=112
+F#4q F#4q G4q A4q | A4q G4q F#4q E4q | D4q D4q E4q F#4q | F#4q. E4e E4h
+^ The Ninth’s finale begins with a tune anyone could sing.
+
+## After Beethoven: two paths
+
+How could anyone go on? The century gave two answers, with much traffic between them.
+
+| Path | Idea | Works |
+| Programme | the symphony tells or paints | Berlioz *Symphonie fantastique*, Liszt *Faust* |
+| Architecture | the four movements renewed from within | Schumann, Mendelssohn, Brahms |
+
+[[c-schubert|Schubert]] opened wide lyrical spaces. [[c-brahms|Brahms]] waited until he was forty-three. [[c-bruckner|Bruckner]] built in blocks. National voices joined: [[c-dvorak|Dvořák]], [[c-tchaikovsky|Tchaikovsky]], Borodin. **Cyclic form**, in which themes return in later movements, tied works together, as in César Franck’s Symphony in D minor. With [[c-mahler|Mahler]] the symphony set out to contain the world, songs, cowbells and all.
+
+## The twentieth century
+
+Some declared the genre dead, and it kept on living.
+
+- [[c-sibelius|Sibelius]] condensed: his Seventh is a single movement.
+- **Carl Nielsen** set keys against each other as rival forces.
+- [[c-shostakovich|Shostakovich]] made it a public act with private meanings.
+- [[c-stravinsky|Stravinsky]] and [[c-webern|Webern]] questioned its size and rhetoric.
+- [[c-ives|Ives]], [[c-copland|Copland]] and [[c-price|Florence Price]] gave it American material.
+- [[c-messiaen|Messiaen]], [[c-lutoslawski|Lutosławski]] and [[c-berio|Berio]] kept the word and changed almost everything else.
+
+## How to listen
+
+Ask three questions of any symphony. Where is its centre of gravity: the first movement, as in Haydn, or the last, as in Beethoven’s Fifth? How are the movements connected? And who is being addressed: a prince’s guests, a paying public, a nation, or posterity?
+
+L Haydn, Symphony No. 88 | c. 1787 | a finale made from one tiny upbeat
+L Mozart, Symphony No. 40 | 1788 | unease from the first bar
+L Beethoven, Symphony No. 3 | 1804 | the new scale
+L Brahms, Symphony No. 1 | 1876 | the long way to the finale’s theme
+L Mahler, Symphony No. 3 | 1896 | six movements from rock to divine love
+L Sibelius, Symphony No. 7 | 1924 | everything in one span
+L Shostakovich, Symphony No. 5 | 1937 | what kind of victory?
+
+T finale symphony :: a symphony whose weight and resolution lie in its last movement
+T cyclic form :: the return of themes from earlier movements later in a work
+
+? From which genre did the independent symphony chiefly grow?
++ The Italian opera overture
+- The motet
+- The madrigal
+- The chorale prelude
+? What did Mannheim contribute?
++ Orchestral discipline, crescendos and a four-movement plan with minuet
+- The first choral symphony
+- The twelve-tone row
+- The basso continuo
+? What is meant by a finale symphony?
++ Its weight and resolution lie in the last movement
+- It has only one movement
+- It was the composer’s last
+- It ends without a cadence
+? Which symphony compresses everything into a single movement?
++ Sibelius’s Seventh
+- Brahms’s First
+- Haydn’s “London”
+- Mahler’s Third
+
+% Choose three symphonies fifty or more years apart. Compare length, orchestra, movement plan and weight of the finale, and explain what changed in the audience.
+
+# g-quartet
+
+## Four equal voices
+
+Two violins, viola and cello cover the whole range of string sound with a single colour. Nothing is hidden and nothing can be blamed on anyone else. Around the 1750s and 60s composers in Austria and Italy, among them [[c-haydn|Haydn]] and **Boccherini**, turned light divertimentos for this group into a genre for connoisseurs.
+
+Haydn’s Op. 20 (1772) has fugal finales in which all four are equal. In announcing Op. 33 (1781) he spoke of “an entirely new and special manner”: themes break into motives that pass among the players even in the accompaniment. Goethe later compared a quartet to listening to four rational people conversing.
+
+@ clef=bass nobar tempo=60
+C2q G2q D3q A3q rq C3q G3q D4q A4q
+^ The open strings of the cello, then of the viola an octave higher.
+
+## From conversation to confession
+
+[[c-mozart|Mozart]] dedicated six quartets to Haydn, calling them “the fruit of a long and laborious effort”. The slow introduction of the last gave it the name “Dissonance”. [[c-beethoven|Beethoven]] covered the whole distance: Op. 18 masters the inheritance, the three “Razumovsky” quartets of Op. 59 need professional players and a concert public, and the late five leave the public behind. In Op. 132 a slow movement headed as a convalescent’s **holy song of thanksgiving** uses the Lydian mode. Op. 131 plays seven movements without a pause.
+
+[[c-schubert|Schubert]] brought song and terror (“Death and the Maiden”); [[c-mendelssohn|Mendelssohn]], [[c-hensel|Hensel]], Schumann and [[c-brahms|Brahms]] followed. [[c-dvorak|Dvořák]] and [[c-smetana|Smetana]] made it speak of homeland and life.
+
+## A laboratory of the modern
+
+| Composer | Quartets | What to notice |
+| Debussy and Ravel | one each | colour, pizzicato, cyclic themes |
+| Schoenberg | four numbered | a soprano enters in No. 2, with “air from another planet” |
+| Bartók | six | arch forms, snapped pizzicato, night music |
+| Janáček | two | speech and passion |
+| Shostakovich | fifteen | a private diary |
+| Britten, Ligeti, Lutosławski, Carter | several | independence of the four players |
+
+George Crumb’s *Black Angels* (1970) amplifies the players and hands them gongs and crystal glasses. The **Kronos Quartet**, founded in 1973, has commissioned hundreds of new pieces. Reich’s *Different Trains* adds recorded voices.
+
+## What to listen for
+
+Follow an inner part, the second violin or viola, for a whole movement. In lesser quartets it accompanies. In great ones it makes decisions. Notice also who breathes together, and when one player is left alone.
+
+L Haydn, Op. 76 No. 2 “Fifths” | 1797 | a movement from two falling fifths
+L Mozart, K. 465 “Dissonance” | 1785 | the opening clashes, and the light after them
+L Beethoven, Op. 131 | 1826 | seven movements, one arch
+L Schubert, “Death and the Maiden” | 1824 | variations on his own song
+L Ravel, String Quartet | 1903 | the pizzicato second movement
+L Bartók, String Quartet No. 5 | 1934 | symmetry and Bulgarian rhythm
+L Shostakovich, String Quartet No. 8 | 1960 | five linked movements signed DSCH
+
+T thematic work :: breaking themes into motives shared among all parts, as in Haydn’s Op. 33
+T snap pizzicato :: a pluck so strong that the string rebounds from the fingerboard
+
+? What did Haydn’s Op. 33 make typical of the quartet?
++ Motives shared among all four players
+- A dominant first violin with chords below
+- Added wind instruments
+- Improvised cadenzas
+? In which quartet does a soprano sing?
++ Schoenberg’s No. 2
+- Bartók’s No. 6
+- Ravel’s
+- Haydn’s Op. 20 No. 1
+? To whom did Mozart dedicate six quartets?
++ Haydn
+- Beethoven
+- The King of France
+- Boccherini
+
+% Follow the viola through one movement with a score. Label each passage as melody, dialogue, bass, filling or rhythm, and total the bars.
+
+# g-concerto
+
+## One against many, or with many?
+
+The word appears around 1600 for voices and instruments acting together, and the Latin *concertare* suggests both contest and agreement. The genre has lived on this tension ever since.
+
+## Baroque
+
+[[c-corelli|Corelli]] alternated a small group and the full strings in the **concerto grosso**. Torelli and [[c-vivaldi|Vivaldi]] developed the solo concerto in three movements with a **ritornello**, a returning orchestral passage that frames the solos. [[c-bach|Bach]] studied Vivaldi, wrote the six *Brandenburgs* for six different ensembles, and with his harpsichord concertos founded the keyboard concerto. [[c-handel|Handel]] played organ concertos between the acts of his oratorios.
+
+## Mozart’s solution
+
+In his piano concertos [[c-mozart|Mozart]] joined ritornello to sonata form. The orchestra presents themes, but keeps something back; the soloist enters like a character in an opera, often with an idea of their own, and leads the music to the new key. Before the close comes a pause on a ⁶₄ chord for the **cadenza**, once improvised.
+
+| Section | Who leads | Key plan (major) |
+| First ritornello | orchestra | tonic |
+| Solo exposition | soloist | tonic to dominant |
+| Middle | dialogue | modulating |
+| Recapitulation | both | tonic |
+| Cadenza and close | soloist, then orchestra | tonic |
+
+## Hero and orchestra
+
+[[c-beethoven|Beethoven]] opened his Fourth with the piano alone, quietly, and wrote out the cadenza of the Fifth so that nobody could insert another. **Paganini** and [[c-liszt|Liszt]] made virtuosity a public spectacle. [[c-mendelssohn|Mendelssohn]] removed the opening ritornello, linked the movements, and put the cadenza in the middle. [[c-brahms|Brahms]] treated soloist and orchestra as symphonic partners, so much so that wits spoke of concertos *against* the violin. The great favourites followed: Tchaikovsky, Grieg, Dvořák, Bruch, Rachmaninoff.
+
+## Since 1900
+
+[[c-bartok|Bartók]] made the piano a percussion instrument. [[c-berg|Berg]] wrote a requiem for violin. [[c-gershwin|Gershwin]] and [[c-ravel|Ravel]] brought in jazz. **Concertos for orchestra** by Hindemith, Bartók and Lutosławski make every section a soloist. In [[c-lutoslawski|Lutosławski’s]] Cello Concerto the individual is attacked by the brass, and in [[c-gubaidulina|Gubaidulina’s]] *Offertorium* a theme is sacrificed. Instruments long ignored gained their literature: viola, percussion, trombone, saxophone, pipa.
+
+L Vivaldi, Op. 3 No. 8 | 1711 | ritornello and solos for two violins
+L Bach, *Brandenburg* No. 5 | by 1721 | the first great keyboard cadenza
+L Mozart, Piano Concerto No. 23, K. 488 | 1786 | the F♯-minor slow movement
+L Beethoven, Piano Concerto No. 4 | 1806 | the slow movement’s confrontation
+L Brahms, Violin Concerto | 1878 | a symphony with a soloist
+L Berg, Violin Concerto | 1935 | twelve tones and a chorale
+L Lutosławski, Cello Concerto | 1970 | the soloist against authority
+
+T ritornello :: a returning passage for full ensemble that frames solo sections
+T cadenza :: a solo passage, once improvised, near the end of a concerto movement
+
+? What is a ritornello?
++ A returning orchestral passage
+- A slow introduction
+- A solo improvisation
+- A kind of bow stroke
+? How did Mendelssohn change concerto form in his E-minor Violin Concerto?
++ Early solo entry, linked movements and cadenza before the recapitulation
+- He removed the orchestra
+- He added a choir
+- He used five movements
+? In a Classical concerto the cadenza is usually prepared by…
++ a tonic ⁶₄ chord
+- a unison
+- a deceptive cadence
+- a drum roll
+
+% Take a Mozart first movement. List the themes of the opening ritornello and show which of them the soloist takes, ignores or adds.
+
+# g-sonata
+
+## A word that changed its meaning
+
+*Sonata* first meant something sounded, as opposed to sung. Around 1700 it was normally a piece for one or two melody instruments and continuo, for church or chamber. [[c-corelli|Corelli]] set the model. In [[c-scarlatti|Scarlatti’s]] hands it was a single movement for harpsichord. Only after about 1750 did it settle as a work in several movements for piano, or piano with one partner.
+
+> Do not confuse the **sonata**, a genre, with **sonata form**, the plan of a single movement. See the theory course for the latter.
+
+## The Classical piano sonata
+
+[[c-bach-cpe|C. P. E. Bach]] made the keyboard sonata a place for sudden feeling. [[c-haydn|Haydn]] left more than fifty, [[c-mozart|Mozart]] eighteen, many meant for students and amateurs, often women, who formed the market for printed music. **Clementi** exploited the stronger English pianos.
+
+[[c-beethoven|Beethoven’s]] thirty-two are one of the monuments of music. Hans von Bülow called Bach’s *Well-Tempered Clavier* the Old Testament of the pianist and these the New.
+
+| Sonata | Year | Step taken |
+| Op. 13 “Pathétique” | 1798 | slow introduction returns within the drama |
+| Op. 27 No. 2 “Moonlight” | 1801 | begins with a slow movement |
+| Op. 53 “Waldstein” | 1804 | second theme in the mediant |
+| Op. 106 “Hammerklavier” | 1818 | gigantic scale, a fugal finale |
+| Op. 111 | 1822 | two movements only |
+
+@ key=C nobar tempo=100
+E5e D#5e E5e D#5e E5e B4e Dn5e C5e A4q
+^ Beethoven’s little “Für Elise” is not a sonata, though it is how many pianists first meet him.
+
+## Duo sonatas
+
+Mozart’s early violin sonatas were described as for piano with violin accompaniment. Equality came gradually, and Beethoven’s “Kreutzer” (1803) is announced as written almost in the manner of a concerto. His five cello sonatas created that genre. Brahms, Franck, Fauré and Debussy continued it.
+
+## Romantic and modern
+
+[[c-schubert|Schubert’s]] last three sonatas wander and remember. [[c-chopin|Chopin]] placed a funeral march at the centre of his Second. [[c-liszt|Liszt]] packed four movements into one. After 1900 [[c-prokofiev|Prokofiev]] wrote nine, **Scriabin** ten, moving from Chopin’s world to near-atonality. Ives’s “Concord” is a portrait gallery of thinkers. Boulez’s Second (1948) sets out to destroy the form, and [[c-cage|Cage’s]] *Sonatas and Interludes* look back to Scarlatti’s two-part plan.
+
+L Haydn, Sonata in E♭, Hob. XVI:52 | 1794 | an orchestra on the keyboard
+L Beethoven, “Appassionata” | 1805 | tension held back and released
+L Schubert, Sonata in A, D. 959 | 1828 | the outbreak in the slow movement
+L Franck, Violin Sonata | 1886 | a canon as finale
+L Liszt, Sonata in B minor | 1853 | themes transformed
+L Scriabin, Sonata No. 5 | 1907 | ecstasy in one movement
+
+T duo sonata :: a sonata for one melody instrument and piano as partners
+
+? What is the difference between a sonata and sonata form?
++ One is a whole work, the other a plan for a movement
+- They are the same
+- One is sung
+- Sonata form always has four movements
+? Beethoven’s Op. 111 has…
++ two movements
+- five movements
+- a chorus
+- no slow movement
+? Who called Beethoven’s sonatas the pianist’s New Testament?
++ Hans von Bülow
+- Czerny
+- Liszt’s father
+- Clementi
+
+% Compare the first movements of a Haydn and a Beethoven sonata: length of each section, proportion of coda, range of dynamics.
+
+# g-opera
+
+## A drama that sings
+
+Every opera must solve one problem: **action needs time to move and music needs time to stay**. The history of the genre is a history of answers to this.
+
+## 1600–1750
+
+In Florence poets and musicians wanted to revive Greek tragedy with a kind of speech in tones, **recitative**. [[c-monteverdi|Monteverdi’s]] *L’Orfeo* (1607) gave the experiment its first masterpiece. Venice opened public theatres from 1637, and with paying audiences came stars, machines and comic servants.
+
+By 1700 the division was clear: recitative acts, the **da capo aria** reflects, the singer leaves the stage to applause. *Opera seria* with librettos by **Metastasio** spread from Naples to all of Europe. **Castrati** such as Farinelli were its heroes; the practice behind their voices was a cruelty inflicted on boys. [[c-handel|Handel]] filled the frame with living characters. France, with [[c-lully|Lully]] and [[c-rameau|Rameau]], kept dance and chorus.
+
+## 1750–1800
+
+Comedy proved the livelier form. In ***opera buffa*** people of all classes interrupt each other, and the **ensemble finale** allows music and action to proceed together. [[c-gluck|Gluck]] cleared serious opera of display. [[c-mozart|Mozart]] and his librettist **Da Ponte** joined both worlds: in *Figaro* servants outwit a count in real time.
+
+## The nineteenth century
+
+| Tradition | Features | Names |
+| Italian | bel canto, then dramatic truth | Rossini, Bellini, Donizetti, Verdi |
+| French grand opera | history, crowds, ballet, five acts | Meyerbeer, Halévy |
+| Opéra-comique and lyric | spoken dialogue, intimate subjects | Bizet, Gounod, Massenet |
+| German | forest and myth, then music drama | Weber, Wagner |
+| Russian and Czech | people and history, folk idiom | Musorgsky, Tchaikovsky, Smetana |
+| Verismo | violent passions of ordinary life | Mascagni, Leoncavallo, Puccini |
+
+[[c-verdi|Verdi]] and [[c-wagner|Wagner]], both born in 1813, arrived from opposite sides at continuous music. **Operetta** by Offenbach, Johann Strauss and Gilbert and Sullivan prepared the musical.
+
+## Since 1900
+
+[[c-debussy|Debussy’s]] *Pelléas* whispers. [[c-strauss|Strauss’s]] *Elektra* screams. [[c-berg|Berg’s]] *Wozzeck* gives a poor soldier the full weight of tragedy. [[c-janacek|Janáček]] and [[c-britten|Britten]] stand up for outsiders. Weill and Brecht wanted audiences to think and not to melt. *Einstein on the Beach* drops the plot. Adams takes up recent history, [[c-saariaho|Saariaho]] myth and trauma. Terence Blanchard’s *Fire Shut Up in My Bones* opened the Metropolitan Opera’s season in 2021, the first opera there by a Black composer.
+
+## How to approach an opera
+
+Read the plot first. Then ask in each scene: what does each person want, who has power, and what does the orchestra know that they do not?
+
+L Monteverdi, *L’incoronazione di Poppea* | 1643 | desire above morality
+L Handel, *Giulio Cesare* | 1724 | character by successive arias
+L Mozart, *Le nozze di Figaro* | 1786 | Act II finale
+L Verdi, *La traviata* | 1853 | society against a woman
+L Wagner, *Die Walküre* | 1870 | Wotan’s farewell
+L Berg, *Wozzeck* | 1925 | fifteen scenes, no pause within acts
+L Britten, *Peter Grimes* | 1945 | the crowd as antagonist
+
+T opera buffa :: Italian comic opera of the 18th century
+T ensemble finale :: an extended act ending in which characters enter and act in continuous music
+T bel canto :: Italian vocal style of the early 19th century prizing line, agility and tone
+
+? What did recitative and da capo aria do in opera seria?
++ Recitative carried action, the aria reflection
+- Both were spoken
+- Recitative was for the chorus
+- The aria was danced
+? What made the ensemble finale important?
++ Music and action could move forward together
+- It ended the use of orchestra
+- It allowed encores
+- It removed comedy
+? Who wrote librettos for *Figaro*, *Don Giovanni* and *Così*?
++ Lorenzo Da Ponte
+- Metastasio
+- Boito
+- Calzabigi
+? Verismo opera shows…
++ violent passions among ordinary people
+- gods and heroes
+- scenes from the Bible
+- fairy tales
+
+% Compare one confrontation scene from three centuries. How does each composer allow two people to disagree in music?
+
+# g-song
+
+## Poem, voice, partner
+
+A song for one voice and an accompanying instrument seems the simplest of forms. The **art song** adds an ambition: the music is to interpret a poem that could stand by itself.
+
+## Early paths
+
+The troubadours, [[c-machaut|Machaut]] and the Burgundian chanson all cultivated courtly song. [[c-dowland|Dowland]] set lute songs around 1600, and [[c-strozzi|Strozzi]] the Italian cantata. In late 18th-century Germany composers asked for tunes as plain as folk song, repeated for each verse: the **strophic** ideal, dear to Goethe.
+
+## The Lied
+
+In “Gretchen am Spinnrade” (1814) [[c-schubert|Schubert]] let the piano be a spinning wheel and the mind of the girl who turns it. Poetry of high quality, the new piano, and middle-class homes with music in them came together.
+
+| Form | How it works | Example |
+| Strophic | same music for each verse | Schubert “Heidenröslein” |
+| Modified strophic | verses varied, often minor to major | Schubert “Der Lindenbaum” |
+| Through-composed | new music follows the story | Schubert “Erlkönig” |
+| Cycle | songs linked by poem, key or motive | Beethoven *An die ferne Geliebte* |
+
+[[c-schumann-robert|Robert Schumann]] gave the piano the last word. [[c-schumann-clara|Clara Schumann]] and [[c-hensel|Fanny Hensel]] wrote some of the period’s finest. [[c-brahms|Brahms]] stayed close to folk song and strong basses. **Hugo Wolf** followed every inflection of a poet’s language, grouping songs by author. With [[c-mahler|Mahler]] and [[c-strauss|Strauss]] the orchestra replaced the piano.
+
+## Other languages
+
+- **French mélodie**: [[c-faure|Fauré]], Duparc, [[c-debussy|Debussy]], Poulenc. Even syllables, understatement, Verlaine as favourite poet.
+- **Russian**: [[c-musorgsky|Musorgsky’s]] scenes from life, [[c-rachmaninoff|Rachmaninoff’s]] broad romances.
+- **English**: Quilter, [[c-vaughan-williams|Vaughan Williams]], Butterworth, Finzi, [[c-britten|Britten]].
+- **American**: [[c-ives|Ives]], [[c-copland|Copland’s]] Dickinson songs, Barber, [[c-price|Price]], Margaret Bonds, and spirituals in concert settings by Burleigh.
+- **Spanish and Latin American**: Falla, Granados, Ginastera, Guastavino.
+
+[[c-schoenberg|Schoenberg’s]] *Book of the Hanging Gardens* and *Pierrot lunaire* opened the genre to atonality and *Sprechstimme*. [[c-berio|Berio]] and Crumb explored the voice itself.
+
+## Reading a song
+
+Read the poem aloud without music. Mark its form, speaker and turning point. Then ask what the composer repeats, stretches or contradicts, and what happens before the voice enters and after it stops.
+
+L Schubert, *Winterreise* | 1827 | a journey in twenty-four songs
+L Schumann, *Dichterliebe* | 1840 | “Im wunderschönen Monat Mai”
+L Wolf, “Kennst du das Land” | 1888 | Goethe as music drama
+L Fauré, “Clair de lune” | 1887 | the voice enters as if by chance on a minuet
+L Mahler, *Rückert-Lieder* | 1901 | “Ich bin der Welt abhanden gekommen”
+L Copland, *Twelve Poems of Emily Dickinson* | 1950 | wide leaps and plainness
+L Barber, *Knoxville: Summer of 1915* | 1947 | a child’s evening
+
+T strophic :: using the same music for every verse
+T through-composed :: having new music throughout, without repeating by verse
+T song cycle :: a set of songs meant to be performed as a whole
+T mélodie :: the French art song
+
+? “Erlkönig” is an example of a song that is…
++ through-composed
+- strictly strophic
+- a da capo aria
+- a round
+? What is the French term for art song?
++ Mélodie
+- Chanson de geste
+- Romance sans paroles
+- Récit
+? Which work is usually called the first song cycle by a major composer?
++ Beethoven’s *An die ferne Geliebte*
+- Schubert’s *Winterreise*
+- Wolf’s *Mörike-Lieder*
+- Mahler’s *Rückert-Lieder*
+
+% Compare two composers’ settings of the same poem, such as “Kennst du das Land”. Which reading of the poem does each support?
+
+# g-mass
+
+## The words
+
+The Mass **Ordinary** has five texts that stay the same all year: Kyrie, Gloria, Credo, Sanctus with Benedictus, Agnus Dei. The **Proper** changes with the day. Composers since the 14th century have mostly set the Ordinary as one work in five movements, although in a service these movements are separated by prayers and readings.
+
+| Text | Character | Usual treatment |
+| Kyrie | plea in three parts | ABA or three sections |
+| Gloria | many short phrases of praise | contrasting sections, final fugue |
+| Credo | long statement of belief | chordal; slow at “Et incarnatus”, falling at “Crucifixus”, rising at “Et resurrexit” |
+| Sanctus | vision of heaven | broad; quick “Hosanna” |
+| Agnus Dei | plea for mercy and peace | quiet, often recalling the Kyrie |
+
+## Unity through a borrowed tune
+
+[[c-machaut|Machaut]] composed the first complete Ordinary known to be by one person. In the 15th century [[c-dufay|Du Fay]] ran a single **cantus firmus** through all movements. Later came paraphrase of a chant in all voices ([[c-josquin|Josquin’s]] *Pange lingua*) and the **parody** or imitation Mass, which reworks an entire polyphonic piece. [[c-palestrina|Palestrina]] wrote more than a hundred; [[c-byrd|Byrd]] wrote three in secret.
+
+## From the church to the hall
+
+In the 18th century the Mass took over opera’s arias and orchestra. [[c-bach|Bach’s]] Mass in B minor is too long for any normal service; perhaps he meant it as a summary of his art. Haydn’s last six and [[c-mozart|Mozart’s]] C-minor Mass are symphonic. [[c-beethoven|Beethoven’s]] *Missa solemnis* ends with a prayer for peace disturbed by the drums of war. [[c-bruckner|Bruckner]] unites chant and Wagnerian harmony.
+
+## The Requiem
+
+The Mass for the dead has its own selection: Introit, Kyrie, the long sequence ***Dies irae***, Offertory, Sanctus, Agnus, Communion.
+
+@ key=C nobar tempo=88
+F4q E4q F4q D4q E4q C4q D4q D4h
+^ The chant *Dies irae*, quoted by Berlioz, Liszt, Rachmaninoff and countless film composers.
+
+[[c-victoria|Victoria]], Mozart, [[c-berlioz|Berlioz]] and [[c-verdi|Verdi]] show how terror may be painted. [[c-faure|Fauré]] and **Duruflé** prefer consolation. Brahms chose German Bible texts for the bereaved. [[c-britten|Britten]] confronts the Latin with war poems, and [[c-ligeti|Ligeti’s]] Requiem dissolves words into clouds.
+
+## Recent settings
+
+Stravinsky’s Mass for choir and winds (1948) is severe and unsentimental. Bernstein’s *Mass* is a theatre piece about lost faith. The *Misa Criolla* of Ariel Ramírez (1964) uses Argentine rhythms, after the Church had allowed worship in local languages.
+
+L Machaut, *Messe de Nostre Dame* | c. 1360s | Agnus Dei
+L Josquin, *Missa Pange lingua* | c. 1515 | Kyrie
+L Bach, Mass in B minor | 1749 | “Crucifixus” and “Et resurrexit”
+L Beethoven, *Missa solemnis* | 1823 | the violin in the Benedictus
+L Verdi, *Requiem* | 1874 | an opera house facing eternity
+L Fauré, *Requiem* | 1900 | “In paradisum”
+L Ramírez, *Misa Criolla* | 1964 | Gloria
+
+T Ordinary :: the unchanging texts of the Mass
+T Proper :: the texts of the Mass that change with the day
+T Dies irae :: the medieval sequence on the Day of Judgement, part of the Requiem
+
+? Which text belongs to the Ordinary?
++ Credo
+- Introit
+- Gradual
+- Offertory
+? The *Dies irae* describes…
++ the Day of Judgement
+- the Nativity
+- the Creation
+- a wedding
+? What did Brahms do differently in his *German Requiem*?
++ He chose Bible texts to comfort the living
+- He set only the “Dies irae”
+- He left out the choir
+- He wrote it in Latin
+
+% Compare the “Crucifixus” to “Et resurrexit” transition in three Masses. List the musical means of each contrast.
+
+# g-oratorio
+
+## Sacred drama without a stage
+
+An **oratorio** tells a story, usually from the Bible, with soloists, choir and orchestra, but normally without costume or acting. The name comes from the *oratory*, the prayer hall in Rome where Filippo Neri’s followers met in the 16th century. **Carissimi’s** *Jephte* (c. 1650) already has a narrator, characters, and a final chorus of lament that moved all of Europe.
+
+## The Passion
+
+Reading the story of Christ’s death with divided roles is a medieval custom. [[c-schutz|Schütz]] kept unaccompanied voices. By [[c-bach|Bach’s]] time the Lutheran Passion had four layers:
+
+| Layer | Function | Form |
+| Evangelist and characters | tells the Gospel | recitative |
+| Crowd (*turba*) | shouts and accuses | quick choruses |
+| Arias | one believer responds now | solo with instrument |
+| Chorales | the community responds | hymn |
+
+Past and present, story and meditation are interwoven. In the *St Matthew Passion* the words of Jesus are surrounded by a halo of strings, which falls silent when he cries that God has forsaken him.
+
+The *St John Passion* repeats the Gospel’s hostile language about “the Jews”. Many performances today address this in notes or discussion.
+
+## Handel and England
+
+When Italian opera failed in London, [[c-handel|Handel]] created a new genre in English, for theatres in Lent. The **chorus** becomes a protagonist, a people threatened and delivered. *Messiah* is an exception, since it has no characters. British choral societies kept these works alive and enlarged them, with hundreds, later thousands, of singers.
+
+## Nineteenth century and after
+
+[[c-haydn|Haydn]] heard Handel in Westminster Abbey and answered with *The Creation*. [[c-mendelssohn|Mendelssohn’s]] *Elijah* was written for Birmingham. Berlioz’s *L’enfance du Christ* is tender and small in scale. [[c-elgar|Elgar’s]] *Gerontius* follows a soul after death in continuous music.
+
+In the 20th century Honegger’s *King David*, Walton’s jazzy *Belshazzar’s Feast* and Stravinsky’s “opera-oratorio” *Oedipus rex* drew the frame wider. **Michael Tippett’s** *A Child of Our Time* (1941) deals with the persecution of the Jews, and puts African American spirituals where Bach had chorales. Penderecki’s *St Luke Passion* and [[c-part|Pärt’s]] *Passio* went back to the old story in new languages, and Osvaldo Golijov’s *La Pasión según San Marcos* (2000) told it through Latin American music and dance.
+
+L Carissimi, *Jephte* | c. 1650 | “Plorate filii Israel”
+L Bach, *St John Passion* | 1724 | “Es ist vollbracht”
+L Handel, *Israel in Egypt* | 1739 | the plagues for double choir
+L Haydn, *The Creation* | 1798 | “The heavens are telling”
+L Mendelssohn, *Elijah* | 1846 | the contest with the priests of Baal
+L Tippett, *A Child of Our Time* | 1941 | “Steal Away”
+L Golijov, *La Pasión según San Marcos* | 2000 | drums and street procession
+
+T oratorio :: a large sacred drama for voices and orchestra, normally unstaged
+T turba :: the crowd choruses in a Passion
+T Evangelist :: the narrator who sings the Gospel text in a Passion
+
+? What do the chorales in a Bach Passion represent?
++ The community’s response
+- The voice of Pilate
+- The overture
+- Stage directions
+? What replaces chorales in Tippett’s *A Child of Our Time*?
++ Spirituals
+- Folk dances
+- Gregorian chant
+- Fugues
+? The word “oratorio” derives from…
++ a prayer hall
+- public speaking contests
+- a type of organ
+- a poet’s name
+
+% Take ten consecutive numbers of the *St Matthew Passion*. Name the layer of each and explain the order.
+
+# g-tonepoem
+
+## Can music tell a story?
+
+**Programme music** is linked by its composer to something outside music: a tale, picture, place or idea. It may be a title only or a printed text. The opposite ideal, **absolute music**, was given its name in the 19th century, when the quarrel became heated.
+
+The practice is much older. Janequin’s *La bataille* imitates war with voices. [[c-vivaldi|Vivaldi]] printed sonnets with *The Four Seasons*. Beethoven wrote over his *Pastoral* Symphony: “more the expression of feeling than painting”.
+
+## Three ways of meaning
+
+| Way | How it works | Example |
+| Imitation | sounds like the thing | the thunder in Berlioz, sheep in Strauss’s *Don Quixote* |
+| Convention | we have learned the sign | horns for hunting, trumpets for war |
+| Structure | the form acts out the idea | a journey from C minor to C major |
+
+## The concert overture and the symphonic poem
+
+[[c-mendelssohn|Mendelssohn’s]] *Hebrides* and Tchaikovsky’s *Romeo and Juliet* are overtures to no opera. [[c-berlioz|Berlioz]] handed out the story of his *Symphonie fantastique* to the audience. [[c-liszt|Liszt]] created the one-movement **symphonic poem** in the 1850s: form should follow the poetic idea, and one theme changes its character along with the hero.
+
+The critic **Eduard Hanslick**, a friend of [[c-brahms|Brahms]], replied in *On the Musically Beautiful* (1854) that the content of music is “forms set in motion by sounding”. Feelings may be aroused, but music cannot represent a definite one.
+
+## Nations and heroes
+
+[[c-smetana|Smetana]] painted his homeland, Borodin the steppes, [[c-saint-saens|Saint-Saëns]] a dance of skeletons, Dukas the sorcerer’s apprentice. [[c-strauss|Richard Strauss]] called his works *Tondichtungen* and brought the genre to its peak between 1888 and 1915. [[c-sibelius|Sibelius]] retold the *Kalevala*. [[c-debussy|Debussy]] in *La mer* gives no story but the play of light, wind and water.
+
+The genre declined after 1920. Its techniques found a new home in the **cinema**. Respighi’s Roman trilogy, with a recorded nightingale in *Pines of Rome* (1924), stands at the threshold.
+
+## A listening experiment
+
+Play a tone poem to somebody without telling the title. Compare their story with the composer’s. They will usually agree about mood, movement and energy, and rarely about the plot. That says much about what music can and cannot do.
+
+L Berlioz, *Symphonie fantastique* | 1830 | the head falls after a last memory
+L Mendelssohn, *The Hebrides* | 1832 | the sea in one bar
+L Liszt, *Les préludes* | 1854 | a theme in all conditions
+L Smetana, “Vltava” | 1874 | a map in sound
+L Strauss, *Don Juan* | 1889 | desire and sudden emptiness
+L Dukas, *L’apprenti sorcier* | 1897 | the broom that will not stop
+L Debussy, *La mer* | 1905 | sketches without a story
+
+T programme music :: instrumental music linked by its composer to a story, image or idea
+T symphonic poem :: a one-movement orchestral work on a poetic idea, created by Liszt
+
+? Who created the term and genre of the symphonic poem?
++ Liszt
+- Berlioz
+- Wagner
+- Haydn
+? Hanslick held that music’s content is…
++ forms set in motion by sounding
+- the composer’s biography
+- the story in the programme
+- the feelings of the performers
+? How did Beethoven describe the *Pastoral* Symphony?
++ More the expression of feeling than painting
+- A painting in tones only
+- A hunting scene
+- Absolute music
+
+% Write a programme for a piece of absolute music. Which features support it, and which must you ignore?
+
+# g-ballet
+
+## A partner art
+
+In ballet, music shares the stage with bodies, and must be danceable, vivid and adaptable. Until late in the 19th century it was often delivered to order: so many bars of waltz, then sixteen for the exit.
+
+## Courts and stages
+
+Dancing was a means of rule at the court of **Louis XIV**, who appeared in person as the Sun and founded an academy of dance in 1661. [[c-lully|Lully]] and [[c-rameau|Rameau]] built dances into every opera. In the 18th century Noverre demanded a *ballet d’action* that told a story by itself; [[c-gluck|Gluck’s]] *Don Juan* (1761) answered him. Beethoven wrote *The Creatures of Prometheus*.
+
+The Romantic ballet put the ballerina on the tips of her toes. Adolphe Adam’s ***Giselle*** (1841) uses recurring motives for its characters, and Delibes’s *Coppélia* and *Sylvia* have a finesse that Tchaikovsky envied.
+
+## Tchaikovsky and Petipa
+
+In St Petersburg the choreographer **Marius Petipa** gave [[c-tchaikovsky|Tchaikovsky]] exact instructions about tempo and length. Within them he composed *The Sleeping Beauty* and *The Nutcracker*. *Swan Lake* had failed to impress in Moscow in 1877; in the staging of 1895, after his death, it became the emblem of ballet.
+
+@ key=B mode=minor meter=4/4 tempo=76
+F#5h B4e C#5e D5e E5e | F#5q. D5e F#5q. D5e | F#5q. B4e D5e B4e G4e D5e | B4h.
+^ *Swan Lake*: the oboe’s theme.
+
+| Term | Meaning |
+| Pas de deux | duet, usually with entrance, adagio, two solos and coda |
+| Variation | a solo dance |
+| Divertissement | a series of dances for display |
+| Corps de ballet | the ensemble |
+
+## Diaghilev’s revolution
+
+From 1909 to 1929 the **Ballets Russes** made ballet the meeting place of modern art. [[c-stravinsky|Stravinsky]] wrote the *Firebird*, *Petrushka*, the *Rite* and *Les noces*; [[c-ravel|Ravel]] *Daphnis*, [[c-debussy|Debussy]] *Jeux*, [[c-satie|Satie]] *Parade*, Falla *The Three-Cornered Hat*. Picasso, Matisse and Bakst designed. Fokine, Nijinsky, Massine, Nijinska and Balanchine choreographed.
+
+## Later
+
+[[c-prokofiev|Prokofiev’s]] *Romeo and Juliet* restored the full-evening story. **Martha Graham** commissioned [[c-copland|Copland]]. **Balanchine** made plotless dances to Stravinsky, so that one sees the music; *Agon* was planned by the two together. [[c-cage|Cage]] and **Merce Cunningham** separated the arts altogether. Choreographers today use anything from Bach to electronics, and works never meant for dance.
+
+L Adam, *Giselle* | 1841 | the mad scene and its remembered themes
+L Tchaikovsky, *The Sleeping Beauty* | 1890 | Rose Adagio
+L Stravinsky, *Petrushka* | 1911 | puppets with human pain
+L Ravel, *Daphnis et Chloé* | 1912 | daybreak
+L Prokofiev, *Romeo and Juliet* | 1935–36 | the balcony scene
+L Copland, *Appalachian Spring* | 1944 | a wedding on the frontier
+L Stravinsky, *Agon* | 1957 | twelve dancers, twelve tones
+
+T pas de deux :: a dance for two, in classical ballet often with a fixed sequence of sections
+T ballet d’action :: ballet that tells a dramatic story through movement alone
+
+? Who choreographed *The Sleeping Beauty* and dictated its musical plan?
++ Marius Petipa
+- Diaghilev
+- Balanchine
+- Noverre
+? How did Cage and Cunningham relate music and dance?
++ They created them independently
+- Dance followed every beat
+- Music illustrated the plot
+- They used only waltzes
+? The Ballets Russes was directed by…
++ Diaghilev
+- Louis XIV
+- Martha Graham
+- Tchaikovsky
+
+% Watch five minutes of one ballet score in two choreographies. What do they make you hear differently?
+
+# g-suite
+
+## A chain of dances
+
+People have always paired a slow dance with a quick one: pavan and galliard in the 16th century, often on the same tune. From this grew the Baroque **suite**, a set of stylised dances in one key. By 1700 German composers kept four at the core.
+
+| Dance | Metre | Tempo and character |
+| Allemande | 4/4 | moderate, flowing, short upbeat |
+| Courante or corrente | 3/2 or 3/4 | noble French, or running Italian |
+| Sarabande | 3/4 | slow, weight on beat two |
+| Gigue | 6/8, 12/8 | quick, often imitative |
+
+Between the sarabande and gigue stand the *galanteries*: minuet, bourrée, gavotte, passepied. A prelude may open the set. Nearly every dance is in **binary form**: the first half moves to the dominant or relative major, the second returns, and each is repeated, with ornaments.
+
+@ key=G clef=bass meter=4/4 tempo=66
+G2s D3s B3s A3s B3s D3s B3s D3s G2s D3s B3s A3s B3s D3s B3s D3s | G2s E3s C4s B3s C4s E3s C4s E3s G2s E3s C4s B3s C4s E3s C4s E3s
+^ Bach’s first Cello Suite: a prelude implies harmony with one line.
+
+## Three traditions
+
+- **French**: [[c-couperin|Couperin’s]] *ordres* with titles and portraits; **Élisabeth Jacquet de La Guerre**; and before them the lutenists’ broken style (*style brisé*).
+- **German**: Froberger, [[c-handel|Handel]], and [[c-bach|Bach]], with French Suites, English Suites and Partitas for keyboard, the works for solo violin and cello.
+- **Orchestral**: an overture in the French style followed by dances, as in Bach’s four, *Water Music*, and well over a hundred by [[c-telemann|Telemann]].
+
+## Decline and return
+
+After 1750 the sonata replaced the suite and only the minuet survived, within the symphony. The 19th century used the word for a selection from a ballet or play (*Peer Gynt*, *The Nutcracker*), or for a set of character pieces such as *Pictures at an Exhibition* or *Scheherazade*.
+
+Around 1900 composers looked back. Grieg’s *Holberg* Suite, Debussy’s *Suite bergamasque* and *Pour le piano*, and [[c-ravel|Ravel’s]] *Le tombeau de Couperin* put modern harmony into old dances. [[c-schoenberg|Schoenberg]] gave his first fully twelve-tone work, Op. 25, the form of a Baroque suite. [[c-bartok|Bartók]] and Holst wrote suites on folk materials, and Ellington made the jazz suite his large form.
+
+L Jacquet de La Guerre, Suite in A minor | 1687 | an unmeasured prelude
+L Bach, French Suite No. 5 | c. 1722 | seven dances in G
+L Bach, Cello Suite No. 1 | c. 1720 | implied harmony
+L Bach, Orchestral Suite No. 3 | c. 1730 | the Air
+L Grieg, *Holberg* Suite | 1884 | “from Holberg’s time”
+L Ravel, *Le tombeau de Couperin* | 1917 | forlane and rigaudon
+L Schoenberg, Suite, Op. 25 | 1923 | a row in a powdered wig
+
+T style brisé :: broken-chord texture developed by French lutenists and adopted on the harpsichord
+T galanterie :: an optional lighter dance between sarabande and gigue
+
+? The standard core of the Baroque suite is…
++ allemande, courante, sarabande, gigue
+- minuet, waltz, polka, gigue
+- prelude, aria, chorale, fugue
+- pavan, tango, minuet, march
+? On which beat does the sarabande often lean?
++ The second
+- The first only
+- The upbeat
+- The fourth
+? What is the usual form of a suite dance?
++ Binary with repeats
+- Sonata-rondo
+- Through-composed
+- Fugue
+
+% Write an eight-bar minuet or sarabande in binary form, moving to the dominant and back.
+
+# g-variation
+
+## Same, but different
+
+Variation is probably the oldest way to extend music: repeat something and change it. The question is always what stays.
+
+| What stays | Type | Example |
+| Bass line | ground bass, ostinato | Purcell, Dido’s Lament |
+| Harmony over a repeated bass or chords | passacaglia, chaconne | Bach, Chaconne in D minor |
+| Melody | cantus firmus or decorated tune | Haydn, “Emperor” slow movement |
+| Harmony and phrase plan | Classical theme and variations | Mozart, K. 331 |
+| A motive or gesture only | character or free variation | Brahms, Elgar |
+
+## Renaissance and Baroque
+
+Spanish vihuelists around 1540 printed *diferencias*. English virginalists such as [[c-byrd|Byrd]] dressed popular songs in runs. Ground basses with names, *folia*, *romanesca*, *passamezzo*, travelled everywhere, as chord changes do in jazz. [[c-monteverdi|Monteverdi]] and [[c-purcell|Purcell]] turned the descending bass into the sign of lament.
+
+@ key=G mode=minor clef=bass meter=3/4 tempo=66
+G3h. | F3h. | Eb3h. | D3h.
+^ The descending tetrachord: four notes on which centuries have wept.
+
+[[c-bach|Bach’s]] *Goldberg Variations* (1741) keep a thirty-two-bar bass under thirty variations. Every third is a **canon**, at the unison, then the second, up to the ninth. The aria returns unchanged at the end, and it sounds different because we have changed.
+
+## Classical and Romantic
+
+In the Classical scheme rhythm quickens from variation to variation; one is in the minor, one slow and ornate, the last fast. [[c-beethoven|Beethoven]] began there and ended with the *Diabelli Variations* (1823): a publisher’s trivial waltz becomes thirty-three worlds, comic, brutal and sublime. In his late slow movements variation is a path inward.
+
+[[c-schumann-robert|Schumann]], [[c-brahms|Brahms]] (*Handel*, *Haydn*, *Paganini*) and [[c-dvorak|Dvořák]] enriched the form. [[c-elgar|Elgar]] drew friends. Brahms ended his Fourth Symphony with a passacaglia.
+
+## Modern
+
+[[c-webern|Webern]] understood twelve-tone composition itself as continuous variation. [[c-rachmaninoff|Rachmaninoff]], Lutosławski and others took on Paganini’s 24th Caprice. [[c-britten|Britten]] took apart the orchestra by means of Purcell. **Frederic Rzewski’s** *The People United Will Never Be Defeated!* (1975) builds thirty-six on a Chilean protest song. And every **jazz** performance on a set of changes is a chaconne invented on the spot.
+
+L Bach, *Goldberg Variations* | 1741 | variation 25, and the return
+L Bach, Chaconne from Partita No. 2 | 1720 | the shift to major
+L Beethoven, *Diabelli Variations* | 1823 | the first variation mocks the waltz
+L Brahms, *Variations on a Theme by Haydn* | 1873 | a passacaglia as finale
+L Webern, Variations, Op. 27 | 1936 | symmetry at the piano
+L Rzewski, *The People United* | 1975 | thirty-six ways of insisting
+L Coltrane, “Blue Train” | 1957 | variations on twelve bars
+
+T ground bass :: a short bass phrase repeated throughout a piece while the upper parts change
+T passacaglia :: continuous variations over a repeated bass or harmonic pattern, usually in triple metre
+
+? What happens in every third Goldberg variation?
++ A canon, at a widening interval
+- A fugue on B-A-C-H
+- A dance in five-four
+- The theme in unison
+? Which element stays the same in a ground-bass piece?
++ The bass
+- The melody
+- The dynamics
+- The instrumentation
+? Who wrote the waltz on which Beethoven composed thirty-three variations?
++ Diabelli
+- Czerny
+- Schubert
+- Johann Strauss
+
+% Write a theme of eight bars and four variations. In each keep a different element: melody, bass, harmony, rhythm.
+
+# g-character
+
+## Small forms, large worlds
+
+Between about 1810 and 1910 composers poured their most personal ideas into **short piano pieces**. The square piano, and then the upright, stood in middle-class homes, printed music was cheap, and Romantic thinkers prized the **fragment** that suggests more than it says.
+
+## Origins
+
+[[c-couperin|Couperin’s]] portraits and [[c-bach-cpe|C. P. E. Bach’s]] rondos are ancestors. Beethoven called his bagatelles trifles, and the last set, Op. 126, was conceived as a cycle. The Irishman **John Field** published the first nocturnes about 1812. [[c-schubert|Schubert]] wrote impromptus and *Moments musicaux*.
+
+| Title | Suggests | Composer to know |
+| Nocturne | night song | Field, Chopin, Fauré |
+| Impromptu | sudden idea | Schubert, Chopin |
+| Song without Words | voice and accompaniment | Mendelssohn, Hensel |
+| Prelude | a beginning, now complete in itself | Chopin, Scriabin, Debussy |
+| Étude | one technical problem | Chopin, Liszt, Debussy, Ligeti |
+| Intermezzo | between, inward | Brahms |
+| Ballade | a tale without words | Chopin, Brahms |
+| Mazurka, waltz, polonaise | dance remembered | Chopin |
+
+## Cycles
+
+[[c-schumann-robert|Schumann]] combined miniatures into galleries with hidden links: *Papillons*, *Carnaval*, *Kinderszenen*. [[c-hensel|Hensel’s]] *Das Jahr* goes through the months. [[c-liszt|Liszt]] kept a travel diary, *Années de pèlerinage*. [[c-musorgsky|Musorgsky]] walked through an exhibition. [[c-grieg|Grieg]] published ten books of *Lyric Pieces* to great profit.
+
+[[c-chopin|Chopin’s]] twenty-four Preludes, Op. 28, pass through all major and minor keys by fifths; some last half a minute. Is each a finished piece or a doorway to the next?
+
+## Later
+
+[[c-brahms|Brahms’s]] late intermezzi, Op. 116–119, are dense, private meditations. [[c-debussy|Debussy]] and [[c-ravel|Ravel]] made titles into images. [[c-satie|Satie]] mocked the tradition. [[c-schoenberg|Schoenberg’s]] Six Little Pieces, Op. 19 (1911), reduce it to a few breaths; the last was written after Mahler’s funeral. [[c-bartok|Bartók’s]] *Mikrokosmos*, Kurtág’s *Játékok* (“Games”) and [[c-ligeti|Ligeti’s]] Études show that the small form is still a workshop.
+
+L Field, Nocturne No. 5 in B♭ | 1817 | the model for Chopin
+L Schubert, Impromptu in G♭, D. 899 No. 3 | 1827 | a song over murmuring
+L Mendelssohn, *Songs without Words* | from 1829 | “Venetian Boat Song”
+L Schumann, *Kinderszenen* | 1838 | a poet speaks at the end
+L Chopin, Preludes, Op. 28 | 1839 | all keys
+L Brahms, Intermezzo in A, Op. 118 No. 2 | 1893 | tenderness with inner canons
+L Schoenberg, Six Little Pieces, Op. 19 | 1911 | the sixth: bells in nine bars
+
+T character piece :: a short Romantic piece, usually for piano, expressing one mood or idea
+T Romantic fragment :: a deliberately incomplete form that suggests more than it states
+
+? Who published the first piano nocturnes?
++ John Field
+- Chopin
+- Liszt
+- Clementi
+? Chopin’s Op. 28 Preludes are arranged…
++ through all major and minor keys by fifths
+- by length
+- by the months
+- in one key
+? What favoured the growth of the genre?
++ Pianos in middle-class homes and cheap printing
+- The decline of the piano
+- Church commissions
+- The invention of radio
+
+% Compose a character piece of sixteen to twenty-four bars that holds to one texture. Give it a title only after playing it to a listener.
+
+# g-chamber
+
+## Music among friends
+
+**Chamber music** is played one to a part, without a conductor, first in private rooms and later in halls. The [[g-quartet|string quartet]] has its own chapter; here are its relations.
+
+| Combination | Players | Landmarks |
+| Trio sonata | two trebles and continuo (often four players) | Corelli, Bach |
+| Piano trio | piano, violin, cello | Haydn, Beethoven “Archduke”, Schubert, Ravel |
+| Piano quartet | piano, violin, viola, cello | Mozart, Brahms, Fauré |
+| Piano quintet | piano and string quartet | Schumann, Brahms, Dvořák, Beach, Shostakovich |
+| String quintet | quartet with extra viola or cello | Mozart, Schubert, Brahms |
+| Sextet, octet | strings | Brahms, Mendelssohn |
+| Wind quintet | flute, oboe, clarinet, bassoon, horn | Reicha, Nielsen, Ligeti |
+
+## Classical growth
+
+In [[c-haydn|Haydn’s]] piano trios the cello mostly doubles the bass, because early pianos were weak there. By [[c-beethoven|Beethoven’s]] “Archduke” (1811) three equals converse. [[c-mozart|Mozart]] was the first to realise what an extra viola offers: the C-major and G-minor quintets (1787) are among his deepest works. **Wind serenades** for garden parties led to his *Gran Partita* for thirteen instruments.
+
+## Romantic breadth
+
+[[c-schubert|Schubert]] combined whoever was at hand: the “Trout” Quintet has a double bass. His String Quintet chose a second cello, dark and singing. The Schumann quintet (1842) placed the concert grand against a string quartet and founded a tradition. [[c-brahms|Brahms]] wrote for nearly all these groups, and late in life for the clarinet. Fauré, Franck and [[c-ravel|Ravel]] gave France its share.
+
+## New ensembles
+
+In 1912 [[c-schoenberg|Schoenberg]] chose for *Pierrot* flute, clarinet, violin, cello and piano. This **“Pierrot ensemble”**, sometimes with percussion, became the standard new-music group. Debussy joined flute, viola and harp. Stravinsky’s *Soldier’s Tale* uses the top and bottom of each family. [[c-messiaen|Messiaen]] wrote for the players in his prison camp. Percussion and electronics followed.
+
+## Skills of the chamber player
+
+- **Cue** by breathing, and not only by a nod.
+- Know every part. In rehearsal play without the melody, then the outer voices only.
+- Tune chords from the bass, and thirds to the fifth.
+- Discuss by trying. Play both proposals before voting.
+
+L Mozart, String Quintet in G minor, K. 516 | 1787 | grief without relief until the finale
+L Beethoven, “Archduke” Trio | 1811 | breadth among equals
+L Schubert, String Quintet | 1828 | the second cello
+L Mendelssohn, Octet | 1825 | two quartets as one
+L Brahms, Piano Quintet | 1864 | born as a string quintet, then a duo for two pianos
+L Nielsen, Wind Quintet | 1922 | five characters
+L Messiaen, *Quatuor pour la fin du temps* | 1941 | the clarinet alone in the abyss
+
+T Pierrot ensemble :: flute, clarinet, violin, cello and piano, after Schoenberg’s work of 1912
+T piano quintet :: normally a piano with a string quartet
+
+? Chamber music is defined by…
++ one player to each part, without conductor
+- the use of a piano
+- being played in churches
+- having four movements
+? What did Mozart add to the string quartet in his quintets?
++ A second viola
+- A double bass
+- A flute
+- A piano
+? The “Trout” Quintet unusually includes…
++ a double bass
+- two pianos
+- a harp
+- a trumpet
+
+% Rehearse or follow a chamber movement. Make a chart of who leads each phrase and how the lead is handed over.

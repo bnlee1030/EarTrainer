@@ -252,7 +252,7 @@ function renderSettings() {
 }
 
 function renderLessonPage(id) {
-  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); backBtn.hidden = false; app.append(catalogue('Music History'), catalogue('Composers'), h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'All composers on one page ›'))); return; }
+  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); backBtn.hidden = false; app.append(catalogue('Music History'), catalogue('Composers'), h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'All composers on one page ›')), catalogue('Genres & Repertoire')); return; }
   if (id === 'composers') { backBtn.hidden = false; composersPage(app, titleBlock); return; }
   if (id === 'curriculum') { backBtn.hidden = false; degreePage(app, titleBlock, byId); return; }
   if (CHAPTERS[id]) {
