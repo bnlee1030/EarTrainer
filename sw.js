@@ -1,6 +1,6 @@
 // Offline support. The app itself is cached on install and refreshed from the network whenever
 // there is one; the piano samples are cached separately, so an update does not download them again.
-const VERSION = 'v14';
+const VERSION = 'v15';
 const APP = 'shell-' + VERSION;
 const SAMPLES = 'samples-1';
 const TIMEOUT = 4000; // on a poor connection, stop waiting and use the cached copy

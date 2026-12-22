@@ -49,7 +49,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: C minor. The second theme arrives in E♭ **minor** instead of the expected major, which comes only later. In the recapitulation it starts in F minor before reaching C minor. Diminished sevenths carry the shocks.
 
 ### 2. Bach: Prelude and Fugue in C, *Well-Tempered Clavier* I
-- **Context**: Book I is dated 1722, when Bach was at the court of Cöthen, and is meant for “young musicians eager to learn”. An early version of this prelude is in the notebook of his son Wilhelm Friedemann. The collection was passed on in handwritten copies and first printed only around 1801. Gounod later laid his “Ave Maria” over this prelude. Biography: [[c-bach|Bach]].
+- **Context**: Book I is dated 1722, when Bach was at the court of Cöthen, and is meant for “young musicians eager to learn”. An early version of the C-major prelude is in the notebook of his son Wilhelm Friedemann. The collection was passed on in handwritten copies and first printed only around 1801. Gounod later laid his “Ave Maria” over the same prelude. Biography: [[c-bach|Bach]].
 - **The whole work**: The book has twenty-four preludes and fugues, one pair in each major and minor key, rising by half steps. This first pair sets the plan: a prelude of pure harmony and a four-voice fugue that is almost all subject, with some two dozen entries, many in **stretto**, overlapping each other. The collection ends with a long chromatic fugue in B minor.
 - **Most notable**: the C-major prelude, analysed below. Players also prize the pairs in C minor, C♯ minor, E♭ minor and B♭ minor.
 - **Form**: one unbroken span of thirty-five bars in one pattern. There are no themes and no repeats; harmony alone shapes it. It moves from C to a cadence in G (bar 11), returns to C (bar 19), then waits over a long dominant pedal.
@@ -85,7 +85,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: the first movement is in C, but starts over a restless dominant and avoids a firm tonic until its close. The march is in E♭. The finale returns to C by moving through chords a third apart.
 
 ### 7. Debussy: *Préludes*, Book I
-- **Context**: From the first book of *Préludes*, written in 1909–10. It alludes to the Breton legend of Ys, a city swallowed by the sea whose cathedral bells are still heard. Debussy printed the titles at the **end** of each piece, as if to let the listener guess first. Biography: [[c-debussy|Debussy]].
+- **Context**: The first book was written between December 1909 and February 1910. No. 10 alludes to the Breton legend of Ys, a city swallowed by the sea whose cathedral bells are still heard. Debussy printed the titles at the **end** of each piece, as if to let the listener guess first. Biography: [[c-debussy|Debussy]].
 - **The whole work**: Twelve pieces, each a picture, mood or character. They run from the still “Danseuses de Delphes” and the whole-tone “Voiles” through the storm of “Ce qu’a vu le vent d’ouest” to the simple “La fille aux cheveux de lin”, and end with the comic “Minstrels”. Contrast between neighbours orders the set, rather than a key scheme.
 - **Most notable**: “La cathédrale engloutie”, No. 10, analysed below. “La fille aux cheveux de lin” is the best first choice for students.
 - **Form**: an arch of rise and submersion. Mist, emergence, the full cathedral in C major, a darker middle, then the same chorale heard from under water.
@@ -485,7 +485,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 ### 8. Paganini: 24 Caprices, Op. 1
 - **Context**: Published in 1820 with the dedication “to the artists”, and written over the preceding years. Paganini’s concerts in the 1820s and 30s caused near hysteria and rumours of a pact with the devil. The young Liszt heard him and resolved to do the same for the piano.
-- **The whole work**: Twenty-four studies, each on one problem: ricochet arpeggios in No. 1, trills for one hand in the “Devil’s Trill” manner in No. 6, imitated flutes and horns in No. 9, octaves in No. 17, left-hand agility throughout. Most are ternary or have a slow introduction. No. 24 sums up the set in variation form.
+- **The whole work**: Twenty-four studies, each on one problem: ricochet arpeggios in No. 1, a melody over left-hand tremolo in No. 6, imitated flutes and horns in No. 9, octaves in No. 17, left-hand agility throughout. Most are ternary or have a slow introduction. No. 24 sums up the set in variation form.
 - **Most notable**: No. 24, analysed below. Nos. 9, 13, 17 and 20 are common first choices.
 - **Form**: theme, eleven variations and a finale.
 - **Melody**: a tune of one short rhythmic cell, sequenced. Each variation shows one technique: arpeggios, octaves, thirds and tenths, left-hand pizzicato, very high positions.
@@ -493,7 +493,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 ### 9. Tchaikovsky: Violin Concerto in D, Op. 35
 
-- **Context**: Written in March 1878 beside Lake Geneva, as Tchaikovsky recovered from his disastrous marriage, with help from the young violinist Iosif Kotek. Leopold Auer declined to play it, and Adolph Brodsky gave the premiere in Vienna in 1881. The critic **Hanslick** wrote that it made one hear music that stinks. Biography: [[c-tchaikovsky|Tchaikovsky]].
+- **Context**: Written in March 1878 beside Lake Geneva, as Tchaikovsky recovered from his disastrous marriage, with help from the young violinist Iosif Kotek. Leopold Auer declined to play it, and Adolph Brodsky introduced it in Vienna in December 1881, long counted as the premiere; an earlier performance in Hannover in March 1880 has since come to light. The critic **Hanslick** wrote that it made one hear music that stinks. Biography: [[c-tchaikovsky|Tchaikovsky]].
 - **Form**: three movements. The written-out cadenza stands before the recapitulation, as in Mendelssohn. The *Canzonetta* leads straight into a rondo-like finale.
 - **Melody**: generous, singing themes that begin simply and are then decorated. The *Canzonetta*, with muted violin, is a melancholy song. The finale is a Russian dance with bagpipe drones.
 - **Harmony**: D major to A; the *Canzonetta* is in G minor. The dominant is held for long spans to build expectation.
@@ -889,7 +889,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 ### 12. Tchaikovsky: *Variations on a Rococo Theme*, Op. 33
 
-- **Context**: Written in December 1876 for **Wilhelm Fitzenhagen**, cellist in Moscow, who gave the premiere in 1877. He changed the solo part and the order of variations and dropped one. This version became standard; the original was recovered in the 20th century. Biography: [[c-tchaikovsky|Tchaikovsky]].
+- **Context**: Written between December 1876 and March 1877 for **Wilhelm Fitzenhagen**, cellist in Moscow, who gave the premiere in 1877. He changed the solo part and the order of variations and dropped one. This version became standard; the original was recovered in the 20th century. Biography: [[c-tchaikovsky|Tchaikovsky]].
 - **Form**: introduction, theme, seven variations (eight in the original) and coda, linked by a recurring orchestral refrain.
 - **Melody**: a graceful theme in the style of the 18th century, but Tchaikovsky’s own. It was a homage to his idol Mozart. The slow variations sing, and the others sparkle in high positions.
 - **Harmony**: A major, with one variation in D minor and one in C major. The refrain ends each time with a chromatic turn that opens the next variation.
@@ -1073,7 +1073,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 ### 13. Bill Evans Trio: “Gloria’s Step” (Scott LaFaro, bass)
 
-- **Context**: Written by **LaFaro** himself and recorded live at the Village Vanguard in New York on 25 June 1961. He died in a car accident ten days later, at twenty-five.
+- **Context**: Written by **LaFaro** himself and recorded live at the Village Vanguard in New York on 25 June 1961. He died in a car accident eleven days later, at twenty-five.
 - **Form**: a theme of unusual length, twenty bars instead of the normal thirty-two, repeated for solos.
 - **Melody**: short, rising phrases for the piano. The bass answers, comments and plays high counter-melodies instead of keeping steady time.
 - **Harmony**: chords move by colour rather than by standard progressions, with major sevenths and half-diminished chords. The beat is implied by three equal players.
@@ -1175,7 +1175,7 @@ The first seven or eight are the core, in order of importance to the player and 
 The numbers match the ranking above. Tap a title to open it.
 
 ### 1. Bach: Prelude, Fugue and Allegro in E♭, BWV 998 (played in D)
-- **Context**: From Bach’s Leipzig years, probably the late 1730s or early 1740s. His heading allows lute or keyboard, and he may have thought of the **lute-harpsichord**, a gut-strung keyboard he owned. In 1739 the great lutenist Weiss had visited his house. Guitarists took up the work in the 20th century. Biography: [[c-bach|Bach]].
+- **Context**: From Bach’s Leipzig years, probably between about 1735 and the early 1740s. His heading allows lute or keyboard, and he may have thought of the **lute-harpsichord**, a gut-strung keyboard he owned. In 1739 the great lutenist Weiss had visited his house. Guitarists took up the work in the 20th century. Biography: [[c-bach|Bach]].
 - **Form**: three movements. The fugue is an unusual **ABA**, with its first part repeated complete after a flowing middle. The *Allegro* is binary.
 - **Melody**: the prelude rolls in calm triplets. The fugue subject is plain and hymnlike, in even steps. The finale is unbroken sixteenth notes.
 - **Harmony**: major throughout, with moves to dominant and relative minor. The prelude halts on an unexpected dissonant chord before its close.
@@ -1189,7 +1189,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: B minor over strummed, steady chords. Modal turns and added notes darken it; the great climax comes in F♯ minor. The end dissolves upward in B major.
 
 ### 3. Villa-Lobos: Five Preludes
-- **Context**: From a set of 1940, dedicated to his companion Arminda. In his youth Villa-Lobos had played with the street musicians of Rio. The first prelude honours the people of the Brazilian backlands. Segovia, who had received the earlier *Études*, spread his music abroad. Biography: [[c-villa-lobos|Villa-Lobos]].
+- **Context**: Written in 1940 and dedicated to his companion Arminda. In his youth Villa-Lobos had played with the street musicians of Rio. The first prelude honours the people of the Brazilian backlands. Segovia, who had received the earlier *Études*, spread his music abroad. Biography: [[c-villa-lobos|Villa-Lobos]].
 - **The whole work**: Five pieces. No. 1 in E minor is a lyrical homage to the backlands; No. 2 in E major is a cheeky street *choro* with a middle of parallel arpeggios; No. 3 in A minor looks to Bach; No. 4 in E minor evokes Indigenous Brazil, with bare calls and harmonics; No. 5 in D is an elegant waltz-like portrait of Rio’s social life. Most are in ABA form.
 - **Most notable**: No. 1, analysed below, and No. 4 for its atmosphere.
 - **Form**: ABA.
@@ -1203,7 +1203,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: ambiguous, with clashing keys close together. When Dowland’s simple **E major** appears, it feels like finally falling asleep, and it breaks off unfinished.
 
 ### 5. Sor: Introduction and Variations on a Theme of Mozart, Op. 9
-- **Context**: Published in London in 1821. Sor had left Spain in 1813, after having taken a post under the French occupation, and never returned. Mozart’s opera was popular in London, and the guitar was a fashionable instrument in the home.
+- **Context**: Published in London by 1821 (some catalogues say 1819). Sor had left Spain in 1813, after having taken a post under the French occupation, and never returned. Mozart’s opera was popular in London, and the guitar was a fashionable instrument in the home.
 - **Form**: slow introduction, theme, five variations and a coda.
 - **Melody**: a simplified version of the bells’ tune “Das klinget so herrlich” from *Die Zauberflöte*. The variations use scales, slurred ornaments, thirds and triplet arpeggios in turn.
 - **Harmony**: the introduction is in E **minor**, so that the theme in E major smiles on arrival. The second variation goes back to the minor. Harmony stays almost wholly tonic and dominant, while figuration does the work.
@@ -1545,7 +1545,7 @@ The first seven or eight are the core, in order of importance to the player and 
 The numbers match the ranking above. Tap a title to open it.
 
 ### 1. Bach: Partita in A minor, BWV 1013
-- **Context**: Probably from around 1720, but neither the occasion nor the first player is known. The only source calls it “Solo for the transverse flute”; “Partita” is a modern title. The one-keyed wooden flute was then just replacing the recorder in fashion. The piece was rediscovered in the early 20th century. Biography: [[c-bach|Bach]].
+- **Context**: Probably from around 1720 or soon after, but neither the occasion nor the first player is known. The only source calls it “Solo for the transverse flute”; “Partita” is a modern title. The one-keyed wooden flute was then just replacing the recorder in fashion. The piece was rediscovered in the early 20th century. Biography: [[c-bach|Bach]].
 - **The whole work**: Four movements, *Allemande*, *Corrente*, *Sarabande* and *Bourrée anglaise*, all binary and all in A minor. The *Corrente* leaps in lively eighth and sixteenth notes; the *Sarabande* sings and invites ornament; the *Bourrée* ends the work with a sharp, syncopated dance rhythm.
 - **Most notable**: the *Allemande*, analysed below; the *Sarabande* is the best place to begin.
 - **Form**: binary, both halves repeated, the first ending in E minor.
@@ -1825,7 +1825,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: free of ordinary keys, but with clear centres, following the theory he had published in 1937. Counterpoint generates the chords, and phrases close on clear fifths and triads.
 
 ### Also: Marcello: Oboe Concerto in D minor
-- **Context**: Published in Amsterdam around 1717. Alessandro Marcello was a Venetian nobleman who composed as an amateur and often signed himself “Eterio Stinfalico”. Bach arranged the concerto for keyboard in Weimar (BWV 974). It was long credited to his brother Benedetto or to Vivaldi.
+- **Context**: Published in Amsterdam about 1716–17. Alessandro Marcello was a Venetian nobleman who composed as an amateur and often signed himself “Eterio Stinfalico”. Bach arranged the concerto for keyboard in Weimar (BWV 974). It was long credited to his brother Benedetto or to Vivaldi.
 - **The whole work**: Three movements. The *Andante e spiccato* opens with bare unison strings and has short, elegant solo entries. The *Adagio* follows. The *Presto* is a quick binary dance in 3/8 with driving sequences. All three are in D minor, which is unusual.
 - **Most notable**: the *Adagio*, analysed below.
 - **Form**: one continuous melody in two spans over a repeated accompaniment, with a short frame for strings.
@@ -2149,7 +2149,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: transparent G major with modal side-glances, E minor for the scherzo. Few notes, all well placed: the economy of a man of eighty-five.
 
 ### 6. Telemann: Sonata in F minor
-- **Context**: Published in 1728 in *Der getreue Music-Meister*, a **periodical** of music that Telemann issued in Hamburg. Pieces came out in instalments, so that subscribers had to buy the next issue to have the end. It served the growing public of amateurs. Biography: [[c-telemann|Telemann]].
+- **Context**: Published in 1728–29 in *Der getreue Music-Meister*, a **periodical** of music that Telemann issued in Hamburg. Pieces came out in instalments, so that subscribers had to buy the next issue to have the end. It served the growing public of amateurs. Biography: [[c-telemann|Telemann]].
 - **Form**: four movements, slow–fast–slow–fast, the plan of the church sonata: *Triste*, *Allegro*, *Andante*, *Vivace*.
 - **Melody**: the *Triste* sighs in short phrases broken by rests. The fast movements spin motives in sequence between solo and bass.
 - **Harmony**: F minor, a key associated with grief. Diminished sevenths and suspensions mark the *Triste*; quicker movements turn to A♭ major.
@@ -2162,7 +2162,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 ### 8. Hummel: Bassoon Concerto in F
 
-- **Context**: Written around 1805 for the bassoonist Griesbacher, when Hummel was in charge of music at the Esterházy court as Haydn’s successor. It stayed in manuscript until the 20th century.
+- **Context**: Written for the bassoonist Griesbacher and usually dated about 1805, when Hummel was in charge of music at the Esterházy court as Haydn’s successor; some scholars place it in Vienna after 1811. It stayed in manuscript until the 20th century.
 - **Form**: three movements: a wide concerto-sonata form, a *Romanza*, and a *Rondo*.
 - **Melody**: Mozartian grace, longer passages of display, and singing in the tenor register. The rondo is playful, with leaps.
 - **Harmony**: F major, with the *Romanza* in B♭. Chromatic runs and quick turns to the minor point toward early Romantic taste.
@@ -2367,7 +2367,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 - **Context**: Recorded in May 1959 for *The Shape of Jazz to Come*. That November Coleman’s quartet at the Five Spot in New York divided the jazz world into admirers and enemies.
 - **Form**: theme, solo, theme, but the solo is not bound to a fixed chord cycle.
-- **Melody**: alto saxophone and trumpet cry a slow, blues-like **lament** together, in free time, while bass and drums race below. The two layers do not share a beat.
+- **Melody**: alto saxophone and **Don Cherry’s** cornet cry a slow, blues-like **lament** together, in free time, while bass and drums race below. The two layers do not share a beat.
 - **Harmony**: centred on a drone in D minor, with **no piano**. The melody decides the harmony from moment to moment.
 
 ### 12. Milhaud: *Scaramouche*, Op. 165
@@ -2557,7 +2557,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 ### 11. Dukas: *Villanelle*
 
-- **Context**: Written in 1906 for the Paris Conservatoire, where the natural horn had been taught until only a few years before. Dukas, known for *The Sorcerer’s Apprentice*, destroyed much of his own music.
+- **Context**: Published in 1906 and written for the Paris Conservatoire, where the natural horn had been taught until only a few years before. Dukas, known for *The Sorcerer’s Apprentice*, destroyed much of his own music.
 - **Form**: a slow introduction and a lively, rondo-like main part.
 - **Melody**: the opening melody is to be played **without valves**, on natural harmonics. Later come echoes with stopped notes, a mute, and a headlong gallop.
 - **Harmony**: F major with modal touches. The composer uses the horn’s three voices, open, stopped and muted, as harmony of colour.
@@ -2702,7 +2702,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: centred on B♭ without ordinary major or minor. Chords built of fourths and fifths sharpen or relax tension, following his own theory.
 
 ### 6. Miles Davis: *Kind of Blue*
-- **Context**: Recorded on 2 March 1959. Bill Evans always maintained that he had written it, while Davis is credited on the record; the **dispute** has never been fully settled. The mood owes something to Debussy and Ravel, whom both men loved. Biography: [[c-davis|Miles Davis]].
+- **Context**: Recorded in two sessions, on 2 March and 22 April 1959. Bill Evans always maintained that he had written “Blue in Green”, while Davis is credited on the record; the **dispute** has never been fully settled. The mood owes something to Debussy and Ravel, whom both men loved. Biography: [[c-davis|Miles Davis]].
 - **The whole work**: Five pieces, each with a different plan for improvising. “So What” is AABA on two Dorian modes; “Freddie Freeloader” is a twelve-bar blues; “Blue in Green” is a ten-bar circle; “All Blues” is a blues in 6/8 over a rocking vamp; “Flamenco Sketches” has no theme, only five scales that each player holds as long as desired. Davis is joined by Coltrane, Cannonball Adderley, Bill Evans (Wynton Kelly on one track), Paul Chambers and Jimmy Cobb.
 - **Most notable**: “So What” (see the double bass chapter) and “Blue in Green”, analysed below.
 - **Form**: a **ten-bar** circular form without a clear beginning. Players run through it at normal, double and quadruple speed.
@@ -3102,7 +3102,7 @@ C5e D5e E5e F#5e G5e A5e Bb5e C6e
 
 ### 11. Carter: *Eight Pieces for Four Timpani*
 
-- **Context**: Six were written in 1950 as studies in rhythm while Carter worked on his First String Quartet; two were added in 1966, when he revised the set with the percussionist **Jan Williams**.
+- **Context**: Six were written in 1949–50 as studies in rhythm while Carter worked on his First String Quartet; two were added in 1966, when he revised the set with the percussionist **Jan Williams**.
 - **Form**: eight independent pieces, among them “Saëta”, “Canaries” and “March”. A performer is to choose no more than four for one concert.
 - **Melody**: in “March”, the most played, two different marches are beaten at different speeds with the heads and the butts of the sticks, meet, and part.
 - **Harmony**: each piece has four fixed **pitches**, one per drum. **Metric modulation** lets one speed turn into another through a shared note value.
@@ -3116,7 +3116,7 @@ C5e D5e E5e F#5e G5e A5e Bb5e C6e
 
 ### 13. Creston: Concertino for Marimba, Op. 21
 
-- **Context**: Written in 1940 for **Ruth Stuber**, who gave the first performance in New York with an orchestra of women led by Frédérique Petrides. The marimba had been heard mainly in vaudeville and light music.
+- **Context**: Commissioned in 1940 by the conductor **Frédérique Petrides** for her New York orchestra of women, whose timpanist, **Ruth Stuber**, gave the first performance. The marimba had been heard mainly in vaudeville and light music.
 - **Form**: three movements: “Vigorous”, “Calm”, “Lively”.
 - **Melody**: brilliant sixteenth-note runs in the outer movements. The slow one opens with flute and uses four-mallet chords as a chorale.
 - **Harmony**: lush **ninths and added notes**, near to popular harmony, with constantly shifting accents.
@@ -3244,7 +3244,7 @@ The numbers match the ranking above. Tap a title to open it.
 ^ The alternation that opens and closes the song (reduced): iv and V⁷ of F♯ minor, without the tonic.
 
 ### 3. Mozart: *Le nozze di Figaro*, K. 492
-- **Context**: From the opera first given in Vienna on 1 May 1786. Beaumarchais’s play, in which servants outwit their master, had been banned from the stage there. Da Ponte assured the emperor that he had cut whatever might offend. The Countess has the deepest music, a comment on rank and dignity. Biography: [[c-mozart|Mozart]].
+- **Context**: First given in Vienna on 1 May 1786. Beaumarchais’s play, in which servants outwit their master, had been banned from the stage there. Da Ponte assured the emperor that he had cut whatever might offend. The Countess has the deepest music, a comment on rank and dignity. Biography: [[c-mozart|Mozart]].
 - **The whole work**: An *opera buffa* in four acts on one “mad day”. Figaro and Susanna, servants, want to marry; Count Almaviva wants Susanna; the neglected Countess helps to trap him. Arias show character, and **ensembles** move the action. The finale of Act II grows from two to seven singers in about twenty minutes of unbroken music. The overture and the close are in D major. At the end the Count kneels and asks forgiveness in a few bars of quiet, hymnlike music.
 - **Most notable**: the Countess’s “Dove sono”, analysed below. Also “Porgi, amor”, “Voi che sapete” and the Act II finale.
 - **Form**: recitative, then a two-part aria: a slow *Andantino* in ABA whose return is broken off, and a quick *Allegro* of new resolve.
@@ -3252,7 +3252,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: C major. The middle turns to G and touches the minor on her bitter questions. The recitative before it wanders through several keys, like her thoughts.
 
 ### 4. Bach: *St Matthew Passion*, BWV 244
-- **Context**: From the *Passion* probably first heard in Leipzig on Good Friday 1727. The aria follows the moment when Peter, having denied Jesus three times, weeps bitterly. In Bach’s church it was sung by a boy or a man, for women did not sing there. Biography: [[c-bach|Bach]].
+- **Context**: Probably first heard in Leipzig on Good Friday 1727. The aria “Erbarme dich” follows the moment when Peter, having denied Jesus three times, weeps bitterly. In Bach’s church it was sung by a boy or a man, for women did not sing there. Biography: [[c-bach|Bach]].
 - **The whole work**: Two parts with some sixty-eight numbers. An **Evangelist** tells the Gospel in recitative; Jesus’s words are surrounded by a halo of strings, which falls silent at his last cry. Double choruses open and close the work, the first with a chorale sung above by children. Chorales, above all the “Passion chorale”, return in changing harmony. Arias pause the story to contemplate it.
 - **Most notable**: “Erbarme dich”, analysed below, and “Aus Liebe” for soprano. The oboe chapter covers “Ich will bei meinem Jesu wachen”.
 - **Form**: a modified da capo. A long violin solo opens, frames and accompanies the alto after Peter’s denial.
@@ -3260,7 +3260,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: B minor over a plucked, steady bass. The bass begins by sinking step by step, an old sign of lament.
 
 ### 5. Purcell: *Dido and Aeneas*
-- **Context**: From *Dido and Aeneas*, performed by 1689 at a girls’ boarding school in Chelsea; an earlier performance at court has been suggested. No autograph survives. England had hardly any opera of its own. The lament is now played every year at the Cenotaph in London on Remembrance Sunday. Biography: [[c-purcell|Purcell]].
+- **Context**: Performed by 1689 at a girls’ boarding school in Chelsea; an earlier performance at court has been suggested. No autograph survives. England had hardly any opera of its own. The lament is now played every year at the Cenotaph in London on Remembrance Sunday. Biography: [[c-purcell|Purcell]].
 - **The whole work**: A prologue, whose music is lost, and three short acts, under an hour in all, on a text by Nahum Tate after Virgil. Queen Dido yields to the Trojan prince Aeneas; witches trick him into leaving; she sends him away and dies. Recitative of great freedom, dances, and a commenting **chorus** in the French manner alternate. Several songs stand on ground basses, among them “Ah! Belinda”. The final chorus, “With drooping wings”, follows the lament.
 - **Most notable**: “When I am laid in earth”, analysed below, one of the most famous arias in English.
 - **Form**: a five-bar **ground bass** played eleven times. Above it the voice sings two strains, each repeated, and the strings conclude alone.
@@ -3456,7 +3456,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: E minor over a chromatic descent. The last statement turns to **G major**, as the body is laid to rest. D major with trumpets then bursts in.
 
 ### 2. Handel: *Messiah*, HWV 56
-- **Context**: Written in twenty-four days in 1741 and first performed in **Dublin** on 13 April 1742 for charity. London was cooler at first, until yearly performances for the Foundling Hospital made it an institution. That the king stood up during this chorus is a tradition without firm evidence. Biography: [[c-handel|Handel]].
+- **Context**: Written in twenty-four days in 1741 and first performed in **Dublin** on 13 April 1742 for charity. London was cooler at first, until yearly performances for the Foundling Hospital made it an institution. That the king stood up during the “Hallelujah” chorus is a tradition without firm evidence. Biography: [[c-handel|Handel]].
 - **The whole work**: Three parts: prophecy and birth of Christ; his suffering, resurrection and the spread of the Gospel; the promise of eternal life. Charles Jennens chose the words from the Bible, and there are no acting roles. Recitatives, arias and **choruses** alternate, and the chorus plays a larger part than in any opera. Notable solos are “Comfort ye”, “He was despised” and “I know that my Redeemer liveth”. It ends with “Worthy is the Lamb” and a long fugal “Amen”.
 - **Most notable**: the “Hallelujah” chorus at the end of Part II, analysed below, and “For unto us a child is born”.
 - **Form**: linked sections, each with its own text and texture: chordal calls, unison, fugato, and rising sustained notes. They are combined at the end.
@@ -3538,7 +3538,7 @@ The numbers match the ranking above. Tap a title to open it.
 
 - **Context**: Written in less than two weeks early in 1915 and sung in Moscow that March for war relief. After the **Revolution** of 1917 church music was suppressed and Rachmaninoff emigrated. He asked for the fifth movement to be sung at his funeral. Biography: [[c-rachmaninoff|Rachmaninoff]].
 - **Form**: fifteen movements for unaccompanied choir, as Orthodox tradition demands, for the evening and morning services.
-- **Melody**: nine use old **chants**, and the others are what he called conscious imitations. The most notable is the fifth, “Lord, now lettest thou”, with a tenor solo over rocking chords.
+- **Melody**: about two thirds use old **chants**, and the others are what he called conscious imitations. The most notable is the fifth, “Lord, now lettest thou”, with a tenor solo over rocking chords.
 - **Harmony**: rich divided voices, up to eleven parts, with parallel motion and bell effects. In the fifth the basses descend by scale to a low B♭.
 
 ### 15. Britten: *War Requiem*, Op. 66
@@ -3664,7 +3664,7 @@ The numbers match the ranking above. Tap a title to open it.
 - **Harmony**: modal tunes against chromatic, sometimes harsh chords and sliding inner parts. Harmony comments on the story instead of supporting it politely.
 
 ### 3. Mozart: Serenade in B♭ “Gran Partita”, K. 361
-- **Context**: Probably written in the early 1780s in Vienna, where the emperor and nobles kept wind bands. Four movements were played at a concert of Anton Stadler’s in 1784. The title is not Mozart’s own. The film *Amadeus* uses this Adagio to show Salieri’s wonder. Biography: [[c-mozart|Mozart]].
+- **Context**: Probably written in the early 1780s in Vienna, where the emperor and nobles kept wind bands. Four movements were played at a concert of Anton Stadler’s in 1784. The title is not Mozart’s own. The film *Amadeus* uses its Adagio to show Salieri’s wonder. Biography: [[c-mozart|Mozart]].
 - **The whole work**: Seven movements for twelve winds and double bass: a *Largo* that leads to a sonata-form *Allegro*; a minuet with two trios; the *Adagio*; a second minuet with two trios; a *Romance*, slow with a quick middle; a theme with six variations; and a boisterous Turkish-tinged rondo. Pairs of oboes, clarinets, **basset horns** and bassoons with four horns allow constantly new groupings, and B♭ major is the home key.
 - **Most notable**: the *Adagio*, the third movement, analysed below.
 - **Form**: a compact ternary form.
