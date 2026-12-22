@@ -403,3 +403,11 @@ a.xref { text-decoration: underline; text-underline-offset: 3px; text-decoration
 .term-bar { height: 3px; background: var(--faint); margin: 6px 0; } .term-bar div { height: 100%; background: var(--ink); }
 .term-row { display: flex; justify-content: space-between; gap: 14px; margin: 6px 0; font-size: 16px; } .term-row span { text-align: right; font-style: italic; font-size: 14px; color: var(--ink-2); flex: 0 1 55%; }
 .exam-grade { font-size: 64px; text-align: center; line-height: 1; margin: 10px 0 0; }
+
+/* Repertoire analyses: one foldable entry per work */
+details.work { border-bottom: 1px solid var(--faint); }
+details.work > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: .5rem; padding: .55rem 0; min-height: 44px; box-sizing: border-box; }
+details.work > summary::-webkit-details-marker { display: none; }
+details.work > summary::before { content: '▸'; flex: none; }
+details.work[open] > summary::before { content: '▾'; }
+details.work > summary .lesson-h3 { margin: 0; }

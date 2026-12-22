@@ -50,13 +50,13 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 
 ## Courses
 
-Twenty-three courses, 289 chapters and about 190,000 words of reading, with 400 engraved examples you can play. Every chapter ends with a self-check and an assignment.
+Twenty-three courses, 289 chapters and about 215,000 words of reading, with 400 engraved examples you can play. Every chapter ends with a self-check and an assignment.
 
 | Group | Courses |
 |---|---|
 | Music History | I: antiquity to 1600 · II: 1600 to 1800 · III: the nineteenth century · IV: 1890 to the present · American music and jazz · Musics of the world |
 | Composers | 109 biographies in seven sets: medieval & Renaissance · Baroque · Classical · Romantic · 1890 to 1945 · since 1945 · jazz, stage & screen |
-| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: essential works ranked by importance, every one given its historical context and analysed for form, melody and harmony, with studies and excerpts |
+| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: 284 works in all, ranked by importance, every one given its historical context and analysed for form, melody and harmony, with studies and excerpts |
 | Music Theory | I: diatonic harmony · II: chromatic harmony · III: counterpoint · IV: form and analysis · V: post-tonal theory · Jazz theory |
 | Musicianship | Orchestration · Applied musicianship (acoustics, keyboard skills, conducting, performance practice, composition, research, practice, teaching, technology, career) |
 

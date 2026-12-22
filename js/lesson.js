@@ -103,10 +103,15 @@ const plain = (t) => String(t).replace(/\*/g, '');
 const searchLinks = (work) => { const q = encodeURIComponent(plain(work)); return [['Spotify', `https://open.spotify.com/search/${q}`], ['YouTube', `https://www.youtube.com/results?search_query=${q}`]].map(([l, u]) => h('a', { class: 'xref', href: u, target: '_blank', rel: 'noopener' }, l)); };
 
 /** chapter: id of the course chapter, if any; its self-check answers then feed the spaced-repetition schedule. */
-export function renderLesson(root, blocks, { chapter = null } = {}) {
+export function renderLesson(host, blocks, { chapter = null } = {}) {
   let qn = 0;
+  let root = host; // numbered h3 sections (the repertoire analyses) fold, so their blocks go into a <details>
   for (const b of blocks) {
-    if (b.h) root.append(h('h2', { class: 'lesson-h', html: markup(b.h) }));
+    if (b.h || b.h3 || b.terms || b.listen || b.essays || b.quiz) root = host;
+    if (b.h3 && /^(\d+\. |Also: )/.test(b.h3)) {
+      root = h('details', { class: 'work' }, h('summary', {}, h('h3', { class: 'lesson-h3', html: markup(b.h3) })));
+      host.append(root);
+    } else if (b.h) root.append(h('h2', { class: 'lesson-h', html: markup(b.h) }));
     else if (b.h3) root.append(h('h3', { class: 'lesson-h3', html: markup(b.h3) }));
     else if (b.p) root.append(h('p', { class: 'lesson-p', html: markup(b.p) }));
     else if (b.list) root.append(h(b.ordered ? 'ol' : 'ul', { class: 'lesson-list' }, b.list.map((li) => h('li', { html: markup(li) }))));
@@ -168,7 +173,7 @@ export function renderLesson(root, blocks, { chapter = null } = {}) {
       root.append(h('p', { class: 'lesson-practice' }, h('a', { class: 'btn primary', href: '#/ex/' + b.practice }, b.label || 'Practise now')));
     }
   }
-  return root;
+  return host;
 }
 
 export { clear };

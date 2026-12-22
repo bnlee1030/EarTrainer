@@ -76,3 +76,16 @@ test('the offline list names every file of the app, and nothing that is missing'
   assert.deepEqual(files('audio/piano', '.mp3').sort(), PIANO.slice().sort());
   for (const f of SHELL) assert.ok(existsSync(new URL(f, root)), `${f} does not exist`);
 });
+
+test('every ranked repertoire work has a matching, complete analysis', () => {
+  const raw = readFileSync(new URL('../content/r1.txt', import.meta.url), 'utf8');
+  for (const ch of raw.split(/^(?=# )/m).filter((c) => c.trim())) {
+    const id = ch.split('\n')[0];
+    const ranks = [...ch.matchAll(/^\| (\d+) \|/gm)].map((m) => +m[1]);
+    assert.deepEqual(ranks, ranks.map((_, i) => i + 1), id + ' ranks run in order');
+    const works = ch.split(/^(?=### |## )/m).filter((s) => /^### (\d+\. |Also: )/.test(s));
+    const seen = new Set(works.map((w) => +(/^### (\d+)/.exec(w)?.[1] || 0)));
+    for (const r of ranks) assert.ok(seen.has(r), `${id} rank ${r} is analysed`);
+    for (const w of works) for (const part of ['Context', 'Form', 'Melody', 'Harmony']) assert.ok(w.includes(`- **${part}**: `), `${id} ${w.split('\n')[0]} has ${part}`);
+  }
+});
