@@ -57,6 +57,7 @@ L String Quartet Op. 131 | 1826 | seven linked movements
 - five
 + seven
 
+% Choose one early, one middle and one late work of Beethoven. Does the traditional division into three periods help or mislead? Argue from what you hear.
 
 # h3-beethoven1
 
@@ -310,6 +311,7 @@ L Mendelssohn, Violin Concerto in E minor | 1844 | linked movements, early caden
 - Bayreuth
 - the Paris Conservatoire
 
+% Compare a song by Schubert with one by Schumann on the role of the piano, including its preludes and postludes. Write 600 words with examples.
 
 # h3-schubert
 
@@ -834,6 +836,7 @@ L Puccini, *La bohème*: “Che gelida manina” | 1896 | lyrical verismo
 - German nationalism
 - the Counter-Reformation
 
+% Watch one act of an opera by Verdi and one by Wagner. Compare how each handles the division into numbers, the orchestra and dramatic time.
 
 # h3-italy
 
@@ -1187,6 +1190,7 @@ L Fauré, *Requiem*: “Pie Jesu” | 1887–90 | serene restraint
 - Lied cycle
 - string quartet
 
+% Compare a symphonic movement by Brahms with a tone poem by Strauss. In what sense is each “about” something? Refer to the debate on absolute and programme music.
 
 # h3-brahms
 

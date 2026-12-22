@@ -546,7 +546,7 @@ The suspension is the most important: a consonance is **prepared**, held into th
 C5h C5q B4q | C5w // F3h G3h | C3w
 ^ 4–3: C is prepared over F, clashes with G, and resolves to B. (Read the repeated notes as tied.)
 
-@ key=C meter=4/4 tempo=60 endBar=single
+@ key=C meter=4/4 tempo=60 endBar=single lower=treble
 C5h C5q B4q | C5w // A3h D4h | C4w
 ^ 7–6.
 
@@ -554,7 +554,7 @@ C5h C5q B4q | C5w // A3h D4h | C4w
 D5h D5q C5q // G3h C3h
 ^ 9–8.
 
-@ key=C meter=4/4 tempo=60 endBar=single
+@ key=C meter=4/4 tempo=60 endBar=single lower=treble
 E5h D5h | E5w // C4h C4q B3q | C4w
 ^ 2–3, a **bass suspension**: the lower voice is held and resolves.
 

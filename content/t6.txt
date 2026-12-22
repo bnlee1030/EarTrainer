@@ -35,6 +35,14 @@ Keep stacking thirds above the 7th and you reach the **extensions**: the **9th**
 
 > You don’t need to play every note in a symbol. The **3rd and 7th** define the chord quality; extensions add colour; the root is often left to the bass player.
 
+## From symbol to sound
+
+Read a symbol in this order: **root**, **quality of the third**, **quality of the seventh**, then **colours**. "F♯m7♭5" is F♯, minor third, minor seventh, lowered fifth. If a symbol has no number (C), a pianist will normally add a 6th or major 7th; if it has only a number (C7), the third is major and the seventh minor.
+
+Symbols are shorthand and vary among books. A small "o" and a slashed "ø" are easily confused in handwriting, and "alt" leaves the choice of ♭9 or ♯9, ♯11 and ♭13 to you. When the symbol disagrees with the recording, trust your ears.
+
+Two more kinds you will meet: **slash chords**, where the note after the slash is the bass (Dm7/G), and **N.C.**, no chord.
+
 T lead sheet :: a melody with chord symbols
 T extension :: the 9th, 11th or 13th added above a seventh chord
 T altered dominant :: a dominant with ♭9, ♯9, ♯11 or ♭13
@@ -56,7 +64,6 @@ T altered dominant :: a dominant with ♭9, ♯9, ♯11 or ♭13
 - It lowers the 7th
 
 % Take the lead sheet of one standard and write out the 3rd and 7th of every chord as a two-voice part.
-
 
 # jazz-251
 
@@ -92,6 +99,19 @@ In minor the ii is **half-diminished** and the V is usually **altered** (most of
 
 > Practise ii–V–Is in all twelve keys by going around the circle of fifths: Dm7–G7–C, Gm7–C7–F, Cm7–F7–B♭…
 
+## Major, minor and mixed
+
+Learn to recognise what kind of ii–V you are looking at, since tunes are chains of them. A **complete** ii–V–I arrives; an **incomplete** ii–V goes somewhere else, or straight on to another ii–V. In "Autumn Leaves" the first eight bars hold one complete progression in the relative major and one in the minor, and the whole tune uses little more than those two.
+
+| Pattern | Example | Heard as |
+| ii–V–I | Dm7 G7 Cmaj7 | arrival |
+| ii–V (unresolved) | Dm7 G7 Em7 | detour |
+| Chain by step | Em7 A7 Dm7 G7 | descending sequence |
+| Chain by half step | E♭m7 A♭7 Dm7 G7 | side-slip into the key |
+| Minor ii feeding a major I | Dø7 G7♭9 Cmaj7 | borrowed colour, bright arrival |
+
+To analyse a lead sheet, first bracket every ii–V. Write the target key above each bracket whether or not the I appears. What had looked like thirty chords usually turns out to be five or six key areas.
+
 T ii–V–I :: predominant minor seventh, dominant seventh and tonic: the basic jazz progression
 T guide tones :: the 3rd and 7th of each chord, which connect by step
 
@@ -112,7 +132,6 @@ T guide tones :: the 3rd and 7th of each chord, which connect by step
 - E♭m7 – A♭7 – B♭maj7
 
 % Write guide-tone lines for ii–V–I in all twelve keys, and play them with roots in the left hand.
-
 
 # jazz-voicings
 
@@ -148,6 +167,26 @@ Voicings built in **fourths** sound open and modern. The famous “So What” ch
 
 > Learn each voicing type around the circle of fifths in one ii–V–I shape, then the other. Voice leading matters more than any single chord.
 
+## Spread, stride and upper structures
+
+Solo pianists cover bass, harmony and melody alone. **Stride** alternates a low bass note with a chord in the middle of the keyboard. **Tenths** (root and third an octave apart, struck together or rolled) give Teddy Wilson's left hand its warmth. In **locked hands**, or block chords, the melody is doubled at the octave below and the chord fills the space between: the style of Milt Buckner and George Shearing.
+
+An **upper structure** is a plain triad placed over the 3rd and 7th of a dominant. It is an easy way to find rich colours, because the hand already knows the triad.
+
+| Triad over C7 (E and B♭ below) | Adds |
+| D major | 9, ♯11, 13 |
+| E♭ major | ♯9, 5, ♭7 |
+| A♭ major | ♭13, root, ♯9 |
+| A major | 13, ♭9, 3 |
+
+@ tempo=50 lower=bass
+[D4F#4A4]w^D/C7 | [Eb4G4Bb4]w^Eb/C7 | [Ab4C5Eb5]w^Ab/C7 | [C#4E4A4]w^A/C7 // [C3E3Bb3]w | [C3E3Bb3]w | [C3E3Bb3]w | [C3E3Bb3]w
+^ Four upper structures on the same dominant. The last triad's C♯ is the ♭9.
+
+## Choosing register
+
+Keep rootless voicings with their lowest note roughly between C3 and C4. Lower, thirds and seconds turn to mud; higher, they compete with the soloist. When you play *without* a bassist, return to shells or put roots in.
+
 T shell voicing :: root with 3rd and 7th
 T rootless voicing :: a voicing of 3, 5 (or 13), 7 and 9 without the root
 T drop 2 :: a close-position chord whose second note from the top is lowered an octave
@@ -169,7 +208,6 @@ T drop 2 :: a close-position chord whose second note from the top is lowered an 
 - stacked fourths
 
 % Voice the A section of a standard three times: shells, rootless, drop 2. Note where each sounds best.
-
 
 # jazz-scales
 
@@ -205,6 +243,22 @@ The modes of **melodic minor** supply the modern jazz sounds: its 4th mode is **
 
 > Hear the scale against the chord: play the chord in the left hand and the scale slowly in the right, holding each note. The “avoid notes” will jump out at you.
 
+## Modal playing
+
+From about 1958 many musicians slowed the harmony down. In "So What" the thirty-two bars contain just two chords, D minor and E♭ minor, eight bars and more at a time. With no cadences to outline, interest must come from melody, rhythm, register and space. Practise by improvising for a long time on *one* mode and marking its characteristic note:
+
+| Mode | Characteristic note |
+| Dorian | natural 6 |
+| Phrygian | ♭2 |
+| Lydian | ♯4 |
+| Mixolydian | ♭7 |
+| Aeolian | ♭6 |
+| Locrian | ♭5 (and ♭2) |
+
+## Limits of the theory
+
+Early jazz musicians did not think in chord–scales. Louis Armstrong embellished melody and arpeggio; bebop players connected chord tones with chromatic notes. The system was codified in the 1950s and after, by George Russell and then by college teaching. It explains which notes are *available*. It does not explain phrasing, swing, tone or how to tell a story. If your solos sound like exercises, put the scales away and sing.
+
 T chord–scale theory :: pairing each chord with a scale containing its tones and extensions
 T Lydian dominant :: the fourth mode of melodic minor, for 7♯11 chords
 T altered scale :: the seventh mode of melodic minor, for altered dominants
@@ -226,7 +280,6 @@ T altered scale :: the seventh mode of melodic minor, for altered dominants
 - Locrian
 
 % Improvise for two minutes over one held dominant chord using Mixolydian, then Lydian dominant, then altered. Describe the difference in a paragraph.
-
 
 # jazz-reharm
 
@@ -258,6 +311,27 @@ A diminished 7th chord a half step above a chord can lead chromatically to the n
 
 > When you reharmonize, keep the melody note a chord tone or a good extension of the new chord, and listen to the bass line you create.
 
+## Coltrane changes
+
+"Giant Steps" (recorded in 1959) moves among three keys a major third apart: B, G and E♭. Each new tonic is prepared by its own dominant. The same cycle can be laid over a plain ii–V–I:
+
+| Plain | Dm7 | G7 | Cmaj7 | Cmaj7 |
+| Coltrane | Dm7 E♭7 | A♭maj7 B7 | Emaj7 G7 | Cmaj7 |
+
+Between the first chord and the last, the substitute passes through A♭ and E: keys that divide the octave into three.
+
+## Pedal points and slash chords
+
+Holding one bass note under moving chords creates suspense, as before the last A of many ballads. **Slash chords** such as F/G name the chord first and the bass second; F/G is a soft suspended dominant.
+
+## A method for reharmonising
+
+1. Fix the points that must stay, usually the first chord and the cadences.
+2. Write under each melody note what it could be: root, 3rd, 5th, 7th, 9th, ♯11, 13.
+3. Compose a *bass line* between the fixed points: by step, by half step, by fifth.
+4. Choose chord qualities so the melody note is a good colour.
+5. Play it at tempo with the words in mind. If the tune is no longer recognisable, or the new chords only show off, take some out.
+
 T tritone substitution :: replacing a dominant by the dominant a tritone away
 T backdoor cadence :: iv7 – ♭VII7 – I
 T related ii :: the ii chord placed before any dominant
@@ -279,7 +353,6 @@ T related ii :: the ii chord placed before any dominant
 - Am7
 
 % Reharmonise the first eight bars of a folk song: once with secondary dominants, once with tritone substitutes. Mark each new bass line.
-
 
 # jazz-blues
 
@@ -306,6 +379,21 @@ F4e Ab4e Bb4e Cb5e C5e Eb5e F5q | Eb5e C5e Cb5e Bb4e Ab4e F4e r q
 
 > Mix the blues scale with the **major** pentatonic (1 2 3 5 6) — sliding from ♭3 to 3 is the essential blues gesture.
 
+## The minor blues
+
+A minor blues usually has i7 for four bars, iv7 for two, i7 for two, then **♭VI7 – V7** and i. "Mr. P.C." and "Equinox" are models.
+
+| Bars | 1–4 | 5–6 | 7–8 | 9 | 10 | 11–12 |
+| C minor | Cm7 | Fm7 | Cm7 | A♭7 | G7 | Cm7 |
+
+## Call and response
+
+The words of a classic blues stanza are AAB: a line, the same line again, and an answer that rhymes. Each line is sung over about two and a half bars, and an instrument replies in the space left. Build solos in the same way: state a two-bar idea, leave room, repeat it over the IV chord with one note changed, then complete it.
+
+## More than a progression
+
+Twelve bars and three chords are only the frame. The blues is a tradition with its own poetry, vocal colours, timing and history of Black American experience, from the Delta to Chicago and beyond; see [[h5-roots|the history of its roots]]. Many great blues do not keep to twelve bars: John Lee Hooker changed chord when the line was finished. Listen to singers first. The bent third between E♭ and E is not on the piano, and all the ways of playing around it on the keyboard are attempts to say what Bessie Smith says directly.
+
 T blues scale :: 1 ♭3 4 ♭5 5 ♭7
 T quick change :: a move to IV in bar 2 of the blues
 T twelve-bar blues :: three four-bar phrases on I, IV and V
@@ -327,7 +415,6 @@ T twelve-bar blues :: three four-bar phrases on I, IV and V
 - ♭VII–I
 
 % Write a twelve-bar blues head using no more than one two-bar riff and its variations.
-
 
 # jazz-forms
 
@@ -360,6 +447,19 @@ A **turnaround** is a short progression at the end of a section that leads back 
 
 > Learn standards by form: sing the bass line of the whole chorus, then the guide tones, before you try to improvise.
 
+## Learning a tune so that it stays
+
+1. **Listen** to three recordings, one of them with the words sung.
+2. **Sing** the melody until it is secure, then play it in two keys.
+3. **Bass**: play the roots while singing the tune.
+4. **Analyse**: bracket the ii–Vs and name the key areas. Memorise "A: home, up a fourth, back; B: down by steps" instead of thirty-two separate bars.
+5. **Guide tones**, then arpeggios, then improvise.
+6. **Play it with others** the same week.
+
+## Introductions, endings and arrangement
+
+An introduction may be the last eight bars of the tune, a vamp on I and V, or free piano. Common endings: a *tag* (the last four bars three times), the ii–V–I with a held chord, or a sudden stop. On the bandstand, agree on key, tempo, feel, order of solos and ending before you count off. **Trading fours** lets soloists alternate four bars with the drummer, who is keeping the form in mind even when no pitch says so.
+
 T chorus :: one complete pass through the form
 T turnaround :: a short progression leading back to the start of a form
 T rhythm changes :: the chord progression of "I Got Rhythm"
@@ -381,7 +481,6 @@ T rhythm changes :: the chord progression of "I Got Rhythm"
 - by the drummer
 
 % Listen to a standard and write down the time at which each chorus and each bridge begins.
-
 
 # jazz-swing
 
@@ -413,6 +512,33 @@ C5e D5e E5e G5e A5e G5e E5e D5e | C5e A4e C5e D5e E5q r q
 
 > Practise with the metronome on beats 2 and 4 only — it trains the backbeat that swing sits on.
 
+## The rhythm section as a system
+
+| Instrument | Job |
+| Bass | a walking line in quarter notes: roots on chord changes, chord tones and approaches between |
+| Drums | ride pattern (*ding, ding-a-ding*), hi-hat on 2 and 4, comments on snare and bass drum |
+| Piano or guitar | chords in conversation; one comps while the other rests |
+
+@ clef=bass meter=4/4 tempo=138
+D3q^Dm7 F3q A3q Ab3q | G3q^G7 F3q D3q Db3q | C3q^Cmaj7 E3q G3q A3q | C3w
+^ A walking bass line. The last note of each of the first two bars is a half step from the next root.
+
+## Other feels
+
+- **Straight eighths**, for bossa nova, much fusion and ECM-style playing.
+- **Shuffle**: a strong, constant triplet long–short.
+- **Two-feel**: the bass plays half notes, as in a first chorus, and then "goes into four".
+- **Double time**: the feel is twice as fast while chords pass at the old speed.
+- **Latin jazz**: organised by **clave**, a two-bar pattern grouped 3+2 or 2+3 which everyone hears even if no one plays it.
+
+@ meter=4/4 notime tempo=92
+xq. xq. xq | rq xq xq rq
+^ Son clave, 3–2.
+
+## Learning to swing
+
+Swing is learned by ear and body. Play along with a recording, matching one player's articulation exactly, at a low volume so that you can hear them. Clap on 2 and 4. Dance. Swing also depends on *where* you place the note: slightly behind the beat for ease, on top of it for drive, while the tempo itself never moves.
+
 T swing eighths :: eighth notes played long–short in a ratio that depends on tempo
 T comping :: accompanying with rhythmic chords
 T Charleston rhythm :: a hit on beat 1 and on the "and" of 2
@@ -434,7 +560,6 @@ T Charleston rhythm :: a hit on beat 1 and on the "and" of 2
 - replace the bass
 
 % Record yourself comping the Charleston rhythm through a blues; listen back and mark every late or early hit.
-
 
 # jazz-improv
 
@@ -474,6 +599,33 @@ G5e^G7 F#5e F5e E5e D5e C5e B4e A4e | G4h r h
 - Learn **tunes** — melodies and changes — by heart.
 
 ! Practise jazz harmony by ear > jazz
+
+## Building a solo
+
+Notes that fit are only vocabulary. A solo needs a shape.
+
+- **Begin with little.** A three-note motif leaves room to grow.
+- **Develop**: repeat it, move it to the next chord, turn it round, lengthen its ending.
+- **Phrase across the bar lines**, and end phrases in different places.
+- **Plan the peak**: by register, density or loudness, usually in the last third.
+- **Listen**: answer something the drummer has just played.
+
+@ meter=4/4 tempo=120 swing
+E4e^Dm7 F4e A4q r h | E4e^G7 F4e B4q r h | E4e^Cmaj7 G4e B4q A4e G4e E4q | D4w
+^ One motif carried through ii–V–I: the shape stays, the last note follows the chord.
+
+## A weekly plan
+
+| Day | Work |
+| 1 | learn four bars of a solo by ear, singing first |
+| 2 | the same four bars in three keys |
+| 3 | arpeggios and guide tones on one tune |
+| 4 | compose a chorus on paper |
+| 5 | improvise with limits: only four notes, or only the middle octave |
+| 6 | play with people |
+| 7 | record a chorus and write down one thing to keep and one to change |
+
+Limits teach more than freedom. If you may use only one rhythm, you will hear pitch; if only one pitch, you will discover rhythm.
 
 T enclosure :: approaching a target note from above and below
 T bebop scale :: a seven-note scale with an added passing tone

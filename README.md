@@ -42,46 +42,38 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 - Movable-do solfège, conducting and a sight-singing routine (after Krueger)
 - Voicing, intonation (equal temperament vs just intonation) and musical form
 
-**Jazz**
+**Jazz Harmony** is an ear-training study with four modes: jazz chord qualities as rootless voicings over the bass; ii–V–Is, major and minor, with the tritone sub, the backdoor and the deceptive ii–V; turnarounds; and swung vs straight eighths.
 
-- **Jazz Theory**, a nine-chapter course in the Lessons section. Examples play with a bass line, and with swing where it fits.
-  1. Chord symbols and extensions
-  2. The ii–V–I and guide tones
-  3. Voicings: shell, rootless A/B, drop 2, quartal
-  4. Chord–scale theory, including the melodic-minor modes
-  5. Tritone subs, secondary dominants, backdoor and passing diminished chords
-  6. The blues
-  7. Forms, turnarounds and rhythm changes
-  8. Swing and comping
-  9. Improvisation basics: guide-tone lines, enclosures and the bebop scale
-- **Jazz Harmony**, an ear-training study with four modes:
-  - Name jazz chord qualities, played as rootless voicings over the bass.
-  - Tell major from minor ii–V–Is, and spot the tritone sub, the backdoor and the deceptive ii–V.
-  - Name the turnaround.
-  - Hear swung vs straight eighths.
+**Know the Theme** plays the openings of public-domain works and asks for the piece or the composer.
 
-**Music history**
+**Written Theory** drills key signatures, interval and chord spelling, Roman numerals, chromatic chords, set theory and twelve-tone rows. **Species Counterpoint** lets you write a line against a cantus firmus and checks it against the traditional rules.
 
-A 20-chapter survey at the level of an undergraduate music-history sequence, grouped by era. It runs through:
-- Antiquity and chant
-- Medieval polyphony and the ars nova
-- Three Renaissance chapters and three Baroque chapters
-- The Classical era and Beethoven
-- Romanticism and nineteenth-century opera
-- Modernism, between the wars, and music since 1945
-- Jazz and American vernacular music
-- Musics of the world (an introduction to ethnomusicology)
+## Courses
 
-Each chapter has context, key genres and composers, engraved illustrations of the defining techniques, a listening list (about 150 works in all) and self-check questions. **History Review** drills all 98 questions with spaced repetition.
+Fourteen courses, 146 chapters and about 110,000 words of reading, with 300 engraved examples you can play. Every chapter ends with a self-check and an assignment.
 
-**Course of Study** lays out the whole app as a four-year degree plan, term by term, across theory, aural skills, sight singing and history.
+| Group | Courses |
+|---|---|
+| Music History | I: antiquity to 1600 · II: 1600 to 1800 · III: the nineteenth century · IV: 1890 to the present · American music and jazz · Musics of the world |
+| Music Theory | I: diatonic harmony · II: chromatic harmony · III: counterpoint · IV: form and analysis · V: post-tonal theory · Jazz theory |
+| Musicianship | Orchestration · Applied musicianship (acoustics, keyboard skills, conducting, performance practice, composition, research, practice, teaching, technology, career) |
 
-**Also included**
-- Adaptive practice: items you miss come up more often.
+- **Course Review** turns the questions and glossary terms of the chapters you've read into cards on a spaced schedule: a miss comes back in ten minutes, a success after 1, 3, 7, 16, 35 and then 90 days.
+- **Examinations**: 40 questions drawn from the whole course. 70% passes, and your best result goes on a transcript.
+- **Course of Study** lays everything out as a four-year plan, term by term, with the reading, the exams and the ear-training level to reach.
+
+It covers the academic and aural core of a degree. It can't replace lessons on your instrument, playing with others, feedback on your essays and compositions, or the qualification itself. The text was written for this app and hasn't been reviewed by a specialist, so check anything you plan to cite.
+
+## Also included
+
+- **Today's practice**: a short daily plan made from cards due for review, the current term's skills, a weak spot and the next chapter.
+- **Levels** in most exercises. You pass a level with 17 of your last 20 right.
+- Adaptive practice: items you miss come up more often, and the Progress page lists what you mix up with what.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.
 - Tools: piano, tonic drone, metronome and tuner.
-- Settings: sampled grand piano (Salamander, which loads on first use and is then cached), a synth piano, electric piano, organ, strings and sine. Also A4 tuning, sharps or flats, numbers or solfège, voice range, and a light or dark theme.
-- Backup and restore of all your data as a JSON file.
+- Settings: sampled grand piano (Salamander, included in the app), a synth piano, electric piano, organ, strings and sine. Also A4 tuning, sharps or flats, numbers or solfège, voice range, and a light or dark theme.
+- One sound-delay setting for every timed exercise, measured with the timing check on the Tools page.
+- Backup and restore of all your data as a JSON file, with a reminder when it's been a while. Your progress is stored only in your browser.
 - Keyboard shortcuts on desktop: `1–9` to answer, `Space` or `R` to replay, `Enter` for the next question.
 
 ## Progressive Sight Singing
@@ -128,7 +120,21 @@ js/melody.js      tonal melody generator
 js/rhythm.js      rhythm cells, generator, notation renderer, playback
 js/staff.js       SVG staff notation
 js/pitch.js       YIN pitch detection from the microphone
+js/engrave.js     music engraving, one or two staves
 js/exercises/*    one module per exercise
+js/levels.js      difficulty levels
+js/courses.js     course catalogue and the four-year plan
+js/course-pages.js, today.js   chapters, exams, transcript, daily plan
+js/content.js     parser for the course text (the format is described at the top)
+content/*.txt     the text of each course
+audio/piano/*     piano samples
+tests/*           run with `npm test` (Node 22; nothing to install)
 ```
 
 To add an exercise, export `{ id, title, icon, category, desc, defaults, settings, mount(root, settings) }` and register it in `js/app.js`. Most drills only need `runQuiz()` from `ui.js`.
+
+When you add a file, add it to the list in `sw.js` too, and raise `VERSION` there. A test checks the list.
+
+## Credits
+
+Bravura music font (SIL OFL), Old Standard TT (SIL OFL), and piano samples from the Salamander Grand Piano by Alexander Holm (CC BY 3.0).

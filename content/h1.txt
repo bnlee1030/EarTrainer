@@ -50,6 +50,7 @@ Historians work from manuscripts, prints, treatises, letters, iconography and re
 - legal categories
 = They were applied afterwards; real stylistic change is gradual and uneven.
 
+% Begin your listening journal. Choose one unfamiliar piece from each of five periods, and for each write the genre, three audible features and one question you would like answered.
 
 # h1-ancient
 
@@ -216,6 +217,7 @@ L Hildegard, *Ordo virtutum*; *O virtus Sapientiae* | 12th c. | wide range, ecst
 - Hildegard
 - Franco of Cologne
 
+% Listen to a psalm antiphon, a gradual and a hymn. In 400 words compare text-setting, range and the way solo and choir share the music.
 
 # h1-liturgy
 
@@ -474,6 +476,7 @@ L Adam de la Halle, *Jeu de Robin et de Marion* | c. 1280s | trouvère pastoral 
 - German
 - Italian
 
+% Compare a two-voice organum by Léonin with a four-voice organum by Perotin. Describe rhythm, texture and the role of the chant in 500 words.
 
 # h1-song
 
@@ -805,6 +808,7 @@ L Cordier, *Belle, bonne, sage* | c. 1400 | ars subtilior; heart-shaped notation
 - the first operas
 - polychoral writing
 
+% Follow the score of the Kyrie of Machaut's Mass. Find the chant in the tenor, map its repeating rhythm and explain what a listener may and may not hear of this plan.
 
 # h1-machaut
 
@@ -1032,6 +1036,7 @@ L Ockeghem, *Missa prolationum* | later 15th c. | mensuration canons
 - backwards
 - in different languages
 
+% Compare a chanson by Machaut with one by Du Fay. How do intervals, cadences and the relation of voices differ? Give at least four examples with bar numbers.
 
 # h1-dufay
 
@@ -1281,6 +1286,7 @@ L Byrd, *Ave verum corpus* | 1605 | English Catholic devotion
 + 40 voices
 - no voices
 
+% Map the points of imitation in Josquin's “Ave Maria… virgo serena”. Show where paired voices, full texture and triple metre occur, and connect each to the words.
 
 # h1-reform
 
@@ -1531,6 +1537,7 @@ L G. Gabrieli, *Sonata pian’ e forte* | 1597 | polychoral brass, marked dynami
 - theme and variations
 - type of opera
 
+% Choose an Italian and an English madrigal. List every place where music depicts a word, then argue in 500 words which of the two serves its poem better.
 
 # h1-madrigal
 

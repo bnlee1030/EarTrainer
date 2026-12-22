@@ -63,6 +63,7 @@ L Frescobaldi, toccatas from *Toccate … libro primo* | 1615 | free, sectional 
 - Hildegard
 - Élisabeth Jacquet de La Guerre
 
+% Compare the lament of Monteverdi's Arianna or the messenger scene of *Orfeo* with a madrigal of the 1580s. What did solo voice and continuo make possible?
 
 # h2-monody
 
@@ -394,6 +395,7 @@ L Rameau, *Hippolyte et Aricie* | 1733 | French opera, rich harmony
 - introduced twelve-tone technique
 - described isorhythm
 
+% Compare an overture by Lully with a sinfonia by Alessandro Scarlatti in form, rhythm and mood. Which later genres grew from each?
 
 # h2-france
 
@@ -745,6 +747,7 @@ L D. Scarlatti, Sonata in D major, K. 119 | c. 1749 | Spanish guitar-like effect
 - Brahms
 - Liszt
 
+% Diagram the first movement of a concerto by Vivaldi and of a Brandenburg Concerto: ritornellos, solos and keys. Describe two ways in which Bach complicates the model.
 
 # h2-italy
 
@@ -1216,6 +1219,7 @@ L Mozart, Symphony No. 40 in G minor, K. 550 | 1788 | sonata form in a minor key
 + *Die Zauberflöte*
 - *Orfeo ed Euridice*
 
+% Take a slow movement by Haydn and one by Mozart. Compare phrase structure, accompaniment and use of silence in 500 words.
 
 # h2-galant
 

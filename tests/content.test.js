@@ -1,0 +1,70 @@
+import './browser-stubs.js';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { COURSES, CHAPTERS, TERMS, courseById } from '../js/courses.js';
+import { parseContent, wordCount, cardsOf, termsOf } from '../js/content.js';
+import { parseExample } from '../js/lesson.js';
+import { KEY_NAMES, makeKey } from '../js/theory.js';
+import { METERS } from '../js/rhythm.js';
+import { LESSONS } from '../js/lessons.js';
+import { LEVELS } from '../js/levels.js';
+
+const root = new URL('../', import.meta.url), text = (p) => readFileSync(new URL(p, root), 'utf8');
+const raw = Object.fromEntries(COURSES.map((c) => [c.id, text(`content/${c.id}.txt`)]));
+const parsed = Object.fromEntries(COURSES.map((c) => [c.id, parseContent(raw[c.id])]));
+const chapters = Object.assign({}, ...Object.values(parsed));
+const exIds = readdirSync(new URL('js/exercises/', root)).flatMap((f) => [...text('js/exercises/' + f).matchAll(/^\s+id: '([a-z]+)'/gm)].map((m) => m[1]));
+
+test('the catalogue and the content files agree', () => {
+  for (const c of COURSES) assert.deepEqual(Object.keys(parsed[c.id]), c.chapters.map(([id]) => id), c.id);
+});
+test('every chapter has substance, a self-check and an assignment', () => {
+  for (const [id, b] of Object.entries(chapters)) {
+    assert.ok(wordCount(b) >= 350, `${id}: ${wordCount(b)} words`);
+    assert.ok(b.some((x) => x.quiz), `${id}: no questions`);
+    assert.ok(b.some((x) => x.essays), `${id}: no assignment`);
+  }
+});
+test('questions have four different answers, one of them right', () => {
+  for (const [id, b] of Object.entries(chapters)) for (const q of b.filter((x) => x.quiz).flatMap((x) => x.quiz)) {
+    assert.equal(new Set(q.o).size, 4, `${id}: ${q.q}`); assert.ok(q.o[q.a], `${id}: ${q.q}`);
+  }
+});
+test('review cards have unique keys', () => {
+  for (const [cid, chs] of Object.entries(parsed)) {
+    const terms = Object.values(chs).flatMap(termsOf), keys = Object.entries(chs).flatMap(([id, b]) => cardsOf(id, b, terms)).map((c) => c.key);
+    assert.deepEqual(keys.filter((k, i) => keys.indexOf(k) !== i), [], cid);
+  }
+});
+test('tables are rectangular', () => {
+  for (const [id, b] of Object.entries(chapters)) for (const { table: t } of b.filter((x) => x.table)) t.rows.forEach((r) => assert.equal(r.length, t.head.length, `${id}: ${r.join(' | ')}`));
+});
+test('links lead somewhere', () => {
+  for (const [cid, t] of Object.entries(raw)) {
+    for (const [, k, id] of t.matchAll(/\[\[(ex:|course:)?([a-z0-9-]+)\|/g)) assert.ok(k === 'ex:' ? exIds.includes(id) : k ? courseById[id] : CHAPTERS[id] || LESSONS[id], `${cid}: ${k || ''}${id}`);
+    for (const [, id] of t.matchAll(/^! .* > (.+)$/gm)) assert.ok(exIds.includes(id), `${cid}: exercise ${id}`);
+  }
+});
+test('music examples parse, fill their bars and keep both staves together', () => {
+  for (const [id, b] of Object.entries(chapters)) for (const { music: m } of b.filter((x) => x.music)) {
+    const at = `${id}: ${m.n.slice(0, 50)}`;
+    assert.ok(!m.key || KEY_NAMES.major.includes(m.key) || KEY_NAMES.minor.includes(m.key), at);
+    assert.ok(!m.meter || METERS[m.meter], at);
+    const lens = m.n.split(' // ').map((s) => parseExample(s, { key: m.key ? makeKey(m.key, m.mode || 'major') : null, meter: m.meter }).map((x) => x.reduce((a, e) => a + e.ticks, 0)));
+    if (lens[1]) assert.deepEqual(lens[1], lens[0], at);
+    if (m.meter && m.barlines !== false) { const full = METERS[m.meter].beats * 12; lens[0].forEach((t, i) => assert.ok(t === full || (t < full && (i === 0 || i === lens[0].length - 1)), `${at} bar ${i + 1}: ${t} of ${full}`)); }
+  }
+});
+test('terms of study point at real courses and levels', () => {
+  for (const t of TERMS) { t.courses.forEach((c) => assert.ok(courseById[c], c)); t.skills.forEach(([id, n]) => { assert.ok(exIds.includes(id), id); if (id !== 'progressive') assert.ok(LEVELS[id].length >= n, `${id} has fewer than ${n} levels`); }); }
+});
+
+test('the offline list names every file of the app, and nothing that is missing', () => {
+  const sw = text('sw.js').split("self.addEventListener('install'")[0];
+  const { SHELL, PIANO } = new Function(`${sw}; return { SHELL, PIANO };`)();
+  const files = (d, ext) => readdirSync(new URL(d, root)).filter((f) => f.endsWith(ext)).map((f) => `${d}/${f}`);
+  for (const f of [...files('js', '.js'), ...files('js/exercises', '.js'), ...files('content', '.txt'), ...files('css', '.css'), ...files('fonts', '.woff2')]) assert.ok(SHELL.includes(f), `${f} is not cached`);
+  assert.deepEqual(files('audio/piano', '.mp3').sort(), PIANO.slice().sort());
+  for (const f of SHELL) assert.ok(existsSync(new URL(f, root)), `${f} does not exist`);
+});

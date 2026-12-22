@@ -61,6 +61,7 @@ L Ives, *The Unanswered Question* | 1906 | layers in different tempos and keys
 - Grieg
 - Vaughan Williams
 
+% Compare the openings of Debussy's *Prélude à l'après-midi d'un faune*, Schoenberg's *Pierrot lunaire* and Stravinsky's *The Rite of Spring*. What does each abandon, and what replaces it?
 
 # h4-debussy
 
@@ -715,6 +716,7 @@ L Messiaen, *Quartet for the End of Time*: “Louange à l’éternité de Jésu
 - for Bayreuth
 - in Hollywood
 
+% Choose a neoclassical work and identify its models. In 500 words explain what is old, what is new, and what effect the distance between them has.
 
 # h4-interwar
 
@@ -1066,6 +1068,7 @@ L Shaw, *Partita for 8 Voices* | c. 2009–11 | extended vocal techniques
 - sound mass
 - new complexity
 
+% Listen to three works from 1950 to 1970: one serial, one using chance, one based on sound mass. Can you hear the method? Does it matter? Write 600 words.
 
 # h4-serial
 

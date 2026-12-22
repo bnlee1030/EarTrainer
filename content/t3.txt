@@ -96,7 +96,7 @@ Rules:
 5. Prefer contrary motion, and imperfect consonances in the middle.
 6. End with a **clausula vera**: sixth to octave, or third to unison, one voice with the leading tone.
 
-@ key=C meter=4/4 tempo=112
+@ key=C meter=4/4 tempo=112 lower=treble
 A4w:5 | A4w:3 | G4w:3 | A4w:5 | B4w:3 | C5w:5 | C5w:3 | B4w:3 | D5w:6 | C#5w:6 | D5w:8 // D4w | F4w | E4w | D4w | G4w | F4w | A4w | G4w | F4w | E4w | D4w
 ^ First species above Fux's cantus. Numbers show the interval above it.
 
@@ -111,7 +111,7 @@ Now two half notes against each whole note. The **downbeat must be consonant**. 
 
 Start with a half rest. Check perfect intervals on successive downbeats as well: a fifth on one downbeat and a fifth on the next, with only one note between, still sound parallel.
 
-@ key=C meter=4/4 tempo=112
+@ key=C meter=4/4 tempo=112 lower=treble
 rh D5h | A4h B4h | C5h G4h | B4h D5h | B4h C5h | D5h A4h | C5h D5h | E5h B4h | D5h A4h | B4h C#5h | D5w // D4w | F4w | E4w | D4w | G4w | F4w | A4w | G4w | F4w | E4w | D4w
 ^ Second species. Dissonant passing tones occur in bars 2 (B over F), 5 (C over G) and 7 (D over A).
 
@@ -189,7 +189,7 @@ The added voice is displaced by half a bar, held over the bar line. This is the 
 | Above the cantus | 7–6, 4–3, 9–8 |
 | Below the cantus | 2–3 (and 4–5) |
 
-@ key=C meter=4/4 tempo=88
+@ key=C meter=4/4 tempo=88 lower=treble
 rh C5h | C5h B4h | B4h A4h | A4h G#4h | A4w // A3w | D4w | C4w | B3w | A3w
 ^ A chain of 7–6 suspensions. Read repeated notes across the bar line as ties.
 
@@ -206,7 +206,7 @@ All of the above combined into a real melody, with half, quarter and occasional 
 - Use ties across bar lines often.
 - Decorate suspensions: 7–(5)–6 or with an anticipating quarter.
 
-@ key=C meter=4/4 tempo=88
+@ key=C meter=4/4 tempo=88 lower=treble
 rh A4h | D5q C5q B4q A4q | G4q A4q B4q C5q | D5h D5q C5q | B4h C#5h | D5w // D4w | F4w | E4w | D4w | E4w | D4w
 ^ A brief florid line. It rests, runs, holds and closes.
 
@@ -267,7 +267,7 @@ In **imitation** one voice repeats what another has just stated. Consider three 
 
 A **canon** is strict imitation throughout. The first voice is the *dux* (leader), the second the *comes* (follower).
 
-@ key=C meter=4/4 tempo=108
+@ key=C meter=4/4 tempo=108 lower=treble
 C5q D5q E5q C5q | C5q D5q E5q C5q | E5q F5q G5h | E5q F5q G5h // rw | rw | C4q D4q E4q C4q | C4q D4q E4q C4q
 ^ A canon at the octave below, two bars later.
 
@@ -284,7 +284,7 @@ Two lines are **invertible** if either can serve as the bass. At the octave, int
 
 Thirds and sixths stay consonant. The danger is the **fifth**, which becomes a dissonant **fourth**. So treat fifths as if they were dissonances: pass through them, or avoid them on strong beats.
 
-@ key=C meter=4/4 tempo=92 endBar=single
+@ key=C meter=4/4 tempo=92 endBar=single lower=treble
 E5q D5q C5q D5q | E5w // C4q B3q A3q B3q | C4w
 ^ Parallel tenths: invertible, but not very independent.
 
@@ -292,7 +292,7 @@ E5q D5q C5q D5q | E5w // C4q B3q A3q B3q | C4w
 E5q F5e E5e D5q C5q | B4q D5q C5h // C4h B3q A3q | G3h A3h
 ^ Better: contrary shapes and different rhythms.
 
-@ key=C meter=4/4 tempo=92 endBar=single
+@ key=C meter=4/4 tempo=92 endBar=single lower=treble
 C5h B4q A4q | G4h A4h // E4q F4e E4e D4q C4q | B3q D4q C4h
 ^ The same two lines exchanged: tenths have become sixths, and the one fifth is now a fourth.
 
@@ -396,7 +396,7 @@ Three sections, three cadences (V, vi, I), each approached by sequence.
 - For the first section: statement, answer in the other hand, two-bar sequence, cadence.
 - Reuse it with hands exchanged for the second.
 
-@ key=C meter=4/4 tempo=80 endBar=single
+@ key=C meter=4/4 tempo=80 endBar=single lower=treble
 E5s D5s C5s D5s E5e G5e F5s E5s D5s E5s F5e A5e | G5s F5s E5s F5s G5e B5e C6h // C4e E4e G4e E4e D4e F4e A4e F4e | E4e G4e B3e D4e C4h
 ^ One motive, sequenced upward over a simple bass: raw material for a first invention.
 

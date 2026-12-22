@@ -285,6 +285,12 @@ The Neapolitan may have its own dominant, ♭VI⁷ (A♭⁷ in C), and may be pr
 [C4Gb4]h [Db4F4]h | [B3D4]h [C4Eb4]h // [Ab2Ab3]h [Db3Ab3]h | [G2G3]h [C3G3]h
 ^ V⁷/N–N–V–i: a dark region visited and left.
 
+## Finding it in a score
+
+Look for three signs together: a flat (or natural) on the second degree, a bass on 4, and a dominant within a chord or two. In A minor the notes are B♭–D–F with D in the bass. Do not confuse it with VI, whose root is the sixth degree. If the chord is in root position, check whether it is approached from VI by a falling fifth: A♭ to D♭ in C minor is a natural route, and Chopin and Schubert use it often.
+
+In major keys N⁶ is mixture twice over, borrowing both ♭2 and ♭6. There it sounds like a shadow crossing the phrase. In popular music and metal, the riff that rocks between I and ♭II in root position has a different source, the Phrygian mode: it circles the tonic and has no need of a dominant.
+
 ## By ear
 
 Among predominants in minor compare: **iv** (plain), **ii°⁶** (restless) and **N⁶** (heavy, suddenly major). Listen for a major chord in a minor phrase just before the cadence, and for a soprano that sinks through ♭2.
