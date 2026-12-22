@@ -1,0 +1,593 @@
+# c-messiaen
+
+## Life
+
+**Olivier Messiaen** (10 December 1908 – 27 April 1992) was the son of a Shakespeare translator and the poet Cécile Sauvage, who wrote poems to him before his birth. He entered the Paris Conservatoire at eleven. In 1931 he became organist of **La Trinité** in Paris and remained there for more than sixty years. A devout Catholic, he said that his whole work was meant to bring out the truths of his faith.
+
+Captured in 1940, he was held in a **prisoner-of-war camp** in Görlitz. There he completed the ***Quatuor pour la fin du temps*** for the players at hand: violin, clarinet, cello and piano. It was first heard in an unheated barrack on 15 January 1941 before several hundred prisoners and guards. (He later spoke of 5,000 listeners and a cello with three strings; the cellist denied the latter.)
+
+From 1941 he taught at the Conservatoire. **Boulez, Stockhausen, Xenakis, Murail, Grisey** and George Benjamin all sat in his class. His first wife, the violinist and composer Claire Delbos, lost her memory and spent years in care. After her death in 1959 he married the pianist **Yvonne Loriod**, for whom much of his piano music was written.
+
+## The language
+
+- **Modes of limited transposition**: symmetrical scales that repeat after a few transpositions. Mode 1 is the whole-tone scale, mode 2 the octatonic.
+- **Rhythm**: added values, augmentation, rhythms that read the same backwards, and patterns taken from an old Indian treatise.
+- **Colour**: he saw colours when he heard chords, and wrote their names in his scores.
+- **Birdsong**: “the greatest musicians on our planet”. He transcribed it all over the world.
+- **Time**: extremely slow movements that suggest eternity.
+
+@ key=C nobar tempo=80
+C4q Db4q Eb4q En4q F#4q G4q A4q Bb4q C5h
+^ Mode 2: half steps and whole steps in turn. It has only three transpositions.
+
+L *Quatuor pour la fin du temps* | 1941 | “Louange à l’éternité de Jésus” for cello
+L *Turangalîla-symphonie* | 1948 | ten movements with ondes Martenot
+L *Vingt regards sur l’Enfant-Jésus* | 1944 | two hours of piano
+L *Catalogue d’oiseaux* | 1958 | birds in their landscapes
+L *Des canyons aux étoiles…* | 1974 | from the desert of Utah to heaven
+L *Saint François d’Assise* | 1983 | his only opera
+
+T modes of limited transposition :: symmetrical scales with fewer than twelve distinct transpositions
+T non-retrogradable rhythm :: a rhythm that is the same forwards and backwards
+T added value :: a short note that disturbs an otherwise regular rhythm
+
+? For whom was the *Quatuor* first performed?
++ Prisoners and guards in a camp
+- A Paris festival audience
+- His students
+- The Pope
+? A non-retrogradable rhythm is…
++ the same forwards and backwards
+- impossible to repeat
+- always in three-four
+- improvised
+? Which source of melody did he collect around the world?
++ Birdsong
+- Train whistles
+- Bells
+- National anthems
+
+% Transcribe ten seconds of real birdsong at half speed. Which compromises did you make?
+
+# c-ligeti
+
+## Life
+
+**György Ligeti** (28 May 1923 – 12 June 2006) was born to a Hungarian Jewish family in Transylvania, Romania. In 1944 he was sent into forced labour. His father and brother died in the camps; his mother survived Auschwitz. He studied and taught in Budapest, writing folk arrangements for the public and daring works for the drawer. In December 1956, after Soviet troops crushed the uprising, he escaped on foot across the border to Austria and reached Cologne and the studio of Stockhausen. “I am in a prison,” he said later of artistic doctrines: “one wall is the avant-garde, the other is the past. I want to escape.”
+
+In 1968 he learned that **Stanley Kubrick** had used four of his pieces in *2001: A Space Odyssey* without properly asking him. It made him the most widely heard of the avant-garde.
+
+## The music
+
+**Micropolyphony**: in *Atmosphères* (1961) dozens of string and wind parts move in close canon, so that no single line can be heard. We perceive a cloud that changes colour and density. There is no melody, harmony or rhythm in the ordinary sense.
+
+At the other extreme are mechanical pieces: ***Poème symphonique*** for a hundred metronomes, *Continuum* for harpsichord. The opera *Le Grand Macabre* laughs at the end of the world. In his last period he combined Central African polyphony, Nancarrow’s player pianos, fractals and Hungarian memories in the **Horn Trio**, the concertos and three books of piano **Études**, now classics.
+
+@ key=C nobar tempo=60
+A4q A3q A5q A4e A4e A3q A5q A4h
+^ The idea of *Musica ricercata* No. 1: a piece on a single note, A, in different octaves, until D arrives at the end (an illustration).
+
+L *Atmosphères* | 1961 | a chord of nearly all chromatic notes over five octaves
+L *Lux aeterna* | 1966 | sixteen voices in slow canon
+L Études, Book I | 1985 | “Désordre”, “Automne à Varsovie”
+L *Musica ricercata* | 1953 | one more note in each piece
+L *Le Grand Macabre* | 1978 | an overture for car horns
+
+? Micropolyphony results in…
++ a slowly changing texture in which individual lines vanish
+- a simple two-part canon
+- a solo melody
+- drumming patterns only
+? Which influences fed his late piano études?
++ African polyrhythm and Nancarrow
+- Gregorian chant and Bach only
+- Military marches
+- Bel canto
+? Which film spread his music?
++ *2001: A Space Odyssey*
+- *Psycho*
+- *Star Wars*
+- *Fantasia*
+
+% Describe the opening three minutes of *Atmosphères* without the words melody, harmony or rhythm.
+
+# c-cage
+
+## Life
+
+**John Cage** (5 September 1912 – 12 August 1992) was the son of a Los Angeles inventor. He studied with **Schoenberg**, who later reportedly called him not a composer but “an inventor of genius”. Told that without a feeling for harmony he would come to a wall, Cage answered that he would spend his life beating his head against it.
+
+In Seattle around 1940, with no room for a percussion group on stage, he put screws, bolts and rubber between the strings of a piano. This **prepared piano** is an orchestra for one player. There he also met the dancer **Merce Cunningham**, his partner in work and life for the next half century: music and dance shared only time, and were made independently.
+
+In the late 1940s he studied Indian thought and Zen Buddhism. From 1951 he used the Chinese oracle book, the ***I Ching***, to determine pitches, durations and dynamics by **chance**, “to let sounds be themselves”. He was also an expert on mushrooms and won a large prize on Italian television for it.
+
+## 4′33″
+
+On 29 August 1952, in Woodstock, New York, **David Tudor** sat at the piano, and marked three movements by closing and opening the lid without playing a note. The audience heard wind, rain on the roof and its own unrest. Cage had visited a soundproof chamber and heard, he said, two sounds: his nervous system and his blood. There is no such thing as silence. ***4′33″*** asks a listener to attend to what is there. It is his best-known idea and he considered it his most important piece.
+
+## Influence
+
+**Indeterminacy** gave performers freedom and responsibility. Fluxus, performance art, minimalism, electronic music and many painters learned from him. Boulez, at first a friend, broke with him over chance. Is it still composing? Cage said that his role had changed from making choices to asking questions.
+
+L *Sonatas and Interludes* | 1948 | prepared piano; permanent emotions of India
+L *4′33″* | 1952 | play it yourself, attentively
+L *Music of Changes* | 1951 | composed with the *I Ching*
+L *In a Landscape* | 1948 | a simple, floating piece
+L *Roaratorio* | 1979 | Joyce, Irish music and a thousand sounds
+
+T prepared piano :: a piano altered with objects between its strings
+T indeterminacy :: leaving aspects of a piece open in performance
+
+? The prepared piano arose from the need to…
++ replace a percussion ensemble in a small space
+- tune to quarter tones
+- save money on strings
+- play in the dark
+? What did Cage learn in the soundproof chamber?
++ That complete silence does not exist for a listener
+- That pianos need tuning
+- That he was deaf
+- That echoes are musical
+? For what did he use the *I Ching*?
++ To make compositional decisions by chance
+- As a libretto
+- To choose performers
+- To tell concert dates
+
+% Perform *4′33″* in three different places. Write down everything you hear in order.
+
+# c-stockhausen
+
+## Life
+
+**Karlheinz Stockhausen** (22 August 1928 – 5 December 2007) was born near Cologne. His mother, who suffered from mental illness, was murdered by the Nazis in their “euthanasia” programme; his father did not return from the war. As a teenager he carried the wounded in a field hospital. He studied in Cologne and then with **Messiaen** in Paris, and joined the new electronic studio of **West German Radio**.
+
+By 1960 he was a leader of the avant-garde. His face appears on the cover of the Beatles’ *Sgt. Pepper*. Miles Davis, Kraftwerk and Björk mention him. At Expo ‘70 in Osaka his music was played daily in a spherical hall for half a year. He was surrounded by musicians and family members who devoted themselves to his work, and spoke in all seriousness of coming from the star Sirius. Remarks of 2001 about the attacks of 11 September as a work of art, which he said were taken out of context, cost him concerts and goodwill.
+
+## The music
+
+Each major work proposes a new way of composing:
+
+| Work | Idea |
+| *Kreuzspiel* (1951) | every note with its own serial values |
+| *Gesang der Jünglinge* (1956) | a boy’s voice and electronic sound as one continuum, in space |
+| *Gruppen* (1957) | three orchestras in three tempos around the audience |
+| *Kontakte* (1960) | pitch slows into rhythm before our ears |
+| *Stimmung* (1968) | six singers, overtones of one chord, 70 minutes |
+| *Licht* (1977–2003) | seven operas for the days of the week, 29 hours |
+
+In **moment form** each section is complete in itself and need not lead to the next. A celebrated scene from *Licht* puts a string quartet in four **helicopters**.
+
+L *Gesang der Jünglinge* | 1956 | words scattered and gathered
+L *Gruppen* | 1957 | brass chords moving round the room
+L *Stimmung* | 1968 | overtone singing
+L *Tierkreis* | 1975 | twelve simple zodiac melodies
+L *Klavierstück IX* | 1961 | one chord repeated 140 times or so
+
+? *Gruppen* requires…
++ three orchestras with separate conductors
+- a single pianist
+- four helicopters
+- a children’s choir
+? In *Kontakte* he demonstrates that…
++ pitch and rhythm are one phenomenon at different speeds
+- tape cannot be loud
+- pianos can sing
+- all music is tonal
+
+% Hear the famous passage in *Kontakte* in which a tone falls and becomes a pulse. Explain it physically.
+
+# c-reich
+
+## Life
+
+**Steve Reich** (born 3 October 1936) grew up between New York and California, travelling by train between divorced parents, a memory he used later. He studied philosophy at Cornell, writing on Wittgenstein, and then composition with Berio, who told him that if he wanted to write tonal music, he should write tonal music. He drove a taxi and worked at a post office.
+
+In 1965 two tape recorders playing the same loop of a street preacher slipped slowly apart. The result was ***It’s Gonna Rain***, and the principle was **phasing**. In 1970 he studied drumming in **Ghana**, and later Balinese gamelan and Hebrew cantillation. He founded his own ensemble, whose members rehearsed for as long as a piece needed.
+
+## The music
+
+In “Music as a Gradual Process” (1968) he wrote that he wanted a listener to hear the process happening. In *Piano Phase* two pianists play the same twelve notes, and one speeds up very slightly until a note ahead, then locks in.
+
+@ key=D nobar tempo=72
+E4s F#4s B4s C#5s D5s F#4s E4s C#5s B4s F#4s D5s C#5s
+^ The pattern of *Piano Phase*. Play it against itself, one note later each time.
+
+***Music for 18 Musicians*** (1976) widened minimalism with a cycle of eleven chords, breathing instruments and glowing harmony. In ***Different Trains*** (1988) recorded voices, American porters and Holocaust survivors, supply the melodies that a string quartet imitates: as a Jewish child in Europe he would have ridden very different trains. ***Double Sextet*** won a Pulitzer Prize in 2009.
+
+His pulse and layering have shaped electronic dance music, rock and film as well as the concert hall. “Obviously music should put all within listening range into a state of ecstasy,” he once wrote.
+
+L *Music for 18 Musicians* | 1976 | the vibraphone signals each change
+L *Clapping Music* | 1972 | two people and one pattern
+L *Different Trains* | 1988 | speech melody
+L *Piano Phase* | 1967 | patterns emerging from the process
+L *Drumming* | 1971 | one rhythm for an hour
+
+T phasing :: two identical patterns moving gradually out of step
+T resulting pattern :: a melody heard in the combination of several parts
+
+? Phasing was discovered by means of…
++ two tape loops running at slightly different speeds
+- a broken metronome
+- Bach’s canons
+- a faulty organ
+? *Different Trains* derives its melodies from…
++ recorded speech
+- folk songs
+- train whistles only
+- a twelve-tone row
+
+% Perform *Clapping Music* with a partner or recording. Write down the resulting accents after shifts 3 and 6.
+
+# c-boulez
+
+## Life
+
+**Pierre Boulez** (26 March 1925 – 5 January 2016) from Montbrison in France gave up mathematics for music and studied with Messiaen and Leibowitz. He was a brilliant polemicist: “Any musician who has not experienced the necessity of the twelve-tone language is **useless**,” he wrote in 1952; and that opera houses should be blown up. In 2001 Swiss police, following an old list, briefly took away his passport because of that remark.
+
+He began to conduct in order to have new music played properly and became one of the great conductors of his time, with the BBC Symphony and the New York Philharmonic, and in Bayreuth for the centenary ***Ring*** of 1976. In Paris he obtained from the state the institute **IRCAM** for research in sound and technology, and the Ensemble Intercontemporain. He conducted without a baton, with a famously exact ear.
+
+## The music
+
+*Structures Ia* (1952) lets a row determine pitch, duration, dynamics and attack almost automatically. He soon left this **total serialism** behind; ***Le marteau sans maître*** (1955), on poems by René Char for alto and six players, glitters with the sounds of vibraphone, xylorimba, guitar and flute, close to African and Asian music. His pieces were often unfinished by design, and he expanded them over decades: *Pli selon pli* after Mallarmé, *Répons* with live electronics, *Dérive*.
+
+Behind the severity is a French sense of resonance: sounds are struck, and we follow them as they decay.
+
+## A closer listen
+
+In *Le marteau* the voice, in four of the nine movements, slowly becomes one more instrument, and at the end it hums while the flute takes over the lead.
+
+L *Le marteau sans maître* | 1955 | a new sound world
+L *Répons* | 1981–84 | six soloists around the hall transformed by computer
+L *Notations* for orchestra | 1978 onward | huge growth from tiny piano pieces
+L *Rituel in memoriam Bruno Maderna* | 1975 | gongs and solemn procession
+L *Sur Incises* | 1998 | three pianos, three harps, three percussionists
+
+? Total serialism means…
++ ordering duration, dynamics and attack as well as pitch
+- using every instrument
+- performing complete cycles
+- writing only fugues
+? What did Boulez found in Paris?
++ IRCAM
+- The Conservatoire
+- The Opéra Bastille
+- Radio France
+
+% Compare Boulez’s piano *Notation* No. 2 with his orchestral version.
+
+# c-berio
+
+## Life
+
+**Luciano Berio** (24 October 1925 – 27 May 2003) came from a family of organists on the Ligurian coast. Drafted in 1944 into the army of Mussolini’s republic, he injured his hand on his first day with a gun, which ended his plans as a pianist. In Milan he founded with **Bruno Maderna** an electronic studio. His first wife was the American singer **Cathy Berberian**, whose voice could whisper, laugh, cry and sing in any style. He taught in the United States for years, among others **Steve Reich**, and worked with writers such as Umberto Eco, Italo Calvino and Edoardo Sanguineti.
+
+## The music
+
+He was curious about everything: language, folk song, opera, the Beatles. The fourteen ***Sequenzas*** for solo instruments treat virtuosity as intelligence, and they extend every instrument’s vocabulary. The third, for voice, is a small theatre of a woman trying to sing.
+
+***Sinfonia*** (1968) was written for the Swingle Singers and orchestra. The second movement spells out the name of **Martin Luther King**, who had just been murdered. The third lets the Scherzo of Mahler’s Second flow through from beginning to end; upon it float Bach, Debussy, Ravel, Stravinsky and others, and words by Beckett. Quotation here is a river of memory.
+
+He continued to work on existing things: he orchestrated songs, made the *Folk Songs* for Berberian, and in *Rendering* filled the gaps of a Schubert symphony with a veil of his own.
+
+## A closer listen
+
+In the second movement of *Sinfonia* listen for the vowels first: the singers use only the sounds of the name, and the consonants arrive later, until near the end the words “O Martin Luther King” can be understood.
+
+L *Sinfonia* | 1968–69 | Mahler as a riverbed
+L *Sequenza III* | 1965 | the voice between speech and song
+L *Folk Songs* | 1964 | eleven songs in new light
+L *Rendering* | 1990 | Schubert restored with visible seams
+L *Thema (Omaggio a Joyce)* | 1958 | a reading dissolved into sound
+
+? The third movement of *Sinfonia* is based on…
++ the Scherzo of Mahler’s Second Symphony
+- a Beatles song
+- a Verdi aria
+- Gregorian chant
+? The *Sequenzas* are…
++ solo pieces exploring one instrument each
+- twelve symphonies
+- songs for choir
+- film scores
+
+% Identify five quotations in the *Sinfonia* and explain their connection with one another.
+
+# c-glass
+
+## Life
+
+**Philip Glass** (born 31 January 1937) learned the record trade in his father’s shop in Baltimore. He finished university at nineteen, studied at Juilliard, and then with **Nadia Boulanger** in Paris. There he transcribed music for the sitar player **Ravi Shankar** and met a way of building rhythm by adding units. He discarded his earlier works. In New York he drove a taxi and worked as a plumber until he was over forty; once he installed a dishwasher for an astonished art critic. His own amplified ensemble played in lofts and galleries.
+
+***Einstein on the Beach*** (1976), with the director **Robert Wilson**, lasts nearly five hours without a plot; people may come and go. It sold out the Metropolitan Opera House and left its makers in debt. Many operas followed, among them *Satyagraha*, about Gandhi, sung in Sanskrit, and *Akhnaten*, as well as symphonies, string quartets and film music.
+
+## The music
+
+**Additive process**: a figure of five notes becomes six, then seven, then again five. Arpeggios, scales and steady eighth notes run over simple chords, which often change through common tones in unexpected ways. He himself speaks of “music with repetitive structures” and not of minimalism.
+
+@ key=C nobar tempo=132
+C5e D5e Eb5e F5e | C5e D5e Eb5e F5e G5e | C5e D5e Eb5e F5e G5e Ab5e
+^ Additive process: each repetition is one note longer (an illustration).
+
+Few concert composers have reached so many people: his works are heard in theatres and cinemas, and he has worked with David Bowie, Doris Lessing and Paul Simon.
+
+## A closer listen
+
+In *Glassworks* count the notes of each figure: twos against threes make the surface shimmer while the harmony repeats underneath.
+
+L *Einstein on the Beach* | 1976 | “Knee Plays”; numbers and solfège as text
+L *Satyagraha* | 1980 | the final aria, a rising scale thirty times
+L *Glassworks* | 1982 | a gentle introduction
+L *Koyaanisqatsi* | 1982 | film without words
+L Violin Concerto No. 1 | 1987 | written with his father in mind
+
+? Additive process works by…
++ lengthening or shortening a pattern by small units
+- adding instruments
+- raising the key
+- doubling the tempo
+? With whom did he create *Einstein on the Beach*?
++ Robert Wilson
+- Robert Craft
+- Merce Cunningham
+- Peter Sellars
+
+% Notate the additive pattern of a short passage of early Glass as a list of numbers.
+
+# c-xenakis
+
+## Life
+
+**Iannis Xenakis** (1922–2001) was born into a Greek family in Romania and studied engineering in Athens. He fought in the resistance, and then in the street battles against British-backed forces. In January 1945 a shell fragment destroyed one side of his face and an eye. Sentenced to death in his absence, he escaped to Paris in 1947 and worked for twelve years with the architect **Le Corbusier**. He calculated the curved surfaces of the **Philips Pavilion** in Brussels (1958), in which Varèse’s *Poème électronique* was played.
+
+Honegger was offended by his parallel fifths. Messiaen gave better advice: do not study counterpoint; you are Greek, an architect, and know mathematics. Use them in your music.
+
+## The music
+
+***Metastaseis*** (1954) gives each of its strings an independent glissando. The lines drawn on graph paper form curved surfaces, which became those of the pavilion. In his **stochastic music** probability theory governs masses of sound: he had in mind hail on a hard surface, cicadas, and a crowd whose slogan breaks up in panic under gunfire. No listener follows the single event; one perceives the density and movement of the whole.
+
+He criticised serialism in 1955 because its complexity could be heard only as mass anyway. In 1977 he presented the UPIC, a computer that turns drawings into sound. The result of all these calculations is raw, physical power, often compared to a force of nature.
+
+## A closer listen
+
+*Rebonds* B gives the player one steady stream on a high bongo with accents, a slow melody of lower drums beneath it, and sudden bursts of woodblocks. At first the layers are separate; by the end they overlap until the drummer seems to have four arms.
+
+L *Metastaseis* | 1954 | forty-six strings gliding from a unison
+L *Pléïades* | 1978 | six percussionists
+L *Rebonds* | 1989 | a solo for drums and woodblocks
+L *Nomos Alpha* | 1966 | a cello organised by group theory
+L *Persephassa* | 1969 | percussion surrounding the audience
+
+? Stochastic music is controlled by…
++ probability
+- dance steps
+- chant melodies
+- tonal cadences
+? The glissandi of *Metastaseis* are related to…
++ the architecture of the Philips Pavilion
+- the coast of Greece
+- a folk dance
+- a Bach fugue
+
+% Draw a graph with time and pitch of ten glissandi. Assign them to instruments and describe the sound.
+
+# c-lutoslawski
+
+## Life
+
+**Witold Lutosławski** (25 January 1913 – 7 February 1994) was born in Warsaw. His father and uncle were shot by the Bolsheviks in Moscow in 1918. He studied mathematics as well as music. In 1939 he was captured by the Germans and escaped. During the occupation of **Warsaw** he played in cafés in a piano duo with the composer Andrzej Panufnik; of some two hundred arrangements only the *Paganini Variations* survived the uprising of 1944. In the Stalinist years his First Symphony was banned as formalist, and he lived from children’s songs and film music. The *Concerto for Orchestra* (1954), on folk melodies, was a success with everyone.
+
+After Stalin’s death the **Warsaw Autumn** festival opened Poland to new music. In the 1980s he supported Solidarity by refusing all official appearances. He was known everywhere as a gentleman of extreme courtesy.
+
+## The music
+
+In 1960 he heard part of Cage’s *Piano Concert* on the radio, and suddenly imagined his own path: **limited aleatoricism**. The pitches of each player are fixed exactly, but for some seconds each plays in their own time, without a common beat. The conductor only gives signals for beginning and end. The result is a flexible, shimmering web whose harmony is fully controlled. He built this harmony from twelve-note chords made of just a few interval types, each with its own colour.
+
+His forms lead the listener deliberately: an introduction that engages and does not satisfy, then a main movement that does.
+
+## A closer listen
+
+In the Third Symphony notice how the hammered E’s interrupt each time the music loses itself.
+
+L *Concerto for Orchestra* | 1954 | a passacaglia growing from the depths
+L *Jeux vénitiens* | 1961 | first use of controlled chance
+L String Quartet | 1964 | four people, no common score
+L Cello Concerto | 1970 | one individual against the brass
+L Symphony No. 3 | 1983 | four hammered E’s
+
+? In limited aleatoricism…
++ pitches are fixed but the coordination is free
+- pitches are chosen by dice
+- the players choose the instruments
+- the audience votes
+? The idea came to him on hearing…
++ Cage on the radio
+- Bach in a church
+- a folk band
+- Boulez in Paris
+
+% Compose a one-minute aleatoric section for three players: a fixed set of pitches, free rhythm.
+
+# c-part
+
+## Life
+
+**Arvo Pärt** (born 11 September 1935) grew up in Estonia under Soviet rule and worked as a sound engineer for radio. He wrote the first twelve-tone piece in Estonia, *Nekrolog* (1960), and was reprimanded. *Credo* (1968), which confesses Christ and lets Bach collide with noise, caused a scandal. Then he fell nearly **silent for eight years**. He studied chant and early polyphony, filled notebooks with single lines, and joined the Orthodox Church.
+
+In 1976 a tiny piano piece appeared, ***Für Alina***, in a new style. Under pressure from the authorities he emigrated with his family in 1980, to Vienna and then Berlin. A recording by the label ECM, *Tabula rasa* (1984), made him known worldwide. He has since returned to Estonia, where the Arvo Pärt Centre stands in a pine forest. For years he was among the most performed living composers.
+
+## Tintinnabuli
+
+The name comes from the Latin for little bells. Two voices belong together as one: a **melodic voice** moves by step, and a **tintinnabuli voice** sounds only notes of the tonic triad, by a fixed rule. “One plus one equals one,” said his wife Nora.
+
+@ key=A mode=minor nobar tempo=60
+[E4A4]h [A4B4]h [A4C5]h [C5D5]h [C5E5]w
+^ A stepwise melody above; below it the next lower note of the A-minor triad.
+
+Text determines the structure, for instance the number of syllables gives the length of a bar. Silence is part of the music.
+
+## A closer listen
+
+In the *Cantus* the bell tolls, and strings enter from high to low, all playing the same falling scale of A minor at half the speed of the last. At the end the bell’s overtones remain.
+
+L *Spiegel im Spiegel* | 1978 | a scale that grows one note at a time
+L *Cantus in memoriam Benjamin Britten* | 1977 | a falling scale at five speeds and a bell
+L *Fratres* | 1977 | a chant-like sequence over a drone
+L *Passio* | 1982 | St John’s words without theatrical emotion
+L *Tabula rasa* | 1977 | two violins and prepared piano
+
+? In tintinnabuli style, one voice moves by step while the other…
++ sounds notes of the tonic triad
+- plays chromatic scales
+- improvises
+- is spoken
+? What preceded this style?
++ Years of near silence and study of early music
+- A career in opera
+- Study with Cage
+- Success with film scores
+
+% Write eight bars in strict tintinnabuli style on a short text. State your rules.
+
+# c-adams
+
+## Life
+
+**John Adams** (born 15 February 1947) grew up in New England, played clarinet with his father in marching bands, and studied at Harvard, where the faculty taught twelve-tone technique while he listened to rock in his room. As a graduation present his parents gave him Cage’s book *Silence*. He drove to California in 1971 and stayed. With *Shaker Loops* and *Harmonium* he found his language, minimalist pulse with the reach of late-Romantic harmony.
+
+***Nixon in China*** (1987), with director **Peter Sellars** and poet **Alice Goodman**, put recent history on the opera stage. ***The Death of Klinghoffer*** (1991), about the murder of a Jewish American by Palestinian hijackers, has been met by protests ever since: some call it antisemitic, others a work of mourning for all. *On the Transmigration of Souls*, on the victims of 11 September, won the Pulitzer Prize in 2003.
+
+## The music
+
+Repeated patterns, yet with surprise, wit and dramatic climaxes that strict minimalism avoided. Harmony changes like landscape seen from a car. Later works, such as the Chamber Symphony, inspired by Schoenberg and cartoon music at the same time, grow more contrapuntal and restless. He calls his playful side the “trickster”.
+
+## A closer listen
+
+“News has a kind of mystery” lets Nixon descend from his plane and shake hands while his thoughts run on. He repeats “news, news, news” on a jerky rhythm, over a chugging orchestra with saxophones, and then drifts to television audiences at home in America, where the harmony widens and grows warm. Repetition, which in early minimalism was impersonal, turns here into psychology: we hear a man listening to himself.
+
+L *Short Ride in a Fast Machine* | 1986 | a woodblock that will not give way
+L *Harmonielehre* | 1985 | an E-minor hammering dreamt of as a tanker taking off
+L *Nixon in China*: “News has a kind of mystery” | 1987 | a president stammers
+L *Shaker Loops* | 1978 | trembling strings
+L *Doctor Atomic*: “Batter my heart” | 2005 | Donne before the bomb
+
+? How does Adams differ from early minimalism?
++ He uses surprise, climax and rich harmony
+- He avoids pulse
+- He uses only tape
+- He writes strict fugues
+? *Nixon in China* is notable for…
++ treating recent political events as opera
+- its Chinese text
+- being unstaged
+- having no orchestra
+
+% Follow the woodblock in *Short Ride*. When does the orchestra agree with it and when not?
+
+# c-takemitsu
+
+## Life
+
+**Tōru Takemitsu** (8 October 1930 – 20 February 1996) was drafted at fourteen to work at a military base, where an officer secretly played a French chanson on a gramophone. After the war he heard Western music on the American forces’ radio, and decided at sixteen to become a composer. Almost entirely **self-taught**, he wanted nothing to do with Japanese tradition, since it reminded him of the war.
+
+In 1951 he helped to found **Jikken Kōbō**, an experimental workshop of artists. In 1959 **Stravinsky**, visiting Japan, heard his *Requiem for Strings* by accident and praised its intensity. **John Cage** gave him the courage to look at his own culture. A performance of puppet theatre with shamisen struck him, and in ***November Steps*** (1967), for the New York Philharmonic, he set biwa and shakuhachi beside the orchestra without trying to blend them. He wrote over ninety film scores, for Kurosawa and Kobayashi among others, and in between a detective novel. He watched some three hundred films a year.
+
+## The music
+
+He compared his works to walking through a **Japanese garden**: the same objects appear from changing angles. The concept of ***ma***, a charged interval of space or silence, is central. Sounds start from nothing and die away; harmony owes much to Debussy and Messiaen; timbre is refined to the utmost. Many titles speak of dream, water, rain and trees. The motive E♭–E–A (S–E–A in German names) flows through his water pieces.
+
+@ key=C nobar tempo=48
+Eb4h En4q A4h.
+^ S–E–A, the sea motive.
+
+## A closer listen
+
+At the start of *Rain Tree Sketch* note how each phrase is left to ring.
+
+L *November Steps* | 1967 | two traditional soloists and orchestra
+L *Requiem* for strings | 1957 | the piece Stravinsky heard
+L *From me flows what you call Time* | 1990 | five percussionists in five colours
+L *Toward the Sea* | 1981 | alto flute and guitar
+L *Rain Tree Sketch* | 1982 | drops for piano
+L *Ran* | 1985 | the silent battle with Mahlerian music
+
+? The concept of *ma* refers to…
++ an expressive interval of space or silence
+- a drum
+- a scale
+- a way of bowing
+? *November Steps* places beside the orchestra…
++ biwa and shakuhachi
+- koto and piano
+- sitar and tabla
+- two violins
+
+% Time the silences in a short piece by Takemitsu. What happens in them?
+
+# c-gubaidulina
+
+## Life
+
+**Sofia Gubaidulina** (24 October 1931 – 13 March 2025) was born in the Tatar Republic of the Soviet Union to a Tatar father and Russian mother; her grandfather was a mullah. She liked to say that she was the place where East and West meet. As a child she discovered faith in secret. At her examination in Moscow, **Shostakovich** told her to continue on her “incorrect path”.
+
+She earned a living from film music and in the 1970s improvised with friends on folk and ritual instruments in the group **Astreja**. In 1979 she was one of seven composers publicly condemned by the head of the Composers’ Union. The violinist **Gidon Kremer** brought ***Offertorium*** to the world. In 1992 she moved to a village near Hamburg, where she lived quietly until her death.
+
+## The music
+
+For her, religion means *re-ligio*, binding again what daily life has torn, and composing is that act. **Symbols become sound**: a cross is formed when lines or instruments cross in register; a bow placed on the string and one on the bridge divide earth and heaven. She loved unusual instruments, above all the **bayan** (button accordion), whose bellows breathe like a living body, and also the Japanese koto and percussion. Numbers of the Fibonacci series organise proportions and silences.
+
+In *Offertorium* the theme from Bach’s *Musical Offering*, scored as Webern did it, loses a note at each end in each variation until only one is left, a sacrifice. In the last part it returns backwards within a hymn-like texture.
+
+L *Offertorium* | 1980, revised 1986 | Bach’s theme sacrificed
+L *In croce* | 1979 | cello and bayan (or organ) crossing
+L *Seven Words* | 1982 | cello, bayan and strings
+L *St John Passion* | 2000 | for the 250th anniversary of Bach’s death
+L *In tempus praesens* | 2007 | a concerto for Anne-Sophie Mutter
+
+? What did Shostakovich advise her?
++ To continue on her “incorrect” path
+- To give up composing
+- To write marches
+- To leave for America
+? In *Offertorium* Bach’s theme is…
++ gradually shortened until one note remains
+- sung by a choir
+- played in canon throughout
+- hidden in the harp only
+
+% Find a musical cross in *In croce*. Draw the registers of both instruments over time.
+
+# c-saariaho
+
+## Life
+
+**Kaija Saariaho** (14 October 1952 – 2 June 2023) grew up in Helsinki in a family without music. As a small girl she heard music at night that others did not hear, and asked her mother to turn off the pillow. She studied with Paavo Heininen and founded the society **Ears Open!** with Magnus Lindberg, Esa-Pekka Salonen and others. Freiburg’s serialism felt full of prohibitions to her. In 1982 she went to **IRCAM** in Paris to work with computers, met spectral composers, and stayed in the city for the rest of her life.
+
+***L’amour de loin*** (2000), on a text by **Amin Maalouf**, about a troubadour who loves a woman he has never seen, became one of the most successful operas of our time. In 2016 the Metropolitan Opera staged it, its first opera by a woman since Smyth in 1903. ***Innocence*** (2021), about the aftermath of a school shooting, uses nine languages. She died in Paris of a brain tumour.
+
+## The music
+
+She organised music on an axis from **pure sound to noise**, as others had used consonance and dissonance: a flute tone becomes breath, a bow presses until the string scratches. Computer analysis of a cello or bell provides harmonies. Electronics extend instruments without covering them. Light, water, stars and northern skies are more than titles; the harmony truly shimmers and drifts, with long trills and glissandi.
+
+## A closer listen
+
+In *L’amour de loin* the sea is always there: long low notes, slow trills, flickering harps. The troubadour has old modal turns of phrase, the Countess in Tripoli more ornament, and the Pilgrim, who travels between them, is accompanied by a flute.
+
+L *L’amour de loin* | 2000 | the sea between the lovers
+L *Graal théâtre* | 1994 | a violin concerto for Kremer
+L *Nymphéa* | 1987 | string quartet with electronics
+L *Orion* | 2002 | hunter and constellation
+L *Six Japanese Gardens* | 1994 | percussion and electronics
+
+? Saariaho used the opposition of pure tone and noise in place of…
++ consonance and dissonance
+- loud and soft
+- fast and slow
+- voice and text
+? *L’amour de loin* tells of…
++ a troubadour’s love for a distant woman
+- a sea battle
+- an astronaut
+- a school
+
+% Choose one minute of a string piece by Saariaho and draw its progress between tone and noise.

@@ -1,0 +1,1207 @@
+# c-wagner
+
+## Life
+
+**Richard Wagner** was born in Leipzig on 22 May 1813 and grew up among theatre people. Largely self-taught, he worked in provincial opera houses, ran up debts, and in 1839 fled Riga by night to escape his creditors. A stormy sea crossing fed ***The Flying Dutchman***. Years of poverty in Paris followed. ***Rienzi*** triumphed in Dresden in 1842, and he became Kapellmeister there.
+
+In 1849 he took part in the **Dresden uprising** and had to escape arrest. In Swiss exile he wrote his theoretical books and the poem of the *Ring*. In Zurich he fell in love with **Mathilde Wesendonck**, a patron’s wife, whose poems he set, and the experience flowed into *Tristan*. In 1864, again in flight from debts, he was rescued by the eighteen-year-old King **Ludwig II** of Bavaria, who worshipped his art and paid his bills. He began a relationship with **Cosima**, Liszt’s daughter and the wife of the conductor Hans von Bülow; they married in 1870. His own theatre at **Bayreuth** opened in 1876 with the complete *Ring*. He died in Venice on 13 February 1883.
+
+## The antisemitism
+
+In 1850, under a pseudonym, and in 1869 under his own name, Wagner published *Das Judenthum in der Musik*, an attack on Jewish musicians, above all Mendelssohn and Meyerbeer. Racist ideas appear in his late essays too. After his death his circle at Bayreuth cultivated them, and Hitler was a devoted guest. Scholars argue about whether figures such as Beckmesser and Mime are antisemitic caricatures. In Israel his music is still rarely performed. A serious encounter with Wagner includes these facts.
+
+## The works
+
+| Opera | First performed |
+| *Der fliegende Holländer* | 1843 |
+| *Tannhäuser* | 1845 |
+| *Lohengrin* | 1850 |
+| *Tristan und Isolde* | 1865 |
+| *Die Meistersinger von Nürnberg* | 1868 |
+| *Der Ring des Nibelungen* (four evenings) | 1876 |
+| *Parsifal* | 1882 |
+
+He wrote all his own librettos.
+
+## Style
+
+- **Gesamtkunstwerk**: poetry, music and stage united in one drama.
+- **Endless melody**: no stops for applause; cadences are avoided.
+- **Leitmotifs**: short ideas attached to people, things or feelings, and transformed as the drama proceeds. The orchestra remembers, foresees and comments.
+- **Chromatic harmony**: *Tristan* postpones resolution for more than four hours.
+- **Orchestra**: enlarged brass, the “Wagner tuba”, and at Bayreuth a covered pit.
+
+@ key=C nobar tempo=40
+A3e F4h E4e D#4q. rq G#4h A4q A#4q B4h
+^ The opening lines of *Tristan* (rhythm simplified): longing that climbs and does not arrive.
+
+## Reputation
+
+No composer except Beethoven has had such influence, on harmony, on orchestration, on theatre, and on poets and painters from Baudelaire onwards. Debussy, Strauss, Mahler and Schoenberg all had to come to terms with him; film music still uses his methods.
+
+L *Tristan und Isolde*: Prelude and “Liebestod” | 1865 | the first chord, and its final resolution
+L *Die Walküre*: Act I | 1870 | from storm to spring
+L *Götterdämmerung*: Siegfried’s Funeral March | 1876 | a life retold in leitmotifs
+L *Die Meistersinger*: Prelude | 1868 | three themes combined
+L *Parsifal*: Prelude | 1882 | time almost suspended
+L *Siegfried Idyll* | 1870 | a birthday gift for Cosima, played on the stairs
+
+T Gesamtkunstwerk :: the total work of art uniting music, poetry and stage
+T leitmotif :: a recurring musical idea linked to a person, object or feeling
+T Bayreuth :: the town with Wagner’s festival theatre, opened in 1876
+
+? Who rescued Wagner financially in 1864?
++ King Ludwig II of Bavaria
+- Liszt
+- Napoleon III
+- Meyerbeer
+? How does *Tristan* create continual longing?
++ Dissonances lead to new dissonances and cadences are avoided
+- Through strict fugue
+- With folk tunes
+- By using only two chords
+? Leitmotifs differ from simple labels because…
++ they are transformed as the drama develops
+- they are always sung
+- each occurs only once
+- they were added by editors
+? *Das Judenthum in der Musik* is…
++ an antisemitic essay by Wagner
+- an opera
+- a defence of Mendelssohn
+- a harmony textbook
+
+% Follow one leitmotif through an act of the *Ring*. Show how harmony, rhythm and orchestration change its meaning.
+
+# c-schubert
+
+## Life
+
+**Franz Schubert** (31 January 1797 – 19 November 1828) was the only one of Vienna’s great Classical and early Romantic composers who was born there. The son of a schoolmaster, he sang in the court chapel and studied with **Salieri**. He taught small children in his father’s school for some years, and hated it. In 1815 alone, at eighteen, he wrote about 145 songs, two symphonies, two Masses and several stage works.
+
+He left teaching, and lived among friends, poets, painters and singers, who shared rooms and money with him. At their evening gatherings, the **Schubertiads**, his music was heard. The baritone **Vogl** took his songs into the salons. Success in opera, for which he longed, never came. He applied for posts without result, and publishers paid badly, but the image of a composer wholly unknown is exaggerated: about a hundred opus numbers were in print by the time he died.
+
+In late 1822 he fell ill with **syphilis**. “I feel myself to be the most unhappy and wretched creature in the world,” he wrote in 1824. The following years brought his greatest works. He carried a torch at Beethoven’s funeral, gave one public concert of his own music, on 26 March 1828, and died that autumn aged thirty-one. He was buried near Beethoven.
+
+## The music
+
+More than **six hundred songs**; symphonies including the two-movement “Unfinished” and the “Great” C major; some fifteen string quartets, the “Trout” Quintet and the String Quintet; piano sonatas, impromptus, and music for four hands. Works carry **D.** numbers after Otto Erich Deutsch.
+
+He raised the **Lied** to the level of the symphony. The piano is an equal partner: a spinning wheel, a galloping horse, a brook, a hurdy-gurdy.
+
+@ key=B♭ meter=4/4 tempo=138
+D4et D4et D4et D4et D4et D4et D4et D4et D4et D4et D4et D4et | G3e A3e Bb3e C4e D4e Eb4e D4q
+^ “Erlkönig”: hammering triplets and the rushing bass figure (reduced to one staff, figure simplified).
+
+## Style
+
+- Swift changes between **major and minor**, in which the major is often the sadder.
+- Modulation by **third** or through a common tone, opening on distant views.
+- “Heavenly lengths”, as Schumann said of the “Great” Symphony: song-like themes repeated in new light and not hammered into fragments.
+- Persistent rhythmic figures, with sudden outbreaks of terror in slow movements.
+
+## Reputation
+
+Much of his instrumental music was discovered only after his death. Schumann found the “Great” C major Symphony in 1839 at his brother’s house, and the “Unfinished” was first played in 1865. Today the works of his last two years rank with Beethoven’s late works.
+
+L *Winterreise* | 1827 | “Gute Nacht” and “Der Leiermann”
+L “Erlkönig” | 1815 | four characters, one singer
+L Symphony in B minor “Unfinished” | 1822 | the cello melody that breaks off
+L String Quintet in C | 1828 | the still Adagio and its violent middle
+L Piano Sonata in B♭, D. 960 | 1828 | the low trill in bar 8
+L “Gretchen am Spinnrade” | 1814 | the wheel stops at the memory of a kiss
+
+T Schubertiad :: an evening of Schubert’s music among friends
+T Lied :: a German art song for voice and piano
+T Deutsch number :: the catalogue numbering of Schubert’s works
+
+? About how many songs did Schubert write?
++ Over six hundred
+- Sixty
+- Twenty-four
+- Two thousand
+? A Schubertiad was…
++ a private gathering devoted to his music
+- a dance step
+- a publisher
+- a festival in 1897
+? Which harmonic habit is typical of him?
++ Shifts between major and minor and moves by third
+- Strict avoidance of modulation
+- Quartal chords
+- Twelve-tone rows
+? The “Great” C major Symphony was brought to light by…
++ Schumann
+- Beethoven
+- Wagner
+- Salieri
+
+% Choose one song from *Winterreise*. Describe what the piano knows that the singer does not say.
+
+# c-brahms
+
+## Life
+
+**Johannes Brahms** (7 May 1833 – 3 April 1897) was born in a poor quarter of Hamburg, the son of a double-bass player. He earned money at the piano as a youth. On tour in 1853 he met the violinist **Joachim**, who sent him to the Schumanns. **Robert Schumann** published an article, “New Paths”, hailing the unknown twenty-year-old as the one called to express the age. It opened doors and put a terrible weight on him.
+
+Months later Schumann threw himself into the Rhine and was confined to an asylum. Brahms hurried to help **Clara**, fourteen years his senior, and their seven children. He fell in love with her. After Robert’s death in 1856 they did not marry, but stayed devoted to one another, with quarrels, for forty years. He never married anyone.
+
+From the 1860s he lived in **Vienna**, conducted for a time, and composed in summer among mountains and lakes. He was gruff, generous in secret, careful with his money, and fond of walking, cheap restaurants and old manuscripts. He destroyed whatever did not satisfy him, including, he said, some twenty string quartets. The clarinettist **Mühlfeld** drew him back from retirement in 1891. He died of cancer eleven months after Clara.
+
+## The music
+
+- **Orchestral**: four symphonies, two piano concertos, Violin and Double Concertos, *Haydn* Variations.
+- **Chamber**: twenty-four works, a summit after Beethoven.
+- **Choral**: *A German Requiem*, on biblical texts he chose himself to comfort the living.
+- **Piano and songs**: early sonatas, late intermezzi, some two hundred Lieder.
+
+He took until the age of forty-three to finish his **First Symphony**, saying one had no idea how it felt always to hear such a giant marching behind.
+
+@ key=E mode=minor meter=4/4 tempo=112
+rh rq B5q | G5h rq E5q | C6h rq A5q | F#5h rq D#5q | B5h.
+^ Fourth Symphony, opening: falling thirds and rising sixths, a chain from which much of the movement grows.
+
+## Style
+
+- **Developing variation**, Schoenberg’s term: each phrase grows from the one before.
+- **Rhythm**: two against three, hemiola, accents displaced across the bar line.
+- **Sound**: dark and dense middle registers, sixths and thirds.
+- **History**: passacaglia, canon, variation and Renaissance polyphony become living means.
+
+## Reputation
+
+He was set up as the champion of “absolute” music against Wagner and Liszt, a battle that critics such as **Hanslick** fought more eagerly than he did. In 1933 Schoenberg spoke of him as “**Brahms the Progressive**”.
+
+L Symphony No. 4: finale | 1885 | a passacaglia of thirty variations and coda
+L *Ein deutsches Requiem* | 1868 | “Denn alles Fleisch”
+L Clarinet Quintet | 1891 | autumnal, and ending where it began
+L Intermezzi, Op. 117–119 | 1892–93 | whole worlds in three pages
+L Piano Concerto No. 2 | 1881 | horn and piano at the opening
+L Violin Concerto | 1878 | written for Joachim
+
+T developing variation :: continuous growth of material by altering motives from phrase to phrase
+T hemiola :: three groups of two in the time of two groups of three
+T absolute music :: instrumental music without a programme
+
+? Schumann’s article “New Paths” announced…
++ Brahms as the hope of music
+- a railway
+- Wagner’s new opera
+- the founding of a school
+? Brahms completed his First Symphony at the age of…
++ forty-three
+- twenty
+- thirty
+- sixty
+? The finale of the Fourth Symphony is in the form of a…
++ passacaglia
+- rondo
+- minuet
+- fantasia
+? “Brahms the Progressive” was the title of a lecture and essay by…
++ Schoenberg
+- Hanslick
+- Wagner
+- Clara Schumann
+
+% Analyse the opening melody of a Brahms slow movement: show how each bar derives from an earlier one.
+
+# c-chopin
+
+## Life
+
+**Fryderyk Chopin** was born in Żelazowa Wola near Warsaw in 1810 (1 March, by his own reckoning), to a French father and Polish mother. He published a polonaise at seven. In November 1830, aged twenty, he left Poland on a concert tour; weeks later the Warsaw uprising against Russia broke out and was crushed. He never saw his country again.
+
+In **Paris** he found fellow exiles, Liszt, Berlioz, the painter Delacroix. He gave only some thirty public concerts in his life, since he disliked crowds and had a delicate tone, and earned his living by teaching aristocrats and selling his music. From 1838 to 1847 he lived with the novelist **George Sand** (Aurore Dudevant). A winter on Majorca in 1838–39 nearly killed him, but there he completed the Preludes. Summers at her house in **Nohant** gave him peace to work. After their break he wrote almost nothing. He toured Britain in 1848 in failing health with the help of his pupil Jane Stirling, and died in Paris on 17 October 1849, probably of tuberculosis. His body lies in Père Lachaise; his heart, at his wish, was taken to Warsaw.
+
+## The music
+
+Everything he wrote includes the **piano**. No other great composer has restricted himself so far.
+
+| Genre | What he made of it |
+| Nocturne | bel canto song over widespread chords |
+| Mazurka (over fifty) | memory of village dance, with modes and shifting accents |
+| Polonaise | national pride |
+| Étude | technical problem as poem |
+| Prelude (24) | fragments in every key |
+| Ballade, scherzo | large narrative forms of his invention |
+
+@ key=E♭ meter=12/8 tempo=44
+Bb4e | G5h F5e G5e F5q. Eb5q Bb4e | G5q C5e C6q G5e Bb5q. Ab5q G5e
+^ Nocturne in E♭, Op. 9 No. 2 (ornaments omitted, rhythm simplified).
+
+## Style
+
+His melody comes from **Italian opera**, above all Bellini. The left hand keeps time, he told pupils, while the right may linger: *tempo rubato*. **Harmony** is his boldest side. The Prelude in E minor sinks by half steps under an almost motionless tune; chords dissolve into voice leading, a path to Wagner. He adored Bach and Mozart and distrusted Romantic declarations. He gave his pieces no story titles.
+
+L Ballade No. 1 in G minor | 1835 | the Neapolitan opening and the coda
+L Preludes, Op. 28 | 1839 | No. 4 in E minor, No. 15 in D♭
+L Nocturne in D♭, Op. 27 No. 2 | 1835 | thirds and sixths like an opera duet
+L Études, Op. 10 and 25 | 1833, 1837 | poetry out of technique
+L Mazurka in C♯ minor, Op. 50 No. 3 | 1842 | counterpoint in a dance
+L Sonata No. 2 in B♭ minor | 1839 | funeral march; a finale in bare octaves
+
+T tempo rubato :: flexible timing of a melody against a steadier accompaniment
+T nocturne :: a lyrical piano piece suggesting night, developed from John Field
+T mazurka :: a Polish dance in triple metre with accents on weak beats
+
+? What do all Chopin’s works have in common?
++ They include the piano
+- They are in minor keys
+- They have story titles
+- They were written in Poland
+? His ideal of melody was formed by…
++ Italian bel canto opera
+- Gregorian chant
+- brass bands
+- Wagner
+? Why did he not return to Poland?
++ The uprising of 1830 was crushed and he stayed in exile
+- He was banned for debts
+- He disliked travelling
+- He was wanted for murder
+? Chopin’s heart is in…
++ Warsaw
+- Paris
+- Majorca
+- London
+
+% Reduce the Prelude in E minor to block chords. Describe how each chord leads to the next without naming a key.
+
+# c-verdi
+
+## Life
+
+**Giuseppe Verdi** was born on 9 or 10 October 1813 in Le Roncole near Busseto, the son of an innkeeper. The Milan Conservatory rejected him as too old and with poor hand position. A merchant, **Barezzi**, paid for his studies and became his father-in-law. Between 1838 and 1840 both of Verdi’s infant children died and then his wife **Margherita**. His comic opera failed. He resolved to stop composing until, by his own account, the libretto of ***Nabucco*** fell open at the words “Va, pensiero”. Its success in 1842 made him famous.
+
+Then came what he called his “**years in the galley**”: some fifteen operas in ten years. From the late 1840s he lived with the soprano **Giuseppina Strepponi**; they married in 1859. He bought an estate at Sant’Agata and was a serious farmer. “Viva Verdi” was used as a patriotic slogan for *Vittorio Emanuele Re d’Italia*, though his role as musical leader of the Risorgimento was enlarged by later legend. He sat briefly in the first Italian parliament.
+
+After *Aida* and the *Requiem* he seemed to have retired. The poet and composer **Boito** and his publisher Ricordi lured him back, and he crowned his work with *Otello* at seventy-three and *Falstaff* at seventy-nine. He founded a rest home for musicians in Milan, which he called his finest work. He died on 27 January 1901; a huge crowd sang “Va, pensiero” when his remains were moved there.
+
+## The operas
+
+- **Early**: *Nabucco*, *Ernani*, *Macbeth*.
+- **“Popular trilogy”**: *Rigoletto* (1851), *Il trovatore* (1853), *La traviata* (1853).
+- **Middle, international**: *Un ballo in maschera*, *La forza del destino*, *Don Carlos*, *Aida* (1871).
+- **Late, on Shakespeare**: *Otello* (1887), *Falstaff* (1893).
+
+## Style
+
+Verdi wanted “**brevity and fire**” and the *parola scenica*, the word that makes the situation clear at once. He took over the forms of Rossini and Bellini and bent them to drama until in the last operas the music runs on without a seam. In the quartet from *Rigoletto* four people express seduction, flirtation, grief and revenge in the same moment.
+
+@ key=D♭ meter=3/4 tempo=60
+Ab5q. F5s Gb5s Ab5q | Gb5q. Eb5s F5s Gb5q
+^ A broad, stepwise melody in the manner of Verdi’s love duets (an illustration).
+
+His leading characters are often outsiders: a jester, a courtesan, a Roma woman, a Black general.
+
+L *Rigoletto*: Quartet | 1851 | four characters at once
+L *La traviata*: Act II, Violetta and Germont | 1853 | a duet as argument
+L *Requiem*: “Dies irae” | 1874 | bass drum against full orchestra
+L *Otello*: opening storm | 1887 | no overture, straight into danger
+L *Falstaff*: final fugue | 1893 | “Everything in the world is a jest”
+L *Don Carlos*: “Ella giammai m’amò” | 1867 | a king alone at dawn
+
+T parola scenica :: Verdi’s term for the word that crystallises a dramatic situation
+T Risorgimento :: the movement for Italian unification in the 19th century
+
+? What did Verdi call the period of rapid production in the 1840s?
++ His years in the galley
+- His golden years
+- His exile
+- His apprenticeship
+? With whom did he write *Otello* and *Falstaff*?
++ Arrigo Boito
+- Quinault
+- Da Ponte
+- Romani
+? The quartet in *Rigoletto* is admired for…
++ expressing four different emotions simultaneously
+- its strict fugue
+- its lack of melody
+- using no orchestra
+
+% Take the Violetta–Germont scene. Mark each change of tactic and the musical means that shows it.
+
+# c-schumann-robert
+
+## Life
+
+**Robert Schumann** (8 June 1810 – 29 July 1856), a bookseller’s son from Zwickau, was torn between literature and music. He gave up law to study piano in Leipzig with **Friedrich Wieck**, whose daughter **Clara** was already a prodigy. An injury to his right hand, perhaps made worse by a finger-strengthening device or by treatment, ended his hopes as a pianist.
+
+In 1834 he founded the ***Neue Zeitschrift für Musik*** and became the leading critic of his generation. He wrote under invented names: **Florestan**, impetuous; **Eusebius**, dreamy; Master Raro, wise. They formed an imaginary league, the *Davidsbund*, against musical philistines. He introduced Chopin with the words “Hats off, gentlemen, a genius!” and later proclaimed Brahms.
+
+Wieck opposed the marriage bitterly, and the couple went to court. They were married on 12 September 1840, the day before Clara’s twenty-first birthday. That year he wrote about 140 songs. In 1841 came symphonies, in 1842 chamber music. In 1850 he became municipal director in Düsseldorf, where his conducting failed. Periods of depression and of feverish work had long alternated. In February 1854, after nights of tormenting sounds, he threw himself into the Rhine. He was rescued and asked to go to an asylum at Endenich, where he died two years later. The diagnosis is still debated.
+
+## The music
+
+- **Piano cycles** of the 1830s: *Carnaval*, *Kinderszenen*, *Kreisleriana*, *Fantasie* in C.
+- **Song cycles** of 1840: *Dichterliebe*, *Frauenliebe und -leben*, *Liederkreis* Op. 39.
+- Four symphonies, the Piano Concerto, the Piano Quintet and quartets, *Scenes from Goethe’s Faust*.
+
+*Carnaval* is a masked ball with portraits of Chopin, Paganini, Clara and himself, built on the letters **A–S–C–H**, a town and also the musical letters in his name.
+
+@ key=C nobar tempo=60
+A4h Eb4h C5h B4h
+^ A–S–C–H: in German S (Es) is E♭ and H is B♮.
+
+## Style
+
+He thinks in **fragments** joined into cycles. Inner voices sing, syncopation blurs the bar line, pieces end on questions. In the songs the piano often has the last word, in long postludes that say what the poet cannot.
+
+L *Dichterliebe* | 1840 | the unresolved first song and the final postlude
+L *Carnaval* | 1835 | a gallery of masks
+L Piano Concerto in A minor | 1845 | one theme transformed throughout
+L *Kinderszenen*: “Träumerei” | 1838 | four rising phrases, each different
+L Piano Quintet | 1842 | the first great work for this combination
+
+? Florestan and Eusebius are…
++ imagined personalities representing sides of Schumann
+- his publishers
+- characters from *Dichterliebe*
+- his sons
+? The year 1840 is known as his year of…
++ song
+- symphony
+- opera
+- organ music
+? Which journal did he found?
++ *Neue Zeitschrift für Musik*
+- *Allgemeine Zeitung*
+- *Die Reihe*
+- *Der getreue Music-Meister*
+
+% Compare Florestan’s and Eusebius’s pieces in *Carnaval* or the *Davidsbündlertänze*. How does music draw a character?
+
+# c-tchaikovsky
+
+## Life
+
+**Pyotr Ilyich Tchaikovsky** (7 May 1840 – 6 November 1893) was the son of a mining engineer. Sent to boarding school at ten, he lost his mother to cholera at fourteen, a wound that never healed. He worked as a clerk at the Ministry of Justice, then entered the new **St Petersburg Conservatory** and taught at the one in Moscow. The nationalist circle around Balakirev respected and suspected him, since he had professional training.
+
+He was **homosexual** in a society that punished it. In 1877 he hastily married a former student, Antonina Milyukova; within weeks he fled in despair. In the same period began a correspondence of some 1,200 letters with **Nadezhda von Meck**, a rich widow who paid him an allowance on condition that they never meet. It lasted until 1890. He toured as a conductor, opened New York’s Carnegie Hall in 1891, and received an honorary degree at Cambridge. Nine days after conducting his Sixth Symphony he died in St Petersburg, of cholera according to the doctors. Theories of a forced suicide have been advanced, but lack solid evidence.
+
+## The music
+
+Six numbered symphonies and *Manfred*; the ballets *Swan Lake*, *The Sleeping Beauty* and *The Nutcracker*; *Eugene Onegin* and *The Queen of Spades*; the First Piano Concerto and the Violin Concerto; *Romeo and Juliet*.
+
+His **melodies** are built for long breath, often from simple scales. In the finale of the *Pathétique* the tune we hear belongs to neither violin section: first and second violins play alternate notes. He raised **ballet music** to symphonic richness, and his orchestration is masterly in its clear colours, the celesta of the Sugar Plum Fairy among them. The *Pathétique* ends, against all custom, in a slow fading away.
+
+L Symphony No. 6 “Pathétique” | 1893 | a limping waltz in five; the dying finale
+L *Romeo and Juliet* | 1880 version | the love theme’s delayed climax
+L *Eugene Onegin*: Letter Scene | 1879 | a night of confession
+L *The Sleeping Beauty* | 1890 | his own favourite among the ballets
+L Violin Concerto | 1878 | declared unplayable, now everyone’s
+
+? What was unusual about Tchaikovsky’s relation to Nadezhda von Meck?
++ They agreed never to meet
+- She was his teacher
+- They were married
+- She wrote his librettos
+? The finale of the *Pathétique* is unusual because it…
++ ends slowly and softly
+- uses a chorus
+- is a fugue
+- is in five-four time
+
+% Compare the endings of the Fifth and Sixth Symphonies and what each asks of the audience.
+
+# c-mahler
+
+## Life
+
+**Gustav Mahler** (7 July 1860 – 18 May 1911) was born to a Jewish family in a Bohemian village and grew up in Iglau (Jihlava). Military bands, folk songs, a violent father and the deaths of many siblings filled his childhood. “I am thrice homeless,” he said, “as a Bohemian in Austria, as an Austrian among Germans, and as a Jew throughout the world.”
+
+He rose as a **conductor**, through Prague, Leipzig, Budapest and Hamburg. In 1897, having been baptised a Catholic to make it possible, he became director of the **Vienna Court Opera** and in ten years transformed it by his discipline. He composed only in summer, in small huts beside lakes. In 1902 he married **Alma Schindler**, a gifted composer, and asked her to give up composing.
+
+In 1907 three blows fell: intrigue and antisemitic attacks led him to resign, his elder daughter died at four, and a heart defect was found. He then conducted at the Metropolitan Opera and the New York Philharmonic. In 1910 he discovered Alma’s affair with the architect Gropius and consulted Freud. He died in Vienna of a heart infection at fifty.
+
+## The music
+
+Nine completed **symphonies** and an unfinished Tenth; *Das Lied von der Erde*; song cycles, among them *Kindertotenlieder*. “A symphony must be like the world,” he told Sibelius. “It must embrace everything.”
+
+- The sublime stands beside the **banal**: funeral marches, cowbells, tavern tunes.
+- Huge orchestras are used as shifting **chamber groups**.
+- **Progressive tonality**: a symphony may end in a different key from the one it began in.
+- Songs enter symphonies, both as themes and with voices.
+
+@ key=D mode=minor meter=4/4 tempo=56 clef=bass
+D3q E3q F3q D3q | D3q E3q F3q D3q | F3q G3q A3h | F3q G3q A3h
+^ First Symphony, third movement: “Frère Jacques” in minor as a funeral march, begun by a solo double bass.
+
+“My time will come,” he said. It did in the 1960s, with Bernstein’s performances and the long-playing record.
+
+L Symphony No. 2 “Resurrection” | 1894 | the last trumpet and the whispered entry of the choir
+L Symphony No. 5: Adagietto | 1902 | strings and harp, a love letter to Alma
+L *Das Lied von der Erde*: “Der Abschied” | 1909 | fading on the word “ewig”
+L *Kindertotenlieder* | 1904 | grief with the fewest notes
+L Symphony No. 9 | 1909 | a last page that dissolves
+
+? How did Mahler find time to compose?
++ He worked in summers between conducting seasons
+- He never held a job
+- He wrote at night in trains only
+- He retired at thirty
+? Progressive tonality means…
++ ending in a different key from the beginning
+- using only sharps
+- getting louder
+- avoiding keys altogether
+? His conversion to Catholicism in 1897 was connected with…
++ his appointment at the Vienna Court Opera
+- his marriage to Alma
+- a vision
+- a commission from the Pope
+
+% Identify three “low” musical styles in a Mahler symphony and discuss what they do there.
+
+# c-liszt
+
+## Life
+
+**Franz Liszt** (22 October 1811 – 31 July 1886) was born in Raiding, then in Hungary; his father worked for the Esterházys. He studied with Czerny in Vienna, played in Paris at twelve, and at twenty heard **Paganini** and resolved to become his equal on the piano. From 1839 to 1847 he gave over a thousand concerts from Lisbon to Constantinople. He invented the solo **recital**, turned the piano sideways, and played whole programmes from memory. Heinrich Heine called the hysteria of the public “**Lisztomania**”.
+
+With the countess **Marie d’Agoult** he had three children, one of whom, Cosima, married Bülow and then Wagner. At thirty-five, at the height of fame, he stopped playing for money. In **Weimar** (1848–61), with Princess Carolyne von Sayn-Wittgenstein, he conducted, championed Wagner and Berlioz, and composed his major works. After hopes of marriage collapsed and two of his children died, he took minor orders in Rome in 1865 as the **Abbé Liszt**. In his last years he divided his time among Rome, Weimar and Budapest and taught hundreds of students without charge.
+
+## The music
+
+- **Piano**: *Transcendental Études*, *Années de pèlerinage*, Hungarian Rhapsodies, Sonata in B minor, and hundreds of transcriptions that spread operas and symphonies before the age of recording.
+- **Orchestra**: thirteen **symphonic poems**, a genre he created, and the *Faust* Symphony.
+- **Sacred**: *Christus*, *Via crucis*.
+
+**Thematic transformation** lets a single theme change its character from diabolic to noble to tender. In the Sonata everything grows from a few ideas on the first page. The late pieces are bare, bitter and nearly atonal: *Nuages gris* ends on an unresolved chord, and there is a *Bagatelle sans tonalité*.
+
+L Sonata in B minor | 1853 | one movement holding four
+L *Les préludes* | 1854 | one motive in many moods
+L *La campanella* | 1851 version | Paganini’s bell on the piano
+L *Nuages gris* | 1881 | the edge of tonality
+L *Années de pèlerinage*: “Les jeux d’eau à la Villa d’Este” | 1877 | fountains that Ravel remembered
+
+? Which concert institution did Liszt create?
++ The solo piano recital
+- The opera festival
+- The string quartet series
+- The Proms
+? A symphonic poem is…
++ a one-movement orchestral work linked to a poetic idea
+- a sung symphony
+- a poem read over music
+- a piano étude
+? Thematic transformation means…
++ altering a theme’s character while keeping its identity
+- repeating it exactly
+- replacing it by a new theme
+- writing it backwards
+
+% Trace the first three ideas of the B-minor Sonata through the work and list their characters.
+
+# c-berlioz
+
+## Life
+
+**Hector Berlioz** (11 December 1803 – 8 March 1869) was a doctor’s son from the French Alps. He was sent to Paris to study medicine, jumped out of the window of the dissecting room, as he tells it, and turned to music against his parents’ wishes. He played guitar and flute but hardly the piano. In 1827 he saw *Hamlet* with an English company and fell in love with **Shakespeare** and with the actress **Harriet Smithson** at one stroke. From this obsession came the *Symphonie fantastique* (1830). He won the Prix de Rome at the fourth attempt, married Harriet in 1833, and the marriage ended in misery.
+
+Paris gave him little support. He earned a living as a brilliant, sarcastic **critic**, and had to finance his own concerts. As a travelling conductor he was welcomed in Germany, Russia and London. His vast opera on Virgil, ***Les Troyens***, was never performed complete in his lifetime. His *Memoirs* are among the best books ever written by a musician, though not always strictly true.
+
+## The music
+
+- *Symphonie fantastique*, *Harold en Italie*, *Roméo et Juliette*
+- *La damnation de Faust*, *L’enfance du Christ*, *Les Troyens*
+- *Grande messe des morts* (Requiem), with four brass bands at the corners
+- *Les nuits d’été*, a pioneer of the orchestral song cycle
+
+He thinks **in timbre**. His *Treatise on Instrumentation* (1844) taught generations. His melodies are long and irregular, his harmony sometimes surprising, his rhythm full of cross-accents. An ***idée fixe*** represents the beloved in every movement of the *Fantastique*, finally as a grotesque dance at a witches’ sabbath.
+
+L *Symphonie fantastique* | 1830 | the idée fixe and its fate
+L *Les nuits d’été* | 1841, orchestrated by 1856 | “Le spectre de la rose”
+L *Requiem*: “Tuba mirum” | 1837 | brass from four directions
+L *Les Troyens*: love duet | 1858 | “Nuit d’ivresse”
+
+? The *idée fixe* is…
++ a recurring melody standing for the beloved
+- a fixed bass
+- a stage curtain
+- a kind of mute
+? How did Berlioz earn much of his living?
++ As a music critic
+- As a pianist
+- As a doctor
+- As a singer
+
+% Compare the idée fixe in the first and last movements of the *Symphonie fantastique*: rhythm, instrument, harmony.
+
+# c-mendelssohn
+
+## Life
+
+**Felix Mendelssohn** (3 February 1809 – 4 November 1847) was the grandson of the philosopher Moses Mendelssohn and the son of a banker. The children were baptised as Protestants, and the family added the name Bartholdy. He and his sister **Fanny** had the finest education Berlin could offer, with an orchestra hired for Sunday concerts at home. He wrote the **Octet** at sixteen and the overture to *A Midsummer Night’s Dream* at seventeen, works as perfect as any he wrote later. Goethe, at seventy-two, delighted in the boy’s company.
+
+At twenty he conducted Bach’s ***St Matthew Passion*** in Berlin, the first performance since Bach’s time, and opened the modern Bach revival. He travelled to Scotland and Italy, visited Britain ten times, and played for Queen Victoria. From 1835 he made the Leipzig **Gewandhaus** Orchestra a model for Europe, and in 1843 founded the city’s conservatory. Overwork wore him down. Fanny’s sudden death in May 1847 broke him, and he died of strokes six months later at thirty-eight.
+
+## The music
+
+Five mature symphonies, the *Hebrides* overture, the Violin Concerto in E minor, oratorios *St Paul* and *Elijah*, chamber music, and the *Songs without Words* for piano. He invented a light, whispering kind of **scherzo**. Clarity of form and transparent scoring come from Mozart and Bach, the landscapes and moods from his own time.
+
+After his death Wagner’s antisemitic polemic presented him as polished and shallow, and the Nazis banned his music and removed his statue in Leipzig. The judgement lingered. It has been thoroughly revised.
+
+## A closer listen
+
+In *The Hebrides* follow the one-bar figure from the start: it descends through a broken chord and is repeated on rising steps, unchanged, while the harmony shifts from below.
+
+L Octet | 1825 | the scherzo, light as air
+L Overture *The Hebrides* | 1830–32 | one bar becomes the sea
+L Violin Concerto | 1844 | three linked movements
+L *Elijah* | 1846 | drama for a huge choir
+L *A Midsummer Night’s Dream* | 1826, 1842 | fairies, donkey and wedding
+
+? In 1829 Mendelssohn conducted a historic revival of…
++ Bach’s *St Matthew Passion*
+- Handel’s *Messiah*
+- Mozart’s Requiem
+- Monteverdi’s *Orfeo*
+? Which orchestra did he make famous?
++ The Leipzig Gewandhaus
+- The Vienna Philharmonic
+- The London Symphony
+- The Berlin Philharmonic
+
+% How did criticism of Mendelssohn after 1850 mix musical and antisemitic arguments? Use two sources.
+
+# c-dvorak
+
+## Life
+
+**Antonín Dvořák** (8 September 1841 – 1 May 1904) was a butcher and innkeeper’s son from a Bohemian village. He played viola in the Prague theatre orchestra for eleven years, partly under Smetana. Three of his small children died between 1875 and 1877, and the *Stabat Mater* followed. **Brahms**, on a jury that awarded him a stipend, recommended him to his publisher Simrock. The *Slavonic Dances* (1878) made him famous at once. He visited England nine times.
+
+From 1892 to 1895 he directed the **National Conservatory** in New York for a huge salary. The founder, **Jeannette Thurber**, admitted Black and female students. The young Black singer **Harry T. Burleigh** sang him spirituals. Dvořák declared publicly that the future music of America must be founded on what he called Negro melodies. He spent a happy summer in the Czech settlement of Spillville, Iowa. Homesick, he returned to Bohemia. He loved trains and pigeons as much as music.
+
+## The music
+
+Nine symphonies, a great Cello Concerto, fourteen quartets, trios with *Dumky*, choral works, and the opera *Rusalka*. Songlike themes seem to come without effort, frequently pentatonic, in rhythms of the **furiant** (cross-accents of two and three) and the melancholy **dumka**.
+
+@ key=D♭ meter=4/4 tempo=52
+F4e. Ab4s Ab4q F4e. Eb4s Db4q | Eb4e. F4s Ab4e. F4s Eb4h
+^ *New World* Symphony, Largo: the cor anglais melody. It later became the song “Goin’ Home”; it is not itself a spiritual.
+
+## A closer listen
+
+In the Largo of the *New World* seven brass chords move from E major to a distant D-flat major, a door opening on another landscape. When the chords return near the end they lead somewhere new. Listen too for the first movement’s theme breaking in at the climax.
+
+L Symphony No. 9 “From the New World” | 1893 | cor anglais; themes returning in the finale
+L Cello Concerto | 1895 | the quiet memory before the end
+L String Quartet “American” | 1893 | pentatonic tunes and a birdsong
+L *Slavonic Dances* | 1878, 1886 | invented folk music
+L *Rusalka*: Song to the Moon | 1901 | a water spirit’s wish
+
+? What did Dvořák recommend to American composers?
++ To build on African American melodies
+- To imitate Wagner
+- To write only opera
+- To study chant
+? The *New World* Largo melody is…
++ Dvořák’s own, later given words as “Goin’ Home”
+- a Czech hymn
+- a traditional spiritual
+- by Burleigh
+
+% Discuss Dvořák’s advice to American composers: what did he see, and what did he miss?
+
+# c-strauss
+
+## Life
+
+**Richard Strauss** (11 June 1864 – 8 September 1949) was the son of Munich’s leading horn player, who detested Wagner. He conducted from the age of twenty, and by thirty-five was the foremost composer in Germany. The tone poems came first, then with ***Salome*** (1905) and ***Elektra*** (1909) opera at the edge of tonality. With the poet **Hugo von Hofmannsthal** he turned to ***Der Rosenkavalier*** (1911), a comedy of time passing. He married the soprano Pauline de Ahna, whose temper and singing he put into several works.
+
+In 1933 he accepted the presidency of the Nazi **Reich Music Chamber**. He was forced to resign in 1935 after a letter to his Jewish librettist Stefan Zweig was intercepted. He stayed in Germany, partly to protect his Jewish daughter-in-law and his grandchildren. He was cleared after the war. How to judge him remains a matter of argument. *Metamorphosen* (1945), for twenty-three strings, mourns a destroyed culture, and the *Four Last Songs* (1948) close an epoch with serenity.
+
+## The music
+
+He claimed that he could depict a fork in music. The **tone poems** *Don Juan*, *Till Eulenspiegel*, *Also sprach Zarathustra*, *Don Quixote*, *Ein Heldenleben* and *An Alpine Symphony* exploit every resource of a large orchestra. Themes leap widely; keys collide and glide. His fifteen operas give the soprano voice some of its greatest roles.
+
+@ key=C nobar tempo=60
+C4w G4w C5h. E5e Eb5h
+^ *Zarathustra*: the “Nature” motive, and major turning at once to minor (rhythm simplified).
+
+## A closer listen
+
+In the final trio of *Der Rosenkavalier* three sopranos sing different thoughts at once: one lets go, one is bewildered, one dares to hope. The theme is a silly waltz tune from earlier in the act, now slow and noble.
+
+L *Till Eulenspiegel* | 1895 | a rogue in rondo form
+L *Salome*: final scene | 1905 | beauty and horror in one chord
+L *Der Rosenkavalier*: final trio | 1911 | three sopranos and one farewell
+L *Four Last Songs* | 1948 | “Im Abendrot”
+L *Metamorphosen* | 1945 | the *Eroica* march emerging at the end
+
+? Strauss’s librettist for *Der Rosenkavalier* was…
++ Hofmannsthal
+- Zweig
+- Boito
+- Brecht
+? He was removed from the Reich Music Chamber after…
++ an intercepted letter to Stefan Zweig
+- a failed opera
+- refusing to conduct
+- moving to America
+
+% Discuss how a historian should write about Strauss’s conduct after 1933. Weigh at least three facts.
+
+# c-musorgsky
+
+## Life
+
+**Modest Musorgsky** (21 March 1839 – 28 March 1881) came from a landowning family and trained as a guards officer. He joined Balakirev’s circle, the “Mighty Five”, with Borodin, Cui and Rimsky-Korsakov. The freeing of the serfs in 1861 reduced his family’s wealth, and he worked as a civil servant. Alcoholism ruined his health and he died at forty-two, days after Repin had painted his famous portrait.
+
+## The music
+
+He sought **truth** more than beauty: music that follows the inflections of Russian speech. ***Boris Godunov*** (1869, revised 1872) makes the Russian people a main character beside a tsar tormented by guilt. *Pictures at an Exhibition* (1874) recalls drawings by his dead friend Hartmann. His song cycles *The Nursery* and *Songs and Dances of Death* are unmatched for realism.
+
+His harmony moves by colour and gesture. In the Coronation Scene two chords a tritone apart swing like bells.
+
+@ key=C nobar tempo=54
+[Ab3C4Eb4Gb4]h [D4F#4A4C5]h [Ab3C4Eb4Gb4]h [D4F#4A4C5]h
+^ The Coronation bells: two dominant sevenths that share the tritone C–G♭/F♯.
+
+**Rimsky-Korsakov** edited and “corrected” many of his works after his death. This helped them survive and hid their originality. Debussy and Ravel admired him, and today the original versions are preferred.
+
+## A closer listen
+
+Follow the Promenade in *Pictures at an Exhibition*. It begins as the visitor’s own walk, in bars that alternate between five and six beats, a single line answered by chords as a Russian choir answers its leader. Between the pictures it returns, thoughtful, heavy or light, according to what has just been seen. After “Catacombs” it becomes part of the picture itself, in a quiet tremolo under the heading “With the dead in a dead language”. In “The Great Gate of Kiev” it rings out among the bells. The viewer has entered the exhibition.
+
+L *Boris Godunov*: Coronation and Boris’s monologue | 1874 | bells, guilt and a ticking clock
+L *Pictures at an Exhibition* | 1874 | the changing Promenade
+L *Songs and Dances of Death* | 1875–77 | Death as a singer of lullabies
+L *Night on the Bare Mountain* | 1867 | compare the original with Rimsky’s version
+
+? Musorgsky modelled vocal lines on…
++ the rhythm and contour of Russian speech
+- Italian bel canto
+- hymn tunes
+- horn calls
+? Who revised his works after his death?
++ Rimsky-Korsakov
+- Tchaikovsky
+- Stravinsky
+- Glinka
+
+% Compare the piano original of *Pictures* with Ravel’s orchestration in two movements.
+
+# c-bruckner
+
+## Life
+
+**Anton Bruckner** (4 September 1824 – 11 October 1896) was a village schoolmaster’s son from Upper Austria. The monastery of **St Florian** took him in as a choirboy when his father died; he is buried under its organ. He spent years as teacher and organist, and studied strict counterpoint by post until he was thirty-seven. Hearing Wagner changed his life. In 1868 he moved to teach in Vienna. He was devout, awkward, humble to excess, and compelled to count things. Because he dedicated his Third Symphony to Wagner, the critic Hanslick treated him as an enemy. At the premiere of that symphony in 1877 most of the audience walked out. Recognition came with the Seventh, when he was sixty.
+
+## The music
+
+Eleven symphonies (nine numbered; the Ninth unfinished), three great Masses, a *Te Deum* and motets. The symphonies begin out of a **tremolo mist**, proceed in huge **blocks** with silences between, use three theme groups and a unison theme like a rock face, and end in brass chorales. He orchestrates as an organist changes registers.
+
+The “**Bruckner problem**”: friends persuaded him to revise and cut, so that several symphonies exist in many versions. Conductors must choose.
+
+## A closer listen
+
+The Adagio of the Seventh begins with four Wagner tubas in deep mourning; Bruckner was at work on it when he sensed that Wagner would soon die. A second theme in the violins sways in a warm triple time. The two alternate, each time enriched, as in the Adagio of Beethoven’s Ninth, until beneath rapid sextuplets in the violins an enormous wave leads to C major. (Whether the famous cymbal clash there is Bruckner’s own wish is disputed.) Afterwards the tubas return alone, a lament for the master.
+
+L Symphony No. 7: Adagio | 1883 | Wagner tubas mourning Wagner’s death
+L Symphony No. 8 | 1890 version | the finale combining themes of all movements
+L Symphony No. 4 “Romantic” | 1880 version | a horn call at daybreak
+L *Locus iste* | 1869 | a motet of perfect simplicity
+
+? The “Bruckner problem” concerns…
++ the many versions of his symphonies
+- his handwriting
+- the tuning of the organ
+- his missing operas
+? His orchestration is often compared to…
++ organ registration
+- chamber music
+- a jazz band
+- the harpsichord
+
+% Compare two versions of the opening movement of the Fourth Symphony.
+
+# c-puccini
+
+## Life
+
+**Giacomo Puccini** (22 December 1858 – 29 November 1924) belonged to the fifth generation of a family of church musicians in Lucca. A performance of *Aida* convinced him, at seventeen, to write for the stage. ***Manon Lescaut*** (1893) made his name; *La bohème* (1896), *Tosca* (1900) and *Madama Butterfly* (1904) made him rich. He loved fast cars, boats and shooting on the lake at Torre del Lago. His private life was troubled: his wife’s jealous accusations drove a servant girl, Doria Manfredi, to suicide in 1909, and an autopsy showed that she had been innocent. He died in Brussels after treatment for throat cancer with ***Turandot*** unfinished. At the premiere Toscanini laid down his baton where the master had stopped.
+
+## The music
+
+Puccini has an unfailing sense of **stage time**. An aria blooms from conversation, lasts three minutes, and is gone. Melodies are doubled by the strings in octaves; the orchestra learns from Wagner, Debussy and Strauss. He often tags characters with motives, uses parallel fifths, whole tones and bitonal chords, and researches local colour: Roman bells for *Tosca*, Japanese and Chinese tunes.
+
+Critics once accused him of sentimentality and calculation. The suffering heroine is a troubling pattern, and *Butterfly* and *Turandot* raise questions of how Asia is represented. *Butterfly* is also a sharp portrait of a careless American colonialism.
+
+## A closer listen
+
+In “Che gelida manina” from *La bohème* Rodolfo starts almost on one note, as anyone might talk to a stranger in the dark. The orchestra doubles him so lightly that one hardly notices when speech has become song. The great phrase, “Talor dal mio forziere”, arrives only two thirds of the way through, and it will return as the theme of their love.
+
+L *La bohème*: end of Act I | 1896 | from candle to love duet in real time
+L *Tosca*: “Te Deum” | 1900 | lust and liturgy at once
+L *Madama Butterfly*: Humming Chorus | 1904 | waiting
+L *Gianni Schicchi* | 1918 | his only comedy
+L *Turandot*: “Nessun dorma” | 1926 | a brief aria that breaks off into action
+
+? Which opera did he leave unfinished?
++ *Turandot*
+- *Tosca*
+- *Il trittico*
+- *La rondine*
+? Toscanini at the premiere of that work…
++ stopped where Puccini had stopped
+- refused to conduct
+- sang the last scene
+- cut the first act
+
+% Time the main events of an act of *La bohème*. How does Puccini control pace?
+
+# c-rossini
+
+## Life
+
+**Gioachino Rossini** (29 February 1792 – 13 November 1868) was born in Pesaro to a horn player and a singer. By twenty-one he was the most famous opera composer in Italy, and he wrote **thirty-nine operas** in nineteen years. *Il barbiere di Siviglia* (1816) was composed in about three weeks and hissed on its first night. In Naples he wrote ambitious serious operas for the soprano **Isabella Colbran**, whom he married. After *Guillaume Tell* (Paris, 1829), aged thirty-seven, he wrote no more operas, though he lived for almost forty years. Illness, wealth, changing taste and political upheaval all played a part. In later life in Paris he was renowned for his wit and cooking, and wrote private pieces he called *Sins of Old Age*.
+
+## The music
+
+The **Rossini crescendo** repeats a short phrase over simple chords with more instruments each time. In his comic finales the characters freeze in astonishment and then whirl into a rhythmic machine. He standardised the form of Italian numbers, slow *cantabile* followed by fast *cabaletta*, used by Bellini, Donizetti and early Verdi. He also wrote out ornaments that singers had improvised.
+
+## A closer listen
+
+Try “La calunnia” from the *Barber*. Don Basilio explains that slander starts as a breeze. The strings play a tiny figure near the bridge, *pianissimo*. Phrase by phrase it repeats, wind instruments join, the register widens, until the bass drum explodes like a cannon, at the very word. The harmony has hardly changed at all; all the growth is in colour, loudness and density. Then turn to the end of Act I, where the soldiers’ unexpected salute leaves everyone frozen, and each sings, in a whisper, that they feel like a statue.
+
+L *Il barbiere di Siviglia*: “Largo al factotum”; Act I finale | 1816 | speed as comedy
+L *Guillaume Tell*: overture | 1829 | four scenes in twelve minutes
+L *La Cenerentola*: final rondo | 1817 | coloratura as forgiveness
+L *Petite messe solennelle* | 1863 | neither little nor very solemn
+
+? The Rossini crescendo works by…
++ repeating a phrase while adding instruments
+- slowing the tempo
+- modulating by thirds
+- fugal entries
+? What did he do after *Guillaume Tell*?
++ He wrote no more operas
+- He moved to Russia
+- He became a priest
+- He composed ten symphonies
+
+% Chart the crescendo in “La calunnia”: instruments, dynamics, register, bar by bar.
+
+# c-schumann-clara
+
+## Life
+
+**Clara Schumann**, born Wieck (13 September 1819 – 20 May 1896), was trained by her father to be a great pianist, and she was one by sixteen. She played throughout Europe for over **sixty years**. To marry Robert Schumann she had to go to court against her father. She bore eight children, managed the household, and continued to perform when she could, and it was her income that often kept them going.
+
+When Robert was confined in 1854 she was not allowed to see him until two days before his death. She supported the family alone and outlived four of her children. Friendship with **Brahms** sustained both. From 1878 she taught at the conservatory in Frankfurt, where students came from all over the world.
+
+## Pianist and composer
+
+She helped create the modern **recital**: playing from memory, whole works instead of fragments, with Bach, Beethoven, Chopin and Robert Schumann at its centre. She edited Robert’s complete works.
+
+She composed a piano concerto at fourteen, performed with Mendelssohn conducting; songs; preludes and fugues; the Piano Trio in G minor (1846), her masterpiece; and Romances. After 1856 she almost stopped. “I once believed that I possessed creative talent, but I have given up this idea,” she had written in 1839; “a woman must not desire to compose; there has never yet been one able to do it.” The sentence tells us more about her time than about her gift.
+
+L Piano Trio in G minor, Op. 17 | 1846 | a songful Andante, a fugal finale
+L Piano Concerto in A minor, Op. 7 | 1835 | a slow movement for piano and solo cello
+L Three Romances for violin and piano, Op. 22 | 1853 | dedicated to Joachim
+L “Liebst du um Schönheit” | 1841 | from a cycle shared with Robert
+
+? How did Clara Schumann influence concert life?
++ She helped establish serious recitals played from memory
+- She invented the metronome
+- She banned encores
+- She founded the Bayreuth Festival
+? Her best-known large work is…
++ the Piano Trio in G minor
+- a symphony
+- an opera
+- a requiem
+
+% What conditions helped and hindered women who composed in the 19th century? Compare Clara Schumann with Fanny Hensel.
+
+# c-hensel
+
+## Life
+
+**Fanny Hensel**, born Mendelssohn (14 November 1805 – 14 May 1847), received the same musical training as her brother Felix. At thirteen she played all twenty-four preludes of the *Well-Tempered Clavier* Book I from memory for her father. He told her when she was fourteen that music might become Felix’s profession, but for her could only be an “ornament”. Felix valued her judgement above anyone’s, yet discouraged publication. A few of her songs appeared under his name. When Queen Victoria sang him her favourite, “Italien”, he had to admit that Fanny had written it.
+
+She married the painter **Wilhelm Hensel**, who encouraged her to compose every day. She led the family’s **Sunday concerts** in Berlin before audiences of up to two hundred, with choir and orchestra. After a joyful year in Italy (1839–40) she wrote ***Das Jahr***, a cycle of twelve pieces for the months. In 1846 she published under her own name at last. The next May, at a rehearsal, she suffered a stroke and died that evening, aged forty-one.
+
+## The music
+
+Over **450 works**: some 250 songs, more than a hundred piano pieces, a string quartet, a piano trio, cantatas. Her harmony is more adventurous than her brother’s, with restless modulation and rich inner parts. Much was first printed only in the late 20th century. Her “Easter” Sonata was long attributed to Felix, until the manuscript was traced to her in 2010.
+
+## A closer listen
+
+“March” from *Das Jahr* begins in a dark, wandering F-sharp minor. Then the Easter chorale “Christ ist erstanden” enters softly and is varied until the piano rings like bells.
+
+L *Das Jahr* | 1841 | “March” with an Easter chorale; “December”
+L Piano Trio in D minor, Op. 11 | 1847 | a storm in the first movement
+L String Quartet in E♭ | 1834 | free forms Felix criticised
+L “Schwanenlied” | published 1846 | the first song of her Op. 1
+
+? *Das Jahr* depicts…
++ the months of the year
+- the hours of the day
+- a sea voyage
+- characters of a ball
+? How were some of her songs first published?
++ Under her brother’s name
+- As anonymous folk songs
+- In Italy
+- Under a male pseudonym she chose
+
+% Study two months from *Das Jahr*. How does she use chorale, key and figuration to suggest the season?
+
+# c-weber
+
+## Life
+
+**Carl Maria von Weber** (1786–1826) was the child of a travelling theatre troupe and a cousin by marriage of Mozart. A damaged hip left him with a limp. At seventeen he was directing the opera in Breslau. An accident with engraving acid, which he drank by mistake, damaged his singing voice. In Stuttgart he was arrested and banished because of debts and a missing sum of money. He then became a respected director in Prague and, from 1817, in **Dresden**, where he built up German opera beside the favoured Italian company. ***Der Freischütz*** triumphed in Berlin in 1821. Already dying of tuberculosis, he accepted an invitation to London in order to provide for his family, conducted *Oberon* there in 1826, and died in his host’s house. Wagner arranged for his remains to be brought home to Dresden in 1844 and spoke at the grave.
+
+## The music
+
+*Der Freischütz* tells of a huntsman who gains magic bullets from the devil. Forest, village dances, prayer and the supernatural were things a German audience recognised as its own. In the **Wolf’s Glen** scene the bullets are cast one after another to spoken words, tremolo, low clarinets and diminished-seventh chords, a catalogue of horror still in use in cinemas.
+
+- The **orchestra creates atmosphere**: horns for the forest, low clarinet and timpani for evil.
+- **Recurring motives** and keys belong to characters, a step toward Wagner.
+- The **overture** previews the opera’s themes and conflict.
+- As a pianist with very large hands he wrote dazzling music; *Invitation to the Dance* is the first great concert waltz.
+- His clarinet works for **Baermann** remain central to that instrument.
+
+He was also among the first conductors to stand before the orchestra with a baton, plan rehearsals in sections and take responsibility for staging and acting.
+
+L *Der Freischütz* | 1821 | the overture and the Wolf’s Glen
+L Clarinet Concerto No. 1 in F minor | 1811 | a dramatic start, a hushed horn chorale
+L *Invitation to the Dance* | 1819 | a gentleman asks, a lady accepts
+L *Oberon*: overture | 1826 | the magic horn’s three notes
+
+? What is special about the Wolf’s Glen scene?
++ Spoken words over orchestral horror effects
+- It is sung in Italian
+- It is a comic trio
+- It has no orchestra
+? Weber prepared the way for Wagner by…
++ using motives and orchestral colour dramatically
+- abolishing the overture
+- writing only comedies
+- avoiding German texts
+
+% List the effects in the Wolf’s Glen scene and find each in a modern film score.
+
+# c-faure
+
+## Life
+
+**Gabriel Fauré** (12 May 1845 – 4 November 1924) was sent from the Pyrenees at nine to the École Niedermeyer in Paris, where he learned church modes and became friends with his teacher **Saint-Saëns**. He worked for decades as a church organist and teacher, composing in the summer holidays. In 1896 he began to teach composition at the Conservatoire, where **Ravel**, Enescu and Nadia Boulanger were his pupils, and from 1905 as its director he reformed it so firmly that he was nicknamed Robespierre. Like Beethoven he became deaf, and pitches at the extremes also sounded distorted to him. He wrote some of his finest music in silence.
+
+## The music
+
+About a hundred songs (*mélodies*), nocturnes and barcarolles for piano, two piano quartets, two quintets, the opera *Pénélope*, and the **Requiem**, which omits the terrors of the Day of Judgement except for a moment and ends in Paradise. He called it a lullaby of death.
+
+His art is one of **nuance**. Modal melody and unexpected chords are connected by such smooth voice leading that distant keys seem next door. Compare a chain of his modulations with one by Strauss: the same distance, travelled in a whisper.
+
+## A closer listen
+
+The “Libera me” of the *Requiem* gives a baritone a long, calm line over plucked low strings, repeated like a heartbeat. At the mention of the day of wrath the horns call and the choir breaks out, for the only time in the work. It lasts moments; then the first melody comes back, now sung by the whole choir in unison, quiet and collective. “In paradisum” follows with a circling organ figure and high voices, and the piece ends as if floating off. Compare Verdi’s treatment of the same words, where the terror returns again and again.
+
+L *Requiem* | 1887–90, 1900 | “Libera me”, “In paradisum”
+L *La bonne chanson* | 1894 | nine songs on Verlaine
+L Piano Quartet No. 1 in C minor | 1879 | vigour and grace
+L “Après un rêve” | 1877 | a melody in Italian style
+L Nocturne No. 13 | 1921 | a severe, moving farewell
+
+? Fauré’s *Requiem* is unusual in that it…
++ largely avoids the “Dies irae”
+- is for men only
+- has no soloists
+- was written for a theatre
+? Which later composer studied with him?
++ Ravel
+- Debussy
+- Bizet
+- Berlioz
+
+% Analyse eight bars of a late song: label the chords and explain how each voice moves.
+
+# c-bizet
+
+## Life
+
+**Georges Bizet** (25 October 1838 – 3 June 1875) entered the Paris Conservatoire before he was ten and wrote a sparkling Symphony in C at seventeen. He forgot about it, and it was first played in 1935. A brilliant pianist who amazed Liszt, he won the Prix de Rome, but in Paris had to live by arranging and teaching. *Les pêcheurs de perles* and the music for *L’Arlésienne* had limited success.
+
+***Carmen*** opened at the Opéra-Comique, a family theatre, on 3 March 1875. A heroine who smokes, chooses her lovers and is murdered on stage shocked many critics. Three months later, on the night of its thirty-third performance (by most accounts), Bizet died of a heart attack at thirty-six, believing it a failure. Within a few years it had conquered the world, with recitatives that his friend Guiraud added in place of spoken dialogue.
+
+## The music
+
+*Carmen* joins catchy numbers with unforgiving drama. The Habanera slides down a chromatic scale over an unchanging bass; its tune was adapted from Iradier. The “fate” motive with its augmented second cuts through scenes of festival. Nietzsche praised its southern clarity as a cure for Wagner.
+
+@ key=D mode=minor nobar tempo=60
+D5e C#5e C5e C5s C5s B4e Bb4e A4e Ab4e G4h
+^ The Habanera’s chromatic descent (rhythm simplified).
+
+## A closer listen
+
+In the final duet Carmen and Don José stand outside the bullring. From within come fanfares and cheers for Escamillo. Each time the crowd shouts, José’s pleading turns more desperate, and the bright key of the festival clashes with his minor one. She throws back his ring. The “fate” motive cuts in at the moment of murder while the Toreador’s chorus blazes in the major. Joy and killing sound together, and neither knows of the other.
+
+L *Carmen* | 1875 | Habanera, Flower Song, final duet
+L Symphony in C | 1855 | youthful Haydn and Rossini
+L *L’Arlésienne* suites | 1872, 1879 | early orchestral use of the saxophone
+L *Les pêcheurs de perles*: duet | 1863 | two friends in thirds over a harp
+
+? The first critics of *Carmen* objected mainly to…
++ its immoral heroine and violent realism
+- its length
+- its use of Latin
+- the absence of melody
+? Who wrote the recitatives?
++ Guiraud
+- Gounod
+- Bizet himself in 1880
+- Iradier
+
+% Examine the final scene of *Carmen*: how does offstage music sharpen what happens on stage?
+
+# c-grieg
+
+## Life
+
+**Edvard Grieg** (15 June 1843 – 4 September 1907) was born in Bergen, Norway. On the advice of the violinist Ole Bull he was sent to the Leipzig Conservatory at fifteen; he said later that he left as stupid as he had entered, though he learned a good deal. An illness there cost him the use of one lung. His friend **Rikard Nordraak** awoke in him a passion for Norwegian folk music. He married his cousin, the singer **Nina Hagerup**, for whom he wrote most of his songs. Liszt read his concerto at sight and urged him to keep on. He settled at **Troldhaugen** outside Bergen, where he composed in a hut by the water. In 1899 he refused to conduct in Paris in protest at the Dreyfus affair.
+
+## The music
+
+He was at his best in small forms: sixty-six ***Lyric Pieces*** for piano, songs, dances. The Piano Concerto (1868) is his great exception. Harmony is his strength: modal turns, drones, parallel fifths, unresolved sevenths and ninths; Debussy and Ravel knew it well. The *Slåtter*, Op. 72 (1903), arrangements of Hardanger fiddle dances, point to Bartók. The falling figure 8–7–5 is almost his signature.
+
+@ key=A mode=minor nobar tempo=84
+A5q G#5q E5q C5e B4e A4h
+^ The falling half step and third that opens the Piano Concerto, here extended downward (simplified).
+
+## A closer listen
+
+In “Bell Ringing” from the *Lyric Pieces*, Op. 54, both hands play almost nothing except open fifths, offset against one another, with the pedal held. The fifths move in parallel and build up clouds of sound that swell and fade as if carried by the wind. It was written in 1891, before Debussy’s well-known bell pieces. Set beside it “Wedding Day at Troldhaugen”, for the Griegs’ silver wedding: a crowd of guests arrives over drumming fifths, and an intimate song stands in the middle.
+
+L Piano Concerto in A minor | 1868 | the opening flourish
+L *Peer Gynt* | 1876 | written for Ibsen’s play
+L *Lyric Pieces* | 1867–1901 | “Wedding Day at Troldhaugen”, “Bell Ringing”
+L *Haugtussa* | 1898 | songs of a mountain girl’s visions
+
+? *Peer Gynt* was originally…
++ incidental music for a play by Ibsen
+- a symphony
+- an opera
+- a ballet
+? Grieg preferred to work in…
++ small forms such as lyric pieces and songs
+- vast symphonies
+- grand opera
+- oratorio
+
+% Compare “Bell Ringing” with an early Debussy prelude.
+
+# c-rimsky
+
+## Life
+
+**Nikolai Rimsky-Korsakov** (18 March 1844 – 21 June 1908) was a naval officer. Balakirev had him start a symphony before he had learned the names of all the chords, and he worked on it during a voyage around the world that lasted almost three years. In 1871, aged twenty-seven, he was appointed professor at the St Petersburg **Conservatory**. Knowing how little he knew, he studied counterpoint secretly, staying one lesson ahead of his students, and grew into the best-trained composer of the Five.
+
+He taught **Glazunov, Stravinsky, Respighi** and, for a time, Prokofiev. In 1905 he supported students who protested against the government, was dismissed, and other teachers resigned in sympathy. His last opera, *The Golden Cockerel*, a satire on a foolish tsar, was held up by the censors, and he died before he could see it.
+
+## The music
+
+Three orchestral works of 1887–88 are played everywhere: *Capriccio espagnol*, *Scheherazade* and the *Russian Easter Festival* overture. But his main work lies in **fifteen operas**, mostly on tales and history. Humans sing diatonic, folk-like music; magic beings receive **octatonic** and whole-tone harmony. Stravinsky inherited this method in *The Firebird*.
+
+His *Principles of Orchestration* teaches that scoring is part of the idea and not a costume added afterwards. He prefers pure colours, spaced so that every instrument tells.
+
+He also completed and revised works by Musorgsky and Borodin, among them *Boris Godunov* and *Prince Igor*. His generosity rescued this music. His corrections changed it.
+
+## A closer listen
+
+*Scheherazade* opens with the threatening Sultan in unison brass and strings, and the answer is a single violin with harp. This contrast frames each tale. In the last movement the Sultan’s theme grows into the sea on which the ship breaks up; at the end it is quiet, tamed by the storyteller.
+
+L *Scheherazade* | 1888 | the solo violin as storyteller
+L *Capriccio espagnol* | 1887 | cadenzas for whole sections
+L *The Golden Cockerel* suite | 1907 | exotic chromaticism
+L *Sadko*: “Song of India” | 1896 | curling chromatic melody
+
+? How did he separate human and magical worlds in his operas?
++ Diatonic music for humans, octatonic and chromatic for magic
+- By different languages
+- With and without orchestra
+- By tempo only
+? Which famous composer was his private pupil?
++ Stravinsky
+- Bartók
+- Shostakovich
+- Rachmaninoff
+
+% Choose a page of *Scheherazade*. List each instrument’s role: melody, support, rhythm, colour.
+
+# c-smetana
+
+## Life
+
+**Bedřich Smetana** (2 March 1824 – 12 May 1884) was a brewer’s son who, like many educated Czechs under Austrian rule, grew up speaking German and had to learn to write Czech properly as an adult. He took part in the Prague uprising of 1848. Liszt encouraged him. Three of his four small daughters died within two years, a loss remembered in his Piano Trio. After some years as a teacher and conductor in **Gothenburg**, Sweden, he returned to Prague and in 1866 became conductor of the Provisional Theatre, where Dvořák played the viola.
+
+In the autumn of 1874 he went **completely deaf** within a few months, from syphilis. A high whistling note tortured him before silence came. In this condition he composed ***Má vlast*** (“My Homeland”), two string quartets and three operas. His mind failed and he died in an asylum in Prague.
+
+## The music
+
+He is the founder of Czech national opera. *The Bartered Bride* conquered the world with its village comedy; *Dalibor* and *Libuše* are heroic. He rarely quoted folk songs and thought that mere imitation of them created no national style. He used dance rhythms such as the **polka** and **furiant**.
+
+*Má vlast* consists of six symphonic poems. In “**Vltava**” (The Moldau) two springs, flutes and clarinets, unite and become a river that passes a hunt, a wedding, moonlight and rapids, then flows by the castle of Prague in the major. The main tune belongs to an old European family of melodies that also includes the Israeli anthem.
+
+@ key=E mode=minor meter=6/8 tempo=126
+B4e | E5q F#5e G5q A5e | B5q. B5q B5e | C6q. C6q C6e | B5q.
+^ “Vltava”: the river theme.
+
+The String Quartet No. 1, “**From My Life**”, is openly autobiographical. In the finale a piercing high E in the first violin breaks in on the dance: the sound he heard as he was going deaf.
+
+L *Má vlast*: “Vltava” | 1874 | the river’s course
+L *The Bartered Bride* | 1866, revised 1870 | overture; furiant
+L String Quartet No. 1 “From My Life” | 1876 | the high E
+L Piano Trio in G minor | 1855 | written after his daughter’s death
+
+? What does the high E in the First Quartet’s finale represent?
++ The ringing he heard as deafness began
+- A train whistle
+- A bird
+- The bell of Prague
+? “Vltava” describes…
++ a river’s course through Bohemia
+- a battle
+- a storm at sea
+- a mountain climb
+
+% Map “Vltava” as a sequence of scenes, giving key, metre and scoring of each.
+
+# c-saint-saens
+
+## Life
+
+**Camille Saint-Saëns** (9 October 1835 – 16 December 1921) was a prodigy to compare with Mozart. At his formal début at ten he offered as an encore any Beethoven sonata from memory. He was organist of the **Madeleine** in Paris for nearly twenty years, where Liszt called him the greatest in the world. He wrote about astronomy, archaeology and philosophy as well as music. In 1871 he helped to found the **Société Nationale de Musique** to promote French composers.
+
+In 1878 both of his little sons died within six weeks, one by a fall from a window. Three years later he left his wife during a holiday and never lived with her again. After his mother’s death he travelled ceaselessly, often to Algeria and Egypt. In youth he had fought for Schumann, Liszt and Wagner; in old age he fought against Debussy and was a museum piece in the eyes of the young. He died in Algiers at eighty-six.
+
+## The music
+
+He said that he produced music as an apple tree produces apples. Five piano concertos, three for violin, the “Organ” Symphony, thirteen operas of which *Samson et Dalila* survives, much chamber music. Clarity, proportion and craft matter more to him than confession. He was a pioneer in several fields: the first French symphonic poems, an early film score (*L’assassinat du duc de Guise*, 1908), and recordings at the piano.
+
+***The Carnival of the Animals*** was a private joke. Fearing for his reputation, he allowed only “The Swan” to be published in his lifetime. Offenbach’s can-can crawls along as tortoises, and pianists are exhibited among the animals.
+
+L Symphony No. 3 “Organ” | 1886 | a theme transformed into a blaze of C major
+L Piano Concerto No. 2 | 1868 | “from Bach to Offenbach”
+L *Danse macabre* | 1874 | a violin tuned to a tritone
+L *The Carnival of the Animals* | 1886 | “Aquarium”, “Fossils”
+L *Samson et Dalila*: “Mon cœur s’ouvre à ta voix” | 1877 | a seduction in descending scales
+
+? Why did he hold back *The Carnival of the Animals*?
++ He feared it would harm his serious reputation
+- It was unfinished
+- It was stolen
+- It offended the Church
+? The Société Nationale de Musique was founded to…
++ promote music by French composers
+- perform Wagner
+- organise dance balls
+- train organists
+
+% Find the quotations in *The Carnival of the Animals* and explain the joke in each.
+
+# c-beach
+
+## Life
+
+**Amy Beach**, born Amy Marcy Cheney (5 September 1867 – 27 December 1944), could sing forty tunes at the age of one, according to her mother, and composed waltzes at four. She made her piano début in Boston at sixteen. At eighteen she married a surgeon, Dr H. H. A. **Beach**, twenty-five years older. He asked her to limit her concerts and not to teach, but encouraged composition. She taught herself, translating Berlioz’s treatise and copying out fugues by Bach.
+
+Her Mass in E♭ (1892) and “**Gaelic**” **Symphony** (1896), the first symphony published by an American woman, were performed by Boston’s leading ensembles. The composer Chadwick wrote to her that she was now “one of the boys”. After her husband’s death in 1910 she toured Germany as a pianist under her own name, returned in 1914, and spent summers at the MacDowell Colony. She supported younger women and served as a leader of the Society of American Women Composers.
+
+## The music
+
+About three hundred works, nearly all published and performed in her lifetime. Dense late-Romantic harmony and strong melody characterise the Piano Concerto and Piano Quintet. She used Irish, Scottish, Inuit and Native American melodies, and birdsong that she notated exactly. Late works such as the String Quartet are leaner and more dissonant. The Symphony answered Dvořák: for Bostonians, she said, the songs of their Irish and Scottish ancestors were closer to home.
+
+## A closer listen
+
+The slow movement, in fact a gentle *siciliana*, of the “Gaelic” Symphony gives an Irish tune to the oboe, then runs it at high speed as a scherzo before the first tempo returns.
+
+L “Gaelic” Symphony | 1896 | an oboe tune in the second movement
+L Piano Quintet in F♯ minor | 1907 | homage to Brahms
+L *Hermit Thrush* pieces | 1921 | birdsong transcribed in the woods
+L “Ah, Love, but a Day!” | 1900 | a song popular in its day
+
+? The “Gaelic” Symphony was a response to…
++ Dvořák’s ideas about American music
+- Wagner’s operas
+- the First World War
+- a poem by Whitman
+? How did she learn composition?
++ Mainly by teaching herself from scores and treatises
+- In Paris with Boulanger
+- From Brahms
+- At Juilliard
+
+% Compare the slow movements of the “Gaelic” and *New World* symphonies: sources, scoring and claims about nationhood.
+
+# c-smyth
+
+## Life
+
+**Ethel Smyth** (22 April 1858 – 8 May 1944) was an English general’s daughter. Her father forbade her to study music; she locked herself in her room and refused to eat with the family or go to church until he allowed her to go to **Leipzig** in 1877. There she met Clara Schumann, Brahms, Grieg and Tchaikovsky, who wrote of her as one of the few women composers to be taken seriously. Her Mass in D was performed in the Royal Albert Hall in 1893.
+
+She had passionate friendships, mostly with women, and wrote about them openly for her time. From 1910 she gave two years to the **suffragettes**. “**The March of the Women**” became their anthem. In 1912 she broke a minister’s window and went to Holloway Prison for some weeks; Thomas Beecham visited and found the prisoners marching in the yard and singing while she conducted from a window with a **toothbrush**. As deafness advanced she turned to writing, and her ten or so volumes of memoirs are still a delight. At over seventy she fell in love with Virginia Woolf. She became a Dame in 1922.
+
+## The music
+
+Six operas. ***Der Wald*** was given at the Metropolitan Opera in 1903, the first opera there by a woman, and there was no other until 2016. ***The Wreckers*** (1906) deals with a Cornish village that lures ships on to the rocks; its sea music and its outsider hero look forward to *Peter Grimes*. Her style is grounded in Brahms, with dramatic strength of her own.
+
+She noticed that reviewers called her powerful music unwomanly, and her gentle music weak.
+
+L *The Wreckers* | 1906 | overture and the prelude “On the Cliffs of Cornwall”
+L Mass in D | 1893 | a Gloria placed at the end
+L “The March of the Women” | 1910 | the suffrage anthem
+L Serenade in D | 1890 | her orchestral début
+L String Quartet in E minor | 1902–12 | long in the making
+
+? “The March of the Women” was the anthem of…
++ the suffragettes
+- the Red Cross
+- the Salvation Army
+- the Met chorus
+? What record did *Der Wald* hold at the Metropolitan Opera until 2016?
++ It was the only opera by a woman staged there
+- It was the longest
+- It was the first in English
+- It was the first broadcast
+
+% Read two reviews of music by women around 1900. Which words judge the music and which the composer?
+
+# c-coleridge-taylor
+
+## Life
+
+**Samuel Coleridge-Taylor** (15 August 1875 – 1 September 1912) was born in London to an English mother, Alice Martin, and a doctor from **Sierra Leone**, Daniel Taylor, who had returned to Africa, probably without knowing of the child. He grew up in Croydon with his mother’s family. He entered the Royal College of Music as a violinist at fifteen, and studied composition with **Stanford**, beside Holst and Vaughan Williams. When a fellow student insulted him over his race, Stanford apologised to him and told him that he had more music in his little finger than the other in his whole body.
+
+On Elgar’s recommendation the Three Choirs Festival commissioned the *Ballade in A minor* (1898). In the same year ***Hiawatha’s Wedding Feast*** made him famous. He had sold the rights for fifteen guineas and received nothing from its hundreds of thousands of copies. His case was cited when musicians formed the Performing Right Society in 1914.
+
+Meeting the poet **Paul Laurence Dunbar** and hearing the **Fisk Jubilee Singers** awakened his interest in African and African American music. He attended the first Pan-African Conference in 1900. Three tours of the United States made him a hero; a choral society in Washington bore his name, and President Roosevelt received him in the White House. He died of pneumonia, weakened by overwork, at thirty-seven.
+
+## The music
+
+He admired **Dvořák** above all, and did for spirituals and African melodies, he said, what Brahms had done for Hungarian music, Dvořák for Bohemian and Grieg for Norwegian. Fresh melody, colourful scoring and short repeated rhythms mark his work. *Hiawatha* was staged in costume at the Albert Hall each summer from the 1920s to 1939.
+
+L *Hiawatha’s Wedding Feast* | 1898 | “Onaway! Awake, beloved!”
+L *Ballade in A minor* | 1898 | driving orchestral energy
+L Clarinet Quintet in F♯ minor | 1895 | a student’s answer to a challenge after Brahms
+L *24 Negro Melodies*, Op. 59 | 1905 | “Deep River” for piano
+L Violin Concerto | 1912 | written for Maud Powell
+
+? Why did he not profit from *Hiawatha’s Wedding Feast*?
++ He had sold the rights for a small fee
+- It was banned
+- It was never printed
+- He gave the money away
+? Which composer was his chief model?
++ Dvořák
+- Wagner
+- Debussy
+- Handel
+
+% Compare one of the *24 Negro Melodies* with Burleigh’s setting of the same song.

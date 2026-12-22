@@ -1,6 +1,6 @@
 // Pages for the courses: catalogue, course contents, chapters, exams and the degree plan with its transcript.
 import { h, clear, toast } from './ui.js';
-import { COURSES, CHAPTERS, courseById, TERMS, termChapters } from './courses.js';
+import { COURSES, CHAPTERS, courseById, TERMS, termChapters, relatedTo } from './courses.js';
 import { loadCourse, loadCards, wordCount } from './content.js';
 import { renderLesson, markup } from './lesson.js';
 import { getProgress, markRead, saveExam, bestExam, srsAnswer } from './storage.js';
@@ -8,7 +8,7 @@ import { LEVELS, passed } from './levels.js';
 import { UNITS } from './curriculum.js';
 import { shuffle } from './theory.js';
 
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX'];
 export const PASS_MARK = 70;
 export const gradeOf = (pct) => (pct >= 93 ? 'A' : pct >= 90 ? 'A−' : pct >= 87 ? 'B+' : pct >= 83 ? 'B' : pct >= 80 ? 'B−' : pct >= 77 ? 'C+' : pct >= 73 ? 'C' : pct >= PASS_MARK ? 'C−' : 'F');
 const readCount = (chapters) => { const r = getProgress().read; return chapters.filter(([id]) => r[id]).length; };
@@ -24,6 +24,43 @@ export function catalogue(group = null) {
     wrap.append(h('div', { class: 'part' }, h('div', { class: 'part-h' }, g), toc));
   }
   return wrap;
+}
+
+// Names filed under something other than their last word.
+const FILED = { 'c-josquin': 'Josquin', 'c-hildegard': 'Hildegard', 'c-dufay': 'Du Fay', 'c-vaughan-williams': 'Vaughan Williams' };
+const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').toLowerCase();
+const fileName = (c) => fold(FILED[c.id] || c.title.split(' ').pop());
+const firstYear = (c) => +c.era.match(/\d{4}/)[0];
+
+/** Every composer on one page: by importance within the period, by date of birth, or A to Z. */
+export function composersPage(app, titleBlock) {
+  const courses = COURSES.filter((c) => c.group === 'Composers'), all = courses.flatMap((c) => c.chapters.map(([id]) => CHAPTERS[id]));
+  app.append(titleBlock('', 'Composers', `${all.length} lives, with their music, style and influence`));
+  let order = 'rank';
+  const list = h('div'), note = h('p', { class: 'caption center' });
+  const find = h('input', { type: 'search', placeholder: 'Find a composer', 'aria-label': 'Find a composer', oninput: () => draw() });
+  const modes = [['rank', 'By importance'], ['born', 'By birth'], ['az', 'A–Z']];
+  const seg = h('div', { class: 'seg' }, modes.map(([k, label]) => h('button', { class: 'seg-btn', onclick: () => { order = k; draw(); } }, label)));
+  const row = (c, num) => tocRow('#/learn/' + c.id, num, c.title, `${c.era} · ${c.subtitle}`, getProgress().read[c.id] ? '✓' : '');
+  const draw = () => {
+    [...seg.children].forEach((b, i) => { b.classList.toggle('on', modes[i][0] === order); b.setAttribute('aria-pressed', modes[i][0] === order); });
+    const q = fold(find.value.trim()), hit = (c) => fold(`${c.title} ${c.subtitle} ${c.era}`).includes(q);
+    clear(list);
+    if (order === 'rank') {
+      for (const course of courses) {
+        const rows = course.chapters.map(([id]) => CHAPTERS[id]).filter(hit);
+        if (rows.length) list.append(h('div', { class: 'part' }, h('a', { class: 'part-h part-link', href: '#/course/' + course.id }, course.title), h('div', { class: 'toc' }, rows.map((c) => row(c, c.index + 1 + '.')))));
+      }
+    } else {
+      const rows = all.filter(hit).sort(order === 'born' ? (a, b) => firstYear(a) - firstYear(b) : (a, b) => fileName(a).localeCompare(fileName(b)) || a.title.localeCompare(b.title));
+      if (rows.length) list.append(h('div', { class: 'toc' }, rows.map((c) => row(c, ''))));
+    }
+    if (!list.childNodes.length) list.append(h('p', { class: 'caption center' }, 'No composer here matches that.'));
+    note.textContent = order === 'rank' ? 'Most important first within each period. The order follows the usual weight given in surveys and concert life; it is a matter of judgement, and a good thing to argue with.' : '';
+    note.hidden = !note.textContent;
+  };
+  app.append(find, seg, note, list);
+  draw();
 }
 
 export function coursePage(app, id, titleBlock) {
@@ -53,6 +90,8 @@ export async function chapterPage(app, id, titleBlock, alive) {
   const draw = () => { const on = !!getProgress().read[id]; done.textContent = on ? 'Read ✓' : 'Mark as read'; done.classList.toggle('on', on); };
   draw();
   const prev = list[c.index - 1], next = list[c.index + 1];
+  const related = relatedTo(id);
+  if (related.length) app.append(h('p', { class: 'related' }, h('i', {}, c.course.group === 'Composers' ? 'Background in the history courses: ' : 'Composers in depth: '), related.flatMap((x, i) => [i ? ' · ' : '', h('a', { href: '#/learn/' + x }, CHAPTERS[x].title)])));
   app.append(h('div', { class: 'controls center' }, done, h('a', { class: 'btn', href: '#/ex/histreview' }, 'Review cards')),
     h('div', { class: 'lesson-nav' }, prev ? h('a', { href: '#/learn/' + prev[0] }, `‹ ${ROMAN[c.index - 1]}. ${prev[1]}`) : h('span'), next ? h('a', { href: '#/learn/' + next[0] }, `${ROMAN[c.index + 1]}. ${next[1]} ›`) : h('a', { href: '#/exam/' + c.course.id }, 'Take the exam ›')));
 }

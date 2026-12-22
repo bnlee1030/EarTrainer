@@ -1,0 +1,566 @@
+# c-bach
+
+## Life
+
+**Johann Sebastian Bach** was born in Eisenach on 21 March 1685 into a family that had supplied musicians to the towns of Thuringia for well over a century. Both parents had died by the time he was ten. He was raised by his elder brother Johann Christoph, an organist and pupil of Pachelbel, and at fifteen won a place as a chorister in Lüneburg.
+
+| Years | Place | Work |
+| 1703–07 | Arnstadt | organist; disputes with the students and a long absence to hear Buxtehude |
+| 1707–08 | Mühlhausen | organist; marries his cousin Maria Barbara |
+| 1708–17 | Weimar | court organist, then concertmaster |
+| 1717–23 | Cöthen | Kapellmeister to Prince Leopold |
+| 1723–50 | Leipzig | cantor of St Thomas’s and director of church music |
+
+His temper is well recorded. At Arnstadt he drew his dagger in a street quarrel with a bassoonist whose playing he had insulted. In 1705 he walked some 400 kilometres to Lübeck to hear **Buxtehude**, and stretched a four-week leave to about four months. When he asked to leave Weimar for a better post, the duke put him in detention for almost a month.
+
+In 1720 he returned from a journey with his prince to find that Maria Barbara had died and been buried. The next year he married the singer **Anna Magdalena Wilcke**, whose hand appears in many of his manuscripts. He had twenty children, of whom ten reached adulthood; four became notable composers.
+
+The Leipzig council chose him only after Telemann and Graupner had proved unavailable. He had to teach, train the boys, and supply music for the main churches. In his first years there he wrote a new cantata nearly every week. Conflict with the authorities over resources followed, and he turned part of his energy to the **Collegium Musicum**, which played in Zimmermann’s coffee house. In 1747 he visited **Frederick the Great** at Potsdam and improvised on a theme the king gave him; the result was the *Musical Offering*. Two eye operations by a travelling surgeon left him blind and weak. He died on 28 July 1750.
+
+## The music
+
+More than a thousand works are catalogued by **BWV** number. He wrote in every major genre of his day except opera.
+
+- **Organ**: toccatas, preludes and fugues, chorale preludes, the Passacaglia in C minor.
+- **Keyboard**: *The Well-Tempered Clavier*, the suites and partitas, *Goldberg Variations*.
+- **Chamber and orchestra**: sonatas and partitas for violin, cello suites, *Brandenburg Concertos*.
+- **Vocal**: about two hundred surviving cantatas, the *St John* and *St Matthew* Passions, the *Christmas Oratorio*, the Mass in B minor.
+- **Late cycles**: the *Musical Offering* and *The Art of Fugue*.
+
+@ meter=4/4 key=C tempo=66
+C4s E4s G4s C5s E5s G4s C5s E5s C4s E4s G4s C5s E5s G4s C5s E5s | C4s D4s A4s D5s F5s A4s D5s F5s C4s D4s A4s D5s F5s A4s D5s F5s
+^ The first two bars of *The Well-Tempered Clavier*: harmony as pure motion.
+
+## Style
+
+Bach fused the national styles: Italian harmonic drive and ritornello form, French dance and ornament, German counterpoint and chorale. In his hands **harmony and counterpoint are one thing**: each voice is a melody, and together they make directed progressions. He tends to state one idea and exhaust it, so that a movement keeps a single feeling and rhythm throughout. He also reworked his own music constantly. Most of the B-minor Mass is assembled from earlier movements.
+
+His faith shaped his work. He owned a large theological library, and many scores end with *S. D. G.*, “to God alone the glory”. Number symbolism has been claimed for him far beyond what the evidence supports. The B-A-C-H motive in *The Art of Fugue*, though, is certainly there.
+
+@ key=C nobar tempo=60
+Bb4h A4h C5h Bn4h
+^ B-A-C-H in German note names, where B is B♭ and H is B♮.
+
+## Reputation
+
+In his lifetime he was admired as an organist and regarded by some as old-fashioned. Musicians never forgot him: Mozart and Beethoven studied the *Well-Tempered Clavier*. The public revival began with Mendelssohn’s performance of the *St Matthew Passion* in 1829. The Bach Society edition started in 1850. Today it is difficult to find a musician of any kind who has not learned from him.
+
+L *St Matthew Passion* | 1727 | the opening double chorus with children’s chorale above
+L Mass in B minor | completed 1749 | “Crucifixus” over a falling ground, then “Et resurrexit”
+L *The Well-Tempered Clavier*, Book I | 1722 | a different character in each key
+L *Brandenburg Concerto* No. 5 | by 1721 | the harpsichord takes over
+L Partita No. 2 for solo violin: Chaconne | 1720 | a whole world from four strings
+L Cantata *Wachet auf*, BWV 140 | 1731 | the chorale beneath an independent melody
+L *The Art of Fugue* | 1740s | one theme, every technique; the last fugue unfinished
+
+T BWV :: the catalogue numbering of J. S. Bach’s works
+T Collegium Musicum :: the student and civic ensemble Bach directed in Leipzig
+T parody (Baroque) :: fitting new words to existing vocal music
+
+? How did Bach come to be chosen in Leipzig?
++ Other candidates such as Telemann were unavailable
+- He was the council’s first choice
+- The Emperor appointed him
+- He won a public contest
+? In which genre did Bach write nothing?
++ Opera
+- Cantata
+- Concerto
+- Suite
+? The *Musical Offering* is based on a theme given by…
++ Frederick the Great
+- Prince Leopold
+- Vivaldi
+- Handel
+? Which event launched the public revival of his choral music?
++ Mendelssohn’s *St Matthew Passion* of 1829
+- Beethoven’s Ninth
+- The founding of the Bayreuth Festival
+- Bach’s funeral
+
+% Follow one Leipzig cantata with text and translation. Explain what each movement contributes to the sermon in sound.
+
+# c-handel
+
+## Life
+
+**George Frideric Handel** was born in Halle on 23 February 1685, a month before Bach and little more than a hundred kilometres away. His father, a barber-surgeon, wanted a lawyer; a duke who heard the boy at the organ persuaded him to allow lessons. At eighteen Handel joined the opera orchestra in **Hamburg**. From 1706 to 1710 he was in **Italy**, meeting Corelli and the Scarlattis and learning how to write for the voice.
+
+He became Kapellmeister at Hanover, went to **London** on leave, and stayed longer than allowed. In 1714 his neglected employer, the Elector, became King **George I** of Great Britain. The story that the *Water Music* won back the king’s favour is probably invented: he was soon on good terms with him.
+
+In London he was composer, impresario, and an investor who made and risked fortunes. The **Royal Academy of Music**, founded in 1719 to produce Italian opera, brought in star singers whose rivalry filled the newspapers. It collapsed in 1728, and a second venture struggled against a competing company. In 1737 he suffered what seems to have been a stroke, and recovered. As opera lost its audience he turned to **oratorio** in English. He became a British subject in 1727, gave performances of *Messiah* for the Foundling Hospital, went blind in his last years, and died on 14 April 1759. Some three thousand people attended his burial in Westminster Abbey.
+
+## The music
+
+| Genre | Number | Key works |
+| Italian operas | about 40 | *Giulio Cesare*, *Rodelinda*, *Alcina* |
+| Oratorios and odes | over 25 | *Saul*, *Israel in Egypt*, *Messiah*, *Jephtha* |
+| Orchestral | – | *Water Music*, *Fireworks*, Concerti grossi Op. 6 |
+| Ceremonial | – | *Zadok the Priest*, sung at every British coronation since 1727 |
+
+*Messiah* was composed in about twenty-four days in 1741 and first performed in Dublin in 1742. It has no characters or plot in the usual sense; Charles Jennens arranged its words from Scripture.
+
+@ key=D meter=4/4 tempo=100
+D5q. A4e B4e A4e rq | D5q. A4e B4e A4e rq
+^ “Hallelujah”: a rhythm that everyone remembers after one hearing.
+
+## Style
+
+If Bach fills space, Handel understands what may be left out. A plain chord, a silence, then the whole choir on one note: the effect is direct and theatrical. His choruses alternate **block chords, unisons, fugal entries** and long notes against fast ones. His arias show characters from the inside; Cleopatra has eight in *Giulio Cesare*, and each reveals another side of her.
+
+He **borrowed** freely, from himself and others, more than even his contemporaries thought usual. What he took he generally repaid with interest.
+
+## Reputation
+
+Beethoven called him the greatest composer who ever lived. Huge choral festivals after his death made him a national monument and distorted his music. The operas slept for almost two centuries until the 1920s, and now they stand in the repertory of every major house.
+
+L *Messiah* | 1742 | “Ev’ry valley”, “He was despised”, “Hallelujah”
+L *Giulio Cesare* | 1724 | Cleopatra’s “Piangerò la sorte mia”
+L *Zadok the Priest* | 1727 | the long orchestral crescendo before the choir enters
+L *Water Music* | 1717 | dances for a royal barge party
+L Concerti grossi, Op. 6 | 1739 | a dozen different solutions in Corelli’s genre
+L *Jephtha*: “How dark, O Lord” | 1752 | fate, written as his sight was failing
+
+? *Messiah* had its first performance in…
++ Dublin
+- London
+- Halle
+- Hanover
+? Why did Handel turn from Italian opera to oratorio?
++ Public support for Italian opera fell
+- The king banned opera
+- He forgot Italian
+- He disliked singers
+? Handel’s choral writing is famous for…
++ contrast between simple chords, unisons and counterpoint
+- constant five-part fugue
+- twelve-tone rows
+- absence of rests
+
+% Compare a Handel chorus with a Bach chorus: texture, pacing and use of silence.
+
+# c-monteverdi
+
+## Life
+
+**Claudio Monteverdi** was baptised in **Cremona**, the city of the violin makers, on 15 May 1567, the son of a doctor. He published his first music at fifteen. From about 1590 he worked for the Gonzaga court at **Mantua**, first as a string player and from 1601 as master of music. The post was prestigious, demanding and badly paid. In 1607, months after the triumph of *L’Orfeo*, his wife Claudia died; the next year the young singer who was to create the title role in *Arianna* also died, and he had to compose through exhaustion and grief. His letters complain of the damp air, overwork and unpaid wages.
+
+Dismissed in 1612, he was appointed in 1613 as *maestro di cappella* at **St Mark’s, Venice**, one of the best posts in Europe. He held it for thirty years, was ordained priest, and lived through the plague of 1630–31. When the first **public opera houses** opened in Venice in 1637 he was seventy, and he wrote for them. He died on 29 November 1643.
+
+## Two practices
+
+A theorist, **Artusi**, attacked his madrigals in 1600 for their irregular dissonances. Monteverdi replied that there were two legitimate ways of composing: a **first practice**, in which counterpoint rules the words, and a **second practice**, in which the words are mistress of the harmony. In *Cruda Amarilli* the singers strike unprepared dissonances on “alas”. The rule is broken because the text demands it.
+
+## The music
+
+The nine books of madrigals trace the change from Renaissance polyphony to Baroque duet with continuo. The three surviving operas could not be more different:
+
+- ***L’Orfeo*** (1607): a court entertainment with some forty instruments, joining recitative, chorus, dance and song.
+- ***Il ritorno d’Ulisse in patria*** (1640): human tenderness in Penelope’s lament.
+- ***L’incoronazione di Poppea*** (1643): history instead of myth, ambition rewarded, virtue punished.
+
+The **Vespers** of 1610 combine plainchant with the newest theatrical style. In the *Combattimento di Tancredi e Clorinda* (1624) he invented the ***stile concitato***, agitated repeated notes to depict war.
+
+@ key=G mode=minor nobar tempo=60
+G3w F3w Eb3w D3w
+^ The four falling notes of the “Lament of the Nymph”, repeated beneath a voice that will not fit their phrases. A model for laments for centuries.
+
+L *L’Orfeo* | 1607 | the Messenger’s scene; “Possente spirto”
+L Vespers of 1610 | 1610 | the opening, which reuses the toccata of *Orfeo*
+L *Lamento della Ninfa* | 1638 | free voice over a fixed bass
+L *L’incoronazione di Poppea* | 1643 | “Pur ti miro” (perhaps by a younger colleague)
+L *Zefiro torna* | 1632 | two tenors over a dancing bass
+
+T second practice :: Monteverdi’s principle that words govern harmony
+T stile concitato :: rapid repeated notes representing agitation or war
+
+? The “second practice” means that…
++ the text justifies dissonances forbidden by older rules
+- instruments replace voices
+- pieces are performed twice
+- the bass is improvised
+? Which opera deals with historical characters rather than myth?
++ *L’incoronazione di Poppea*
+- *L’Orfeo*
+- *Arianna*
+- *Il ritorno d’Ulisse*
+? What was important about Venice in 1637?
++ The first public opera house opened
+- Monteverdi was born
+- Printing was invented
+- St Mark’s was built
+
+% Analyse the Messenger scene of *L’Orfeo*: mark each change of harmony that cannot be explained by first-practice rules.
+
+# c-vivaldi
+
+## Life
+
+**Antonio Vivaldi** was born in Venice on 4 March 1678. His father was a violinist at St Mark’s. He was ordained in 1703 and became known as *il prete rosso*, the Red Priest, for his hair. He soon stopped saying Mass, because of a chest complaint that was probably asthma.
+
+From 1703, with interruptions, he taught at the **Ospedale della Pietà**, an institution for abandoned children. Its girls received an excellent musical education and played for the public from behind a grille. Visitors came from all over Europe to hear them. Most of his concertos were written for these musicians, whose names survive only as “Anna Maria del Violin” or “Prudenza dal Contralto”.
+
+He was also an impresario of opera and claimed to have written ninety-four; about fifty can be identified. The singer **Anna Girò** travelled with him, and gossip followed. Fashions changed, he left Venice, and he hoped for favour from the Emperor Charles VI in Vienna. The Emperor died soon after his arrival. Vivaldi died there poor in July 1741.
+
+## The music
+
+Of some **five hundred concertos** about half are for solo violin, and there are many for bassoon, cello, oboe, flute and mandolin. He fixed the three-movement plan **fast–slow–fast** and the **ritornello** principle. *L’estro armonico* (1711) was one of the most influential publications of the century. Bach transcribed several of its concertos.
+
+***The Four Seasons*** (published 1725) are programme music with sonnets printed in the score. A dog barks, a drunkard falls asleep, teeth chatter, someone slips on the ice. The solo passages paint while the ritornello holds the frame.
+
+@ key=E nobar tempo=104
+E5e G#5e G#5e G#5e F#5s E5s B5q. B5s A5s G#5e G#5e G#5e F#5s E5s B5q.
+^ “Spring”.
+
+## Style and reputation
+
+Driving rhythm, unisons, clear tonal sequences, and slow movements in which one line sings over almost nothing. The quip, attributed to Stravinsky, that he wrote the same concerto hundreds of times is unfair, as a morning’s listening shows. He was nearly forgotten until large manuscript collections were found in the 1920s, now in Turin. *The Four Seasons* then became one of the most recorded works in the world.
+
+L *The Four Seasons* | 1725 | read the sonnets while listening
+L *L’estro armonico*, Op. 3 No. 8 | 1711 | two violins in dialogue; Bach arranged it for organ
+L *Gloria* in D, RV 589 | c. 1715 | octave leaps at the opening
+L Concerto for four violins, Op. 3 No. 10 | 1711 | Bach’s version for four harpsichords
+L *Nisi Dominus*: “Cum dederit” | c. 1713–17 | sleep in a slow siciliano
+
+? For whom did Vivaldi write most of his concertos?
++ The young women musicians of the Pietà
+- The court of Vienna
+- Himself as soloist in Paris
+- The Pope’s orchestra
+? What accompanies the scores of *The Four Seasons*?
++ Sonnets describing the scenes
+- Dance steps
+- A set of paintings
+- Sung choruses
+
+% Diagram the ritornellos and solos of the first movement of “Winter” and relate each solo to its line of the sonnet.
+
+# c-purcell
+
+## Life
+
+**Henry Purcell** (1659–1695) spent his whole life in Westminster. He was a boy in the Chapel Royal until his voice broke, then an assistant who looked after the royal instruments. At eighteen he became composer for the violins, at twenty organist of **Westminster Abbey**. He served three monarchs, wrote odes for their birthdays, and in his last five years poured out music for the theatre. He wrote the funeral music for Queen **Mary** in March 1695, and it was heard again at his own funeral that November, when he was thirty-six. The stone beside the Abbey organ says that he “is gone to that blessed place where only his harmony can be exceeded”.
+
+## The music
+
+He could absorb anything: old English counterpoint in the viol **fantasias** (1680), French dance, Italian sonata. His special gift was the **English language**. He gives its short, stressed words crisp, dancing rhythms, and its heavy words weight and dissonance.
+
+***Dido and Aeneas***, known to have been performed at Josias Priest’s girls’ school in Chelsea in or before 1689, lasts an hour. In “When I am laid in earth” a five-bar chromatic **ground bass** repeats eleven times, while the voice crosses its joins.
+
+@ clef=bass key=G mode=minor nobar tempo=60
+G3h. F#3h F3q E3h Eb3q D3h. Bb2q C3q D3q G2h.
+^ Dido’s ground bass.
+
+His other stage works are **semi-operas**, plays with elaborate musical scenes: *King Arthur*, with its shivering Frost Scene, and *The Fairy Queen*.
+
+## A closer listen
+
+In the final chorus of *Dido*, “With drooping wings”, the falling lines that Dido sang alone pass through the whole choir. Listen for the pauses in “soft”, repeated with silences between, as if the singers could not continue. Then return to the Lament and notice where the words “Remember me” are placed: on one repeated note, above the moving bass, and only the second time does the voice climb to its highest point.
+
+L *Dido and Aeneas* | by 1689 | the Lament and final chorus
+L Funeral music for Queen Mary | 1695 | muffled drums and slow brass
+L *King Arthur*: Frost Scene | 1691 | shivering repeated notes
+L Fantasia upon One Note | c. 1680 | one viol holds middle C throughout
+L “Sound the Trumpet” | 1694 | a duet over a ground for two high voices
+
+? “When I am laid in earth” is built over…
++ a chromatic descending ground bass
+- a chorale
+- a canon
+- a drone
+? A semi-opera is…
++ a play with extended musical scenes
+- an unfinished opera
+- an opera for children
+- a concert performance
+
+% Mark where Dido’s phrases begin and end against the ground bass. What is the effect of the overlaps?
+
+# c-rameau
+
+## Life
+
+**Jean-Philippe Rameau** (1683–1764) of Dijon had two careers. Until nearly fifty he was a provincial organist and a theorist. His ***Traité de l’harmonie*** (1722) argued that chords have a **fundamental bass**, that inversions are forms of one chord, and that harmony derives from nature. The vocabulary of tonic, dominant and subdominant owes much to him.
+
+Then in 1733, at fifty, he produced his first opera, ***Hippolyte et Aricie***. It caused a quarrel: supporters of Lully thought it overloaded with notes. One composer said that it held enough music for ten operas. Rameau went on to write about thirty stage works. In the 1750s, in the *Querelle des Bouffons*, he was attacked from the other side by **Rousseau**, who preferred simple Italian melody. He was tall, thin and by all reports difficult. As he lay dying he is said to have complained that the priest was singing out of tune.
+
+## The music
+
+His operas give the orchestra a new role: storms, earthquakes, sunrise and birdsong. Dances are vivid and strange in rhythm. The harmony, rich in sevenths, ninths and enharmonic turns, serves feeling as much as theory. His harpsichord pieces have fanciful titles: *La poule* (the hen), *Les cyclopes*, *Le rappel des oiseaux*.
+
+## A closer listen
+
+In the second Trio of the Fates from *Hippolyte et Aricie* the three bass-range voices warn Theseus of the horror he will find at home. At “Where do you run, wretch?” the harmony sinks step by step through distant minor keys by reinterpreting notes, a passage so difficult that the first singers could not manage it and it was cut. Listen for the bass sliding down chromatically under shuddering strings. For Rameau, theory and terror were not opposites: he knew exactly which progression would unsettle his public.
+
+L *Les Indes galantes*: “Les sauvages” | 1735–36 | a rondeau inspired by Native American dancers seen in Paris
+L *Hippolyte et Aricie* | 1733 | the Trio of the Fates with its enharmonic harmony
+L *Castor et Pollux*: “Tristes apprêts” | 1737 | lament with bassoons
+L *Gavotte et six doubles* | c. 1727 | variations of growing brilliance
+
+? The “fundamental bass” explains…
++ the roots of chords, whatever their inversion
+- the tuning of the harpsichord
+- a dance step
+- the lowest singer
+? Rameau’s first opera appeared when he was about…
++ fifty
+- twenty
+- thirty
+- seventy
+
+% Read a short passage from the *Traité* in translation and restate it in modern terms.
+
+# c-schutz
+
+## Life
+
+**Heinrich Schütz** (1585–1672) was the greatest German composer before Bach. The Landgrave Moritz of Hesse heard him sing as a boy in his father’s inn and paid for his education, and then for study in Venice with **Giovanni Gabrieli** (1609–12). Gabrieli left his pupil a ring on his deathbed. From about 1615 he served the Saxon court at **Dresden** for over half a century.
+
+His wife died in 1625 after six years of marriage. He never remarried, and outlived both of his daughters. The **Thirty Years War** then ruined the chapel; there were hardly any singers and their wages went unpaid. He returned to Venice in 1628 to learn the new style of Monteverdi, and spent periods in Copenhagen. He asked repeatedly to retire and was allowed to only at seventy-one.
+
+## The music
+
+Almost all that survives is sacred. The *Psalmen Davids* (1619) brings Venetian splendour to German psalms. The *Kleine geistliche Konzerte* of the 1630s, for a few voices and organ, turn wartime poverty into concentration. In the *Symphoniae sacrae* voices and instruments unite in dramatic scenes: in ***Saul, Saul, was verfolgst du mich*** the voice of Christ rises from the depths, fills the church and echoes away. The three late Passions use only unaccompanied voices.
+
+He taught Germans how to join the Italian style to their own language, with each word given its natural stress and its full image.
+
+## A closer listen
+
+*Saul, Saul* starts almost inaudibly with two basses, “Saul, Saul”, low and in a rocking triple rhythm. The call travels upward through pairs of voices and violins, until both choirs burst in, echoing across the church from *forte* through softer levels that Schütz marked himself. The question “why do you persecute me?” becomes something from which nobody can hide. In the middle a tenor holds the name in long notes over the turmoil. The end sinks back to where it came from.
+
+L *Saul, Saul, was verfolgst du mich* | 1650 | from two basses to three choirs and back to silence
+L *Musikalische Exequien* | 1636 | a German funeral Mass written for a prince’s burial
+L *Psalmen Davids* | 1619 | many choirs in the Venetian manner
+L *St Matthew Passion* | 1666 | bare, chant-like narration
+
+? Schütz studied in Venice with…
++ Giovanni Gabrieli
+- Corelli
+- Palestrina
+- Vivaldi
+? Why are his concertos of the 1630s for so few performers?
++ The war had destroyed the court’s musical forces
+- He disliked choirs
+- The church banned instruments
+- They were for teaching
+
+% Compare “Saul, Saul” with a polychoral motet by Gabrieli.
+
+# c-corelli
+
+## Life
+
+**Arcangelo Corelli** (1653–1713) trained in Bologna and by 1675 was in Rome, where he spent his career in the palaces of Queen Christina of Sweden and of Cardinals Pamphili and **Ottoboni**. He was called the new Orpheus. As leader of large orchestras he demanded that all bows move together, which was a novelty. He collected paintings, dressed plainly, and was buried in the Pantheon.
+
+## The music
+
+He published **six collections of twelve works** each and nothing else: four books of trio sonatas, one of violin sonatas (Op. 5, 1700) and one of concerti grossi (Op. 6, published 1714). They were reprinted again and again; Op. 5 alone had dozens of editions.
+
+Corelli’s importance lies in **clarity**. In his music major–minor tonality sounds complete: descending-fifth sequences, chains of suspensions, regular cadences and planned modulation. Generations learned violin playing and harmony from him together.
+
+@ key=D meter=4/4 tempo=66 lower=treble
+F#5h F#5q E5q | E5h E5q D5q | D5h D5q C#5q | D5w // A4h G4h | G4h F#4h | F#4h E4h | D4w
+^ Two violins in a chain of 7–6 suspensions (an illustration of the trio-sonata style).
+
+He distinguished the **church sonata** (slow–fast–slow–fast, more contrapuntal) from the **chamber sonata** (a prelude and dances), though the two kinds mix.
+
+## A closer listen
+
+Start with the *Christmas* Concerto. In the opening Grave, marked to be played as written without ornament, two violins grind against each other in suspensions: one holds a note, the other moves beneath it, and the first must give way. Count how many you hear in a row. In the last movement, headed “Pastorale to be played at will”, drones and rocking triple time suggest shepherds’ bagpipes. Then compare *La Follia*, where a sixteen-bar bass pattern stays while the violin tries out bowings, double stops and leaps over it. Between them the two works show the twin sides of Corelli: composure and display.
+
+L Violin Sonata Op. 5 No. 12, *La Follia* | 1700 | variations on a famous bass
+L Concerto grosso Op. 6 No. 8, “Christmas” | published 1714 | the closing pastorale
+L Trio Sonata Op. 3 No. 2 | 1689 | suspensions over a walking bass
+
+? Corelli’s works are historically important as models of…
++ clear tonal harmony and idiomatic string writing
+- operatic recitative
+- keyboard fugue
+- choral polyphony
+? In a concerto grosso the small solo group is called the…
++ concertino
+- ripieno
+- continuo
+- coro spezzato
+
+% Label the harmony of eight bars from a Corelli slow movement and mark each suspension.
+
+# c-scarlatti
+
+## Life
+
+**Domenico Scarlatti** (1685–1757), born in Naples in the same year as Bach and Handel, was the son of the opera composer Alessandro Scarlatti. Under that shadow he wrote dutiful operas and church music in Rome. In 1719 he went to **Lisbon**, where his pupil was the gifted princess **Maria Bárbara**. When she married into the Spanish royal family in 1729 he followed her to Seville and then Madrid, and stayed for the rest of his life. A story says that in Rome he and Handel once competed: they were judged equal at the harpsichord, and Handel was preferred at the organ.
+
+## The music
+
+Nearly all his **555 keyboard sonatas** seem to have been composed or collected for her. Each is generally a single movement in binary form, and often they are grouped in pairs. He called the thirty *Essercizi* of 1738 “an ingenious jesting with art”.
+
+Here are guitar strumming, castanets, stamping feet, bells and street cries. He crosses hands, repeats notes at high speed, leaps two octaves, and piles up dissonant chords called **acciaccaturas**, like fingers dragged over open guitar strings. He may repeat a tiny phrase until it becomes hypnotic, then swerve to a distant key.
+
+Sonatas are identified by **K.** (Kirkpatrick) numbers.
+
+## A closer listen
+
+Take the D-minor Sonata, K. 141. The right hand hammers one note six times in every bar while the left strikes chords that contain harsh extra notes, like a guitarist brushing all the strings. Then a melody arises, high and low by turns, with hands crossing. The first half ends in the dominant minor. After the repeat sign the same material wanders into distant keys before the closing group returns in the tonic. With no second theme in the Classical sense, Scarlatti makes a drama out of texture and key alone.
+
+L Sonata in E, K. 380 | 1750s | distant horns and a procession
+L Sonata in D minor, K. 141 | c. 1740s–50s | repeated notes and guitar chords
+L Sonata in B minor, K. 27 | 1738 | hand-crossing in a lyrical piece
+L Sonata in F minor, K. 466 | 1750s | melancholy triplets
+
+? Most of Scarlatti’s sonatas were written for…
++ Maria Bárbara of Portugal and Spain
+- Handel
+- his father
+- Queen Christina
+? Their usual form is…
++ one movement in binary form
+- a four-movement cycle
+- theme and variations
+- rondo
+
+% Choose two sonatas and list every sound that may imitate guitar, dance or bells.
+
+# c-lully
+
+## Life
+
+**Jean-Baptiste Lully** (1632–1687) was born Giovanni Battista Lulli, a miller’s son in Florence. Brought to France at fourteen to help a noblewoman practise her Italian, he learned violin and dance, and in 1653 danced beside the fourteen-year-old **Louis XIV** in a court ballet. He became the king’s favourite musician, a French subject, and by 1672 the owner of the exclusive privilege to produce sung drama in Paris. He used it ruthlessly against rivals.
+
+He was also a brilliant courtier whose affairs with both sexes were an open secret, until scandal cooled the king’s favour in his last years. In January 1687, while beating time with a heavy staff in a *Te Deum* for the king’s recovery, he struck his foot. The wound became gangrenous and killed him.
+
+## The music
+
+With **Molière** he created comédies-ballets such as *Le bourgeois gentilhomme*. With the poet **Quinault** he invented French opera, the ***tragédie en musique***: five acts and a prologue in praise of the king, chorus, ballet, and recitative that follows the actors’ declamation with changing metres.
+
+The **French overture**, a stately dotted opening followed by a quick imitative section, was imitated throughout Europe. His string band, the *Vingt-quatre Violons du Roi* and the smaller *Petits Violons*, was celebrated for discipline and uniform bowing: an ancestor of the modern orchestra.
+
+## A closer listen
+
+In the monologue “Enfin il est en ma puissance” Armide stands with a dagger over her sleeping enemy Renaud. The recitative follows her mind: short bursts, sudden rests, changes of metre between two, three and four. She raises the weapon, hesitates, asks who is stopping her, and discovers that she loves him. Only then does a dance-like air begin. Rameau and Rousseau later quarrelled about this very scene in print: Rousseau found the harmony too tame for such a storm, and Rameau defended it bar by bar.
+
+L *Armide* | 1686 | the monologue “Enfin il est en ma puissance”
+L *Le bourgeois gentilhomme* | 1670 | the Turkish ceremony
+L *Atys*: sleep scene | 1676 | recorders and rocking rhythm
+
+? The French overture begins with…
++ a slow section in dotted rhythm
+- a fast fugue
+- a trumpet solo
+- a chorus
+? Lully’s death followed…
++ an injury from his conducting staff
+- a duel
+- the plague
+- a fall from the stage
+
+% Compare the overture of *Armide* with that of Handel’s *Messiah*.
+
+# c-couperin
+
+## Life
+
+**François Couperin** (1668–1733), called *le Grand*, belonged to a dynasty that held the organ of **Saint-Gervais** in Paris for about 170 years. He inherited the post in childhood and took it up formally at eighteen. From 1693 he was an organist of the royal chapel and taught the royal children. A reserved man in delicate health, he published late and with great care for detail.
+
+## The music
+
+His four books of ***Pièces de clavecin*** (1713–30) contain more than two hundred pieces gathered into twenty-seven *ordres*. Most have titles: portraits, characters, places, jokes, or riddles nobody has solved, like *Les baricades mistérieuses*. He wrote that he had always had a subject in mind and that the pieces were portraits of a kind.
+
+***L’art de toucher le clavecin*** (1716) teaches fingering, touch, ornaments and taste. He believed that the harpsichord, which cannot swell, could be made expressive by timing: by delaying a note (*suspension*) or cutting it short (*aspiration*). He insisted that players perform the ornaments exactly as he marked them.
+
+He wanted to unite French and Italian taste, a union he celebrated in *Les goûts réunis* and in the sonatas in honour of Lully and Corelli. The *Leçons de ténèbres* for one and two sopranos are among the most intimate sacred music of the age. Ravel honoured him in *Le tombeau de Couperin*.
+
+## A closer listen
+
+In *Les baricades mistérieuses* no melody can be sung, and yet everything sings. Four voices in the low register of the harpsichord hold each other’s notes over, so that a new harmony always arrives before the old one has gone. It is a rondeau: a refrain returns between three episodes, the last much longer than the others. Nobody knows what the title means.
+
+L *Les baricades mistérieuses* | 1717 | overlapping suspensions in the middle of the keyboard
+L *Leçons de ténèbres* | c. 1714 | melismas on Hebrew letters
+L *Le tic-toc-choc* | 1722 | two hands on two keyboards in the same register
+L *L’apothéose de Corelli* | 1724 | a trio sonata that tells a story
+
+? An *ordre* is Couperin’s word for…
++ a group of pieces like a suite
+- an ornament
+- an organ stop
+- a fingering
+? How did he propose to make the harpsichord expressive?
++ By subtle timing and ornament
+- By pressing harder
+- By adding pedals
+- By playing only slowly
+
+% Listen to four titled pieces without reading their titles; write your own, then compare.
+
+# c-telemann
+
+## Life
+
+**Georg Philipp Telemann** (1681–1767) was largely self-taught. When his mother confiscated his instruments he composed secretly at night. Sent to Leipzig to study law, he soon founded the student Collegium Musicum that Bach would later direct. He worked in Sorau, Eisenach and Frankfurt, and from 1721 until his death directed the music of **Hamburg’s** five main churches and, for years, its opera.
+
+He used the offer of the Leipzig post, which then went to Bach, to raise his salary in Hamburg. He was godfather to C. P. E. Bach, corresponded with Handel, who sent him rare plants for his garden, and in his eighties still took up the newest style.
+
+## The music
+
+He was astonishingly productive: some **three thousand works**, among them more than a thousand cantatas. He was also a clever publisher. He engraved plates himself and sold ***Der getreue Music-Meister***, one of the first musical periodicals, in instalments, so that readers had to buy the next issue to finish a piece.
+
+He mixed French, Italian and **Polish** styles. He had heard bands of bagpipes and fiddles in Silesia and wrote that one could gather enough ideas from them in a week for a lifetime. His music is made for the players’ enjoyment and explores every instrument. Among contemporaries he was more famous than Bach, a judgement that the 19th century reversed with needless contempt.
+
+## A closer listen
+
+The *Tafelmusik* was sold by subscription, and the list of buyers included Handel. Each of its three “productions” has a suite, a quartet, a concerto, a trio, a solo sonata and a closing piece, a whole evening’s menu. Hear how the scoring changes at each course and how quickly the music makes its point.
+
+L *Tafelmusik* | 1733 | suites and concertos for all tastes
+L Viola Concerto in G | c. 1716–21 | one of the first for the instrument
+L Twelve Fantasias for solo flute | c. 1732–33 | several voices from one line
+L *Paris* Quartets | 1730, 1738 | flute, violin, viola da gamba in conversation
+
+? Telemann was notable for including the influence of…
++ Polish folk music
+- Japanese court music
+- Spanish chant
+- Russian bells
+? His periodical *Der getreue Music-Meister* was novel in that it…
++ sold music in instalments
+- contained only theory
+- was free
+- was written by Bach
+
+% Play or listen to one fantasia for solo flute and mark the implied second voice.
+
+# c-strozzi
+
+## Life
+
+**Barbara Strozzi** (1619–1677) grew up in Venice as the adopted, and probably natural, daughter of the poet **Giulio Strozzi**. He was well connected in the world of opera and in 1637 founded an academy, the *Unisoni*, at which she sang and led the debates. Satirists attacked her reputation, as they attacked any woman who performed for men. She studied with **Francesco Cavalli**. She did not marry, had four children, and after her father’s death supported her household by publishing, dedicating volumes to possible patrons, and lending money. She died in Padua.
+
+## The music
+
+She published **eight volumes** (one is lost) between 1644 and 1664, containing over a hundred pieces, which is more secular vocal music than almost any composer in Venice printed at that time. She held no post at church or court and never wrote an opera, so print was her stage.
+
+Her cantatas are for soprano and continuo and were probably made for her own voice. They pass quickly among recitative, arioso and song. Words of pain are stretched over dissonances, and laments unfold upon descending basses. In ***Lagrime mie*** the first word, “tears”, is a long fall through harsh notes before the voice breaks into sobs.
+
+@ key=E mode=minor nobar tempo=54
+E5h D#5q Cn5q B4q A#4q An4q G4q F#4q E4h
+^ A chromatically coloured descent like that of “Lagrime mie” (an illustration, not a quotation).
+
+## A closer listen
+
+In *Lagrime mie* the voice begins alone on a high note, with an outburst before the bass is really under it, and slides down through notes that hurt against the harmony. The cantata then moves between free declamation and measured song, and this opening cry returns later like a refrain that cannot be escaped. The speaker asks the tears why they do not flow: the lady he loves has been locked up by her father. Notice that a woman sings here as a man, a common convention that let a performer play with identity. Listen for the breaks and gasps written into the line itself.
+
+L *Lagrime mie* | 1659 | the opening fall
+L *L’Eraclito amoroso* | 1651 | a lament over a repeating bass
+L *Che si può fare* | 1664 | resigned song on a falling ground
+
+? How did Strozzi mainly reach her public?
++ Through printed collections
+- Through opera houses
+- As a cathedral organist
+- As a court Kapellmeister
+? Her cantatas alternate…
++ recitative, arioso and aria
+- fugue and prelude
+- dances only
+- spoken scenes
+
+% Compare a lament by Strozzi with Monteverdi’s “Lamento della Ninfa”.

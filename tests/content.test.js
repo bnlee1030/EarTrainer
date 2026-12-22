@@ -2,7 +2,7 @@ import './browser-stubs.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { COURSES, CHAPTERS, TERMS, courseById } from '../js/courses.js';
+import { COURSES, CHAPTERS, TERMS, RELATED, relatedTo, courseById } from '../js/courses.js';
 import { parseContent, wordCount, cardsOf, termsOf } from '../js/content.js';
 import { parseExample } from '../js/lesson.js';
 import { KEY_NAMES, makeKey } from '../js/theory.js';
@@ -55,6 +55,14 @@ test('music examples parse, fill their bars and keep both staves together', () =
     if (lens[1]) assert.deepEqual(lens[1], lens[0], at);
     if (m.meter && m.barlines !== false) { const full = METERS[m.meter].beats * 12; lens[0].forEach((t, i) => assert.ok(t === full || (t < full && (i === 0 || i === lens[0].length - 1)), `${at} bar ${i + 1}: ${t} of ${full}`)); }
   }
+});
+test('every composer has dates and leads to a history chapter, and back', () => {
+  for (const [id] of COURSES.filter((c) => c.group === 'Composers').flatMap((c) => c.chapters)) {
+    assert.match(CHAPTERS[id].era, /\d{4}/, id);
+    assert.ok(relatedTo(id).length, `${id}: no related chapter`);
+    for (const x of relatedTo(id)) { assert.equal(CHAPTERS[x]?.course.group, 'Music History', `${id}: ${x}`); assert.ok(relatedTo(x).includes(id), x); }
+  }
+  for (const id of Object.keys(RELATED)) assert.ok(CHAPTERS[id], id);
 });
 test('terms of study point at real courses and levels', () => {
   for (const t of TERMS) { t.courses.forEach((c) => assert.ok(courseById[c], c)); t.skills.forEach(([id, n]) => { assert.ok(exIds.includes(id), id); if (id !== 'progressive') assert.ok(LEVELS[id].length >= n, `${id} has fewer than ${n} levels`); }); }

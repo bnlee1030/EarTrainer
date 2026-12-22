@@ -1,0 +1,888 @@
+# c-stravinsky
+
+## Life
+
+**Igor Stravinsky** was born near St Petersburg on 17 June 1882, the son of a leading bass at the Imperial Opera. He studied law and took private lessons with **Rimsky-Korsakov**. The impresario **Diaghilev** heard an early piece and commissioned a ballet. ***The Firebird*** (Paris, 1910) made him famous overnight. ***Petrushka*** followed in 1911, and on 29 May 1913 ***The Rite of Spring*** caused the best-known uproar in the history of the theatre.
+
+War and revolution cut him off from Russia. He lived in Switzerland, then France, and supported his family by playing piano and conducting. In 1926 he returned to the Orthodox Church. In 1938–39 his elder daughter, his wife Katya and his mother died within seven months. He sailed for the **United States**, married Vera de Bosset, with whom he had long had a relationship, and settled in Hollywood, not far from Schoenberg, whom he avoided. His young assistant **Robert Craft** introduced him to Webern’s music, and in his seventies he adopted serial methods. He visited Russia again in 1962, aged eighty. He died in New York on 6 April 1971 and is buried in Venice near Diaghilev.
+
+## Three periods
+
+| Period | Works | Features |
+| Russian (to c. 1920) | *Firebird*, *Petrushka*, *Rite*, *Les noces*, *Soldier’s Tale* | folk melody cells, octatonic harmony, block form, violent rhythm |
+| Neoclassical (c. 1920–51) | *Pulcinella*, *Symphony of Psalms*, *Oedipus rex*, *The Rake’s Progress* | older models seen through a modern lens, dry sonority |
+| Serial (after 1952) | *Agon*, *Threni*, *Requiem Canticles* | brief, sharp, rows used in his own way |
+
+@ key=C nobar tempo=50
+C5q. B4s C5s G4s E4s B4s A4q C5q. B4s C5s G4s E4s B4s A4q
+^ The bassoon’s opening of *The Rite*, from a Lithuanian folk tune (rhythm simplified).
+
+## Style
+
+What unites all three periods?
+
+- **Rhythm** as prime mover: cells of changing length, ostinatos, accents against the metre.
+- **Blocks**, cut and set side by side, instead of gradual development.
+- **Layering**: several patterns repeat at different rates.
+- **Sound**: each chord is spaced and scored to be unmistakable. The first chord of the *Symphony of Psalms* is only E minor.
+- **Distance**: music, he claimed in his autobiography, is powerless to *express* anything at all. He liked to provoke.
+
+## Reputation
+
+For much of the century he and Schoenberg were seen as two poles of modern music. His influence extends to Copland, Bartók, Reich, jazz arrangers and film composers.
+
+L *The Rite of Spring* | 1913 | “Augurs of Spring”; the final dance
+L *Petrushka* | 1911 | the fair; two keys at once
+L *Symphony of Psalms* | 1930 | no violins or violas; the endless “Laudate”
+L *Les noces* | 1923 | four pianos, percussion and voices
+L *Pulcinella* | 1920 | 18th-century music with altered harmony
+L *Agon* | 1957 | the step from modal to serial
+
+T Ballets Russes :: Diaghilev’s company, for which Stravinsky wrote his first ballets
+T neoclassicism :: renewed use of older forms and gestures in a modern idiom
+T block form :: construction by juxtaposing contrasting sections without transition
+
+? Which impresario commissioned Stravinsky’s early ballets?
++ Diaghilev
+- Craft
+- Salomon
+- Koussevitzky
+? What surprised his followers in the 1950s?
++ He took up serial technique
+- He returned to Romanticism
+- He stopped composing
+- He wrote electronic music only
+? Block form means…
++ juxtaposing sections without gradual transition
+- using wooden instruments
+- repeating the exposition
+- writing in capital letters
+? What is unusual in the scoring of the *Symphony of Psalms*?
++ It omits violins and violas
+- It has no choir
+- It uses only brass
+- It includes tape
+
+% Take a page of *The Rite* and separate its layers. Give each its length in beats and calculate when they coincide.
+
+# c-debussy
+
+## Life
+
+**Claude Debussy** (22 August 1862 – 25 March 1918) came from a modest family in Saint-Germain-en-Laye; his father was imprisoned after the Paris Commune. At ten he entered the **Conservatoire**, where he irritated his teachers with forbidden chords. Asked what rule he followed, he is said to have answered: “My pleasure.” He spent summers as a pianist to Nadezhda von Meck, Tchaikovsky’s patroness, won the Prix de Rome in 1884, and found Rome dull.
+
+At Bayreuth he fell under Wagner’s spell, then fought free. In 1889 at the Paris **World’s Fair** he heard a Javanese gamelan, and spoke with admiration of its counterpoint for the rest of his life. He met Symbolist poets in the circle of **Mallarmé**. The *Prélude à l’après-midi d’un faune* (1894) and the opera ***Pelléas et Mélisande*** (1902) established him. In 1904 he left his wife Lilly, who shot herself and survived, for the singer Emma Bardac; many friends turned from him. Their daughter **Chouchou**, born in 1905, was the joy of his life and received the dedication of *Children’s Corner*. Ill with cancer from about 1909, he died while German guns were bombarding Paris.
+
+## The music
+
+- **Orchestra**: *Faune*, *Nocturnes*, *La mer*, *Images*, *Jeux*
+- **Piano**: *Estampes*, *Images*, two books of *Préludes*, *Études*
+- **Others**: a string quartet, songs on Verlaine and Mallarmé, three late sonatas
+
+He disliked the word **Impressionism**. Poets meant as much to him as painters.
+
+@ key=E meter=9/8 tempo=44
+C#5q. B4s A#4s A4s G#4s G4s A4s B4e C#5q | C#5q. B4s A#4s A4s G#4s G4s A4s B4e C#5q
+^ The flute of the *Faune*: from C♯ down to G and back, a tritone (rhythm simplified).
+
+## Style
+
+- Chords used **for their colour**, moving in parallel, with no duty to resolve.
+- **Whole-tone, pentatonic** and modal scales beside major and minor.
+- **Form** as a flow of related moments; phrases come in pairs, the second slightly varied.
+- **Orchestra** in delicate mixtures; muted horns, divided strings, harps, silence.
+- In *Pelléas* people sing almost as they speak.
+
+In the *Préludes* the titles come at the end, in brackets, as if to say: listen first.
+
+L *Prélude à l’après-midi d’un faune* | 1894 | the flute returns with a different harmony each time
+L *La mer* | 1905 | three symphonic sketches; the brass chorale
+L *Préludes*, Book I | 1910 | “Voiles”, “La cathédrale engloutie”
+L *Pelléas et Mélisande* | 1902 | Act IV, the declaration of love in near silence
+L String Quartet | 1893 | one theme across movements
+L Sonata for flute, viola and harp | 1915 | a new classicism
+
+T planing :: parallel movement of chords
+T Symbolism :: a literary movement of suggestion that influenced Debussy
+T whole-tone scale :: a six-note scale made only of whole steps
+
+? What did Debussy hear at the 1889 World’s Fair that impressed him?
++ Javanese gamelan
+- A jazz band
+- The Vienna Philharmonic
+- A player piano
+? He reacted to the label “Impressionist” with…
++ dislike
+- pride
+- indifference: he never heard it
+- a manifesto in favour
+? Where do the titles of the *Préludes* stand?
++ At the end of each piece
+- In the middle
+- They have none
+- On the cover only
+? How do his chords typically behave?
++ They are used as colours and need not resolve
+- They always follow the circle of fifths
+- They are all triads in root position
+- They avoid sevenths
+
+% Compare the harmonisations of the flute theme’s appearances in the *Faune*.
+
+# c-schoenberg
+
+## Life
+
+**Arnold Schoenberg** (13 September 1874 – 13 July 1951) was born in Vienna to a Jewish family of small means. He worked in a bank and taught himself, with some lessons from **Zemlinsky**, whose sister **Mathilde** he married. In 1904 **Berg and Webern** became his pupils. In 1908 Mathilde left him for a time for the painter Gerstl, who then killed himself. In the same months Schoenberg abandoned tonality.
+
+A Vienna concert he conducted in March 1913 ended in blows and a lawsuit. After the war his **Society for Private Musical Performances** offered carefully rehearsed new music without critics or applause. He taught in Berlin from 1926. In 1933 the Nazis dismissed him; in Paris he formally returned to **Judaism**, and he emigrated to the United States. He taught at the University of California, Los Angeles, played tennis with Gershwin, and struggled on a small pension. He suffered from superstition about the number thirteen, and died on Friday the 13th.
+
+## Four phases
+
+| Phase | Works |
+| Late Romantic, to 1908 | *Verklärte Nacht*, *Gurre-Lieder*, First Chamber Symphony |
+| Free atonality, 1908–c. 1920 | *Pierrot lunaire*, *Erwartung*, Five Orchestral Pieces, Op. 11 |
+| Twelve-tone, from 1921 | Suite Op. 25, Variations Op. 31, *Moses und Aron* |
+| America | Violin and Piano Concertos, *A Survivor from Warsaw*, some tonal works |
+
+## Ideas
+
+He spoke of the “**emancipation of the dissonance**”: a dissonance is only a more remote consonance and needs no resolution. The **method of composing with twelve tones** was intended to restore order after a decade of freedom. He saw himself as a conservative who was forced to become a radical, continuing Bach, Mozart and Brahms.
+
+In ***Pierrot lunaire*** the reciter uses ***Sprechstimme***, between speech and song. Five players on eight instruments give each of its twenty-one numbers its own combination.
+
+@ key=C nobar tempo=66
+B4q. G#4e G4h A4q. F4e E4h
+^ Op. 11 No. 1, among the first pieces without a key.
+
+He was also a great teacher: his *Harmonielehre* begins “This book I have learned from my pupils”. John Cage was one of them.
+
+L *Verklärte Nacht* | 1899 | a poem of forgiveness in glowing strings
+L *Pierrot lunaire* | 1912 | “Nacht”, a passacaglia on three notes
+L *Erwartung* | 1909 | half an hour inside one mind
+L Variations for Orchestra, Op. 31 | 1928 | the row as theme, B-A-C-H included
+L *A Survivor from Warsaw* | 1947 | narrator, orchestra, and the Shema
+
+T emancipation of the dissonance :: treating dissonance as free of the need to resolve
+T Sprechstimme :: vocal delivery between speech and song
+T twelve-tone method :: composing with an ordered row of all twelve pitch classes
+
+? How did Schoenberg view his place in history?
++ As continuing the German tradition
+- As destroying all tradition
+- As a folk musician
+- As a follower of Debussy
+? Sprechstimme is…
++ halfway between speaking and singing
+- whispering in canon
+- singing without vibrato
+- a form of recitative with harpsichord
+? What did he do in Paris in 1933?
++ Formally returned to Judaism
+- Joined Les Six
+- Wrote *Pierrot lunaire*
+- Gave up teaching for good
+? The Society for Private Musical Performances banned…
++ applause and critics
+- rehearsals
+- new music
+- pianos
+
+% Argue for or against: Schoenberg was a conservative.
+
+# c-bartok
+
+## Life
+
+**Béla Bartók** (25 March 1881 – 26 September 1945) was born in a small town now in Romania. His father died early and his mother, a teacher, moved with the family from post to post. He studied at the Budapest Academy, and taught piano there from 1907. In 1904 he overheard a maid from Transylvania singing and realised that genuine peasant music was not what cities called “Gypsy” music. With **Zoltán Kodály** he went into the villages with a phonograph. He collected and analysed thousands of Hungarian, Romanian, Slovak, Turkish and North African melodies, and is one of the founders of ethnomusicology.
+
+He was shy, exact and uncompromising. He hated fascism, forbade broadcasts of his playing in Germany and Italy, and in 1940 emigrated to **New York**, where he was unhappy and ill with leukaemia. A commission from **Koussevitzky** brought the *Concerto for Orchestra*. When he died the last bars of the Third Piano Concerto, a present for his wife Ditta, were still to be scored.
+
+## The music
+
+Six **string quartets** that rank with Beethoven’s; *Bluebeard’s Castle*; *The Miraculous Mandarin*; *Music for Strings, Percussion and Celesta*; three piano concertos; the 153 graded pieces of *Mikrokosmos*.
+
+- Folk music on **three levels**: arranged, imitated, or absorbed as a mother tongue.
+- **Modes**, octatonic and acoustic scales; axes of symmetry.
+- **Arch form**, ABCBA, over movements or whole works.
+- **Night music**: rustling, chirping, lonely melodies in slow movements.
+- **Bulgarian rhythm**: 4+2+3 and the like; percussive piano; snapped pizzicato.
+
+@ key=C nobar tempo=88
+A4e Bb4e C#5e B4e Bb4q C5e D#5e D5e C#5e C5e
+^ A creeping chromatic line in the manner of the fugue of *Music for Strings, Percussion and Celesta* (an illustration).
+
+L *Music for Strings, Percussion and Celesta* | 1936 | a fugue that opens like a fan; night music
+L *Concerto for Orchestra* | 1943 | pairs of instruments; an interrupted serenade
+L String Quartet No. 4 | 1928 | five movements in an arch
+L *Bluebeard’s Castle* | 1911 | the fifth door in C major
+L *Mikrokosmos*, Book VI | 1939 | dances in Bulgarian rhythm
+
+T arch form :: a symmetrical design such as ABCBA
+T night music :: Bartók’s evocation of nocturnal sounds
+T Bulgarian rhythm :: fast metres with unequal beats of two and three units
+
+? With whom did Bartók collect folk music?
++ Kodály
+- Ligeti
+- Dohnányi alone
+- Liszt
+? The Fourth Quartet is shaped as…
++ an arch of five movements
+- a single sonata movement
+- four dances
+- a theme and variations
+? Why did he leave Hungary in 1940?
++ Opposition to fascism
+- A post in London
+- Debts
+- Marriage
+
+% Choose one folk arrangement and one abstract work. Which features link them?
+
+# c-ravel
+
+## Life
+
+**Maurice Ravel** (7 March 1875 – 28 December 1937) was born in the Basque village of Ciboure; his mother was Basque, his father a Swiss engineer. Both showed in him: Spanish rhythm and a love of mechanism. He studied with **Fauré**. His failure to win the Prix de Rome, for the last time in 1905, when he was already well known, caused a scandal that cost the Conservatoire’s director his post. He belonged to a group of artists called *Les Apaches*. In the war he drove a military lorry near Verdun. His mother’s death in 1917 left him desolate.
+
+He was small, elegant, private; his house at Montfort-l’Amaury was full of toys. He toured America in 1928, heard jazz in Harlem, and advised **Gershwin** to remain himself. From 1932 a brain disease took away his ability to write and speak, though he could still hear music in his head. He died after an operation.
+
+## The music
+
+Stravinsky’s supposed phrase, “the Swiss watchmaker”, catches his precision. Next to Debussy, his outlines are sharper, his forms more classical, his harmony full of major sevenths and ninths over clear basses. He is one of the supreme **orchestrators**, and many orchestral works began as piano pieces.
+
+***Boléro*** repeats two melodies over an unchanging rhythm for a quarter of an hour; only the colour and the volume change, until one sudden shift to E major. He called it “a masterpiece, but there’s no music in it”.
+
+@ meter=3/4 notime tempo=72
+xe xs xs xe xs xs xe xe
+^ The start of the snare drum’s rhythm in *Boléro* (triplets simplified).
+
+L *Daphnis et Chloé*: Daybreak | 1912 | dawn from murmuring to radiance
+L Piano Concerto in G: Adagio | 1931 | a melody of over thirty bars
+L *Gaspard de la nuit* | 1908 | “Scarbo”, meant to surpass *Islamey* in difficulty
+L *Le tombeau de Couperin* | 1917 | each piece for a friend killed in the war
+L *Boléro* | 1928 | one crescendo
+L Piano Trio | 1914 | Basque rhythm
+
+? Ravel described his *Boléro* as…
++ a masterpiece with no music in it
+- his finest harmony
+- a waltz
+- a symphony in one movement
+? *Le tombeau de Couperin* commemorates…
++ friends killed in the First World War
+- his teachers
+- the French kings
+- victims of the Titanic
+
+% Compare piano and orchestral versions of one of Ravel’s works. How does he replace the pedal?
+
+# c-shostakovich
+
+## Life
+
+**Dmitri Shostakovich** (25 September 1906 – 9 August 1975) wrote his brilliant First Symphony at eighteen as a graduation piece. His opera ***Lady Macbeth of Mtsensk*** ran for two years to full houses. Then on 26 January 1936 **Stalin** went to see it and left early. Two days later *Pravda* condemned it under the headline “Muddle Instead of Music”, hinting that things might end badly. Friends and relatives were being arrested. He withdrew his Fourth Symphony. The **Fifth** (1937) saved him: the audience wept in the slow movement and applauded for more than half an hour.
+
+In besieged Leningrad he began the **Seventh**, which was performed there in August 1942 by starving musicians and became a worldwide symbol. In 1948 he was denounced again, for “formalism”, and lost his teaching posts. In 1960, under pressure, he joined the Party, and in the same days wrote the **Eighth Quartet**, full of his own initials.
+
+What did he believe? The book *Testimony* (1979), presented by Solomon Volkov as his memoirs, shows a secret dissident, but its authenticity is disputed. The music itself holds more than one meaning, and that was a way to survive.
+
+## The music
+
+Fifteen symphonies, fifteen quartets, concertos, 24 Preludes and Fugues, film music, songs. Long bare melodies, savage scherzos, marches that turn grotesque, passacaglias, quotations. Modal scales with lowered degrees give his minor its special bitterness.
+
+@ key=C nobar tempo=60
+D4h Eb4h C4h Bn3h
+^ D–S–C–H, his initials in German spelling (D. Sch.), used as a signature.
+
+L Symphony No. 5 | 1937 | is the ending triumph or forced rejoicing?
+L String Quartet No. 8 | 1960 | DSCH, quotations, knocks at the door
+L Symphony No. 10 | 1953 | a violent scherzo; DSCH victorious
+L Cello Concerto No. 1 | 1959 | written for Rostropovich
+L *Lady Macbeth of Mtsensk* | 1934 | the passacaglia after the murder
+
+? “Muddle Instead of Music” attacked…
++ *Lady Macbeth of Mtsensk*
+- the Fifth Symphony
+- the Eighth Quartet
+- *The Rite of Spring*
+? The motive D–E♭–C–B stands for…
++ his own initials
+- Stalin
+- Leningrad
+- the word “death”
+? The book *Testimony* is…
++ of disputed authenticity
+- an official Soviet biography
+- a set of his letters
+- a harmony text
+
+% Listen to the end of the Fifth Symphony at two different tempi. Discuss how interpretation affects meaning.
+
+# c-webern
+
+## Life
+
+**Anton Webern** (3 December 1883 – 15 September 1945) took a doctorate in musicology in Vienna with an edition of Isaac’s *Choralis Constantinus*, and studied with Schoenberg from 1904. He loved the Alps and their flowers. He made his living by conducting, with special devotion to a **workers’ chorus**. When the Nazis took Austria his music was banned as “degenerate” and he read proofs for his publisher. He lost his son in the war. His own attitude was painfully contradictory: he helped Jewish friends, yet for a while believed in Hitler’s Germany. After the end of the war, having stepped outside his son-in-law’s house in Mittersill to smoke a cigar, he was shot by mistake by an American soldier.
+
+## The music
+
+Thirty-one works with opus numbers, together only about **three and a half hours** of music. The Bagatelles Op. 9 last about four minutes in all. “A novel in a single gesture,” wrote Schoenberg.
+
+- Every note counts; silence is part of the music.
+- ***Klangfarbenmelodie***: a line passed from instrument to instrument.
+- Wide leaps of sevenths and ninths.
+- After 1924, strict twelve-tone canons and symmetrical rows. The Symphony Op. 21 is a mirror.
+
+The young composers of Darmstadt after 1950 took him, and not Schoenberg, as their starting point.
+
+@ key=C nobar tempo=60
+B4q Bb4q D5q Eb5q G4q F#4q G#4q E4q F4q C5q C#5q A4q
+^ The row of the Concerto Op. 24: four groups of three notes, all of the same type (in one octave).
+
+## A closer listen
+
+Try the fourth of the *Six Pieces*, Op. 6, a funeral march composed in memory of his mother. It starts below the threshold of clear pitch, with bass drum, tam-tam and low bells. Short sighs of the winds appear and vanish. Over several minutes, long for Webern, it swells, until brass and percussion alone drive to a deafening end that is suddenly cut off.
+
+L Six Pieces for Orchestra, Op. 6 | 1909 | a funeral march of percussion
+L Six Bagatelles, Op. 9 | 1913 | the smallest dramas
+L Symphony, Op. 21 | 1928 | double canon and palindrome
+L Bach, *Ricercar a 6*, arranged | 1935 | the theme divided among colours
+
+? Webern’s complete works with opus number last about…
++ three to four hours
+- one hour
+- fifteen hours
+- a day
+? Who took him as their model after 1950?
++ The Darmstadt composers
+- Les Six
+- The Mighty Five
+- The minimalists
+
+% Notate the instrument for each note in the Bach arrangement’s subject. What does the scoring analyse?
+
+# c-berg
+
+## Life
+
+**Alban Berg** (9 February 1885 – 24 December 1935) came from a prosperous Viennese family, lost his father at fifteen, fathered a child at seventeen, and tried to kill himself after failing an exam. He had written dozens of songs, but had little training, when he became Schoenberg’s pupil in 1904. In May 1914 he saw Büchner’s play *Woyzeck* and decided at once to set it. War service showed him the humiliation it describes. ***Wozzeck***, first given in Berlin in 1925 after a vast number of rehearsals, made him internationally known.
+
+He was charming and secretive. The *Lyric Suite* hides a programme about his love for a married woman, **Hanna Fuchs**, with her initials and his woven into the notes, which came to light only in the 1970s. He interrupted ***Lulu*** for the **Violin Concerto**, dedicated “to the memory of an angel”, Manon Gropius, dead at eighteen. He died of blood poisoning on Christmas Eve that year, before finishing the opera’s third act.
+
+## The music
+
+Of the three Viennese he is the most openly emotional. His twelve-tone rows contain triads, so the memory of tonality shines through. *Wozzeck* uses strict **forms in each scene**: suite, passacaglia, sonata, inventions on a note, a rhythm, a chord. He did not want the audience to notice. In the Concerto, the last four notes of the row begin **Bach’s chorale** *Es ist genug*.
+
+@ key=G mode=minor nobar tempo=92
+G3q Bb3q D4q F#4q A4q C5q E5q G#5q B5q C#6q D#6q F6q
+^ The row of the Violin Concerto: linked triads, then whole tones.
+
+## A closer listen
+
+After Marie’s murder the whole orchestra plays one note, B, in two huge crescendos, the simplest sound in the opera and the most terrible.
+
+L *Wozzeck* | 1925 | Act III: the crescendo on B, the D-minor interlude, the children
+L Violin Concerto | 1935 | Bach’s chorale in the clarinets
+L *Lyric Suite* | 1926 | a love story in six movements
+L Piano Sonata, Op. 1 | 1908 | a single intense arch
+
+? Each scene of *Wozzeck* is built as…
++ a strict instrumental form
+- a folk song
+- a da capo aria
+- a free improvisation
+? The Violin Concerto quotes…
++ a Bach chorale
+- the “Ode to Joy”
+- “Dies irae”
+- a Beethoven sonata
+
+% Study the invention on the note B in *Wozzeck*, Act III. Where is the note, and what does it do to the listener?
+
+# c-prokofiev
+
+## Life
+
+**Sergei Prokofiev** (April 1891 – 5 March 1953), an only child from a Ukrainian estate where his father was manager, wrote an opera at nine and entered the St Petersburg Conservatory at thirteen. There he won prizes and shocked professors. He left Russia in 1918, travelled as a pianist through America, and lived in Paris in the shadow of Stravinsky. Success and homesickness led him to settle in **Moscow** with his family in 1936, as the terror was beginning.
+
+He wrote masterpieces for his new public, and also cantatas for Stalin. His first wife, **Lina**, was arrested in 1948 and spent eight years in camps. In the same year his music was condemned. He died on the **same day as Stalin**, so that there were no flowers to be had for his funeral.
+
+## The music
+
+He listed the lines in his own work: classical, modern, motoric (“toccata”), lyrical, and sometimes grotesque. A tune in plain C major swerves within a bar to a remote key and drops back as if nothing had occurred. Ballets (*Romeo and Juliet*, *Cinderella*), operas (*The Love for Three Oranges*, *War and Peace*), nine piano sonatas, five piano concertos, seven symphonies, and film music for Eisenstein.
+
+## A closer listen
+
+“Dance of the Knights” shows the method. The bass stamps in heavy, even steps, the violins climb a jagged minor arpeggio in dotted rhythm, and tuba and horns add weight. This is the pride of two families, made into sound. In the middle the texture thins to a flute melody with gliding strings, as Juliet dances with Paris, correct and cold. When the march returns a tenor saxophone takes the tune. The contrast says all there is to know about her position.
+
+L *Romeo and Juliet* | 1935–36 | “Dance of the Knights”
+L Symphony No. 1 “Classical” | 1917 | Haydn with a raised eyebrow
+L *Peter and the Wolf* | 1936 | instruments as characters
+L Piano Sonata No. 7 | 1942 | a finale in seven-eight
+L *Alexander Nevsky* | 1938 | the Battle on the Ice
+
+? Prokofiev returned to the USSR for good in…
++ 1936
+- 1918
+- 1945
+- 1953
+? What is ironic about the date of his death?
++ It was the same day as Stalin’s
+- It was his birthday
+- It was the premiere of *Peter and the Wolf*
+- It was the end of the war
+
+% Find three “wrong-note” swerves in the “Classical” Symphony and explain each by key and voice leading.
+
+# c-britten
+
+## Life
+
+**Benjamin Britten** (22 November 1913 – 4 December 1976) was born in Lowestoft on England’s east coast, on St Cecilia’s Day. **Frank Bridge** taught him from the age of thirteen. He worked on documentary films with the poet Auden. In 1939, as a **pacifist**, he sailed to America with the tenor **Peter Pears**, who became his partner in life and art for nearly forty years. Reading an article on the poet Crabbe made him long for Suffolk, and he returned in 1942.
+
+***Peter Grimes*** (1945) brought English opera back to the world stage. He founded the **Aldeburgh Festival** in 1948. He wrote for friends: Pears, Rostropovich, Fischer-Dieskau, Janet Baker. The *War Requiem* (1962), for the new cathedral of Coventry, sets Wilfred Owen’s poems within the Latin Mass; soloists from Britain, Germany and Russia were chosen as an act of reconciliation, though the Soviet government at first refused to let Vishnevskaya take part. He was the first composer to be made a life peer, months before his death.
+
+## The music
+
+He sets **English** with a freedom learned from Purcell. A few notes in new light suffice; triads are used in unfamiliar ways. His subjects return to the outsider, and to innocence destroyed. He believed composers should be **useful**, and wrote much for children and amateurs.
+
+## A closer listen
+
+In the first *Sea Interlude*, “Dawn”, three layers alternate: high violins and flutes in a thin, cold line, a ripple from harp, clarinets and violas, and slow, swelling brass chords from below. They hardly mix. Light, water and the deep are present before anyone sings, and each belongs to a different harmony. The sea stays indifferent to the people whose fate it decides.
+
+L *Peter Grimes* | 1945 | the *Sea Interludes*; the mad scene with foghorn
+L *War Requiem* | 1962 | the tritone C–F♯; “Let us sleep now”
+L *Serenade* for tenor, horn and strings | 1943 | natural harmonics; “Dirge”
+L *The Young Person’s Guide to the Orchestra* | 1946 | Purcell’s theme, then fugue
+L *A Ceremony of Carols* | 1942 | boys’ voices and harp
+
+? The *War Requiem* combines the Latin Mass with poems by…
++ Wilfred Owen
+- W. H. Auden
+- Crabbe
+- Blake
+? For which singer did Britten write most of his tenor roles?
++ Peter Pears
+- Fischer-Dieskau
+- Caruso
+- Domingo
+
+% Show how the interval C–F♯ works through the *War Requiem*.
+
+# c-sibelius
+
+## Life
+
+**Jean Sibelius** (8 December 1865 – 20 September 1957) was born into a Swedish-speaking family in Hämeenlinna, Finland, then ruled by Russia. He hoped to become a violinist. The Finnish epic ***Kalevala*** and his marriage to **Aino Järnefelt** drew him to Finnish culture; *Kullervo* (1892) and *Finlandia* (1899) made him a national figure, and the state gave him a pension at thirty-two. He drank, ran into debts, and moved to a house in the woods, **Ainola**, in 1904. After *Tapiola* (1926) he published almost nothing for thirty years. An Eighth Symphony existed, at least in part, and he burned it in the 1940s.
+
+## The music
+
+Seven symphonies, tone poems, the Violin Concerto. His symphonies seem to grow in reverse: **fragments** gather gradually into a theme. Processes overlap, tempo changes unnoticeably, and pedal notes and murmuring strings hold wide spaces. The Seventh compresses a whole symphony into a single movement of about twenty minutes. Some critics around 1940 thought him the answer to modernism, others (Adorno) its enemy; since the 1970s composers of slow, gradual music have learned from him.
+
+@ key=E♭ meter=3/4 tempo=84
+Eb4h. | Bb4h. | Eb4h. | G4h. | Eb4h. | Bb4h.
+^ The swinging horns of the Fifth Symphony’s finale (rhythm simplified), inspired by the sight of sixteen swans.
+
+## A closer listen
+
+In the finale of the Fifth, rushing strings set out first. Then the horns begin to swing in broad, even steps while woodwinds and cellos sing another melody above, at a different speed. After a long quiet middle the swan theme returns with sharp dissonances against it, and they are resolved only just before six chords, separated by silence, close the work.
+
+L Symphony No. 5 | 1919 version | the swan theme; six separated final chords
+L Violin Concerto | 1905 version | a cold, glittering start
+L Symphony No. 7 | 1924 | one movement, one trombone theme
+L *Tapiola* | 1926 | the forest god in nearly one theme
+L *Finlandia* | 1899 | protest and hymn
+
+? How do Sibelius’s symphonic themes often arise?
++ From fragments that gradually join
+- From complete folk songs
+- From twelve-tone rows
+- From chorales by Luther
+? What happened to his Eighth Symphony?
++ He destroyed it
+- It was lost at sea
+- It was finished by a pupil
+- It is unperformed in a library
+
+% Describe the change of tempo in the first movement of the Fifth Symphony. Can you say exactly where it occurs?
+
+# c-ives
+
+## Life
+
+**Charles Ives** (20 October 1874 – 19 May 1954) learned music from his father, **George**, a bandmaster in Danbury, Connecticut, who had him sing a tune in one key while the accompaniment was in another. At Yale he studied with Horatio Parker and wrote organ and choral works. Reasoning that a man should not let his family “starve on his dissonances”, he went into **insurance**, and with a partner built one of the largest agencies in the country. He composed at night and at weekends.
+
+A serious illness in 1918 and other troubles ended his composing by the mid-1920s. He printed the *Concord* Sonata and *114 Songs* at his own expense and sent them free to anyone. Recognition was slow. The pianist **Kirkpatrick** played the *Concord* complete in 1939; the Third Symphony received the **Pulitzer Prize** in 1947, some forty years after it was composed. “Prizes are for boys,” he said, and gave the money away. Scholars debate how much he later added to his scores, and therefore how early his innovations are.
+
+## The music
+
+Hymns, marches, ragtime and parlour songs meet polytonality, clusters, quarter tones and independent tempos. The mixture is not a joke: it is how memory works, and how a town sounds on a holiday. Behind it stands the Transcendentalism of Emerson and Thoreau.
+
+## A closer listen
+
+Listen to *The Unanswered Question* in layers. The strings play slow, soft, pure chords from beginning to end and take no notice of anything. The trumpet poses the same five-note question seven times. The four flutes attempt answers, each quicker, louder and more dissonant, and at last mock the question and give up. The last question meets with silence.
+
+L *The Unanswered Question* | 1908 | strings, trumpet and winds in separate worlds
+L *Three Places in New England* | c. 1912–21 | two bands meeting in “Putnam’s Camp”
+L Piano Sonata No. 2 “Concord” | c. 1915 | Beethoven’s Fifth transformed; “The Alcotts”
+L Symphony No. 4 | c. 1910–25 | needing extra conductors
+L “General William Booth Enters into Heaven” | 1914 | a drum on the piano
+
+? What was Ives’s main profession?
++ Insurance
+- Law
+- Conducting
+- Medicine
+? In *The Unanswered Question*, the trumpet…
++ repeats a question that the strings ignore
+- plays a march
+- leads a fugue
+- imitates birds
+
+% Identify the borrowed tunes in one movement and discuss what each brings with it.
+
+# c-copland
+
+## Life
+
+**Aaron Copland** (14 November 1900 – 2 December 1990) grew up above his Jewish immigrant parents’ store in Brooklyn. In Paris (1921–24) he was one of the first of many American students of **Nadia Boulanger**. On his return he worked on behalf of American music as organiser, writer and teacher. His early style used jazz and hard dissonance (*Piano Variations*, 1930). In the Depression, feeling that composers were losing touch with the public, he deliberately simplified.
+
+*El Salón México*, *Billy the Kid*, *Rodeo* and ***Appalachian Spring*** (1944, for **Martha Graham**) defined the sound of the open landscape, invented by a gay, left-wing New Yorker from a family of Lithuanian Jews. In 1953 he was questioned by McCarthy’s Senate committee, and *Lincoln Portrait* was dropped from an inaugural concert. In the 1960s he used twelve-tone rows. Later he mostly conducted.
+
+## The music
+
+Wide spacing, bare fourths and fifths, clean colours, few notes. Folk tunes are fragmented and re-spaced. Rhythm is irregular and springy.
+
+@ key=A♭ meter=2/4 tempo=72
+Eb4e Eb4e | Ab4q Ab4e Bb4e | C5e Ab4e C5e Db5e | Eb5q Eb5e Db5e | C5q
+^ “Simple Gifts”, the Shaker song used in *Appalachian Spring*.
+
+## A closer listen
+
+*Appalachian Spring* begins with single notes that stay sounding: the tones of an A-major triad, then those of E major laid on top. Nothing is dissonant in the ordinary sense, and yet the two chords together open a space neither has alone. Follow how rarely the texture thickens. When the Shaker tune arrives late in the ballet, a clarinet plays it plainly, and five variations change its speed, register and spacing more than its notes. The last is broad and full; then the piece dies away in the stillness of the opening. The ballet was first scored for just thirteen players, because the pit at the Library of Congress was so small, and that version shows the clarity of the writing best.
+
+L *Appalachian Spring* | 1944 | the opening triads laid over each other
+L *Fanfare for the Common Man* | 1942 | brass, drums and space
+L *Piano Variations* | 1930 | four notes, uncompromising
+L Clarinet Concerto | 1948 | for Benny Goodman
+
+? Copland studied in Paris with…
++ Nadia Boulanger
+- Ravel
+- Satie
+- Messiaen
+? *Appalachian Spring* was written for the dancer…
++ Martha Graham
+- Isadora Duncan
+- Nijinsky
+- Agnes de Mille
+
+% How can a sound be “American”? Analyse the spacing and rhythm of one page and discuss who decided its meaning.
+
+# c-janacek
+
+## Life
+
+**Leoš Janáček** (3 July 1854 – 12 August 1928) was a Moravian teacher’s son who spent most of his life in **Brno** as an organist, choirmaster and founder of an organ school. He collected folk songs and noted down the **melody of everyday speech** in thousands of fragments: a shopkeeper’s greeting, a quarrel, and even his dying daughter’s last sighs. ***Jenůfa*** was performed in Brno in 1904. Prague rejected it for twelve years; when it was finally given there in 1916 he was sixty-one, and famous at last.
+
+In 1917 he met **Kamila Stösslová**, who was married and thirty-seven years younger. She hardly returned his passion, but over 700 letters to her accompanied an astonishing late flowering: four great operas, two quartets, the *Sinfonietta* and the *Glagolitic Mass*, all after sixty-five.
+
+## The music
+
+Short motives are repeated obsessively, cut off and put against others. Harmony shifts without transition. The scoring favours extremes, high violins above low trombones with little between. In opera the vocal line follows Czech speech and avoids arias. He shows compassion for people at the edge: “In every creature a spark of God” stands on the score of *From the House of the Dead*.
+
+## A closer listen
+
+In the *Sinfonietta* the first movement belongs to brass and timpani alone: nine trumpets, two bass trumpets, two tubas. A short figure in fifths is repeated, displaced, speeded up, and never developed in the Classical sense. The four middle movements depict places in Brno, his town in the first years of independence. At the end the fanfare returns with the whole orchestra trilling round it. You can hear how he composes: a cell is stated, insisted on, and then without transition replaced by the next.
+
+L *Jenůfa* | 1904 | Act II, the Kostelnička’s fear
+L *The Cunning Little Vixen* | 1924 | nature’s renewal in the last scene
+L String Quartet No. 2 “Intimate Letters” | 1928 | his love story
+L *Sinfonietta* | 1926 | twelve trumpets
+L *Glagolitic Mass* | 1926 | Old Slavonic text, a wild organ solo
+
+? Janáček’s vocal style derives from…
++ the melody of spoken Czech
+- bel canto
+- plainchant
+- Wagnerian Stabreim
+? When did he write most of his masterpieces?
++ After the age of sixty
+- Before thirty
+- As a student
+- In exile
+
+% Record three spoken phrases, notate their pitch and rhythm, and compose ten bars from them.
+
+# c-rachmaninoff
+
+## Life
+
+**Sergei Rachmaninoff** (1 April 1873 – 28 March 1943) came from an aristocratic Russian family that lost its estates. He graduated from the Moscow Conservatory with a gold medal and an opera, *Aleko*. The First Symphony failed disastrously in 1897, under a conductor who may have been drunk. For three years he could hardly compose. Treatment by the physician **Nikolai Dahl**, using hypnosis and conversation, helped, and the **Second Piano Concerto** (1901) is dedicated to him.
+
+He left Russia in December 1917 with his family and a few scores. To earn a living he became, at forty-five, a **touring pianist**, one of the greatest ever recorded; his hands could span a thirteenth. In twenty-five years of exile he finished only six major works. “By losing my country,” he said, “I lost myself also.”
+
+## The music
+
+Long, stepwise melodies turn around one note, like Russian chant and bells. Inner voices are rich, bass notes deep, climaxes carefully placed (“the point”, he called it). The **Dies irae** haunts work after work. Critics called him old-fashioned; audiences never agreed.
+
+## A closer listen
+
+At the start of the Second Concerto the pianist plays eight chords, each answered by a deep F, growing from *pianissimo* to a great weight. They are like bells approaching. Then the piano dissolves into arpeggios and the strings carry the dark main theme, which moves almost entirely by step within a narrow range. The soloist accompanies. That is typical: the melody belongs to the orchestra or an inner voice, while the piano supplies motion and depth. In the slow movement flute, then clarinet sing over piano triplets whose accents go against the beat, so the melody seems to float free of the bar.
+
+L Piano Concerto No. 2 | 1901 | bell-like chords at the opening
+L *Rhapsody on a Theme of Paganini* | 1934 | Variation 18: the theme inverted
+L *All-Night Vigil* | 1915 | unaccompanied choir with basses to low B♭
+L Symphony No. 2: Adagio | 1907 | a clarinet melody that never seems to breathe
+L *Vocalise* | 1912 | a song without words
+
+? Variation 18 of the *Rhapsody* is based on…
++ the inversion of Paganini’s theme
+- a Russian hymn
+- the “Dies irae”
+- a new theme by Kreisler
+? The Second Concerto is dedicated to…
++ Dr Dahl
+- Tchaikovsky
+- Horowitz
+- his wife
+
+% Trace the “Dies irae” through two works by Rachmaninoff.
+
+# c-satie
+
+## Life
+
+**Erik Satie** (17 May 1866 – 1 July 1925), from Honfleur in Normandy, was called the laziest student at the Conservatoire. He played piano in the cabarets of **Montmartre**, joined and left a mystical Rosicrucian order, and founded a church of which he was the only member. He once bought seven identical velvet suits. In 1898 he moved to the working-class suburb of **Arcueil**, walking the ten kilometres into Paris and back. At thirty-nine he went back to school to study counterpoint, and gained a diploma. The ballet *Parade* (1917), with Cocteau and Picasso, has a typewriter, pistol and siren in the score. After his death friends entered his room, which nobody had seen for twenty-seven years, and found dust, two pianos one on top of the other, and piles of manuscripts.
+
+## The music
+
+The *Gymnopédies* (1888) float seventh chords without function. The *Gnossiennes* have no bar lines and carry instructions like “Open your head”. *Vexations* asks for a page to be repeated 840 times. His “**furniture music**” is not to be listened to. By refusing depth, grandeur and development he opened a door for Les Six, Cage and the minimalists.
+
+@ key=D meter=3/4 tempo=66
+rq F#5q A5q | G5q F#5q C#5q | B4q C#5q D5q | A4h.
+^ *Gymnopédie* No. 1.
+
+## A closer listen
+
+The first *Gymnopédie* sets two chords swinging, G major seventh and D major seventh, a bass note then a soft chord in the middle, bar after bar. The melody enters after four bars, moves in even quarter notes and comes to rest where one does not expect it. Neither chord is clearly the tonic; the music has no wish to go anywhere. Only at the end does a chord of D minor turn the light a little. When Debussy orchestrated two of the pieces in 1897 he helped a friend, and he also showed how near this stillness was to his own.
+
+L *Trois Gymnopédies* | 1888 | stillness
+L *Gnossiennes* | c. 1890 | melody over a rocking bass
+L *Parade* | 1917 | noise as decor
+L *Socrate* | 1918 | Plato in plain, white music
+
+? “Furniture music” was meant…
++ to be part of the surroundings and not attended to
+- for dancing
+- to be played on chairs
+- for the opera house
+? *Parade* was a collaboration with…
++ Cocteau and Picasso
+- Debussy and Ravel
+- Brecht and Weill
+- Mallarmé
+
+% Is *Vexations* a joke, a meditation or a concept? Support your view.
+
+# c-elgar
+
+## Life
+
+**Edward Elgar** (2 June 1857 – 23 February 1934) was the son of a piano tuner and shopkeeper in Worcester. He was Catholic, self-taught and from the lower middle class, three disadvantages in Victorian England. He taught violin, conducted a band at a lunatic asylum, and married **Alice Roberts**, a general’s daughter who believed in him completely. The *Enigma Variations* (1899) made his name at forty-two. ***The Dream of Gerontius*** followed, and the *Pomp and Circumstance* marches, whose words “Land of Hope and Glory” came to embarrass him in the war. The Cello Concerto (1919) is a farewell. After Alice died in 1920 he wrote little. He was an early enthusiast for recording and made a famous disc of his Violin Concerto with the sixteen-year-old **Menuhin**.
+
+## The music
+
+Behind the imperial surface stands a nervous, doubtful personality. Themes reach upward in sevenths and fall back; the tempo is in constant flux; the marking *nobilmente* is his. Orchestral mastery came from playing in orchestras. Each “Enigma” variation portrays a friend, or his friend’s dog. The hidden “larger theme” that he said goes over the whole has never been identified for certain.
+
+## A closer listen
+
+Listen to the opening of the Cello Concerto. The soloist begins alone with four heavy chords, a noble gesture that immediately loses its strength and falls away. The violas then introduce a long, swaying melody without any accompaniment, on one level, as if lost in thought. When the cello takes it up and climbs to the top of its range, the full orchestra answers with the same tune, no longer resigned but despairing. In the finale, close to the end, the slow movement’s melody returns for a moment as a memory, and then the opening chords. Four movements have led back to the first sentence.
+
+L *Enigma Variations* | 1899 | “Nimrod”, for his friend Jaeger
+L Cello Concerto | 1919 | the opening recitative returning at the end
+L *The Dream of Gerontius* | 1900 | a soul’s journey
+L Symphony No. 1 | 1908 | a noble theme disturbed and regained
+
+? “Nimrod” portrays…
++ his friend and editor Jaeger
+- his wife
+- a dog
+- Elgar himself
+? Which social facts made his career harder?
++ He was a self-taught Catholic tradesman’s son
+- He was an aristocrat
+- He was foreign
+- He had studied in Leipzig
+
+% Listen to Elgar’s own recording of a work beside a modern one: tempo, portamento, rubato.
+
+# c-vaughan-williams
+
+## Life
+
+**Ralph Vaughan Williams** (12 October 1872 – 26 August 1958), a clergyman’s son related to Darwin and the Wedgwoods, developed slowly. He studied with Parry and Stanford, briefly with Bruch, and at thirty-five with **Ravel**, who was three years younger. From 1903 he collected over 800 folk songs in the English countryside with his friend **Gustav Holst**’s encouragement, and he edited the *English Hymnal*. He volunteered in 1914, aged forty-one, and served as an ambulance orderly in France. His first wife Adeline was disabled for decades by arthritis. He kept composing until the day he died, his Ninth Symphony having been first heard that spring.
+
+## The music
+
+Nine symphonies, from the choral *Sea Symphony* to the furious dissonance of the Fourth and the bleak pianissimo end of the Sixth. Modal melody, parallel triads, and the string sound of the *Tallis Fantasia*, in which a large orchestra, a small one and a quartet answer each other like the spaces of a cathedral. The pastoral label misses half of him: the *Pastoral Symphony* grew from the battlefields of France and not from English fields.
+
+## A closer listen
+
+In the *Tallis Fantasia* the theme is at first only hinted at by plucked low strings beneath quiet, high chords. Then it is sung in full by violas, second violins and cellos with a shimmer around it. The small orchestra, placed apart, answers like an echo from another part of a cathedral. A solo viola begins the middle section, free as folk song, and the quartet joins. All three groups gather in a climax before the sound withdraws into the distance. Listen for the major and minor third side by side, a trait of Tudor music that he made his own.
+
+L *Fantasia on a Theme by Thomas Tallis* | 1910 | three string groups
+L *The Lark Ascending* | 1914, orchestrated 1920 | free, pentatonic violin
+L Symphony No. 4 | 1934 | “I don’t know whether I like it, but it’s what I meant”
+L Symphony No. 5 | 1943 | peace in wartime
+L *Songs of Travel* | 1904 | “The Vagabond”
+
+? The *Pastoral Symphony* was inspired by…
++ wartime France
+- the Cotswolds
+- a poem by Keats
+- a cattle market
+? With which French composer did he study?
++ Ravel
+- Debussy
+- Fauré
+- Dukas
+
+% Compare Tallis’s hymn tune with its treatment in the *Fantasia*.
+
+# c-hindemith
+
+## Life
+
+**Paul Hindemith** (16 November 1895 – 28 December 1963) was leader of the Frankfurt Opera orchestra at twenty, and then a violist of international rank. In the 1920s he was an *enfant terrible*, with scandalous one-act operas and jazz. He turned to clear, well-made music and to **Gebrauchsmusik**, music for use by amateurs, schools and film. Under the Nazis his work was attacked; **Furtwängler** defended him in a newspaper in 1934 and had to resign his posts. The opera *Mathis der Maler*, about a painter who must choose between art and politics, was banned in Germany and staged in Zurich in 1938. He emigrated, and taught at **Yale** from 1940 to 1953.
+
+## The music
+
+He wrote a sonata for nearly every orchestral instrument; many players know him through those. *The Craft of Musical Composition* (1937) ranks intervals and chords by tension. His harmony uses fourths and fifths and often resolves to a radiant major triad. Counterpoint and Baroque motor rhythm drive the *Kammermusik* series. *Ludus Tonalis* is a modern *Well-Tempered Clavier* with fugues and interludes.
+
+## A closer listen
+
+“Angelic Concert”, the first movement of the *Mathis* Symphony, takes its image from the altarpiece of Isenheim. Three trombones softly intone an old song, “Three angels were singing”, beneath shining strings in G. A quick movement in sonata form follows. In the development two of its themes are combined in counterpoint, and then the angels’ song returns over them in a different metre, so that three beats of one fit against two of the other. The last movement portrays St Anthony tormented by demons, and closes with a brass Alleluia. The means are old, and the sound could be from no other time but his.
+
+L Symphony *Mathis der Maler* | 1934 | “Angelic Concert”
+L *Symphonic Metamorphosis* | 1943 | jazzy scherzo on a Weber theme
+L Viola Sonata Op. 11 No. 4 | 1919 | lyrical and free
+L *Trauermusik* | 1936 | written in a day for George V
+
+? Gebrauchsmusik means…
++ music for practical use
+- background noise
+- music for machines
+- film scores only
+? *Mathis der Maler* deals with…
++ an artist’s responsibility in political conflict
+- a sea voyage
+- a love triangle in Rome
+- the invention of printing
+
+% Play or study one of the sonatas and analyse its tonal centres.
+
+# c-villa-lobos
+
+## Life
+
+**Heitor Villa-Lobos** (5 March 1887 – 17 November 1959) was born in Rio de Janeiro. His father taught him cello on an adapted viola and made him name the pitch of every sound, down to a squeaking tram. He preferred the company of the ***chorões***, street musicians, and played guitar with them. He told marvellous stories of journeys in the Amazon and cannibals; few can be verified. In 1922 he took part in São Paulo’s **Week of Modern Art**, and in the 1920s he impressed Paris, supported by Arthur Rubinstein. From 1930, under Vargas’s regime, he directed national music education, and gathered choirs of tens of thousands of schoolchildren in stadiums.
+
+## The music
+
+Perhaps **two thousand works**, uneven, inexhaustible. The fourteen ***Chôros*** expand street music from solo guitar to huge orchestra and choir. In the nine ***Bachianas brasileiras*** he joined Bach, whom he considered a universal folklore, with Brazilian song. No. 5 is for soprano and eight cellos. He gave the **guitar** five Preludes and twelve Studies, which every player learns.
+
+## A closer listen
+
+In the “Aria” of *Bachianas* No. 5 the soprano sings only on “ah”, in long arches, doubled by one cello, while the others pluck a bass and inner parts in even notes, like a large guitar or a Bach continuo. The bars change length between five, four, three and six beats, so the line seems improvised. In the middle a poem about the evening moon is declaimed on repeated notes. Then the first melody comes back **hummed**, with closed mouth, softer and nearer. The last note, a high A, is meant to disappear.
+
+L *Bachianas brasileiras* No. 5 | 1938, 1945 | a wordless vocal line over plucked cellos
+L *Chôros* No. 10 | 1926 | forest, chant and city
+L Prelude No. 1 for guitar | 1940 | a cello-like tune on the low strings
+L *Bachianas brasileiras* No. 2: “The Little Train” | 1930 | a locomotive for orchestra
+
+? The *Bachianas brasileiras* unite Bach with…
++ Brazilian music
+- jazz
+- serialism
+- gamelan
+? *Chôros* takes its name from…
++ a style of Rio street music
+- the Greek chorus
+- a river
+- a dance hall
+
+% Study the “Aria” of *Bachianas* No. 5: which features are Baroque and which Brazilian?
+
+# c-boulanger-lili
+
+## Life
+
+**Lili Boulanger** (21 August 1893 – 15 March 1918) grew up in a Parisian musical family; Fauré discovered that she had perfect pitch when she was two. Pneumonia in infancy left her with a damaged immune system and what is now thought to have been Crohn’s disease, and she was ill all her life. At nineteen, in 1913, she became the **first woman to win the Prix de Rome** for composition, with the cantata *Faust et Hélène*. War cut short her stay at the Villa Medici. With her elder sister **Nadia** she organised help for musicians at the front. In her last weeks she dictated her *Pie Jesu* from bed. She died at twenty-four.
+
+Nadia Boulanger gave up composing, became the most influential composition teacher of the century, and promoted her sister’s music all her life.
+
+## The music
+
+The psalm settings for choir and orchestra are far larger in spirit than her frail health suggests. *Du fond de l’abîme* (Psalm 130) rises from low organ, tuba and drums to vast cries. Her harmony grows from Debussy and Fauré, with modes, ninths, parallel chords and persistent ostinatos. The song cycle *Clairières dans le ciel* has thirteen songs, a number she took as hers, since her name has thirteen letters.
+
+## A closer listen
+
+*Du fond de l’abîme* opens in the lowest register: organ pedal, tuba, cellos and drum. A short figure of rising and falling half steps seeks a way upward. When the choir enters it does not sing words at once but gives voice to the depths. Cries to God break through at irregular distances, and then the music sinks again. In the middle a contralto speaks for a single person. The ending offers no triumph, only a calm in which the hope is still a question.
+
+L *Du fond de l’abîme* | 1917 | from darkness, a contralto solo
+L *Faust et Hélène* | 1913 | dream music and prophecy
+L *Vieille prière bouddhique* | 1917 | a prayer for all beings
+L *D’un matin de printemps* | 1917–18 | brightness in five minutes
+L *Pie Jesu* | 1918 | soprano, quartet, harp and organ
+
+? In 1913 Lili Boulanger became the first woman to…
++ win the Prix de Rome in composition
+- conduct at the Opéra
+- teach at the Conservatoire
+- publish a symphony
+? Who preserved and promoted her music?
++ Her sister Nadia
+- Ravel
+- Stravinsky
+- Her husband
+
+% Compare *Du fond de l’abîme* with a psalm setting by Stravinsky or Fauré.
+
+# c-price
+
+## Life
+
+**Florence Price** (9 April 1887 – 3 June 1953) was born Florence Smith in Little Rock, Arkansas. Her father was a dentist; her mother, a teacher, was her first music instructor. She entered the **New England Conservatory** at about sixteen, sometimes registered as Mexican to avoid prejudice, and studied with Chadwick. She taught in the South, married a lawyer, and in 1927, after a lynching in Little Rock, the family joined the Great Migration to **Chicago**.
+
+She divorced, raised two daughters, played organ for silent films and wrote radio jingles under another name. In 1932 her **Symphony in E minor** won a national prize. On 15 June 1933 the **Chicago Symphony Orchestra** performed it, the first work of a Black woman played by a major American orchestra. In 1943 she wrote to the conductor Koussevitzky: “I have two handicaps: those of sex and race.” He never programmed her. In 2009 a couple renovating an abandoned house in St Anne, Illinois, found boxes of her manuscripts, two violin concertos and a symphony among them.
+
+## The music
+
+Four symphonies (one lost), concertos, chamber music, songs and spirituals. In place of a scherzo she writes a **juba**, the body-percussion dance of enslaved people. She combines late-Romantic orchestration with pentatonic melody, call and response, and hymn textures. **Marian Anderson** closed her concert at the Lincoln Memorial in 1939 with Price’s setting of *My Soul’s Been Anchored in de Lord*.
+
+L Symphony No. 1 in E minor | 1932 | brass hymn; Juba Dance
+L Symphony No. 3 in C minor | 1940 | a more modern harmony
+L Piano Concerto in One Movement | 1934 | three linked sections ending in a juba
+L Violin Concerto No. 2 | 1952 | found in the house in St Anne
+L “Songs to the Dark Virgin” | 1941 | on a poem by Langston Hughes
+
+? Which orchestra premiered Price’s First Symphony?
++ The Chicago Symphony
+- The New York Philharmonic
+- The Boston Symphony
+- The Philadelphia Orchestra
+? What does she use in place of a traditional scherzo?
++ A juba dance
+- A waltz
+- A minuet
+- A polka
+? What was found in 2009?
++ A large number of her lost manuscripts
+- Her diary in Paris
+- A recording of her playing
+- A film
+
+% How do archives and publishing shape the canon? Use the story of Price’s manuscripts.

@@ -33,7 +33,7 @@ import written from './exercises/written.js';
 import counterpoint from './exercises/counterpoint.js';
 import themes from './exercises/themes.js';
 import { CHAPTERS, COURSES, courseById } from './courses.js';
-import { catalogue, coursePage, chapterPage, examPage, degreePage } from './course-pages.js';
+import { catalogue, composersPage, coursePage, chapterPage, examPage, degreePage } from './course-pages.js';
 import { LEVELS, levelOf } from './levels.js';
 import { todayCard, todayBar } from './today.js';
 
@@ -252,7 +252,8 @@ function renderSettings() {
 }
 
 function renderLessonPage(id) {
-  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); backBtn.hidden = false; app.append(catalogue('Music History')); return; }
+  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); backBtn.hidden = false; app.append(catalogue('Music History'), catalogue('Composers'), h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'All composers on one page ›'))); return; }
+  if (id === 'composers') { backBtn.hidden = false; composersPage(app, titleBlock); return; }
   if (id === 'curriculum') { backBtn.hidden = false; degreePage(app, titleBlock, byId); return; }
   if (CHAPTERS[id]) {
     backBtn.hidden = false;
@@ -283,6 +284,7 @@ function renderLessonIndex() {
   pageno.textContent = 'L';
   app.append(titleBlock('', 'Courses & Lessons', 'reading for the whole degree, with examples to hear'));
   app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — four years, term by term ›')));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'Composers — lives and works, by period ›')));
   app.append(h('div', { class: 'contents-h' }, 'Courses'), catalogue());
   app.append(h('div', { class: 'contents-h', style: { marginTop: '34px' } }, 'Lessons for the studies'));
   let n = 0;

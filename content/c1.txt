@@ -1,0 +1,435 @@
+# c-josquin
+
+## Life
+
+Little is certain about the early life of **Josquin des Prez**. He was born around 1450–55, probably near Saint-Quentin or in the region of Condé-sur-l’Escaut, on what is now the border of France and Belgium. His family name was Lebloitte. In the 1470s he sang in the chapel of René of Anjou at Aix, and by the 1480s he was in the service of Cardinal **Ascanio Sforza** of Milan. From 1489 to the mid-1490s he sang in the **papal chapel** in Rome, where a name scratched into the wall of the choir loft of the Sistine Chapel may be his own.
+
+In 1503 he became chapel master to Duke **Ercole d’Este** in Ferrara at a very high salary. A recruiting agent had advised hiring Heinrich Isaac instead: Isaac was easier to work with and composed when asked, whereas Josquin “composes when he wants to, and not when one wants him to”, and demanded more money. The duke chose Josquin. When plague came to the city he left, and from 1504 until his death on 27 August 1521 he was provost of the church of Notre-Dame at Condé.
+
+## The music
+
+About eighteen Masses, more than fifty motets and some seventy secular songs are commonly attributed to him, though the number keeps falling as scholars test old attributions. His fame was so great that printers put his name on other men’s music. A wit observed that Josquin wrote more after his death than while alive.
+
+| Genre | Example | What is new |
+| Motet | *Ave Maria … virgo serena* | each phrase of text gets its own point of imitation |
+| Mass on a paraphrased chant | *Missa Pange lingua* | the melody saturates all four voices |
+| Mass on a soggetto cavato | *Missa Hercules Dux Ferrarie* | theme drawn from the vowels of the duke’s name |
+| Psalm motet | *Miserere mei, Deus* | a refrain on two notes frames a personal plea |
+| Chanson | *Mille regretz* | grief through plain, falling lines |
+
+The vowels of *Hercules Dux Ferrarie* give e, u, e, u, e, a, i, e, and so *re ut re ut re fa mi re*:
+
+@ key=C nobar tempo=90
+D4h C4h D4h C4h D4h F4h E4h D4h
+^ The subject of the *Missa Hercules Dux Ferrarie*, a compliment set to music.
+
+## Style
+
+- **Pervasive imitation**: all voices share the material and matter equally.
+- **Paired voices**: high and low duets answer one another, then join.
+- **Words**: declamation follows the accents of Latin, and texture changes with the sense.
+- **Clarity of form**: cadences articulate each clause, so the ear can follow long spans.
+
+## Reputation
+
+Martin Luther said that other composers must do as the notes want, but Josquin is master of the notes, which do as he wants. **Petrucci** opened his first printed book of Masses devoted to a single composer (1502) with him. Theorists such as Glarean used his works as models. He is among the first composers to be treated as an individual genius, and the first whose reputation print carried across Europe.
+
+L *Ave Maria … virgo serena* | c. 1484 | paired imitation, then plain chords for the final prayer
+L *Missa Pange lingua* | c. 1515 | the hymn’s first phrase entering in every voice of the Kyrie
+L *Miserere mei, Deus* | 1503–04 | the refrain that climbs down and up the scale by step
+L *Mille regretz* | early 16th century | (attribution debated) descending lines and bare cadences
+L *Nymphes des bois* | after 1497 | a lament for Ockeghem with the Requiem chant in the tenor
+
+T soggetto cavato :: a theme derived from the vowels of a name or phrase
+T paired imitation :: two voices answered by another two with the same material
+T paraphrase Mass :: a Mass whose voices elaborate a borrowed chant melody
+
+? Why did an agent recommend Isaac over Josquin to the Duke of Ferrara?
++ Josquin composed only when he wished and cost more
+- Josquin could not sing
+- Isaac was Italian
+- Josquin refused to write Masses
+? The theme of the *Missa Hercules Dux Ferrarie* comes from…
++ the vowels of the duke’s name
+- a popular song
+- a Gregorian hymn
+- a trumpet call
+? Which technique best defines Josquin’s motets?
++ Each phrase of text has its own point of imitation
+- A solo voice over continuo
+- Isorhythm in the tenor
+- Strict twelve-tone order
+
+% Follow *Ave Maria … virgo serena* with a score and translation. Describe the texture chosen for each stanza and why it suits the words.
+
+# c-palestrina
+
+## Life
+
+**Giovanni Pierluigi** took his name from his birthplace, **Palestrina**, a hill town east of Rome, where he was born around 1525. He was a choirboy at Santa Maria Maggiore in Rome, then organist in his home town. When its bishop became Pope **Julius III**, he took the young man to Rome in 1551 to direct the Cappella Giulia at St Peter’s. In 1555 he entered the papal chapel, but a new pope, Paul IV, dismissed him within months because he was married.
+
+He served at St John Lateran and Santa Maria Maggiore, taught at the Jesuit seminary, and in 1571 returned to the Cappella Giulia, where he stayed until his death on 2 February 1594. Epidemics of the 1570s killed two of his sons, his brother and his wife. He thought of becoming a priest and took the first steps, then in 1581 married a wealthy fur merchant’s widow and managed her business with success.
+
+## The music
+
+He left 104 securely attributed **Masses**, more than any other great composer, with some 375 motets, hymns, offertories and madrigals.
+
+The **Missa Papae Marcelli** carries a legend: that the Council of Trent was about to ban polyphony until this work persuaded the cardinals that words could be clear. There is no evidence for the story. The council did discuss intelligibility, however, and the Gloria and Credo of this Mass are strikingly easy to follow, since the six voices often declaim together in changing groups.
+
+## Style
+
+- Lines move chiefly by step. After a leap the melody turns back and fills the space.
+- Dissonance occurs on weak beats in passing, or as a prepared **suspension** on strong ones.
+- The rhythm of each voice is supple while the whole keeps a calm pulse.
+- Voices are spaced for sonority. The full choir is saved for important words.
+
+@ key=C nobar tempo=84
+D4h A4h A4q B4q C5h B4q A4q B4q C5q A4h G4h A4h
+^ A line in the manner of Palestrina: one leap at the start, then steps that balance it (an illustration).
+
+## Reputation
+
+Few composers have been so completely turned into a model. For the Catholic Church he became the ideal of sacred music. **Fux** built his counterpoint textbook on an idealised version of his style in 1725, and Haydn, Mozart and Beethoven learned from it. Remember the difference between the music, which is flexible and sensuous, and the rules drawn from it.
+
+L *Missa Papae Marcelli* | published 1567 | clear chordal declamation in the Gloria
+L *Sicut cervus* | published 1604 | one long arch of imitation on each phrase
+L *Stabat Mater* | c. 1590 | two choirs in plain, solemn chords
+L *Missa brevis* | 1570 | four voices, transparent throughout
+
+? Why was Palestrina dismissed from the papal chapel in 1555?
++ He was married
+- He wrote madrigals
+- He could not read Latin
+- He had insulted Josquin
+? The story that the *Missa Papae Marcelli* saved polyphony is…
++ a legend without evidence
+- documented by the council
+- told in his diary
+- about Lassus
+? Who made an idealised Palestrina style the basis of counterpoint teaching?
++ Fux
+- Rameau
+- Zarlino
+- Glarean
+
+% Compare a page of *Sicut cervus* with the rules of species counterpoint. Find three places that agree and one that is freer.
+
+# c-machaut
+
+## Life
+
+**Guillaume de Machaut** (c. 1300–1377) was born in Champagne, probably near Reims. Around 1323 he became secretary to **John of Luxembourg**, King of Bohemia, a restless warrior whom he followed across Europe as far as Lithuania. John, who had gone blind, died at the battle of Crécy in 1346, tied to his knights’ horses. From 1340 Machaut had a comfortable post as **canon of Reims Cathedral**, and he spent his later years there under noble patrons including Charles of Navarre and Jean, Duke of Berry. He lived through the Black Death and the siege of Reims by the English.
+
+He was equally famous as a **poet**. Chaucer borrowed from him. *Le Voir Dit* (“The True Story”) tells in verse, letters and songs of a love between the ageing poet and a young admirer, and comments on how the songs were made.
+
+## The music
+
+Machaut supervised collected manuscripts of his own works, arranged by genre. No earlier composer had shaped his own legacy like this.
+
+- **Motets** (23): mostly isorhythmic, with different texts sung at once.
+- ***Messe de Nostre Dame***: the earliest known complete setting of the Mass Ordinary by one composer.
+- **Songs**: 42 ballades, 22 rondeaux and 33 virelais, with 19 lais.
+
+In the Mass the Kyrie, Sanctus, Agnus and Ite are isorhythmic, built on chants in the tenor. The Gloria and Credo move in blocks of chords, which are broken by startling long notes on “Jesu Christe”. The rondeau ***Ma fin est mon commencement*** (“My end is my beginning”) does what it says: one voice is another sung backwards.
+
+## Style
+
+Listen for the **double leading-tone cadence**, in which two voices rise by half step to a bare fifth and octave; for restless syncopation and **hocket**; and in the songs for long, ornamented melodies over slower lower parts.
+
+@ key=C nobar tempo=56
+[E4G#4C#5]h [D4A4D5]w
+^ The double leading-tone cadence, the sound of the fourteenth century.
+
+L *Messe de Nostre Dame* | c. 1360s | isorhythm in the Kyrie, chordal Gloria
+L *Douce dame jolie* | mid-14th century | a virelai with a dancing single line
+L *Ma fin est mon commencement* | mid-14th century | a musical palindrome
+L *Rose, liz, printemps, verdure* | mid-14th century | four-voice rondeau with rich syncopation
+
+? What makes the *Messe de Nostre Dame* historically important?
++ It is the earliest known complete Ordinary by a single composer
+- It was the first printed music
+- It is the first Mass in French
+- It introduced continuo
+? Besides composing, Machaut was celebrated as…
++ a poet
+- a painter
+- an organ builder
+- an architect
+? In *Ma fin est mon commencement*…
++ one part is another read backwards
+- all voices sing in unison
+- the text is in Latin
+- the tenor is improvised
+
+% Read a translation of one Machaut ballade and map its music (a a b and refrain) against its stanza.
+
+# c-hildegard
+
+## Life
+
+**Hildegard of Bingen** (1098–1179) was the tenth child of a noble family in Rhineland Germany. As a girl she was given to religious life with the recluse Jutta of Sponheim at the monastery of **Disibodenberg**, and in 1136 she became leader of the community of women there. From childhood she had experienced visions. In 1141, she wrote, a fiery light filled her mind and she was commanded to write down what she saw. The result was ***Scivias***, whose authority the Pope endorsed.
+
+Around 1150, against the wishes of the abbot, she moved her nuns to a new foundation at **Rupertsberg** near Bingen. She wrote on theology, medicine and natural history, corresponded with emperors and popes, and made preaching tours at a time when women did not preach. In her last year the community was forbidden to sing the Office, because of a dispute over a man buried in their ground. Her letter of protest argues that music recalls the harmony of Paradise, and that those who silence it without good reason risk losing their own place among the angels’ praises. The ban was lifted shortly before her death. She was declared a saint and a Doctor of the Church in 2012.
+
+## The music
+
+Her collection, the ***Symphonia armonie celestium revelationum***, holds some seventy-seven chants: antiphons, responsories, sequences and hymns to her own vivid poems. The ***Ordo virtutum*** (“Play of the Virtues”, c. 1151) is the earliest surviving morality play with music. A Soul is contested by the Virtues, who sing, and by the Devil, who can only shout, since he has no music in him.
+
+## Style
+
+Compared with most chant, her melodies span a very wide range, sometimes two octaves or more. They often begin with a bold **rising fifth** followed by a fourth to the octave, and build long melismas from a small stock of recurring figures.
+
+@ key=C nobar tempo=96
+D4q A4q D5q C5q A4q B4q A4q G4q A4h
+^ The leap of a fifth and then a fourth, typical of her openings (an illustration).
+
+She claimed never to have been taught notation or singing. Historians treat this with care: it also supported her claim that the works came directly from God. Modern recordings since the 1980s have made her the best known of all medieval composers.
+
+L *O viridissima virga* | c. 1150s | images of greenness, a favourite theme of hers
+L *Ordo virtutum* | c. 1151 | sung Virtues against a shouting Devil
+L *Columba aspexit* | c. 1160s | a sequence with varied paired verses
+L *O ecclesia* | c. 1160s | soaring range and ecstatic text
+
+? In the *Ordo virtutum*, how is the Devil set apart?
++ He speaks or shouts and never sings
+- He sings in the lowest voice
+- He sings in German
+- He is silent
+? Which feature is typical of Hildegard’s melodies?
++ Wide range and opening leaps of a fifth
+- Strict syllabic recitation on one note
+- Regular dance metre
+- Three-part harmony
+? Why did she protest to church authorities late in life?
++ Her nuns had been forbidden to sing
+- Her book had been burned
+- She wished to retire
+- She wanted an organ
+
+% Compare one of Hildegard’s antiphons with a standard antiphon for the same feast: range, melisma and text.
+
+# c-dufay
+
+## Life
+
+**Guillaume Du Fay** (c. 1397–1474) was born near Brussels, the illegitimate son of a priest, and trained as a choirboy at **Cambrai Cathedral**. He worked in Italy for the Malatesta family, sang in the papal chapel, and served the court of Savoy. In 1436 he composed ***Nuper rosarum flores*** for the consecration of Florence Cathedral, newly crowned by Brunelleschi’s dome. He also held a law degree and a string of church incomes. He ended a wealthy canon at Cambrai, and in his will asked that his own motet *Ave regina celorum* be sung at his deathbed. It contains a prayer for mercy on “your dying Du Fay”. There was not time to assemble the singers, so it was performed at his funeral instead.
+
+## The music
+
+Du Fay joined three worlds. From **France** he had rhythmic refinement, from **Italy** a feeling for melody, and from **England** the sweet thirds and sixths of Dunstable. His chansons, over eighty of them, are among the loveliest of the century.
+
+His later Masses are built on a **cantus firmus** that runs through every movement and binds the cycle. In the ***Missa Se la face ay pale*** the tenor of his own love song appears at three speeds. His *Missa L’homme armé* uses a popular tune about an armed man, on which composers wrote Masses for more than a century.
+
+@ key=C nobar tempo=66
+[E4G4C5]h [D4F4B4]h [C4E4A4]h [B3D4G4]h [A3C4F4]h [G3B3E4]h
+^ Fauxbourdon: parallel ⁶₃ chords, a sound he used in his hymns.
+
+L *Nuper rosarum flores* | 1436 | two tenors with the chant in different values
+L *Se la face ay pale* | 1430s | a graceful ballade
+L *Missa Se la face ay pale* | c. 1450s | the same tune as tenor of a Mass
+L *Ave regina celorum* (four voices) | c. 1464 | his personal prayer woven into the text
+
+? *Nuper rosarum flores* was written for…
++ the consecration of Florence Cathedral
+- a royal wedding in Paris
+- Du Fay’s own funeral
+- the Council of Trent
+? What unites the movements of a cyclic cantus-firmus Mass?
++ The same melody in the tenor of each movement
+- A common key signature only
+- Repeated percussion
+- A narrator
+? The English influence on Du Fay is heard in…
++ thirds and sixths
+- parallel fifths
+- drones
+- quarter tones
+
+% Listen to the ballade and the Mass *Se la face ay pale*. How easily can you hear the song within the Mass?
+
+# c-lassus
+
+## Life
+
+**Orlande de Lassus** (1530/32–1594), also called Orlando di Lasso, was born in Mons. A much-repeated story says that he was kidnapped three times as a boy for the beauty of his voice. By twelve he was in Italian service, travelling to Mantua, Milan and Naples; at about twenty-one he directed the choir of St John Lateran in Rome. In 1556 he joined the Bavarian court at **Munich**, and led its chapel from around 1563 until he died. He was ennobled by the Emperor and honoured by the Pope.
+
+His letters to Duke Wilhelm mix four languages, puns and nonsense. In later years he suffered from what contemporaries called melancholy, and his last work, the *Lagrime di San Pietro* (“Tears of St Peter”), was dedicated to the Pope three weeks before his death.
+
+## The music
+
+He wrote over **two thousand works** in every vocal genre of his day: Latin motets, Italian madrigals and villanelle, French chansons and German Lieder. No one else was so at home in all of them. After his death his sons published over five hundred of his motets as the *Magnum opus musicum*.
+
+Where Palestrina seeks balance, Lassus seeks the **word**. A single phrase can prompt a sudden silence, a leap, a chromatic turn or a comic patter. The *Prophetiae Sibyllarum* opens with chords that touch all twelve chromatic notes within a few bars. The *Penitential Psalms* were so prized that the duke had them copied in a magnificent illuminated manuscript and kept them private.
+
+## A closer listen
+
+In the prologue of the *Prophetiae Sibyllarum* the choir sings the words “chromatic songs” in plain chords, so that every ear can follow the harmony. Name each triad as it passes. Neighbours are often a third apart or related only by one shared note, and within nine bars the bass has touched keys that a contemporary would have thought worlds apart. Then notice how normal the word setting is: the strangeness lies in the harmony alone.
+
+L *Prophetiae Sibyllarum* | c. 1550s | chromatic opening chords
+L *Penitential Psalms of David* | c. 1559 | grave rhetoric and changing scoring
+L *Matona mia cara* | published 1581 | a comic serenade by a soldier with poor Italian
+L *Lagrime di San Pietro* | 1594 | twenty-one numbers for seven voices
+
+? Lassus spent most of his career in…
++ Munich
+- Rome
+- Cambrai
+- Venice
+? What distinguishes him from Palestrina?
++ Vivid response to individual words in many languages
+- He wrote no sacred music
+- He avoided imitation
+- He composed only for instruments
+
+% Choose a motet and mark every place where the music changes because of a word.
+
+# c-byrd
+
+## Life
+
+**William Byrd** (c. 1540–1623) probably studied with **Thomas Tallis**, his senior colleague in the Chapel Royal. After nine years as organist of Lincoln Cathedral he joined the Chapel in 1572. In 1575 Elizabeth I granted Tallis and Byrd a monopoly on printing music, and they dedicated a joint book of *Cantiones sacrae* to her in thanks.
+
+Byrd remained a **Roman Catholic** in Protestant England, when practising that faith could mean fines, prison or death. He and his family were repeatedly cited for not attending church. The Queen’s favour and influential patrons protected him. Around 1593 he moved to Stondon Massey in Essex, close to the Petre family, in whose house Mass was celebrated in secret.
+
+## The music
+
+He published motets of lament in the 1580s, such as *Civitas sancti tui*, “Thy holy city is a wilderness”, in which Catholic listeners heard their own situation. In the 1590s he printed three **Masses**, for three, four and five voices, without title pages. The two books of *Gradualia* (1605, 1607) supply music for the Catholic year.
+
+For the English Church he wrote the *Great Service* and anthems. He was also the first great master of **keyboard** music in Europe: pavans, galliards, variations and fantasias for the virginal, gathered in *My Ladye Nevells Booke*. His consort songs, with solo voice and viols, set moral and elegiac poems. *Ye sacred muses* mourns his teacher: “Tallis is dead, and music dies.”
+
+## Style
+
+Byrd bends imitative technique toward intensity. Listen for **false relations**, a natural and its sharp or flat in different voices at almost the same time, for expressive repetition, and for sudden chordal pleas.
+
+L Mass for Four Voices: Agnus Dei | c. 1592–93 | suspensions piling up on “dona nobis pacem”
+L *Ave verum corpus* | 1605 | the false relation at the opening
+L *Ye sacred muses* | 1585 | an elegy for Tallis
+L *The Bells* | late 16th century | keyboard variations on a two-note ground
+
+? Why did Byrd print his Masses without title pages?
++ Catholic worship was illegal in England
+- The printer forgot
+- They were unfinished
+- He disliked fame
+? A false relation is…
++ a note and its chromatic alteration in different voices close together
+- a wrong entry in imitation
+- a parallel fifth
+- a missing cadence
+
+% Compare Tallis’s *If ye love me* with Byrd’s *Ave verum corpus*. How do language and purpose shape them?
+
+# c-victoria
+
+## Life
+
+**Tomás Luis de Victoria** (c. 1548–1611) was born near Ávila, the city of St Teresa. He was a choirboy at its cathedral, and around 1565 went to the Jesuits’ **Collegio Germanico** in Rome. He may have studied with Palestrina, and he certainly knew him. Victoria taught and led music at several Roman institutions, and was ordained priest in 1575. Longing for a quieter life, he returned to Spain about 1587 as chaplain to the Dowager Empress **Maria** at the convent of the Descalzas Reales in Madrid. After her death he stayed on as organist.
+
+## The music
+
+He published **only sacred Latin music**, and rather little of it by the standards of the time: about twenty Masses and some fifty motets, with hymns, Magnificats and music for Holy Week. He revised it repeatedly.
+
+Victoria’s technique is Roman, but his temperature is higher. He likes minor-mode colours, melodic diminished fourths, close imitation, and repeated notes that press words upon the listener. Several works for two or three choirs with written-out organ parts look ahead to the Baroque.
+
+His masterpiece, the ***Officium defunctorum*** (1605), a Requiem for the Empress, has six voices with the chant moving in long notes through the second soprano. He called it his swan song, and seems to have published nothing afterwards.
+
+## A closer listen
+
+*O magnum mysterium* opens with one voice falling a fifth and returning, a gesture as simple as someone bowing. The other voices enter in the same way, and the sound fills from above. At “O beata Virgo” all four voices suddenly move together after a silence: awe is expressed by stopping the counterpoint. The closing Alleluia breaks into triple time and then returns to duple for a broad ending. Three textures carry the whole meaning of the text: imitation for mystery, chords for tenderness, dance for joy.
+
+L *O magnum mysterium* | 1572 | wonder in the falling fifth of the opening, then joyful triple time
+L *O vos omnes* | 1585 | sorrow by simple means in a Holy Week responsory
+L *Officium defunctorum* | 1605 | glowing six-voice sound around plainchant
+L *Missa O magnum mysterium* | 1592 | the motet’s material reworked as a Mass
+
+? The *Officium defunctorum* was written for…
++ the Dowager Empress Maria
+- Palestrina
+- King Philip III
+- St Teresa
+? What is unusual in Victoria’s published output?
++ It contains no secular music
+- It contains only songs
+- It was all printed after his death
+- It is all for one voice
+
+% Compare Victoria’s and Morales’s or Palestrina’s setting of the same text.
+
+# c-dowland
+
+## Life
+
+**John Dowland** (1563–1626) was the finest lutenist of his age, yet for years he could not obtain the post he most wanted. When a place at Elizabeth’s court came free in 1594 he was refused, which he blamed on his having become a Catholic while serving in Paris. He travelled in Germany and Italy, fell in with a group of English Catholic exiles in Florence, took fright, and wrote a long letter home warning the government. From 1598 he served **Christian IV of Denmark** at a princely salary until he was dismissed in 1606. The English court finally appointed him in 1612, after which he composed very little.
+
+He cultivated an image of sorrow. One piece is entitled *Semper Dowland, semper dolens*, “Always Dowland, always doleful”. Melancholy was also a fashionable pose, and he wrote many cheerful works as well.
+
+## The music
+
+His ***First Booke of Songes or Ayres*** (1597) was laid out so that friends round a table could all read from one copy, singing in parts or alone with lute. It was reprinted several times and began a vogue for the lute song.
+
+The ***Lachrimae*** pavan was a European hit. It became the song *Flow my tears* and then *Lachrimae, or Seaven Teares* for viols and lute. Its opening is a falling fourth, the emblem of tears.
+
+@ key=C nobar tempo=60
+A4h. G4q F4q E4h rq C5h. B4q A4q G#4h
+^ The falling “tear” motive (rhythm simplified).
+
+## A closer listen
+
+*In darkness let me dwell* begins with the lute alone, already dissonant. The voice enters late, on a long note, as though unwilling to speak. Follow the word “jarring”, where voice and lute collide, and the climb at “till death do come”. At the end the opening line returns and simply breaks off on an unstable harmony. There is no final cadence and no comfort, a very modern ending for 1610.
+
+L *Flow my tears* | 1600 | falling fourths and a bitter climax
+L *In darkness let me dwell* | 1610 | bold dissonance, ending unresolved with the first line
+L *Lachrimae, or Seaven Teares* | 1604 | seven pavans on one motive
+L *Come again, sweet love doth now invite* | 1597 | rising sequence on “to see, to hear, to touch, to kiss, to die”
+
+? The *Lachrimae* motive is…
++ a falling fourth
+- a rising octave
+- a trill
+- a repeated note
+? Why were Dowland’s song books printed with parts facing different ways?
++ So several people round a table could read one copy
+- To save paper
+- To prevent copying
+- For left-handed lutenists
+
+% Compare a solo and a four-part performance of the same ayre. What changes in the relation of words and music?
+
+# c-gesualdo
+
+## Life
+
+**Carlo Gesualdo** (1566–1613), Prince of Venosa, was a nobleman who had no need to compose for a living. In October 1590 he and his servants killed his wife, **Maria d’Avalos**, and her lover, the Duke of Andria, whom they had found together. As a prince he faced no prosecution, but the case was notorious. In 1594 he married Leonora d’Este of Ferrara, whose court was the most musically advanced in Italy. The marriage was unhappy and he later lived in seclusion at his castle in Gesualdo, plagued by illness and by what appears to have been a deep sense of guilt. An altarpiece that he commissioned shows him kneeling before Christ in judgement.
+
+## The music
+
+He published six books of five-voice **madrigals**; the last two (1611) are his most extreme. Sacred music includes the *Tenebrae* responsories for Holy Week.
+
+Triads whose roots are a third or a half step apart stand side by side without preparation. Slow, chromatic, anguished passages break off and rush into quick diatonic counterpoint. The texts are short and full of oppositions: death and life, joy and pain.
+
+@ key=C nobar tempo=44
+[E4G#4C#5]w [E4A4C5]w [D#4F#4B4]w [D4G4B4]w
+^ Chords linked by half steps rather than by a common key, in the manner of the late madrigals (an illustration).
+
+Is this music a confession? It is tempting to hear the murder in it. But chromatic experiment was a fashion of Ferrara, shared by Luzzaschi and others. Stravinsky, who visited his castle, recomposed three madrigals in 1960 as the *Monumentum pro Gesualdo*.
+
+## A closer listen
+
+Take *Moro, lasso* with the text before you. “I die, alas” is set low, slowly, in chords that slide by half step. At “who can give me life” the voices jump to quick imitation in a diatonic mode. Then the dying music returns a fourth higher. Mark the text in two colours, one for each kind of music, and you have the form of the piece. The extremes work because each makes the other audible.
+
+L *Moro, lasso, al mio duolo* | 1611 | the sliding opening chords
+L *Beltà, poi che t’assenti* | 1611 | sudden contrasts of speed
+L *Tenebrae* responsories | 1611 | the same language applied to the Passion
+
+? How does Gesualdo typically set opposed ideas in a poem?
++ Slow chromatic chords against quick diatonic counterpoint
+- Major key against drums
+- Unison against silence only
+- By adding a narrator
+? Which later composer arranged his madrigals for instruments?
++ Stravinsky
+- Verdi
+- Brahms
+- Satie
+
+% Does knowing Gesualdo’s biography improve or distort how we hear him? Argue in 500 words with musical evidence.

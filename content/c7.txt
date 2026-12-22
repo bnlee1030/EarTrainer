@@ -1,0 +1,539 @@
+# c-ellington
+
+## Life
+
+**Edward Kennedy “Duke” Ellington** (29 April 1899 – 24 May 1974) grew up in a middle-class Black family in Washington, D.C., where his manner earned him his nickname. He learned ragtime piano by slowing down piano rolls, and preferred to skip a scholarship in art. In 1923 he moved to New York. From December 1927 his orchestra played at the **Cotton Club** in Harlem, where Black performers entertained white audiences amid jungle decor, and radio carried the band across the country.
+
+He led his orchestra for almost **fifty years** without a break, through the end of the big-band era, and kept it going with his song royalties because he wanted to hear his music the next day. In 1939 **Billy Strayhorn** joined, a shy, openly gay composer and pianist, who became his closest partner until his death in 1967. “Take the ‘A’ Train” is Strayhorn’s. An electrifying concert at **Newport** in 1956 renewed their fame. In 1965 the Pulitzer board turned down a proposal to honour him. “Fate is being kind to me,” he said at sixty-six. “Fate doesn’t want me to be too famous too young.”
+
+## The music
+
+He wrote for **persons and not for instruments**: Bubber Miley’s growling trumpet, Johnny Hodges’s gliding alto saxophone, Harry Carney’s baritone, Cootie Williams, the tenor Ben Webster. The “**Ellington effect**”, Strayhorn’s term, comes from mixing individuals across sections. In “Mood Indigo” the usual order is turned upside down: a muted trombone high, a clarinet at the bottom.
+
+@ key=C meter=4/4 swing tempo=144
+rq E4e G4e Bb4q A4q | G4e E4e Eb4e C4e rh
+^ A blues phrase in the call-and-response manner of his brass section (an illustration).
+
+Within three minutes, the limit of a record, he achieved forms of astonishing variety: “Concerto for Cootie”, “Ko-Ko”. Beyond that he wrote suites: ***Black, Brown and Beige*** (1943), “a parallel to the history of the American Negro”, *Such Sweet Thunder* after Shakespeare, the *Far East Suite*, and three Sacred Concerts. He is credited with over a thousand compositions, a good many of them based on ideas of his players. He disliked the word jazz, and his highest praise was “**beyond category**”.
+
+L “Ko-Ko” | 1940 | a minor blues growing chorus by chorus
+L “Mood Indigo” | 1930 | inverted voicing
+L *Black, Brown and Beige* | 1943 | “Come Sunday”
+L “Concerto for Cootie” | 1940 | one trumpeter, three kinds of sound
+L *Such Sweet Thunder* | 1957 | Shakespeare’s characters
+L *Ellington at Newport* | 1956 | Paul Gonsalves’s 27 choruses
+
+T Ellington effect :: orchestral colour from blending the individual sounds of particular players
+T Cotton Club :: the Harlem nightclub where Ellington’s band became famous
+
+? What distinguished Ellington’s way of scoring?
++ He wrote for the personal sound of each player
+- He used only strings
+- He avoided solos
+- He copied European scores
+? Who composed “Take the ‘A’ Train”?
++ Billy Strayhorn
+- Duke Ellington
+- Count Basie
+- Cootie Williams
+? *Black, Brown and Beige* portrays…
++ the history of African Americans
+- the seasons
+- three cities
+- a painting
+
+% Chart “Ko-Ko”: for each chorus name the soloist, background and dynamic level.
+
+# c-armstrong
+
+## Life
+
+**Louis Armstrong** (4 August 1901 – 6 July 1971) was born in great poverty in **New Orleans**. A Jewish family for whom he worked as a child lent him money for his first cornet. After firing a pistol on New Year’s Eve at eleven he was sent to a home for boys, where he learned to play in the band. He followed **King Oliver** to Chicago in 1922. His second wife, the pianist **Lil Hardin**, urged him to go his own way.
+
+Between 1925 and 1928 he recorded some sixty sides with his **Hot Five and Hot Seven**. They changed jazz. From the 1930s he was a world star, film actor and ambassador; in 1964 “Hello, Dolly!” displaced the Beatles from first place in the American charts. Some younger Black musicians found his smile too compliant. In 1957, however, he cancelled a state tour of the Soviet Union, because the government was not protecting Black schoolchildren in Little Rock, and said so in language that newspapers could not print.
+
+## The music
+
+He appears here among the composers because he composed in the act of playing. Before him jazz was mainly collective improvisation; afterwards it was an art of the **soloist**.
+
+- **Swing**: he placed notes against the beat with a relaxed freedom nobody had known.
+- **Architecture**: his solos develop ideas and head for a climax.
+- **Sound**: brilliant high register, shaped vibrato at the end of notes.
+- **Singing**: he made **scat** popular and treated a song as raw material. Billie Holiday, Bing Crosby and Ella Fitzgerald all learned from him.
+
+L “West End Blues” | 1928 | the opening cadenza; a high note held for four bars
+L “Potato Head Blues” | 1927 | the stop-time chorus
+L “Heebie Jeebies” | 1926 | early scat
+L “Weather Bird” | 1928 | a duel with Earl Hines
+L “(What Did I Do to Be So) Black and Blue” | 1929 | a show song turned into protest
+
+? Armstrong’s main contribution to jazz was to…
++ make the improvising soloist its centre
+- introduce the saxophone
+- write for large orchestra
+- invent bebop
+? In a stop-time chorus the band…
++ marks only isolated beats while the soloist continues
+- stops for the interval
+- slows down
+- plays in unison throughout
+
+% Transcribe the first phrase of “West End Blues”. Where is the tempo free, and how does he lead into the blues?
+
+# c-gershwin
+
+## Life
+
+**George Gershwin** (26 September 1898 – 11 July 1937) was the son of Russian Jewish immigrants in New York. A piano meant for his elder brother **Ira** awoke his gift. At fifteen he left school and worked as a “song plugger”, demonstrating new songs in **Tin Pan Alley**. “Swanee”, sung by Al Jolson, was a hit in 1920. With Ira, the wittiest of lyricists, he wrote a series of shows, among them *Of Thee I Sing*, the first musical to win a Pulitzer Prize for drama.
+
+On 12 February 1924 **Paul Whiteman** presented a concert called “An Experiment in Modern Music”. ***Rhapsody in Blue***, written in a few weeks and orchestrated by Ferde Grofé, was its sensation. He wanted lessons with Ravel, Nadia Boulanger and others, who mostly told him to go on being himself. He played tennis with Schoenberg and painted. In 1937 headaches and the smell of burning rubber were dismissed as nerves. He died of a brain tumour aged thirty-eight.
+
+## The music
+
+His songs combine **blue notes**, syncopation, and surprising harmony with memorable shape. “I Got Rhythm” is built on four pentatonic notes; its chords (“rhythm changes”) became, after the blues, the most used foundation in jazz.
+
+@ key=B♭ meter=4/4 swing tempo=184
+re F4q. G4q. re | Bb4q. C5q. rq | re C5q. Bb4q. re | G4q. F4q. rq
+^ “I Got Rhythm”: four notes up and four notes down.
+
+***Porgy and Bess*** (1935), which he called a folk opera, is set among Black residents of Charleston. He spent weeks on the coast listening to Gullah singing. It demands that the roles be sung by Black performers. It has been praised as the great American opera and criticised for stereotypes written by white authors. Both belong to its history.
+
+L *Rhapsody in Blue* | 1924 | the clarinet’s glissando
+L *Porgy and Bess* | 1935 | “Summertime”, “My Man’s Gone Now”
+L Piano Concerto in F | 1925 | Charleston rhythm in classical form
+L *An American in Paris* | 1928 | real taxi horns
+L “The Man I Love” | 1924 | a repeated figure over sinking harmony
+
+? What was his first job in music?
++ Demonstrating songs for a publisher
+- Church organist
+- Film composer
+- Conductor
+? The chords of “I Got Rhythm” are important because…
++ jazz musicians used them for countless new tunes
+- they are atonal
+- they come from Bach
+- they were never repeated
+
+% Analyse the melody of one Gershwin song: range, repeated notes, blue notes, and where the harmony surprises.
+
+# c-parker
+
+## Life
+
+**Charlie Parker** (29 August 1920 – 12 March 1955), called **Bird**, grew up in Kansas City. At about sixteen he was humiliated at a jam session when the drummer **Jo Jones** threw a cymbal at his feet. He withdrew to the Ozark mountains for a summer and practised up to fifteen hours a day, playing Lester Young’s solos note by note. After a car accident he was given morphine, and was addicted to heroin for the rest of his life.
+
+In Harlem clubs such as **Minton’s Playhouse** he and **Dizzy Gillespie**, Thelonious Monk, Kenny Clarke and Bud Powell developed **bebop** in the early 1940s. A recording ban meant that it came as a shock when the first discs appeared in 1945. He broke down in California in 1946 and spent six months in a state hospital. He dreamt of studying with Varèse and carried scores by Stravinsky about. When he died at thirty-four in the flat of a jazz patron, the doctor guessed his age at between fifty and sixty.
+
+## The music
+
+- **Contrafacts**: new melodies on known chords. “Ornithology” uses “How High the Moon”, “Anthropology” uses “I Got Rhythm”.
+- **Harmony**: he aims at the ninth, eleventh and thirteenth, uses passing chords and tritone substitutes.
+- **Rhythm**: accents fall anywhere in lines of rapid eighth notes; phrases start and stop where nobody expects it.
+- **Blues**: whatever the speed, the feeling of Kansas City remains.
+
+@ key=F meter=4/4 swing tempo=160
+C5e D5e E5e G5e F5e E5e Eb5e D5e | C5e Bb4e A4e C5e Bb4q rq
+^ A bebop line: chromatic passing notes put the chord tones on the beat (an illustration).
+
+## A closer listen
+
+On “Parker’s Mood” notice how the call at the start and at the end frames the choruses.
+
+L “Ko-Ko” | 1945 | a storm over the chords of “Cherokee”
+L “Parker’s Mood” | 1948 | slow blues as speech
+L “Now’s the Time” | 1945 | a riff that all can sing
+L *Charlie Parker with Strings*: “Just Friends” | 1949 | invention against a soft background
+L “Confirmation” | recorded 1953 | a melody full of counterpoint with itself
+
+? A contrafact is…
++ a new melody on an existing chord progression
+- a false recording
+- a contrabass solo
+- a duet in counterpoint
+? Parker is one of the creators of…
++ bebop
+- swing
+- ragtime
+- fusion
+
+% Compare “Anthropology” with “I Got Rhythm”: place both melodies over the same chord chart.
+
+# c-davis
+
+## Life
+
+**Miles Davis** (26 May 1926 – 28 September 1991) was the son of a prosperous dentist in Illinois. He came to New York in 1944 to study at Juilliard, though really to find Charlie Parker, whose quintet he joined at nineteen. After his success in Paris in 1949, racism at home and heroin pulled him down; in 1954 he freed himself from the drug. In 1959, in front of the club where his name was on the sign, a policeman beat him bloody because he would not move on.
+
+He changed the direction of music, as he put it, five or six times. He withdrew between 1975 and 1981 and returned to play until shortly before his death. He could be brutal, also toward the women in his life, as he admits in his autobiography.
+
+## Turning points
+
+| Year | Recording | Direction |
+| 1949–50 | *Birth of the Cool* | nonet, soft colours, with Gil Evans |
+| 1954 | *Walkin’* | hard bop |
+| 1959 | *Kind of Blue* | **modal** jazz |
+| 1960 | *Sketches of Spain* | orchestral works with Gil Evans |
+| 1965–68 | *E.S.P.*, *Nefertiti* | second quintet, free form within time |
+| 1970 | *Bitches Brew* | electric fusion |
+
+He found the right people and left them space: Coltrane, Bill Evans, Herbie Hancock, Wayne Shorter, Tony Williams, Chick Corea. His own **sound**, often with a Harmon mute close to the microphone and without vibrato, says much with few notes. “Don’t play what’s there,” he is said to have told them, “play what’s not there.”
+
+## A closer listen
+
+In “So What” the bass asks and the horns answer with two chords.
+
+L *Kind of Blue* | 1959 | “So What”: sixteen bars of D Dorian
+L *Sketches of Spain* | 1960 | Rodrigo’s Adagio recomposed
+L “My Funny Valentine”, live | 1964 | a song reduced to its shadow
+L *Bitches Brew* | 1970 | studio editing as composition
+L *Nefertiti* | 1968 | the horns repeat while the drums improvise
+
+? *Kind of Blue* is a model of…
++ modal jazz
+- bebop
+- ragtime
+- free jazz
+? His leadership was remarkable for…
++ choosing strong musicians and giving them freedom
+- writing out every solo
+- never changing his band
+- conducting with a baton
+
+% Compare “So What” with a bebop tune of the same tempo: number of chords, length of phrases, silence.
+
+# c-coltrane
+
+## Life
+
+**John Coltrane** (23 September 1926 – 17 July 1967) grew up in North Carolina, the grandson of ministers. Within a few months when he was twelve his father, his grandfather and an uncle died; he began to practise and never stopped. He joined **Miles Davis** in 1955 and was dismissed in 1957 because of heroin. That year, he wrote, he experienced “by the grace of God, a spiritual awakening”. He gave up the drug, worked with **Monk**, and then returned to Davis for *Kind of Blue*.
+
+From 1960 he led his own quartet with **McCoy Tyner**, **Jimmy Garrison** and **Elvin Jones**. In December 1964 it recorded ***A Love Supreme***, an offering to God in four parts. In his last two years, with his wife **Alice**, Pharoah Sanders and Rashied Ali, he entered free music and lost some admirers. He died of liver cancer at forty. A church in San Francisco reveres him as a saint.
+
+## The music
+
+- **“Sheets of sound”**: scales so rapid that they are heard as harmony.
+- **“Coltrane changes”**: *Giant Steps* passes through three keys a major third apart, each entered by its dominant.
+- **Modal improvisation**: a quarter of an hour on two chords, as in *My Favorite Things*.
+- **Motives** transposed without end; the four notes of *A Love Supreme* go through all twelve keys.
+
+@ key=F nobar tempo=112
+F4e Ab4e F4e Bb4q rq F4e Ab4e F4e Bb4q
+^ The four notes of *A Love Supreme*.
+
+In “Psalm” his saxophone “speaks” a poem printed on the sleeve syllable by syllable.
+
+## A closer listen
+
+On “Alabama” the saxophone recites over a drone, as a preacher might.
+
+L *A Love Supreme* | 1965 | the motive played, transposed, then sung
+L “Giant Steps” | 1960 | three tonal centres at breakneck speed
+L *My Favorite Things* | 1961 | waltz, drone and soprano saxophone
+L “Alabama” | 1963 | for four girls murdered in a church bombing
+L *Ascension* | 1966 | eleven players in collective ecstasy
+
+? “Giant Steps” moves among keys that are…
++ a major third apart
+- a fifth apart
+- a half step apart
+- all minor
+? *A Love Supreme* was conceived as…
++ an offering of thanks to God
+- a film score
+- a dance suite
+- a farewell to Miles Davis
+
+% Write out the key centres of “Giant Steps” on a circle and explain the symmetry.
+
+# c-monk
+
+## Life
+
+**Thelonious Monk** (10 October 1917 – 17 February 1982) grew up in Manhattan. As a teenager he toured with a travelling evangelist. As house pianist at **Minton’s** he helped bebop to be born, yet others got the fame. Critics thought his playing clumsy. In 1951 drugs were found in a car in which he sat with Bud Powell. He refused to give evidence against his friend, went to prison for sixty days, and lost his **cabaret card**, the licence to play in New York clubs, for six years. His wife **Nellie** supported the family.
+
+A long engagement in 1957 at the Five Spot with **John Coltrane** changed everything, and in 1964 he appeared on the cover of *Time*. He danced around the piano while others played, wore remarkable hats, and spoke little. He suffered from bouts of what was probably bipolar disorder. He gave up playing in the mid-1970s and spent his last years in the house of the baroness Pannonica de Koenigswarter, his friend and protector.
+
+## The music
+
+He left only about **seventy compositions**, and after Ellington he is the most frequently recorded jazz composer. Each piece makes much of one idea: “Misterioso” of sixths, “Evidence” of holes. Notes a half step apart, struck together, imitate the pitch between the keys. Whole-tone runs, unexpected silence, stubborn repetition. He demanded that soloists think of the **melody** and not only the chords.
+
+@ key=B♭ meter=4/4 swing tempo=112
+Bb3e G4e C4e A4e D4e Bb4e Eb4e C5e | D4e Bb4e C4e A4e Bb3e G4e rq
+^ Broken sixths in the manner of “Misterioso” (an illustration).
+
+L “’Round Midnight” | 1944 | the most recorded tune by a jazz musician
+L “Blue Monk” | 1954 | a blues of climbing half steps
+L *Brilliant Corners* | 1957 | so difficult that the record was assembled from many takes
+L “Misterioso” | 1948 | walking sixths
+L *Thelonious Monk with John Coltrane* | recorded 1957 | teacher and seeker
+
+? Why could Monk not play in New York clubs for years?
++ His cabaret card had been taken away
+- He had injured his hand
+- He was living in Paris
+- He disliked clubs
+? What did he ask of improvisers?
++ To keep the melody in mind
+- To play as fast as possible
+- To avoid silence
+- To read from a score
+
+% Learn “Blue Monk” by ear. Improvise a chorus using only the motives of the theme.
+
+# c-bernstein
+
+## Life
+
+**Leonard Bernstein** (25 August 1918 – 14 October 1990) was the son of Ukrainian Jewish immigrants in Massachusetts. After Harvard and the Curtis Institute he became assistant conductor of the New York Philharmonic. On 14 November 1943 **Bruno Walter** fell ill, and at a few hours’ notice the twenty-five-year-old conducted a concert broadcast nationwide. The next morning he was on the front page of the *New York Times*.
+
+As music director from 1958 to 1969 he was the first American-born and trained musician to hold that post. His televised **Young People’s Concerts** explained music to a generation. He led the revival of Mahler. He married the actress Felicia Montealegre, had three children, and loved men throughout his life. He took political stands, which earned him a thick FBI file and mockery. At Christmas 1989 he conducted Beethoven’s Ninth in Berlin after the Wall fell, replacing “joy” with “**freedom**”. He was torn between conducting, composing, teaching and society, and often feared that he had composed too little.
+
+## The music
+
+***West Side Story*** (1957), with Jerome Robbins, Arthur Laurents and the young **Stephen Sondheim**, moves *Romeo and Juliet* to the street gangs of New York. Its **tritone** unites the score: in “Cool” and the Prologue it threatens, in “Maria” it resolves up by a half step.
+
+@ key=E♭ nobar tempo=88
+Eb4e A4q Bb4h.
+^ “Maria”: the tritone and its resolution.
+
+He mixes jazz, Latin dance, Jewish prayer tunes, Copland and Stravinsky. *Candide*, three symphonies on questions of faith, *Chichester Psalms* and *Mass* show the breadth of his ambitions.
+
+## A closer listen
+
+In the “Tonight” quintet, five plans collide.
+
+L *West Side Story* | 1957 | “Tonight” quintet, “Cool” fugue
+L *Candide*: overture | 1956 | joy at top speed
+L *Chichester Psalms* | 1965 | Hebrew text, a boy soloist
+L *Serenade* after Plato | 1954 | speeches in praise of love
+L Symphony No. 2 “The Age of Anxiety” | 1949 | solo piano as wanderer
+
+? Which interval holds *West Side Story* together?
++ The tritone
+- The major sixth
+- The octave
+- The minor third
+? How did he become famous overnight in 1943?
++ By standing in for a sick conductor
+- Through *West Side Story*
+- By winning a contest
+- With a film
+
+% Trace the tritone motive through four numbers of *West Side Story*.
+
+# c-mingus
+
+## Life
+
+**Charles Mingus** (22 April 1922 – 5 January 1979) grew up in Watts, Los Angeles, of mixed African American, Chinese and European descent, and felt that he belonged nowhere. He wanted to play the cello, but classical orchestras were closed to a Black musician, so he turned to the bass. He played with Armstrong, Parker, and briefly with Ellington, his idol, one of the few whom Ellington ever dismissed, after a fight on stage.
+
+He was generous and violent, and fought racism, promoters, audiences and his own players. He founded an independent record label, **Debut**, with Max Roach. In “**Fables of Faubus**” he mocked the governor who had blocked school integration in Little Rock; Columbia would not allow the words in 1959, so he recorded them elsewhere. His autobiography is entitled *Beneath the Underdog*. He died in Mexico of motor neurone disease (ALS), having composed at the last by singing into a tape recorder.
+
+## The music
+
+In his **Jazz Workshop** he often taught pieces by singing or playing the parts, so that players would absorb them and make them personal. Collective improvisation, gospel shouts and hand clapping, sudden changes of tempo, and dense writing after Ellington meet in extended forms. ***The Black Saint and the Sinner Lady*** (1963) is a ballet in six parts; his psychotherapist wrote part of the sleeve notes. ***Epitaph***, for thirty-one players and over two hours long, was assembled and performed ten years after his death.
+
+L “Goodbye Pork Pie Hat” | 1959 | an elegy for Lester Young
+L *The Black Saint and the Sinner Lady* | 1963 | layers of accelerating sound
+L “Better Git It in Your Soul” | 1959 | church in six-eight
+L “Fables of Faubus” | 1959, 1960 | satire with and without words
+L *Epitaph* | first performed 1989 | a life’s testament
+
+? How did Mingus often teach his music to the band?
++ By ear, singing or playing the parts
+- With complete printed scores only
+- By correspondence
+- With recordings of Bach
+? “Fables of Faubus” is directed against…
++ a segregationist governor
+- a record company
+- a rival bassist
+- a critic
+
+% Compare the 1959 and 1960 versions of “Fables of Faubus”. What do the words change?
+
+# c-sondheim
+
+## Life
+
+**Stephen Sondheim** (22 March 1930 – 26 November 2021) was the only child of a wealthy, bitterly divorced New York couple. In the Pennsylvania countryside he found a second family with a neighbour: **Oscar Hammerstein II**, who took apart the fifteen-year-old’s first musical in one afternoon and, Sondheim said, taught him more about songwriting in those hours than most people learn in a lifetime. He studied with the avant-garde composer **Milton Babbitt**, analysing Mozart and Jerome Kern with him.
+
+He wrote the lyrics for *West Side Story* at twenty-seven and for *Gypsy*, though he wanted to write music. With producer-director **Harold Prince** he created a series of works in the 1970s that changed the musical: *Company*, *Follies*, *A Little Night Music*, *Pacific Overtures*, *Sweeney Todd*. Many lost money at first. With James Lapine came *Sunday in the Park with George* (Pulitzer Prize) and *Into the Woods*. He loved puzzles and murder games, and answered letters from young writers until the end.
+
+## The music
+
+**Content dictates form; less is more; God is in the details**: these were his principles. Every show has its own musical world: *Night Music* is all in triple time, *Sweeney Todd* is close to opera, full of motives derived from the *Dies irae*. His accompaniments start from a restless figure, the harmony avoids plain triads, and characters often sing of ambivalence. Rhymes are exact and occur where the mind needs them.
+
+L *Sweeney Todd* | 1979 | “Epiphany”, then “A Little Priest”
+L *Company* | 1970 | “Being Alive”: an argument that becomes a prayer
+L *Sunday in the Park with George* | 1984 | dots of paint, dots of sound
+L *Into the Woods* | 1987 | a five-note bean motive
+L *A Little Night Music* | 1973 | “Send In the Clowns”, with short breaths for an actress
+
+? Who was Sondheim’s mentor as a youth?
++ Oscar Hammerstein II
+- Leonard Bernstein
+- George Gershwin
+- Cole Porter
+? What is unusual about *A Little Night Music*?
++ Its music is in triple metre and its relatives
+- It has no songs
+- It is sung in Swedish
+- It has one character
+
+% Take one Sondheim song and show how accompaniment, rhyme and harmony reveal what the character hides.
+
+# c-joplin
+
+## Life
+
+**Scott Joplin** (c. 1868 – 1 April 1917) was born in north-east Texas, the son of a formerly enslaved man who worked on the railway. His mother cleaned houses in return for letting him practise the piano there. A German-born teacher, probably **Julius Weiss**, gave him free lessons and a love of opera. He played in saloons and clubs, and studied at a college for Black students in Sedalia, Missouri. In 1899 a local publisher, John Stark, printed the ***Maple Leaf Rag***. It sold steadily, in the end more than any rag before, and gave him a modest income.
+
+He wanted recognition as a serious composer. A first opera, *A Guest of Honor*, is lost. He spent his last years and his money on ***Treemonisha***, about a young Black woman who leads her community by means of education. It was given once in Harlem in 1915 without scenery or orchestra, and found no response. He was already ill with syphilis, and died in a mental hospital. His grave had no marker until 1974.
+
+## The music
+
+A classic **rag** has four strains of sixteen bars, each repeated: AA BB A CC DD, with the C strain (“trio”) in the subdominant. The left hand marches between bass note and chord, while the right is **syncopated** against it. “It is never right to play ragtime fast,” he had printed on his music.
+
+@ key=A♭ meter=2/4 tempo=88
+rs Eb5s Ab5s Eb5s C5s Eb5e G5s | rs Eb5s G5s Eb5s Bb4s Eb5e Ab5s
+^ Syncopation against an even left hand, in the manner of the *Maple Leaf Rag* (an illustration).
+
+A recording by Joshua Rifkin (1970) and the film *The Sting* (1973) led to a revival. *Treemonisha* was staged in full in 1972, and he received a posthumous Pulitzer citation in 1976.
+
+L *Maple Leaf Rag* | 1899 | the model of the genre
+L *The Entertainer* | 1902 | call and response between octaves
+L *Solace* | 1909 | a “Mexican serenade”, slow and tender
+L *Magnetic Rag* | 1914 | bold minor-key strain
+L *Treemonisha* | 1911 | “A Real Slow Drag”
+
+? In a classic rag the trio strain usually moves to…
++ the subdominant
+- the relative minor
+- the dominant
+- a remote key
+? *Treemonisha* teaches the value of…
++ education
+- travel
+- obedience
+- wealth
+
+% Mark all syncopations in the A strain of a rag. How often do they cross the bar line?
+
+# c-williams
+
+## Life
+
+**John Williams** (born 8 February 1932) is the son of a jazz drummer. He arranged for an Air Force band, studied piano at Juilliard, and played in clubs and Hollywood studios; he is the pianist in the *Peter Gunn* theme. In the 1960s he composed for television. His partnership with **Steven Spielberg** began in 1974 and has continued for about half a century. Spielberg recommended him to **George Lucas**.
+
+***Star Wars*** (1977) restored the large symphony orchestra to cinema at a time when films relied on pop songs. With more than fifty Oscar nominations he has more than anyone except Walt Disney. He led the Boston Pops from 1980 to 1993, and has written a large body of concert music, including concertos for many players.
+
+## The music
+
+His models are Korngold, Steiner, Holst, Prokofiev, Wagner. He works with **leitmotifs**: brief, distinct and easily transformed. For *Jaws* two notes, a half step apart, suffice: the shark approaches because they come faster and louder, and we fear it when we see nothing.
+
+- **Heroism**: fifths, fourths and brass triplets.
+- **Wonder**: Lydian fourths and chords a third apart.
+- **Danger**: ostinato, clusters, irregular accents.
+
+@ clef=bass key=C nobar tempo=100
+E2q F2q rh E2e F2e rq E2e F2e E2e F2e
+^ Two notes that emptied beaches.
+
+In *Close Encounters of the Third Kind* five notes are the language in which humanity speaks to visitors; he and Spielberg tried hundreds of combinations. For ***Schindler’s List*** he told the director that he needed a better composer. “I know,” said Spielberg, “but they are all dead.”
+
+L *Star Wars* | 1977 | the main title, “Binary Sunset”
+L *Jaws* | 1975 | acceleration as fear
+L *E.T.* | 1982 | the last fifteen minutes, for which the film was cut to fit the music
+L *Schindler’s List* | 1993 | violin solo for Perlman
+L *Close Encounters of the Third Kind* | 1977 | conversation in five notes
+
+? How does the *Jaws* motive create tension?
++ Two notes accelerate and grow louder
+- By a long melody
+- Through a choir
+- By silence only
+? *Star Wars* was historically important because it…
++ returned the symphonic score to popular film
+- was the first sound film
+- used only synthesisers
+- had no themes
+
+% Follow one leitmotif through a *Star Wars* film and list each change of scoring, mode and context.
+
+# c-still
+
+## Life
+
+**William Grant Still** (11 May 1895 – 3 December 1978), called the dean of African American composers, was born in Mississippi and raised in Little Rock, like Florence Price. His stepfather bought him opera records. He left college without a degree, and played oboe, cello and violin. He arranged for **W. C. Handy**, was in the orchestra of the all-Black revue *Shuffle Along*, and studied with two opposites: Chadwick, the conservative, and **Varèse**, the radical. In 1934 he moved to Los Angeles, where he worked for radio and film and wrote operas with his second wife, the pianist and writer **Verna Arvey**.
+
+His list of firsts is long: the first Black American to have a symphony played by a leading orchestra (Rochester, 1931), the first to conduct a major American orchestra (Los Angeles, 1936), the first to have an opera produced by an important company (*Troubled Island*, New York City Opera, 1949).
+
+## The music
+
+The ***Afro-American Symphony*** (1930) takes as its main theme a twelve-bar **blues** he composed himself, in order to show, as he wrote, that the blues, so often considered a lowly expression, could be raised to the highest level. Four movements, “Longing”, “Sorrow”, “Humor” and “Aspiration”, carry verses by Dunbar. The third brings a **banjo**, for the first time in a symphony. The harmony is warm, the scoring uncrowded, from his practice as an arranger.
+
+## A closer listen
+
+In the “Humor” movement the banjo marks the off-beats beneath a tune that he labelled “Hallelujah”, and the phrase resembles “I Got Rhythm”. Who borrowed from whom has been discussed ever since, for Gershwin had heard Still’s playing in *Shuffle Along*.
+
+L Symphony No. 1 “Afro-American” | 1930 | the blues on cor anglais and muted trumpet
+L *Ennanga* | 1956 | harp, piano and strings after an African harp
+L Suite for Violin and Piano | 1943 | after three Black visual artists
+L *And They Lynched Him on a Tree* | 1940 | two choirs, one white and one Black
+L *Lyric Quartette* | 1960 | three portraits of friends
+
+? The first theme of the *Afro-American Symphony* is…
++ a twelve-bar blues
+- a spiritual by Burleigh
+- a fugue
+- a waltz
+? With which modernist did Still study?
++ Varèse
+- Schoenberg
+- Bartók
+- Hindemith
+
+% Analyse the blues theme in the first movement: how does sonata form accommodate twelve-bar units?
+
+# c-piazzolla
+
+## Life
+
+**Astor Piazzolla** (11 March 1921 – 4 July 1992) was born in Mar del Plata, Argentina, and grew up in **New York**, where his homesick father bought him a second-hand **bandoneón**. As a boy he appeared in a film with the tango star Carlos Gardel. Back in Argentina he joined Aníbal Troilo’s famous orchestra, studied with **Ginastera**, and wanted to be a classical composer. A prize took him in 1954 to **Nadia Boulanger** in Paris. She found his scores well made, but could not discover him in them. When he admitted to playing the bandoneón and performed one of his tangos, she took his hands and told him: this is Piazzolla, never leave it.
+
+His **nuevo tango** made him enemies. Taxi drivers refused to carry him, and he was threatened in the street. By the 1980s, with his second quintet, he was celebrated on all continents.
+
+## The music
+
+He brought fugue, dissonance, jazz harmony and electric guitar into the tango and took it from the dance floor to the concert stage. The quintet of bandoneón, violin, piano, guitar and double bass became his ideal. The characteristic **3+3+2** rhythm drives fast sections. Slow ones sing over chromatically descending basses. Players use percussive effects: scraping behind the bridge (“chicharra”), knocks, glissandi.
+
+@ key=A mode=minor meter=4/4 tempo=120
+A4e E5e D5e C5e B4e A4e G#4q | A4e E5e D5e C5e B4e A4e C5q
+^ 3+3+2: group the eighths as three, three and two.
+
+***Adiós Nonino***, written in New York in 1959 after the news of his father’s death, was his own favourite.
+
+## A closer listen
+
+*Libertango* is built from a single ostinato over a bass that sinks by step; above it lies a slow melody that never joins in the haste.
+
+L *Adiós Nonino* | 1959 | hard rhythm against a farewell song
+L *Libertango* | 1974 | a manifesto in one ostinato
+L *Las cuatro estaciones porteñas* | 1965–70 | the seasons in Buenos Aires
+L *Oblivion* | 1982 | a slow, floating milonga
+L *Histoire du Tango* | 1985 | flute and guitar from brothel to concert hall
+
+? What did Nadia Boulanger advise him?
++ To build on the tango
+- To write symphonies only
+- To give up the bandoneón
+- To study serialism
+? The typical rhythm of his fast tangos is grouped…
++ 3+3+2
+- 4+4
+- 2+2+2+2
+- 5+3
+
+% Clap 3+3+2 against a steady beat, then write a four-bar bass line over a chromatic descent.

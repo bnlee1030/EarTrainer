@@ -1,0 +1,319 @@
+# c-beethoven
+
+## Life
+
+**Ludwig van Beethoven** was baptised in **Bonn** on 17 December 1770. His father, a court singer, drank, and drove him at the keyboard in hopes of a second Mozart. His real teacher was Christian Gottlob Neefe, who gave him the *Well-Tempered Clavier*. By eighteen he was the effective head of the family. In November 1792 he left for **Vienna** to study with Haydn, “to receive”, as his patron Count Waldstein wrote, “Mozart’s spirit from Haydn’s hands”. He never returned.
+
+He conquered Vienna as a pianist and improviser. Aristocrats supported him, and he treated them as equals. But from about 1798 he was losing his **hearing**. In October 1802, at Heiligenstadt, he wrote a letter to his brothers that he never sent. This **Heiligenstadt Testament** speaks of shame, isolation and thoughts of ending his life: “It was only my art that held me back.”
+
+The years after this produced one great work after another. He first dedicated the Third Symphony to **Napoleon**, and tore up the title page when he heard that Bonaparte had made himself emperor. In 1809 three nobles guaranteed him an income to stay in Vienna. A passionate letter of 1812 to an unnamed **“Immortal Beloved”** remains a puzzle; Antonie Brentano and Josephine Brunsvik are the leading candidates.
+
+After 1812 he wrote less. He fought a long, damaging legal battle for custody of his nephew **Karl**, who in 1826 attempted suicide. By about 1818 visitors had to write in **conversation books**. In these years he composed his strangest and most inward works. He died on 26 March 1827; perhaps twenty thousand people watched the funeral procession.
+
+## Three periods
+
+| Period | Years | Character | Works |
+| Early | to c. 1802 | mastering and stretching the Classical style | Op. 18 quartets, “Pathétique”, Symphonies 1–2 |
+| Middle | c. 1803–1812 | expansion, struggle and victory | Symphonies 3–8, “Appassionata”, Violin Concerto, *Fidelio* |
+| Late | c. 1815–1826 | fugue, variation, song, extreme contrasts | Sonatas Op. 101–111, *Missa solemnis*, Ninth, last quartets |
+
+The scheme is convenient, but it hides works that do not fit, such as the lyrical middle-period ones.
+
+@ key=E♭ meter=2/4 tempo=104
+re G4e G4e G4e | Eb4h | re F4e F4e F4e | D4h
+^ Fifth Symphony: a rhythm that builds a whole movement.
+
+## Style
+
+- **Motivic concentration**: great spans grow from a few notes.
+- **Rhythm and dynamics as structure**: offbeat *sforzandi*, sudden *piano* after a crescendo.
+- **Expanded form**: codas become second developments. The *Eroica*’s first movement is almost seven hundred bars long.
+- **Journey from darkness to light** across several movements, as in the Fifth.
+- **Sketching**: thousands of surviving pages show ideas starting out ordinary and becoming inevitable.
+
+## Reputation
+
+He changed the image of the composer from craftsman to **artist and hero**. Every symphonist of the 19th century had to face him; Brahms spoke of hearing a giant’s footsteps behind him. The “Ode to Joy” has been claimed by democrats, dictators and the European Union. Ask what listeners bring to such music, and what is in the notes.
+
+L Symphony No. 3 “Eroica” | 1804 | the foreign C♯ in bar 7; the funeral march
+L Symphony No. 5 | 1808 | the passage from scherzo to finale
+L Piano Sonata Op. 57 “Appassionata” | 1805 | pianissimo menace, then eruption
+L Symphony No. 9 | 1824 | the finale rejecting earlier movements before the voice enters
+L Piano Sonata Op. 111 | 1822 | variations dissolving into trills
+L String Quartet in C♯ minor, Op. 131 | 1826 | seven linked movements, beginning with a fugue
+
+T Heiligenstadt Testament :: Beethoven’s unsent letter of 1802 about his deafness
+T conversation books :: notebooks in which visitors wrote to the deaf Beethoven
+T motivic development :: building large structures from small ideas
+
+? What does the Heiligenstadt Testament reveal?
++ His despair at growing deafness and resolve to go on for his art
+- His plans to marry
+- A quarrel with Haydn
+- The programme of the Fifth Symphony
+? What did he do when Napoleon became emperor?
++ Withdrew the dedication of the *Eroica*
+- Wrote a coronation Mass
+- Moved to Paris
+- Joined the army
+? Which trait is typical of the late works?
++ Fugue, variation and extreme contrasts
+- Exclusive use of small orchestras
+- Strict imitation of Mozart
+- Absence of slow movements
+? The “Immortal Beloved” is…
++ an unidentified woman to whom he wrote in 1812
+- a sonata
+- his nephew
+- the heroine of *Fidelio*
+
+% Trace the four-note rhythm through all movements of the Fifth Symphony. How far is it really present?
+
+# c-mozart
+
+## Life
+
+**Wolfgang Amadeus Mozart** was born in Salzburg on 27 January 1756. His father **Leopold**, a violinist and the author of an important violin treatise, recognised his gifts and those of his elder sister **Maria Anna** (“Nannerl”), herself a brilliant keyboard player. From 1762 he showed them to Europe. On a tour of over three years they played in Munich, Paris, London and The Hague; in London the boy met J. C. Bach, whose singing style he never forgot. Three journeys to Italy followed. In Rome, at fourteen, he wrote out Allegri’s *Miserere* from memory.
+
+Salzburg felt narrow afterwards. A search for a post in Mannheim and **Paris** in 1777–79 failed; his mother died in Paris, and the singer he loved, Aloysia Weber, turned him down. In 1781 he quarrelled with his employer, Archbishop Colloredo, and was sent off, in his own account, with a kick from the archbishop’s steward.
+
+He settled in **Vienna** as a freelance: teacher, pianist, composer. In 1782 he married **Constanze Weber**, Aloysia’s sister. The early years went splendidly. He gave subscription concerts, wrote a dozen great piano concertos between 1784 and 1786, and became friends with Haydn. Later, war with Turkey reduced concert life, and letters asking friends for loans survive from 1788 to 1791. He had a modest court appointment, and his income was recovering when he fell ill. He died on 5 December 1791, aged thirty-five, of an acute fever, with the **Requiem** unfinished. It was completed by Süssmayr.
+
+Myths deserve correction. Salieri did not poison him. He did not write everything in his head without sketches, since many sketches survive. He was buried in an ordinary grave according to the regulations of the time, not thrown into a pit for paupers.
+
+## The music
+
+Works carry **K.** numbers from Köchel’s catalogue, over six hundred in all.
+
+| Genre | High points |
+| Operas | *Idomeneo*, *Die Entführung aus dem Serail*, *Le nozze di Figaro*, *Don Giovanni*, *Così fan tutte*, *Die Zauberflöte* |
+| Piano concertos | twenty-seven, with K. 466, 467, 488, 491 among the greatest |
+| Symphonies | “Haffner”, “Linz”, “Prague”, and the last three of 1788 |
+| Chamber | the six quartets dedicated to Haydn, string quintets, the Clarinet Quintet |
+| Sacred | Mass in C minor, *Ave verum corpus*, Requiem |
+
+@ meter=4/4 tempo=126
+C5h E5q G5q | B4q. C5s D5s C5h
+^ Sonata in C, K. 545: complete balance in two bars.
+
+## Style
+
+- **Abundance of ideas**: where Haydn works out one motive, Mozart sets several characters side by side.
+- **Vocal melody** everywhere, in concertos and quartets too.
+- **Chromatic inner voices** that shade a plain surface with sudden sorrow.
+- **Drama in ensemble**: in *Figaro* each person in a finale keeps their own music while the harmony drives all of them forward.
+- **Counterpoint**, deepened by meeting Bach’s music in Vienna in 1782. The finale of the “Jupiter” combines five themes at once.
+
+@ key=C nobar tempo=132
+C5w D5w F5w E5w
+^ The four-note theme of the “Jupiter” finale, an old contrapuntal formula.
+
+## Reputation
+
+Haydn told Leopold that his son was “the greatest composer known to me in person or by name”. For the 19th century he became the eternal child; later writers found the darkness. He is the only composer who is equally central to opera, concerto, symphony and chamber music.
+
+L *Le nozze di Figaro*: Act II finale | 1786 | from duet to septet in one growing span
+L Piano Concerto No. 24 in C minor, K. 491 | 1786 | a restless theme using all twelve notes
+L Symphony No. 41 “Jupiter”: finale | 1788 | fugal combination in the coda
+L *Don Giovanni*: Commendatore scene | 1787 | trombones and rising scales
+L Clarinet Quintet, K. 581 | 1789 | serenity with shadows
+L Requiem: Introitus and Lacrimosa | 1791 | the Lacrimosa draft breaks off after eight bars
+
+T Köchel catalogue :: the numbered list of Mozart’s works, abbreviated K. or KV
+T subscription concert :: a concert financed by selling seats in advance
+
+? Why did Mozart leave the Archbishop’s service in 1781?
++ He quarrelled with him and was dismissed
+- He had won a lottery
+- He was called to Paris by the king
+- He lost his hearing
+? Who completed the Requiem?
++ Süssmayr
+- Salieri
+- Beethoven
+- Haydn
+? Which is true about Mozart’s burial?
++ He had an ordinary grave under the rules of the time
+- He was buried in a royal tomb
+- His body was lost at sea
+- He was buried beside Bach
+? The finale of the “Jupiter” is famous for…
++ combining several themes in counterpoint
+- a choir
+- a cadenza for piano
+- ending quietly
+
+% Follow the Act II finale of *Figaro*. For each entrance note the key, tempo and change of dramatic power.
+
+# c-haydn
+
+## Life
+
+**Joseph Haydn** was born on 31 March 1732 in Rohrau, a village on the Hungarian border, the son of a wheelwright. At eight he became a choirboy at **St Stephen’s Cathedral** in Vienna. When his voice broke he was turned out, and for years lived by teaching, playing in street serenades, and accompanying lessons for the composer Porpora, from whom he learned “the true fundamentals of composition”. He taught himself from Fux and C. P. E. Bach.
+
+In 1761 he entered the service of the **Esterházy** princes, one of the wealthiest families of the Empire, and remained for almost thirty years at their active court. At Eszterháza palace he ran an orchestra, two opera houses and church music, and wrote some 120 works for the prince’s favourite instrument, the baryton. “I was cut off from the world,” he said, “there was no one to confuse or annoy me, and so I had to become **original**.” The “Farewell” Symphony of 1772, whose players leave one by one, hinted to the prince that the musicians would like to go home.
+
+When Prince Nikolaus died in 1790, the violinist and impresario **Salomon** took him to **London**. His two visits (1791–92, 1794–95) made him rich and famous, and Oxford gave him a doctorate. The late choral works were a further summit. In 1809, with French troops occupying Vienna, he had himself carried to the piano to play his Emperor’s Hymn, and died on 31 May.
+
+## The music
+
+| Genre | Number | High points |
+| Symphonies | 104 numbered (106 or more) | “Farewell”, “Paris” and “London” sets |
+| String quartets | 68 | Op. 20, Op. 33, Op. 76 |
+| Piano trios and sonatas | about 45 and 50 or more | late trios; Sonata in E♭, Hob. XVI:52 |
+| Oratorios | – | *The Creation*, *The Seasons* |
+| Masses | 14 | *Nelson Mass* |
+
+Works carry **Hob.** numbers from Hoboken’s catalogue. He did not invent the symphony or quartet, but he gave both their lasting form and seriousness.
+
+@ meter=2/4 tempo=72
+C4e C4e E4e E4e | G4e G4e E4q | F4e F4e D4e D4e | B3e B3e G3q
+^ The “Surprise” Symphony’s innocent theme, before the bang.
+
+## Style
+
+He builds from small motives that all players discuss; the first theme often serves as the second. **Wit** depends on knowing the rules: false endings, wrong keys, silences, a finale that starts with an ending. In the “Joke” Quartet nobody knows when to clap. His slow movements reach a hymn-like depth. In *The Creation* the depiction of Chaos wanders through unresolved harmony, until “Let there be **light**” explodes in C major.
+
+## Reputation
+
+“Papa Haydn”, the genial old man in a wig, is a 19th-century caricature. Mozart and Beethoven knew better. Take him as the great experimenter, whose laboratory happened to be a prince’s palace.
+
+L Symphony No. 45 “Farewell” | 1772 | F♯ minor storm and the vanishing orchestra
+L String Quartet Op. 33 No. 2 “Joke” | 1781 | the last page
+L Symphony No. 104 “London” | 1795 | a folk-like finale over a drone
+L *The Creation* | 1798 | Chaos and Light
+L String Quartet Op. 76 No. 3 “Emperor” | 1797 | variations that leave the tune untouched
+L Trumpet Concerto | 1796 | written for a new keyed trumpet
+
+T Hoboken number :: the catalogue numbering of Haydn’s works, by genre
+T monothematic exposition :: a sonata exposition that uses its first theme again in the second key
+
+? What did Haydn say his isolation at court forced him to become?
++ Original
+- Wealthy
+- A priest
+- A singer
+? The “Farewell” Symphony ends with…
++ the players leaving one after another
+- a full fugue
+- a chorus
+- cannon shots
+? Who brought Haydn to London?
++ Salomon
+- Handel
+- Mozart
+- Prince Nikolaus
+? How does Haydn’s approach often differ from Mozart’s?
++ He derives more from a single motive
+- He avoids development
+- He writes no slow movements
+- He uses only minor keys
+
+% Choose a finale from the London symphonies and list every place where Haydn misleads the listener.
+
+# c-gluck
+
+## Life
+
+**Christoph Willibald Gluck** (1714–1787), a forester’s son from Bavaria, grew up in Bohemia and learned opera in Milan. He travelled with companies across Europe and married into money in **Vienna**. There he met the poet **Calzabigi** and a circle eager to reform the theatre. Three operas followed: *Orfeo ed Euridice* (1762), *Alceste* (1767) and *Paride ed Elena* (1770). He then took the struggle to **Paris**, where his former pupil Marie Antoinette was now the dauphine and soon queen. The city split between his supporters and those of the Italian Piccinni. After several strokes he retired to Vienna.
+
+## The reform
+
+The preface to *Alceste* states the aims. Music should **serve the poetry** and the drama, without useless ornaments. An aria should not stop the action to let a singer show off. The overture should prepare the audience for what follows. “Beautiful simplicity” is the goal.
+
+In practice this means short arias without obligatory da capo, recitative accompanied by the orchestra, a chorus that takes part, and scenes built as wholes. In the second act of *Orfeo* the Furies shout “No!” at the singer, whose harp-accompanied pleading gradually softens them.
+
+@ key=C meter=4/4 tempo=72
+E5q F5q E5q D5q | D5q C5q C5h
+^ A line as simple as “Che farò senza Euridice”, which laments in a major key (an illustration).
+
+Mozart, Berlioz and Wagner each took something from him. Berlioz called him one of his gods and prepared an edition of *Orphée* for Pauline Viardot.
+
+## A closer listen
+
+In Act II of *Orfeo* the harp and strings stand for the singer’s lyre while a second orchestra belongs to the Furies. Their “No!” falls on a harsh unison against his gentle E-flat harmony. With each strophe the refusals come more softly, until the chorus takes up his calm rhythm and lets him pass. The drama is carried by the chorus changing its mind.
+
+L *Orfeo ed Euridice* | 1762 | the Furies; “Che farò”; Dance of the Blessed Spirits
+L *Alceste*: “Divinités du Styx” | 1776 version | defiance with trombones
+L *Iphigénie en Tauride* | 1779 | the storm that opens the opera; Orestes claims calm while the violas deny it
+
+? Gluck’s reform aimed above all to…
++ make music serve the drama
+- lengthen arias
+- remove the chorus
+- return to polyphony
+? The manifesto of his reform is the preface to…
++ *Alceste*
+- *Orfeo*
+- *Don Giovanni*
+- *The Creation*
+
+% Compare a da capo aria by Handel with “Che farò”: repetition, ornament and stage time.
+
+# c-bach-cpe
+
+## Life
+
+**Carl Philipp Emanuel Bach** (1714–1788) was the second surviving son of J. S. Bach and Maria Barbara, and Telemann was his godfather. He took a law degree, then spent nearly thirty years as harpsichordist to **Frederick the Great**, accompanying the king’s flute concertos evening after evening. He found the royal taste conservative and the pay poor compared with that of his colleague Quantz. In 1768 he succeeded Telemann in **Hamburg**, where he led an active life among poets and thinkers. He preserved many of his father’s manuscripts and supplied the information for the first biography.
+
+## The music
+
+He is the chief master of the ***empfindsamer Stil***, the “sensitive style”. Moods change from phrase to phrase; melody sighs, stops short, leaps; rests are filled with suspense; keys shift without warning. His favourite instrument was the **clavichord**, whose quiet tone can swell and even vibrate under the finger. His free **fantasias**, some without bar lines, sound like a man thinking aloud.
+
+The ***Essay on the True Art of Playing Keyboard Instruments*** (1753, 1762) is the leading keyboard treatise of the century. Its best-known advice: a musician cannot move others unless he too is moved. Haydn, Mozart and Beethoven all studied it.
+
+## A closer listen
+
+The C-minor Fantasia begins with a low chord from which a broken arpeggio rises, stops, and begins again somewhere else. There are no bar lines, so the player must feel which notes lean and which float. A slow, measured section in the middle offers a moment of song, then freedom returns. A poet, Gerstenberg, was so struck by its speaking character that he fitted Hamlet’s “To be or not to be” to the notes.
+
+L Fantasia in C minor, Wq. 63/6 | 1753 | speech without words or bars
+L Symphony in E minor, Wq. 178 | 1756 | nervous energy and abrupt pauses
+L *Magnificat* | 1749 | his father’s world meets the new style
+L Rondos and fantasias *für Kenner und Liebhaber* | 1779–87 | wit for connoisseurs and amateurs
+
+? The *empfindsamer Stil* is characterised by…
++ rapid changes of feeling and expressive pauses
+- steady perpetual motion
+- massive choirs
+- strict canon
+? His *Essay* insists that a performer must…
++ be moved in order to move others
+- never use the thumb
+- avoid ornaments
+- play from memory
+
+% Follow the C-minor Fantasia with the score and mark each change of affect.
+
+# c-saint-georges
+
+## Life
+
+**Joseph Bologne, Chevalier de Saint-Georges** (1745–1799) was born in Guadeloupe, the son of a French planter and **Nanon**, an enslaved woman of African descent. His father took him to France for his education. By his teens he was among the finest **fencers** in Europe, and admired as a rider, dancer and violinist. In 1769 he joined the orchestra Le Concert des Amateurs under Gossec; from 1773 he led it, and it was held to be one of the best in Europe.
+
+In 1775–76 he was proposed as director of the Paris **Opéra**. Several leading ladies petitioned the queen, saying that they could not take orders from a “mulatto”, and the plan was dropped. He later led the Concert de la Loge Olympique, which commissioned Haydn’s six “Paris” symphonies; Saint-Georges is thought to have directed their first performances.
+
+In the **Revolution** he commanded a cavalry legion made up largely of men of colour, the first such unit in Europe. He was denounced, imprisoned for nearly a year without trial, and released. He died in Paris in June 1799.
+
+## The music
+
+He wrote some fourteen violin concertos, among the first French string quartets, *symphonies concertantes*, a genre with two or more soloists that Paris loved, and comic operas of which *L’Amant anonyme* (1780) survives complete. The concertos test the player’s highest positions, string crossing and quick bariolage; the slow movements are lyrical and poised.
+
+He is sometimes called “the Black Mozart”. The label is well meant but misleading: he was eleven years older, was already famous in Paris when Mozart passed through in 1778, and has a voice of his own.
+
+L Violin Concerto in A, Op. 5 No. 2 | 1775 | high positions and a tender Largo
+L *Symphonie concertante* in G, Op. 13 | 1778 | two violins in dialogue
+L Symphony in G, Op. 11 No. 1 | 1779 | crisp opening and singing second theme
+L *L’Amant anonyme* | 1780 | overture and arias
+
+? Why was he not made director of the Opéra?
++ Leading singers objected on grounds of race
+- He declined the job
+- He was too young
+- He was in prison
+? The “Paris” symphonies that he is believed to have directed are by…
++ Haydn
+- Mozart
+- Gossec
+- Gluck
+
+% Listen to a violin concerto by Saint-Georges and one by Mozart of 1775. Compare solo writing and form without the nickname in mind.

@@ -275,6 +275,10 @@ canvas.trace { width: 100%; height: 110px; background: var(--paper); border-top:
 .toggle-row .field-help { display: none; }
 select { width: 100%; padding: 7px 8px; border: 1px solid var(--ink); background: var(--paper); border-radius: 0; }
 .controls select { width: auto; }
+input[type=search] { width: 100%; box-sizing: border-box; padding: 8px 10px; margin-bottom: 10px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); font-size: 16px; -webkit-appearance: none; appearance: none; }
+.part-link { display: block; color: inherit; text-decoration: none; }
+.part-link:hover { text-decoration: underline; }
+.related { text-align: center; margin: 22px 0 14px; }
 .seg { display: flex; flex-wrap: wrap; border: 1px solid var(--ink); }
 .seg-btn { flex: 1; border: 0; border-left: 1px solid var(--ink); background: none; padding: 6px 8px; cursor: pointer; font-size: 15px; white-space: nowrap; }
 .seg-btn:first-child { border-left: 0; }
