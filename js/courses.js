@@ -241,7 +241,7 @@ export const COURSES = [
     ['g-character', 'The Character Piece', 'small forms, large worlds', ''],
     ['g-chamber', 'Chamber Music', 'music among friends', ''],
   ] },
-  { id: 'r1', group: 'Genres & Repertoire', title: 'Instruments & Their Repertoire', sub: 'core works, studies, excerpts and a graded path', chapters: [
+  { id: 'r1', group: 'Genres & Repertoire', title: 'Instruments & Their Repertoire', sub: 'essential works ranked and analysed, with studies and excerpts', chapters: [
     ['r-piano', 'Piano', 'Bach to Ligeti', ''],
     ['r-organ', 'Organ & Harpsichord', 'the older keyboards', ''],
     ['r-violin', 'Violin', 'from Corelli to Berg', ''],

@@ -106,8 +106,8 @@ const searchLinks = (work) => { const q = encodeURIComponent(plain(work)); retur
 export function renderLesson(root, blocks, { chapter = null } = {}) {
   let qn = 0;
   for (const b of blocks) {
-    if (b.h) root.append(h('h2', { class: 'lesson-h' }, b.h));
-    else if (b.h3) root.append(h('h3', { class: 'lesson-h3' }, b.h3));
+    if (b.h) root.append(h('h2', { class: 'lesson-h', html: markup(b.h) }));
+    else if (b.h3) root.append(h('h3', { class: 'lesson-h3', html: markup(b.h3) }));
     else if (b.p) root.append(h('p', { class: 'lesson-p', html: markup(b.p) }));
     else if (b.list) root.append(h(b.ordered ? 'ol' : 'ul', { class: 'lesson-list' }, b.list.map((li) => h('li', { html: markup(li) }))));
     else if (b.tip) root.append(h('aside', { class: 'lesson-tip' }, h('span', { class: 'tip-label' }, b.label || 'Practice tip'), h('span', { html: ' ' + markup(b.tip) })));
