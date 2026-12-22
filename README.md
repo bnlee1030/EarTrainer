@@ -26,6 +26,22 @@ An all-in-one ear training web app, styled like a printed music edition. The not
 
 You can change each exercise's settings with the ⚙ button. Your choices are saved.
 
+**Lessons**
+
+Every study has a lesson: an illustrated reading page with engraved examples you can play. It opens from the **Lesson** link on the exercise page, from the contents, or from the **Lessons** tab. The lessons cover:
+- Time signatures, note values, rests and Takadimi
+- Intervals, with reference tunes
+- Chord qualities and inversions
+- Scales and modes
+- Scale-degree function and tendency tones
+- Diatonic harmony and harmonic function
+- Figured bass, cadences and modulation
+- Harmonizing a melody
+- Dictation strategies
+- Playing by ear and transposition, including the circle of fifths
+- Movable-do solfège, conducting and a sight-singing routine (after Krueger)
+- Voicing, intonation (equal temperament vs just intonation) and musical form
+
 **Also included**
 - Adaptive practice: items you miss come up more often.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.

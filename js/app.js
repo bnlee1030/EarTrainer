@@ -5,6 +5,8 @@ import { DEGREE_NUM, INTERVALS, CHORDS, SCALES, chordLabel } from './theory.js';
 import { mountTools } from './exercises/tools.js';
 import { cellLabel } from './rhythm.js';
 import { UNITS } from './curriculum.js';
+import { LESSONS } from './lessons.js';
+import { renderLesson } from './lesson.js';
 
 import degrees from './exercises/degrees.js';
 import progressions from './exercises/progressions.js';
@@ -43,6 +45,7 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'
 const app = document.getElementById('app');
 const backBtn = document.getElementById('back');
 const gearBtn = document.getElementById('gear');
+const lessonBtn = document.getElementById('lessonBtn');
 const pageno = document.getElementById('pageno');
 const plate = document.getElementById('plate');
 let cleanup = null;
@@ -85,13 +88,15 @@ function renderHome() {
     const toc = h('div', { class: 'toc' });
     for (const e of list) {
       const acc = accuracy(e.id);
-      toc.append(h('a', { href: '#/ex/' + e.id },
-        h('div', { class: 'toc-line' },
-          h('span', { class: 'toc-num' }, ROMAN[n++] + '.'),
-          h('span', { class: 'toc-title' }, e.title),
-          h('span', { class: 'toc-dots' }),
-          h('span', { class: 'toc-pct' + (acc ? (acc.pct >= 85 ? ' good' : acc.pct < 60 ? ' bad' : '') : '') }, acc ? acc.pct + '%' : '—')),
-        h('div', { class: 'toc-desc' }, e.desc)));
+      toc.append(h('div', { class: 'toc-entry' },
+        h('a', { href: '#/ex/' + e.id },
+          h('div', { class: 'toc-line' },
+            h('span', { class: 'toc-num' }, ROMAN[n++] + '.'),
+            h('span', { class: 'toc-title' }, e.title),
+            h('span', { class: 'toc-dots' }),
+            h('span', { class: 'toc-pct' + (acc ? (acc.pct >= 85 ? ' good' : acc.pct < 60 ? ' bad' : '') : '') }, acc ? acc.pct + '%' : '—')),
+          h('div', { class: 'toc-desc' }, e.desc)),
+        LESSONS[e.id] ? h('a', { class: 'toc-lesson', href: '#/learn/' + e.id }, 'Lesson: ' + LESSONS[e.id].subtitle) : null));
     }
     sec.append(toc);
     app.append(sec);
@@ -106,9 +111,11 @@ function renderExercise(id) {
   pageno.textContent = String(idx + 1);
   backBtn.hidden = false;
   gearBtn.hidden = false;
+  if (LESSONS[id]) { lessonBtn.hidden = false; lessonBtn.onclick = () => { location.hash = '#/learn/' + id; }; }
   let s = getExSettings(ex.id, ex.defaults);
   const acc = accuracy(ex.id);
   app.append(titleBlock(ROMAN[idx] + '.', ex.title, ex.desc, acc ? `(${acc.n} answered · ${acc.pct}% recently)` : null));
+  if (!acc && LESSONS[id]) app.append(h('p', { class: 'lesson-nudge' }, 'New to this study? ', h('a', { href: '#/learn/' + id }, 'Read the lesson first'), ' — it explains the theory, with examples you can hear.'));
   const host = h('div', { class: 'ex-host' });
   app.append(host);
   const mount = () => { if (cleanup) cleanup(); clear(host); cleanup = ex.mount(host, s); };
@@ -204,6 +211,40 @@ function renderSettings() {
   app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano (CC-BY 3.0).'));
 }
 
+function renderLessonPage(id) {
+  const ex = byId[id];
+  const lesson = LESSONS[id];
+  if (!ex || !lesson) { location.hash = '#/learn'; return; }
+  const idx = EXERCISES.indexOf(ex);
+  pageno.textContent = String(idx + 1);
+  backBtn.hidden = false;
+  app.append(titleBlock(`${ROMAN[idx]}.`, ex.title, `Lesson — ${lesson.subtitle}`, h('a', { href: '#/ex/' + id }, 'Go to the exercise ›')));
+  const body = renderLesson(h('div', { class: 'lesson' }), lesson.blocks);
+  app.append(body);
+  const nav = h('div', { class: 'lesson-nav' });
+  const prev = EXERCISES[idx - 1], next = EXERCISES[idx + 1];
+  if (prev && LESSONS[prev.id]) nav.append(h('a', { href: '#/learn/' + prev.id }, `‹ ${ROMAN[idx - 1]}. ${prev.title}`)); else nav.append(h('span'));
+  if (next && LESSONS[next.id]) nav.append(h('a', { href: '#/learn/' + next.id }, `${ROMAN[idx + 1]}. ${next.title} ›`));
+  app.append(nav);
+}
+
+function renderLessonIndex() {
+  pageno.textContent = 'L';
+  app.append(titleBlock('', 'Lessons', 'the theory behind each study, with examples to hear'));
+  let n = 0;
+  for (const [part, list] of PARTS) {
+    const sec = h('div', { class: 'part' }, h('div', { class: 'part-h' }, part));
+    const toc = h('div', { class: 'toc' });
+    for (const e of list) {
+      const num = ROMAN[n++];
+      if (!LESSONS[e.id]) continue;
+      toc.append(h('a', { href: '#/learn/' + e.id }, h('div', { class: 'toc-line' }, h('span', { class: 'toc-num' }, num + '.'), h('span', { class: 'toc-title' }, e.title), h('span', { class: 'toc-dots' }), h('span', { class: 'toc-pct' }, '')), h('div', { class: 'toc-desc' }, LESSONS[e.id].subtitle)));
+    }
+    sec.append(toc);
+    app.append(sec);
+  }
+}
+
 function renderTools() {
   pageno.textContent = 'A';
   app.append(titleBlock('A.', 'Tools', 'piano, drone, metronome and tuner'));
@@ -215,12 +256,13 @@ function renderTools() {
 function route() {
   if (cleanup) { cleanup(); cleanup = null; }
   clear(app);
-  backBtn.hidden = true; gearBtn.hidden = true;
+  backBtn.hidden = true; gearBtn.hidden = true; lessonBtn.hidden = true;
   plate.textContent = `E.T. ${String(totalAnswers()).padStart(4, '0')}`;
   window.scrollTo(0, 0);
   const hash = location.hash.replace(/^#\/?/, '');
   const [page, arg] = hash.split('/');
   if (page === 'ex') { setNav('home'); renderExercise(arg); }
+  else if (page === 'learn') { setNav('learn'); if (arg) renderLessonPage(arg); else renderLessonIndex(); }
   else if (page === 'stats') { setNav('stats'); renderStats(); }
   else if (page === 'settings') { setNav('settings'); renderSettings(); }
   else if (page === 'tools') { setNav('tools'); renderTools(); }

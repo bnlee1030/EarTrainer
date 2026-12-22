@@ -78,7 +78,7 @@ main#app { flex: 1; }
   padding: 0 8px env(safe-area-inset-bottom);
   background: var(--desk);
 }
-.tabbar a { flex: 0 1 140px; text-align: center; padding: 13px 4px 12px; font-size: 14px; color: #bdbdbd; font-variant: small-caps; letter-spacing: .1em; border-top: 2px solid transparent; }
+.tabbar a { flex: 0 1 120px; text-align: center; padding: 13px 4px 12px; font-size: 14px; color: #bdbdbd; font-variant: small-caps; letter-spacing: .1em; border-top: 2px solid transparent; }
 .tabbar a.on { color: #fff; border-top-color: #fff; }
 
 /* ---------- contents (home) ---------- */
@@ -323,3 +323,33 @@ section.card h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
 .mglyph { font-family: var(--music); font-size: 30px; line-height: 1; display: inline-block; transform: translateY(6px); font-style: normal; }
 .wkey.bad { background: #f0c9c4; } .bkey.bad { background: var(--bad); }
 .wkey.hint { background: #e8dcb8; } .bkey.hint { background: #8a5a00; }
+
+/* ---------- lessons ---------- */
+.lesson { max-width: 680px; margin: 0 auto; }
+.lesson-h { font-size: 15px; font-variant: small-caps; letter-spacing: .18em; text-align: center; margin: 30px 0 10px; font-weight: 700; }
+.lesson-h:first-child { margin-top: 6px; }
+.lesson-h3 { font-size: 17px; font-weight: 700; margin: 18px 0 6px; }
+.lesson-p { margin: 0 0 12px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.lesson-list { margin: 0 0 14px; padding-left: 24px; }
+.lesson-list li { margin: 5px 0; }
+.lesson-tip { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 2px; margin: 16px 0; font-size: 15.5px; }
+.tip-label { font-variant: small-caps; letter-spacing: .1em; font-weight: 700; }
+.table-wrap { overflow-x: auto; margin: 4px 0 14px; }
+.lesson-table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.lesson-table th { font-weight: 700; text-align: left; border-bottom: 1.5px solid var(--ink); padding: 5px 8px 4px 0; font-size: 14px; }
+.lesson-table td { border-bottom: 1px solid var(--faint); padding: 5px 8px 5px 0; vertical-align: top; }
+.lesson-table tr:last-child td { border-bottom: 1px solid var(--ink); }
+.lesson-fig { margin: 10px 0 18px; }
+.lesson-fig figcaption { font-style: italic; font-size: 14.5px; color: var(--ink-2); margin-top: 2px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.play-btn { min-height: 30px; padding: 2px 10px 3px; font-size: 13px; font-style: normal; }
+.mglyph.inl { font-size: 24px; transform: translateY(5px); margin: 0 1px; }
+.mglyph.inl.rest { transform: translateY(2px); }
+.lesson-table .mglyph.inl { font-size: 26px; }
+a.xref { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.lesson-practice { text-align: center; margin: 26px 0 8px; }
+.lesson-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; padding-top: 10px; border-top: 1px solid var(--ink); font-style: italic; font-size: 15px; }
+.lesson-nudge { text-align: center; font-style: italic; font-size: 15px; margin: -6px 0 16px; color: var(--ink-2); }
+.lesson-nudge a, .toc-lesson { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.toc-entry { padding-bottom: 2px; }
+.toc-lesson { display: block; padding-left: 3.3em; font-size: 13px; font-style: italic; color: var(--ink-2); margin: -4px 0 6px; }
+@media (max-width: 440px) { .tabbar a { font-size: 12.5px; letter-spacing: .04em; padding-left: 2px; padding-right: 2px; } }

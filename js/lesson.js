@@ -1,0 +1,119 @@
+// Lesson pages: engraved, playable examples and explanatory text.
+//
+// Example notation (bars separated by "|"):
+//   C4q  F#4e  Bb3h.  r q (rest)  x e (unpitched, for rhythm)  [C4E4G4]h (chord)  C4et (triplet eighth)
+//   append ":syllable" for a lyric under the note and "^text" for text above it, e.g.  C4q:do  [G3B3D4]h^V
+import { h, clear } from './ui.js';
+import { makeKey, keySigAccFor, LETTERS, LETTER_PC } from './theory.js';
+import { playNote, playChord, wood, click, now, stopAll } from './audio.js';
+import { scoreEl } from './engrave.js';
+import { METERS } from './rhythm.js';
+
+const DUR = { w: 48, 'h.': 36, h: 24, 'q.': 18, q: 12, 'e.': 9, e: 6, s: 3, et: 4, qt: 8 };
+const DUR_C = { 'h.': 24, h: 16, 'q.': 12, q: 8, 'e.': 6, e: 4, s: 2 };
+const ACC = { '': 0, n: 0, '#': 1, b: -1, x: 2, bb: -2 };
+
+function parsePitch(str) {
+  const m = str.match(/^([A-G])(bb|#|b|x|n)?(-?\d)$/);
+  if (!m) throw new Error('Bad pitch ' + str);
+  const letter = LETTERS.indexOf(m[1]);
+  const acc = ACC[m[2] || ''];
+  const oct = Number(m[3]);
+  return { letter, acc, oct, step: oct * 7 + letter, midi: 12 * (oct + 1) + LETTER_PC[letter] + acc, explicit: m[2] === 'n' };
+}
+
+/** Parse example notation into measures of engraving events (with accidentals resolved against the key). */
+export function parseExample(src, { key = null, meter = null } = {}) {
+  const compound = meter ? METERS[meter]?.compound : false;
+  const table = compound ? DUR_C : DUR;
+  const k = key || makeKey('C');
+  src = src.replace(/(^|\s)([rx]) (?=(w|h\.|h|q\.|q|e\.|et|e|s|qt)(\s|$|\||:|\^))/g, '$1$2');
+  return src.split('|').map((bar, mi) => {
+    const altered = {};
+    const accFor = (n) => {
+      const expected = n.step in altered ? altered[n.step] : keySigAccFor(k, n.letter);
+      const show = n.acc !== expected || n.explicit ? n.acc : null;
+      altered[n.step] = n.acc;
+      return show;
+    };
+    return bar.trim().split(/\s+/).filter(Boolean).map((tok) => {
+      const m = tok.match(/^(\[[^\]]+\]|[A-G](?:bb|#|b|x|n)?-?\d|r|x)(w|h\.|h|q\.|q|e\.|et|e|s|qt)(?::([^^]*))?(?:\^(.*))?$/);
+      if (!m) throw new Error('Bad token ' + tok);
+      const ticks = table[m[2]];
+      const ev = { ticks, mi, tuplet: m[2] === 'et' || m[2] === 'qt' };
+      if (m[3]) ev.lyric = m[3].replace(/_/g, ' ');
+      if (m[4]) ev.above = m[4].replace(/_/g, ' ');
+      if (m[1] === 'r') return { ...ev, rest: true };
+      if (m[1] === 'x') return { ...ev, step: 34, unpitched: true };
+      if (m[1].startsWith('[')) {
+        const notes = m[1].slice(1, -1).match(/[A-G](?:bb|#|b|x|n)?-?\d/g).map(parsePitch);
+        return { ...ev, steps: notes.map((n) => ({ step: n.step, showAcc: accFor(n) })), midis: notes.map((n) => n.midi) };
+      }
+      const n = parsePitch(m[1]);
+      return { ...ev, step: n.step, midi: n.midi, letter: n.letter, acc: n.acc, showAcc: accFor(n) };
+    });
+  });
+}
+
+/** Play parsed measures. */
+export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = null } = {}) {
+  stopAll();
+  const tick = 60 / bpm / 12;
+  let t = now();
+  if (countIn) { const b = METERS[countIn].beats; for (let i = 0; i < b; i++) click(t + i * tick * 12, i === 0, 0.5); t += b * 12 * tick; }
+  measures.flat().forEach((e) => {
+    const d = e.ticks * tick;
+    if (e.midis) {
+      if (arpeggiate) { e.midis.forEach((m2, i) => playNote(m2, t + i * Math.min(0.12, d / 6), d - i * Math.min(0.12, d / 6), 0.6)); }
+      else playChord(e.midis, t, d * 0.95, 0.7);
+    } else if (e.unpitched) wood(t, Math.min(0.2, d * 0.8));
+    else if (e.midi != null) playNote(e.midi, t, d * 0.93, 0.8);
+    t += d;
+  });
+}
+
+const GLYPH = { w: '\uECA2', h: '\uECA3', q: '\uECA5', e: '\uECA7', s: '\uECA9', 'h.': '\uECA3\uECB7', 'q.': '\uECA5\uECB7', 'e.': '\uECA7\uECB7', rw: '\uE4E3', rh: '\uE4E4', rq: '\uE4E5', re: '\uE4E6', rs: '\uE4E7', sharp: '\uE262', flat: '\uE260', natural: '\uE261', gclef: '\uE050', fclef: '\uE062' };
+
+/** Inline markup: **bold**, *italic*, {q} music glyphs, [[exercise-id|label]] links. */
+export function markup(text) {
+  const esc = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  return esc
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/\*(.+?)\*/g, '<i>$1</i>')
+    .replace(/\{(r?[whqes]\.?|sharp|flat|natural|gclef|fclef)\}/g, (m0, g) => (GLYPH[g] ? `<span class="mglyph inl${g.startsWith('r') ? ' rest' : ''}">${GLYPH[g]}</span>` : m0))
+    .replace(/\[\[([a-z]+)\|([^\]]+)\]\]/g, '<a class="xref" href="#/learn/$1">$2</a>');
+}
+
+/** Render a lesson (array of blocks) into root. */
+export function renderLesson(root, blocks) {
+  for (const b of blocks) {
+    if (b.h) root.append(h('h2', { class: 'lesson-h' }, b.h));
+    else if (b.h3) root.append(h('h3', { class: 'lesson-h3' }, b.h3));
+    else if (b.p) root.append(h('p', { class: 'lesson-p', html: markup(b.p) }));
+    else if (b.list) root.append(h(b.ordered ? 'ol' : 'ul', { class: 'lesson-list' }, b.list.map((li) => h('li', { html: markup(li) }))));
+    else if (b.tip) root.append(h('aside', { class: 'lesson-tip' }, h('span', { class: 'tip-label' }, b.label || 'Practice tip'), h('span', { html: ' ' + markup(b.tip) })));
+    else if (b.table) {
+      root.append(h('div', { class: 'table-wrap' }, h('table', { class: 'lesson-table' },
+        b.table.head ? h('thead', {}, h('tr', {}, b.table.head.map((c) => h('th', { html: markup(c) })))) : null,
+        h('tbody', {}, b.table.rows.map((r) => h('tr', {}, r.map((c) => h('td', { html: markup(c) }))))))));
+      if (b.caption) root.append(h('p', { class: 'caption' }, b.caption));
+    } else if (b.music) {
+      const mu = b.music;
+      const key = mu.key ? makeKey(mu.key, mu.mode || 'major') : null;
+      let measures;
+      try { measures = parseExample(mu.n, { key, meter: mu.meter }); }
+      catch (e) { root.append(h('p', { class: 'caption bad' }, 'Example error: ' + e.message)); continue; }
+      const fig = h('figure', { class: 'lesson-fig' },
+        scoreEl({ key, clef: mu.clef || 'treble', time: mu.meter && mu.time !== false ? METERS[mu.meter].sig : null, measures, barlines: mu.barlines !== false, endBar: mu.endBar || 'final' }),
+        h('figcaption', {},
+          h('button', { class: 'btn play-btn', onclick: () => playExample(measures, { bpm: mu.tempo || 80, arpeggiate: mu.arpeggiate, countIn: mu.countIn ? mu.meter : null }) }, '▸ Listen'),
+          mu.caption ? h('span', { html: ' ' + markup(mu.caption) }) : null));
+      root.append(fig);
+    } else if (b.practice) {
+      root.append(h('p', { class: 'lesson-practice' }, h('a', { class: 'btn primary', href: '#/ex/' + b.practice }, b.label || 'Practise now')));
+    }
+  }
+  return root;
+}
+
+export { clear };

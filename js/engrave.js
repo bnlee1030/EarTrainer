@@ -31,6 +31,15 @@ export function noteValue(ticks, compound, tuplet) {
   return { base: v[0], dots: v[1] };
 }
 
+/** Accidental columns for a chord (top to bottom, a new column when accidentals are closer than a 6th). */
+function chordAccCols(e) {
+  const withAcc = (e.steps || []).filter((n) => n.showAcc != null).sort((a, b) => b.step - a.step);
+  const cols = [];
+  withAcc.forEach((n) => { let c = cols.findIndex((last) => last - n.step >= 6); if (c < 0) { cols.push(n.step); c = cols.length - 1; } else cols[c] = n.step; n.col = c; });
+  return cols.length;
+}
+const hasSecond = (e) => { const st = (e.steps || []).map((n) => n.step).sort((a, b) => a - b); return st.some((v, i) => i && v - st[i - 1] === 1); };
+const leadW = (e) => (e.steps ? chordAccCols(e) * 1.15 + (hasSecond(e) ? 0.2 : 0) : e.showAcc != null ? ACC_W[e.showAcc] + 0.35 : 0);
 const spacing = (ticks) => 1.15 + 0.8 * Math.log2(Math.max(2, ticks));
 const fmt = (n) => Math.round(n * 100) / 100;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -67,7 +76,7 @@ export function engrave(opts) {
   const timeW = timeDigits ? Math.max(...timeDigits.map((d) => [...d].reduce((a, c) => a + TS_W[+c], 0))) + 0.9 : 0;
   const headerW = (first) => 0.7 + (clef.glyph ? clef.w + 0.9 : 0.3) + keyW + (first ? timeW : 0) + 0.9;
 
-  const evW = (e) => (e.showAcc != null ? ACC_W[e.showAcc] + 0.35 : 0) + spacing(e.ticks) + (e.nv.dots ? 0.7 * e.nv.dots : 0);
+  const evW = (e) => leadW(e) + spacing(e.ticks) + (e.nv.dots ? 0.7 * e.nv.dots : 0) + (e.steps && hasSecond(e) ? 1.2 : 0);
   const units = barlines ? measures.map((m) => ({ evs: m, nat: m.reduce((a, e) => a + evW(e), 0) + 1.2 })) : measures.flat().map((e) => ({ evs: [e], nat: evW(e) }));
 
   // ---- break into systems
@@ -153,11 +162,11 @@ export function engrave(opts) {
     sys.units.forEach((u, ui) => {
       if (barlines) x += 0.6 * sp;
       for (const e of u.evs) {
-        const accW = e.showAcc != null ? (ACC_W[e.showAcc] + 0.35) * sp : 0;
+        const accW = leadW(e) * sp;
         const slotStart = x;
         x += accW;
         const nx = x;
-        x += spacing(e.ticks) * sp * stretch + (e.nv.dots ? 0.7 * e.nv.dots * sp : 0);
+        x += spacing(e.ticks) * sp * stretch + (e.nv.dots ? 0.7 * e.nv.dots * sp : 0) + (e.steps && hasSecond(e) ? 1.2 * sp : 0);
         placed.push({ e, nx, slotStart, slotEnd: x, accW });
       }
       if (barlines) {
@@ -197,7 +206,7 @@ export function engrave(opts) {
     let curG = null;
     placed.forEach((p) => {
       const e = p.e;
-      const beamable = !e.rest && !e.placeholder && e.nv.base >= 8;
+      const beamable = !e.rest && !e.placeholder && !e.steps && e.nv.base >= 8;
       const beat = `${e.mi}:${Math.floor(e.start / 12)}`;
       if (beamable && curG && curG.beat === beat) curG.notes.push(p);
       else { curG = beamable ? { beat, notes: [p] } : null; if (curG) groups.push(curG); }
@@ -210,7 +219,42 @@ export function engrave(opts) {
     };
     const stemInfo = new Map();
     groups.forEach((gr) => { const d = dirFor(gr.notes); gr.notes.forEach((p) => stemInfo.set(p, { dir: d, group: gr.notes.length > 1 ? gr : null })); });
-    placed.forEach((p) => { if (!stemInfo.has(p) && !p.e.rest && !p.e.placeholder && p.e.nv.base > 1) stemInfo.set(p, { dir: dirFor([p]), group: null }); });
+    placed.forEach((p) => { if (!stemInfo.has(p) && !p.e.rest && !p.e.placeholder && !p.e.steps && p.e.nv.base > 1) stemInfo.set(p, { dir: dirFor([p]), group: null }); });
+
+    // chords: several noteheads on one stem
+    function drawChord(p, col) {
+      const e = p.e;
+      const notes = e.steps.slice().sort((a, b) => a.step - b.step);
+      const avg = notes.reduce((a, n) => a + n.step, 0) / notes.length;
+      const up = avg < mid;
+      const off = new Map();
+      if (up) { for (let i = 1; i < notes.length; i++) if (notes[i].step - notes[i - 1].step === 1 && !off.get(notes[i - 1])) off.set(notes[i], W); }
+      else { for (let i = notes.length - 2; i >= 0; i--) if (notes[i + 1].step - notes[i].step === 1 && !off.get(notes[i + 1])) off.set(notes[i], -W); }
+      const lo = notes[0].step, hi = notes[notes.length - 1].step;
+      const anyR = [...off.values()].some((v) => v > 0), anyL = [...off.values()].some((v) => v < 0);
+      const lx1 = p.nx - T.ledgerExt * sp - (anyL ? W : 0), lx2 = p.nx + W + T.ledgerExt * sp + (anyR ? W : 0);
+      for (let st = clef.top - 10; st >= lo; st -= 2) line(lx1, yOf(st), lx2, yOf(st), T.ledger);
+      for (let st = clef.top + 2; st <= hi; st += 2) line(lx1, yOf(st), lx2, yOf(st), T.ledger);
+      const head = e.nv.base === 1 ? G.whole : e.nv.base === 2 ? G.half : G.black;
+      const accBase = p.nx - (anyL ? W : 0) - 0.25 * sp;
+      notes.forEach((n) => {
+        const y = yOf(n.step);
+        glyph(head, p.nx + (off.get(n) || 0), y, 'm', col);
+        if (n.showAcc != null) glyph(G.acc[n.showAcc], accBase - ((n.col || 0) + 1) * 1.15 * sp + 0.15 * sp, y, 'm', col);
+        if (e.nv.dots) { const onLine = (clef.top - n.step) % 2 === 0; glyph(G.dot, p.nx + W + (anyR ? W : 0) + 0.45 * sp, y - (onLine ? 0.5 * sp : 0), 'm', col); }
+        track(y - sp); track(y + sp);
+      });
+      if (e.nv.base > 1) {
+        const sx = up ? p.nx + W - (T.stem / 2) * sp : p.nx + (T.stem / 2) * sp;
+        const y1 = up ? yOf(lo) - 0.168 * sp : yOf(hi) + 0.168 * sp;
+        let y2 = up ? yOf(hi) - 3.5 * sp : yOf(lo) + 3.5 * sp;
+        if (up && y2 > yOf(mid)) y2 = Math.min(y2, yOf(mid)); if (!up && y2 < yOf(mid)) y2 = Math.max(y2, yOf(mid));
+        line(sx, y1, sx, y2, T.stem, col);
+        track(y2);
+        if (e.nv.base >= 8) glyph(up ? G.flagUp[e.nv.base] : G.flagDown[e.nv.base], sx - (T.stem / 2) * sp, y2, 'm', col);
+      }
+      if (e.lyric != null || e.lyric2 != null) lyricsAt.push({ x: p.nx + 0.59 * sp, l1: e.lyric, l2: e.lyric2, col });
+    }
 
     // draw each event
     const lyricsAt = [];
@@ -231,6 +275,7 @@ export function engrave(opts) {
         if (e.nv.dots) glyph(G.dot, p.nx + 1.5 * sp, ry - 0.5 * sp, 'm', col);
         return;
       }
+      if (e.steps) { drawChord(p, col); return; }
       const y = noteY(e);
       track(y - sp); track(y + sp);
       // ledger lines
