@@ -2,6 +2,7 @@
 //
 // Example notation (bars separated by "|"):
 //   C4q  F#4e  Bb3h.  r q (rest)  x e (unpitched, for rhythm)  [C4E4G4]h (chord)  C4et (triplet eighth)
+//   two staves: "upper bars // lower bars"
 //   append ":syllable" for a lyric under the note and "^text" for text above it, e.g.  C4q:do  [G3B3D4]h^V
 import { h, clear } from './ui.js';
 import { makeKey, keySigAccFor, LETTERS, LETTER_PC } from './theory.js';
@@ -58,7 +59,7 @@ export function parseExample(src, { key = null, meter = null } = {}) {
 }
 
 /** Play parsed measures. opts: bpm, arpeggiate, countIn (meter), swing (long–short eighths), bass (pitch per chord). */
-export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = null, swing = false, bass = null } = {}) {
+export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = null, swing = false, bass = null, lower = null } = {}) {
   stopAll();
   const tick = 60 / bpm / 12;
   let t0 = now();
@@ -67,7 +68,7 @@ export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = 
   const at = (tk) => { if (!swing) return t0 + tk * tick; const beat = Math.floor(tk / 12), pos = tk - beat * 12; const sp = pos <= 6 ? pos * (8 / 6) : 8 + (pos - 6) * (4 / 6); return t0 + (beat * 12 + sp) * tick; };
   const bassMidis = bass ? bass.map((b2) => parsePitch(b2).midi) : null;
   let tk = 0, ci = 0;
-  measures.flat().forEach((e) => {
+  const play = (ms) => ms.flat().forEach((e) => {
     const t = at(tk), d = at(tk + e.ticks) - t;
     if (e.midis) {
       if (arpeggiate) { e.midis.forEach((m2, i) => playNote(m2, t + i * Math.min(0.12, d / 6), d - i * Math.min(0.12, d / 6), 0.6)); }
@@ -78,6 +79,8 @@ export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = 
     else if (e.midi != null) playNote(e.midi, t, d * 0.9, 0.8);
     tk += e.ticks;
   });
+  play(measures);
+  if (lower) { tk = 0; play(lower); }
 }
 
 const GLYPH = { w: '\uECA2', h: '\uECA3', q: '\uECA5', e: '\uECA7', s: '\uECA9', 'h.': '\uECA3\uECB7', 'q.': '\uECA5\uECB7', 'e.': '\uECA7\uECB7', rw: '\uE4E3', rh: '\uE4E4', rq: '\uE4E5', re: '\uE4E6', rs: '\uE4E7', sharp: '\uE262', flat: '\uE260', natural: '\uE261', gclef: '\uE050', fclef: '\uE062' };
@@ -116,13 +119,17 @@ export function renderLesson(root, blocks, { chapter = null } = {}) {
     } else if (b.music) {
       const mu = b.music;
       const key = mu.key ? makeKey(mu.key, mu.mode || 'major') : null;
-      let measures;
-      try { measures = parseExample(mu.n, { key, meter: mu.meter }); }
+      let measures, lower = null;
+      try {
+        const [top, low] = mu.n.split(' // ');
+        measures = parseExample(top, { key, meter: mu.meter });
+        if (low) lower = parseExample(low, { key, meter: mu.meter });
+      }
       catch (e) { root.append(h('p', { class: 'caption bad' }, 'Example error: ' + e.message)); continue; }
       const fig = h('figure', { class: 'lesson-fig' },
-        scoreEl({ key, clef: mu.clef || 'treble', time: mu.meter && mu.time !== false ? METERS[mu.meter].sig : null, measures, barlines: mu.barlines !== false, endBar: mu.endBar || 'final' }),
+        scoreEl({ key, clef: mu.clef || 'treble', time: mu.meter && mu.time !== false ? METERS[mu.meter].sig : null, measures, lower: lower && { clef: mu.lower || 'bass', measures: lower }, barlines: mu.barlines !== false, endBar: mu.endBar || 'final' }),
         h('figcaption', {},
-          h('button', { class: 'btn play-btn', onclick: () => playExample(measures, { bpm: mu.tempo || 80, arpeggiate: mu.arpeggiate, countIn: mu.countIn ? mu.meter : null, swing: mu.swing, bass: mu.bass }) }, '▸ Listen'),
+          h('button', { class: 'btn play-btn', onclick: () => playExample(measures, { bpm: mu.tempo || 80, arpeggiate: mu.arpeggiate, countIn: mu.countIn ? mu.meter : null, swing: mu.swing, bass: mu.bass, lower }) }, '▸ Listen'),
           mu.caption ? h('span', { html: ' ' + markup(mu.caption) }) : null));
       root.append(fig);
     } else if (b.terms) {

@@ -49,10 +49,22 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
  *   width, sp, clef: 'treble'|'bass'|'perc', key, time: [n, d], compound,
  *   measures: [[{ticks, rest, step, showAcc, tuplet, color, lyric, lyric2, placeholder}]],
  *   barlines (default true), highlight (global event index), endBar: 'final'|'single'|'none',
+ *   partner: measures of another staff that sounds at the same time (see engraveGrand),
  *   tempo: { text, bpm, dotted }, measureNumbers (default true), title
  * }
  */
 export function engrave(opts) {
+  return stack(opts, [layOut(opts)]);
+}
+
+/** Two staves that sound together: upper and lower are option objects as for engrave(). */
+export function engraveGrand(upper, lower) {
+  const a = layOut({ ...upper, partner: lower }), b = layOut({ ...lower, partner: upper, tempo: null, measureNumbers: false });
+  return stack(upper, [a, b]);
+}
+
+/** Lay out one staff: a list of systems, each with its SVG and vertical extent. */
+function layOut(opts) {
   const sp = opts.sp || Math.max(6.6, Math.min(9.5, (opts.width || 600) / 50));
   const clef = CLEF[opts.clef || 'treble'];
   const compound = opts.compound != null ? !!opts.compound : !!(opts.time && opts.time[1] === 8 && opts.time[0] % 3 === 0);
@@ -60,24 +72,38 @@ export function engrave(opts) {
   const barlines = opts.barlines !== false;
   const mid = clef.top - 4;
   const lineCount = clef.lines;
-  const svg = [];
 
   // ---- flatten
-  let gi = 0;
-  const measures = opts.measures.map((m, mi) => {
-    let t = 0;
-    return m.map((e) => { const ev = { ...e, mi, start: t, gi: gi++ }; t += e.ticks; ev.nv = noteValue(e.ticks, compound, e.tuplet); return ev; });
-  });
+  const flatten = (ms) => {
+    let gi = 0;
+    return ms.map((m, mi) => {
+      let t = 0;
+      return m.map((e) => { const ev = { ...e, mi, start: t, gi: gi++ }; t += e.ticks; ev.nv = noteValue(e.ticks, compound, e.tuplet); return ev; });
+    });
+  };
+  const measures = flatten(opts.measures);
 
   // ---- header widths
   const ks = opts.key ? keySignature(opts.key) : { count: 0 };
   const keyW = ks.count ? ks.count * (ks.type === 'sharp' ? 1.05 : 0.95) + 0.6 : 0;
   const timeDigits = opts.time ? [String(opts.time[0]), String(opts.time[1])] : null;
   const timeW = timeDigits ? Math.max(...timeDigits.map((d) => [...d].reduce((a, c) => a + TS_W[+c], 0))) + 0.9 : 0;
-  const headerW = (first) => 0.7 + (clef.glyph ? clef.w + 0.9 : 0.3) + keyW + (first ? timeW : 0) + 0.9;
+  const clefW = opts.partner ? Math.max(CLEF[opts.clef || 'treble'].w, CLEF[opts.partner.clef || 'treble'].w) : clef.w;
+  const headerW = (first) => 0.7 + (clef.glyph ? clefW + 0.9 : 0.3) + keyW + (first ? timeW : 0) + 0.9;
 
   const evW = (e) => leadW(e) + spacing(e.ticks) + (e.nv.dots ? 0.7 * e.nv.dots : 0) + (e.steps && hasSecond(e) ? 1.2 : 0);
-  const units = barlines ? measures.map((m) => ({ evs: m, nat: m.reduce((a, e) => a + evW(e), 0) + 1.2 })) : measures.flat().map((e) => ({ evs: [e], nat: evW(e) }));
+  // with a second staff, both are spaced on one grid of the moments at which either has a note
+  const extraW = (e) => (e.nv.dots ? 0.7 * e.nv.dots : 0) + (e.steps && hasSecond(e) ? 1.2 : 0);
+  const partner = opts.partner ? flatten(opts.partner.measures) : null;
+  const slotsOf = (m, mi) => {
+    const both = [...m, ...(partner[mi] || [])];
+    const end = Math.max(...both.map((e) => e.start + e.ticks));
+    const at = [...new Set(both.map((e) => e.start))].sort((a, b) => a - b);
+    return at.map((t, i) => { const here = both.filter((e) => e.start === t); return { t, ticks: (at[i + 1] ?? end) - t, lead: Math.max(...here.map(leadW)), extra: Math.max(...here.map(extraW)) }; });
+  };
+  const units = partner
+    ? measures.map((m, mi) => { const slots = slotsOf(m, mi); return { evs: m, slots, nat: slots.reduce((a, s) => a + s.lead + spacing(s.ticks) + s.extra, 0) + 1.2 }; })
+    : barlines ? measures.map((m) => ({ evs: m, nat: m.reduce((a, e) => a + evW(e), 0) + 1.2 })) : measures.flat().map((e) => ({ evs: [e], nat: evW(e) }));
 
   // ---- break into systems
   const systems = [];
@@ -95,7 +121,6 @@ export function engrave(opts) {
   const staffBottom = (lineCount - 1) * sp;
   const lineYs = lineCount === 5 ? [0, 1, 2, 3, 4].map((i) => i * sp) : [0];
 
-  let yCursor = 0;
   const out = [];
   let tempoDrawn = false;
   let measureNo = 1;
@@ -110,7 +135,7 @@ export function engrave(opts) {
 
     // header
     let x = 0.7 * sp;
-    if (clef.glyph) { glyph(clef.glyph, x, yOf(clef.line)); x += (clef.w + 0.9) * sp; track(yOf(clef.line) - 4.4 * sp); track(yOf(clef.line) + 2.7 * sp); } else x += 0.3 * sp;
+    if (clef.glyph) { glyph(clef.glyph, x, yOf(clef.line)); x += (clefW + 0.9) * sp; track(yOf(clef.line) - 4.4 * sp); track(yOf(clef.line) + 2.7 * sp); } else x += 0.3 * sp;
     if (!sys.first && opts.measureNumbers !== false && barlines) g.push(`<text x="${fmt(0.3 * sp)}" y="${fmt(-2.2 * sp)}" class="mno" font-size="${fmt(1.3 * sp)}">${measureNo}</text>`);
     if (ks.count) {
       const pos = ks.type === 'sharp' ? SHARP_POS : FLAT_POS;
@@ -149,7 +174,7 @@ export function engrave(opts) {
 
     // justification
     const avail = width - x - 1.2 * sp;
-    const natSpacing = sys.units.reduce((a, u) => a + u.evs.reduce((b, e) => b + spacing(e.ticks), 0), 0) * sp;
+    const natSpacing = sys.units.reduce((a, u) => a + (u.slots || u.evs).reduce((b, e) => b + spacing(e.ticks), 0), 0) * sp;
     const fixed = sys.nat * sp - natSpacing;
     const isLast = si === systems.length - 1;
     let stretch = (avail - fixed) / natSpacing;
@@ -161,7 +186,14 @@ export function engrave(opts) {
     const placed = [];
     sys.units.forEach((u, ui) => {
       if (barlines) x += 0.6 * sp;
-      for (const e of u.evs) {
+      if (u.slots) for (const s of u.slots) {
+        const slotStart = x;
+        x += s.lead * sp;
+        const nx = x;
+        x += (spacing(s.ticks) * stretch + s.extra) * sp;
+        const e = u.evs.find((v) => v.start === s.t);
+        if (e) placed.push({ e, nx, slotStart, slotEnd: x, accW: leadW(e) * sp });
+      } else for (const e of u.evs) {
         const accW = leadW(e) * sp;
         const slotStart = x;
         x += accW;
@@ -408,20 +440,31 @@ export function engrave(opts) {
     }
 
     const top = minY - 0.5 * sp;
-    out.push({ g, top, bottom: maxY + 0.5 * sp });
+    out.push({ g, top, bottom: maxY + 0.5 * sp, staffBottom });
   });
+  return { systems: out, sp, width, maxEnd };
+}
 
-  // stack systems
-  let svgBody = '';
-  out.forEach((s) => {
-    const dy = yCursor - s.top;
-    svgBody += `<g transform="translate(0 ${fmt(dy)})">${s.g.join('')}</g>`;
-    yCursor = dy + s.bottom + 1.2 * sp;
+/** Stack the systems of one staff, or of two staves joined by a line at the left, into one SVG. */
+function stack(opts, staves) {
+  const { sp, width } = staves[0];
+  const maxEnd = Math.max(...staves.map((s) => s.maxEnd));
+  let svgBody = '', yCursor = 0;
+  staves[0].systems.forEach((_, i) => {
+    let y0 = 0, y1 = 0;
+    staves.forEach((st, k) => {
+      const s = st.systems[i];
+      const dy = yCursor - s.top;
+      svgBody += `<g transform="translate(0 ${fmt(dy)})">${s.g.join('')}</g>`;
+      if (!k) y0 = dy;
+      y1 = dy + s.staffBottom;
+      yCursor = dy + s.bottom + (k < staves.length - 1 ? 0 : 1.2 * sp);
+    });
+    if (staves.length > 1) svgBody += `<line x1="0.6" y1="${fmt(y0)}" x2="0.6" y2="${fmt(y1)}" stroke-width="${fmt(T.thin * sp)}" class="ink"/>`;
   });
   const height = yCursor - 1.2 * sp;
   const W = opts.justify === false ? Math.ceil(maxEnd + 2) : width;
-  svg.push(`<svg class="engraving" viewBox="0 0 ${fmt(W)} ${fmt(height)}" width="${fmt(W)}" height="${fmt(height)}" xmlns="http://www.w3.org/2000/svg">${svgBody}</svg>`);
-  return svg.join('');
+  return `<svg class="engraving" viewBox="0 0 ${fmt(W)} ${fmt(height)}" width="${fmt(W)}" height="${fmt(height)}" xmlns="http://www.w3.org/2000/svg">${svgBody}</svg>`;
 }
 
 /** Width available for a score inside the page. */
@@ -436,7 +479,8 @@ export function pageWidth() {
 export function scoreEl(opts) {
   const d = document.createElement('div');
   d.className = 'score-wrap';
-  d.innerHTML = engrave({ width: pageWidth(), ...opts });
+  const width = pageWidth();
+  d.innerHTML = opts.lower ? engraveGrand({ width, ...opts }, { width, ...opts, ...opts.lower }) : engrave({ width, ...opts });
   if (opts.onTap) d.addEventListener('click', (ev) => { const r = ev.target.closest('[data-gi]'); if (r) opts.onTap(Number(r.dataset.gi)); });
   return d;
 }

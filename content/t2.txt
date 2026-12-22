@@ -1,1 +1,578 @@
+# t2-applied
 
+## Borrowed urgency
+
+The pull of a dominant is so strong that composers use it to point at chords other than the tonic. An **applied** (or **secondary**) dominant is a chord that stands to some diatonic chord as V stands to I. The target is **tonicised**, treated for a moment as if it were a tonic.
+
+**V⁷/V** in C is D–F♯–A–C: the dominant of G. Read the slash as "of".
+
+@ key=C meter=4/4 tempo=66
+[E4C5]h [D4C5]h | [D4B4]h [E4C5]h // [C3G3]h [F#2A3]h | [G2G3]h [C3G3]h
+^ I–V⁶₅/V–V–I. F♯, the new leading tone, sits in the bass and rises.
+
+## Building them
+
+1. Find the root of the target chord.
+2. Go up a perfect fifth: that is the applied root.
+3. Build a major triad or a dominant seventh. Accidentals appear automatically.
+
+| In C major | Notes | Target |
+| V⁷/ii | A C♯ E G | Dm |
+| V⁷/iii | B D♯ F♯ A | Em |
+| V⁷/IV | C E G B♭ | F |
+| V⁷/V | D F♯ A C | G |
+| V⁷/vi | E G♯ B D | Am |
+
+V/IV without its seventh is simply I, so the B♭ is needed to make the point. **vii°** cannot be tonicised: a diminished triad cannot act as a tonic.
+
+## Applied leading-tone chords
+
+A **vii°⁷/x** built a half step below the target works the same way and is smoother.
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[E4C5]h [Eb4C5]h | [D4B4]h [E4C5]h // [C3G3]h [F#2A3]h | [G2G3]h [C3G3]h
+^ vii°⁷/V: F♯–A–C–E♭. All voices move by half or whole step.
+
+## Voice leading
+
+Same rules as for ordinary dominants: the applied leading tone rises, the seventh falls. One habit to avoid is the **cross relation**, in which a note and its chromatic alteration occur in *different* voices in succession (F in the soprano, F♯ in the bass). Keep the chromatic step in one voice where possible: F–F♯–G.
+
+## Chains
+
+When the target is itself a dominant of the next chord, applied chords form a chain: V⁷/vi–V⁷/ii–V⁷/V–V⁷–I. In a chain a leading tone may fall by half step to become the seventh of the next chord (C♯–C♮). The bridge of "I Got Rhythm" is precisely this.
+
+@ key=C meter=4/4 tempo=84
+[D4G#4]h [C#4G4]h | [C4F#4]h [B3F4]h | [C4E4]w // E3h A2h | D3h G2h | C3w
+^ E⁷–A⁷–D⁷–G⁷–C: thirds and sevenths slide down chromatically.
+
+## Tonicisation or modulation?
+
+A tonicisation is local and brief; no cadence confirms it. The difference is of degree, and depends on the level at which you listen.
+
+T applied dominant :: a chord functioning as dominant of a chord other than the tonic
+T tonicisation :: treating a chord briefly as a tonic
+T cross relation :: a note and its chromatic alteration in successive chords in different voices
+T applied leading-tone chord :: a vii° or vii°⁷ aimed at a chord other than the tonic
+
+? V⁷/vi in G major is…
++ B–D♯–F♯–A
+- E–G♯–B–D
+- D–F♯–A–C
+- C♯–E–G–B♭
+? Why is there no V/vii° in major?
++ A diminished triad cannot be heard as a tonic
+- It has too many sharps
+- It would be the same as V
+- It is reserved for minor
+? In a chain of applied dominants, a leading tone often…
++ falls a half step to become the next seventh
+- leaps up a fourth
+- is doubled
+- is omitted
+? Which accidental appears in V⁷/IV in C major?
++ B♭
+- F♯
+- C♯
+- E♭
+? The applied leading tone normally…
++ rises by half step to the root of the target
+- falls to the fifth
+- stays
+- is in the bass
+
+% In F major, spell V⁷ and vii°⁷ of ii, iii, IV, V and vi. Then write a four-part phrase using two of them.
+
+
+# t2-modulation
+
+## Changing home
+
+A **modulation** establishes a new tonic, normally with a cadence. **Closely related keys** differ by at most one accidental. From C major they are G, F, A minor, E minor and D minor; that is, the keys whose tonic triads are diatonic in C.
+
+| From | Major I goes most often to | Minor i goes most often to |
+| First choice | V | III (relative major) |
+| Second | vi, IV, ii | v, iv, VI |
+
+## The pivot chord
+
+The smoothest method uses a chord that belongs to both keys: a **pivot**. It is heard first in the old key and reinterpreted in the new.
+
+@ key=C meter=4/4 tempo=69
+[E4C5]h [E4C5]h | [F#4C5]h [G4B4]h | [E4C5]h [F#4A4]h | [G4B4]w // [C3G3]h [A2C4]h | [D3D4]h [G2D4]h | [C3G3]h [D3D4]h | [G2D4]w
+^ From C to G. The A-minor chord is vi in C and ii in G; F♯ then confirms.
+
+Write the analysis on two levels at the pivot:
+
+| Chord | C | Am | D⁷ | G | C | D | G |
+| C: | I | vi | | | | | |
+| G: | | ii | V⁷ | I | IV | V | I |
+
+The best pivots are **predominants** in the new key, since a dominant naturally follows. How to find the pivot: locate the first chord containing the new accidental, then step back one chord.
+
+## Pivots between C and G
+
+I = IV, iii = vi, V = I, vi = ii. Four chords in common. Between C and D major only two (iii = ii and V = IV) remain, so distant changes need other means.
+
+## Other means
+
+- **Direct (phrase) modulation**: a phrase ends in one key, the next begins in another. Common in chorales.
+- **Common-tone modulation**: one held note is reinterpreted, as in Schubert.
+- **Sequential modulation**: a pattern is repeated up or down a step in new keys.
+- **Chromatic modulation**: a voice moves by half step to create a new leading tone.
+
+## Recognising by ear
+
+Hum the tonic. When the music arrives at a cadence, hum again. Did your "home" move? New sharps brighten, new flats darken. A move to V often feels like climbing a step and looking round; a move to the relative minor like a cloud. Try [[ex:harmony|the harmony study]] at its later levels.
+
+## Large scale
+
+Modulation shapes form. In a binary dance the first half goes to V and the second returns; in sonata form the clash between two keys is the plot. A useful sketch of any piece is a single line of its keys and cadences.
+
+T modulation :: a change of key confirmed by a cadence
+T pivot chord :: a chord that belongs to both the old and the new key
+T closely related keys :: keys differing by no more than one accidental
+T direct modulation :: a change of key between phrases without a pivot
+
+? Which keys are closely related to D major?
++ A, G, B minor, F♯ minor, E minor
+- A, G, D minor, C, F
+- E, B, F♯
+- D minor, F, B♭
+? The vi chord of C is which chord of G?
++ ii
+- iii
+- IV
+- vi
+? Where is the pivot normally found?
++ Just before the first chord with the new accidental
+- At the final cadence
+- On the new tonic
+- On the first chord of the piece
+? Good pivots are often…
++ predominants in the new key
+- dominants in the old key
+- diminished triads
+- cadential ⁶₄ chords
+? Without a cadence in the new key, we speak of…
++ tonicisation
+- modulation
+- mixture
+- prolongation of silence
+
+% Write a period: four bars ending on a half cadence in B♭ major, four modulating to F major with a pivot. Label the pivot in both keys.
+
+
+# t2-mixture
+
+## One tonic, two modes
+
+C major and C minor share a tonic and a dominant. From the 18th century on, composers mixed them freely. **Modal mixture** (borrowing) imports notes of the parallel mode, above all **♭6** into major.
+
+| Borrowed chord in C major | Notes | Replaces |
+| iv | F A♭ C | IV |
+| iiø⁷ (ii°) | D F A♭ (C) | ii⁷ |
+| ♭VI | A♭ C E♭ | vi |
+| ♭III | E♭ G B♭ | iii |
+| ♭VII | B♭ D F | vii° |
+| vii°⁷ | B D F A♭ | viiø⁷ |
+| i | C E♭ G | I |
+
+@ key=C meter=4/4 tempo=60
+[E4C5]h [F4C5]h | [D4B4]h [E4C5]h // [C3G3]h [F2Ab3]h | [G2G3]h [C3G3]h
+^ I–iv–V–I: a single flat changes the light.
+
+## Voice leading
+
+A lowered note wants to go on downward: ♭6 falls to 5, ♭3 to 2 or 1. This tendency makes iv more intense than IV: its third is only a half step above the goal.
+
+@ key=C meter=4/4 tempo=60 endBar=single
+[F4A4]h [F4Ab4]h | [E4G4]w // [F2C4]h [F2C4]h | [C3C4]w
+^ IV–iv–I: A–A♭–G. Hear it at the ends of slow movements and in countless ballads.
+
+## ♭VI
+
+As a **deceptive** goal ♭VI is far more startling than vi:
+
+@ key=C meter=4/4 tempo=60 endBar=single
+[D4B4]h [C4C5]h // [G2G3]h [Ab2Eb3]h
+^ V–♭VI: a trapdoor.
+
+Schubert makes whole sections of it. ♭VI may be tonicised or become the key of a middle section, a remote region that still belongs, by borrowing, to home.
+
+## Mixture in minor
+
+Minor borrows less. The raised 7 of V is so routine that we do not call it mixture. The final major tonic, the **Picardy third**, is the best-known case.
+
+@ key=C mode=minor meter=4/4 tempo=56
+[Eb4C5]h [D4B4]h | [En4C5]w // [C3G3]h [G2G3]h | [C3G3]w
+^ i–V–I: a Picardy third.
+
+## Secondary mixture
+
+If you alter the *third* of a diatonic triad without borrowing from the parallel mode, for instance III (E–G♯–B) in C, theorists speak of **secondary mixture**. Both kinds together give major and minor triads on every step, the palette of late Romantic harmony.
+
+## Rock, film and jazz
+
+The progression ♭VI–♭VII–I is a triumphant cliché of film and games. Jazz's "backdoor" iv⁷–♭VII⁷–I is mixture as well. In analysis, always write the flat before the numeral so that the root is unambiguous.
+
+T modal mixture :: borrowing chords or notes from the parallel major or minor
+T Picardy third :: a major tonic chord ending a piece in minor
+T parallel keys :: major and minor keys with the same tonic
+T secondary mixture :: altering the third of a triad to a form found in neither parallel mode
+
+? The most influential borrowed note in major is…
++ ♭6
+- ♯4
+- ♭2
+- ♯5
+? Which chord is ♭VI in D major?
++ B♭ major
+- B minor
+- B major
+- G minor
+? The note ♭6 normally resolves…
++ down to 5
+- up to 7
+- up to 6
+- to the tonic by leap
+? A Picardy third is…
++ a major tonic at the end of a minor piece
+- a minor tonic in a major piece
+- a third added in the bass
+- a diminished third
+? Which is NOT mixture in C major?
++ A–C–E
+- F–A♭–C
+- A♭–C–E♭
+- B♭–D–F
+
+% Take a simple major-key melody and harmonise it twice: diatonically, then with at least three borrowed chords. Comment on what changes in 150 words.
+
+
+# t2-neapolitan
+
+## The lowered supertonic
+
+The **Neapolitan** is a major triad on the *lowered second degree*: in C, D♭–F–A♭. It appears most often in minor keys and in first inversion, and hence is written **♭II⁶** or **N⁶**. The bass is then scale degree 4, as in iv or ii°⁶, and like them it is a predominant.
+
+@ key=C mode=minor meter=4/4 tempo=56
+[Eb4C5]h [F4Db5]h | [D4B4]h [Eb4C5]h // [C3G3]h [F2Ab3]h | [G2G3]h [C3G3]h
+^ i–N⁶–V–i. The soprano sings C–D♭–B–C.
+
+The name comes from 18th-century Naples, though composers elsewhere had used it earlier.
+
+## How it behaves
+
+- Double the **bass** (4).
+- ♭2 is drawn downward: it falls to 7, by a diminished third, or passes through 1.
+- It goes to V, V⁷, the cadential ⁶₄ or vii°⁷/V.
+
+@ key=C mode=minor meter=4/4 tempo=56
+[Eb4C5]h [F4Db5]h | [Eb4C5]h [D4B4]h | [Eb4C5]w // [C3G3]h [F2Ab3]h | [G2G3]h [G2G3]h | [C3G3]w
+^ With a cadential ⁶₄ the line becomes smooth: D♭–C–B–C.
+
+Do not write parallel fifths between N⁶ and ⁶₄: A♭–D♭ in the upper voices is a *fourth*, which is safe; the inversion D♭–A♭ would not be.
+
+## Expression
+
+It carries weight and darkness. Beethoven opens the slow movement of the "Moonlight" Sonata with an N⁶ in the third bar. In the "Appassionata" the first idea in F minor is at once repeated on G♭: an entire theme placed on the Neapolitan. Chopin's First Ballade opens with a long arpeggio of A♭ in G minor.
+
+## Tonicising it
+
+The Neapolitan may have its own dominant, ♭VI⁷ (A♭⁷ in C), and may be prolonged for many bars. In root position it offers the bass movement ♭2–5, a tritone.
+
+@ key=C mode=minor meter=4/4 tempo=60 endBar=single
+[C4Gb4]h [Db4F4]h | [B3D4]h [C4Eb4]h // [Ab2Ab3]h [Db3Ab3]h | [G2G3]h [C3G3]h
+^ V⁷/N–N–V–i: a dark region visited and left.
+
+## By ear
+
+Among predominants in minor compare: **iv** (plain), **ii°⁶** (restless) and **N⁶** (heavy, suddenly major). Listen for a major chord in a minor phrase just before the cadence, and for a soprano that sinks through ♭2.
+
+T Neapolitan :: a major triad on the lowered second degree, usually in first inversion
+T N⁶ :: the usual label for the Neapolitan sixth chord
+T diminished third :: the interval from ♭2 down to 7, enharmonically a whole step
+
+? In E minor the Neapolitan is…
++ F major
+- F♯ major
+- D♯ major
+- C major
+? In four parts, which note of N⁶ is doubled?
++ The bass, scale degree 4
+- ♭2
+- ♭6
+- None
+? The function of N⁶ is…
++ predominant
+- tonic
+- dominant
+- passing only
+? How does ♭2 usually move?
++ Down, to 7 or through 1
+- Up to 2
+- Up to 3
+- It is held
+? In first inversion, the bass of the Neapolitan is scale degree…
++ 4
+- ♭2
+- ♭6
+- 5
+
+% Write a four-bar cadence with N⁶ in G minor, F♯ minor and B♭ minor. Play each.
+
+
+# t2-aug6
+
+## Two half steps to the dominant
+
+Take a predominant with ♭6 in the bass (iv⁶ in minor). Raise its 4 to ♯4. Now ♭6 and ♯4 form an **augmented sixth**, and each pushes by a half step to 5: a double leading tone. All three types share ♭6, 1 and ♯4; they differ in the fourth note.
+
+| Type | Scale degrees | In C | Added note |
+| Italian (It⁺⁶) | ♭6 1 ♯4 | A♭ C F♯ | none; 1 is doubled |
+| French (Fr⁺⁶) | ♭6 1 2 ♯4 | A♭ C D F♯ | 2 |
+| German (Ger⁺⁶) | ♭6 1 ♭3 ♯4 | A♭ C E♭ F♯ | ♭3 |
+
+The names are traditional and without historical significance.
+
+@ key=C mode=minor meter=4/4 tempo=56 endBar=single
+[F#4C5]h [G4B4]h // [Ab2C4]h [G2D4]h
+^ Italian to V: A♭ and F♯ open out to an octave G.
+
+@ key=C mode=minor meter=4/4 tempo=56 endBar=single
+[D4F#4]h [D4G4]h // [Ab2C4]h [G2B3]h
+^ French: the extra D is already in V.
+
+@ key=C mode=minor meter=4/4 tempo=56 endBar=single
+[Eb4F#4]h [Eb4G4]h | [D4G4]w // [Ab2C4]h [G2C4]h | [G2B3]w
+^ German, through a cadential ⁶₄.
+
+## Why the German needs care
+
+Directly to V, the German sixth gives parallel fifths: A♭–E♭ to G–D. The cadential ⁶₄ avoids this. Mozart sometimes simply allowed them, whence the name "Mozart fifths".
+
+## Finding one
+
+1. Find 5. Write the notes a half step below and above it.
+2. Put the upper one (♭6) in the bass, the lower one (♯4) above.
+3. Add 1.
+4. Add nothing, 2, or ♭3.
+
+In major you must supply the accidentals for ♭6 and ♭3 as well. Approach these chords from iv⁶, VI, I or directly from tonic; ♯4 is best reached from 4 or 5.
+
+## By ear
+
+The German sounds exactly like a dominant seventh (A♭⁷), but goes *down* a half step in the bass instead of down a fifth. The French has a whole-tone flavour, with two tritones. The Italian is lean. All announce the dominant with great emphasis; Classical composers love them just before the end of a development.
+
+## Other roles
+
+An augmented sixth can also resolve to chords other than V. Applied to the tonic, D♭–F–A♭–B going to C, it is known in jazz as the **tritone substitute**.
+
+T augmented-sixth chord :: a chromatic predominant containing ♭6 and ♯4, which expand to 5
+T Italian sixth :: ♭6, 1, ♯4
+T French sixth :: ♭6, 1, 2, ♯4
+T German sixth :: ♭6, 1, ♭3, ♯4, enharmonically a dominant seventh
+
+? Which pair of scale degrees do all augmented-sixth chords share?
++ ♭6 and ♯4
+- 7 and 4
+- ♭2 and 5
+- 1 and ♭3 only
+? In G minor the Italian sixth is…
++ E♭–G–C♯
+- E♭–G–B♭
+- E–G–C♯
+- A♭–C–F♯
+? The German sixth sounds the same as…
++ a dominant seventh chord
+- a diminished seventh
+- a minor seventh
+- an augmented triad
+? Why is a ⁶₄ often placed after a German sixth?
++ To avoid parallel fifths with V
+- To delay the leading tone
+- To modulate
+- To permit doubling ♯4
+? The interval of the augmented sixth resolves…
++ outward to an octave
+- inward to a third
+- to a unison
+- by staying
+
+% Spell all three types in D minor, F minor and E major. Resolve each in four parts.
+
+
+# t2-enharmonic
+
+## One sound, two spellings
+
+An **enharmonic modulation** exploits chords that sound the same when spelled differently and so may resolve differently. The listener hears an ordinary chord, expects one goal and is taken to another. The effect is instantaneous travel over great distances.
+
+## 1. The diminished seventh
+
+It divides the octave into four equal minor thirds. Any of its notes can be the leading tone.
+
+| Spelling | Leading tone | Key |
+| B D F A♭ | B | C |
+| G♯ B D F | G♯ | A |
+| E♯ G♯ B D | E♯ | F♯ |
+| D F A♭ C♭ | D | E♭ |
+
+@ key=C nobar tempo=54
+[B3D4F4Ab4]h [C4Eb4G4]h [G#3B3D4F4]h [A3C4E4]h [B3D4F4Ab4]h [Bb3Eb4G4]h
+^ One sonority, three destinations: C minor, A minor, E♭ major.
+
+There are only **three** different diminished sevenths in sound. Two of them, properly used, take you anywhere.
+
+A second trick: lower any *one* note by a half step and the chord becomes a dominant seventh of a new key.
+
+@ key=C nobar tempo=54
+[B3D4F4Ab4]h [Bb3D4F4Ab4]h [Bb3Eb4G4]h
+^ B lowered to B♭: B♭⁷, then E♭.
+
+## 2. German sixth and dominant seventh
+
+A♭–C–E♭–F♯ (German in C) sounds the same as A♭–C–E♭–G♭ (V⁷ of D♭).
+
+@ key=C nobar tempo=54
+[Ab3C4Eb4F#4]h [G3C4Eb4G4]h [G3B3D4G4]h [Ab3C4Eb4Gb4]h [Ab3Db4F4]h
+^ The same chord twice: first as a German sixth to C minor's dominant, then as V⁷ of D♭.
+
+So this chord connects keys a **half step** apart. If you treat V⁷ of the home key as a German sixth, you arrive a half step *lower* than home: G⁷ = Ger⁺⁶ in B.
+
+## 3. The augmented triad
+
+It divides the octave into three major thirds. Each note can be a root or a fifth raised as leading tone, connecting keys a major third apart. Liszt used it as an emblem of ambiguity.
+
+## Hearing and analysing
+
+Give both spellings at the pivot, as with a diatonic pivot. Composers often write only one, so the "wrong" accidental that you see is a clue to where the music is *going*, or a convenience for the player.
+
+Ask three things:
+
+1. Which chord stands immediately before the surprise?
+2. How would it normally resolve?
+3. Which of its notes becomes the new leading tone?
+
+> At the piano, play one diminished seventh chord and resolve it to four minor keys. Then lower each note in turn and resolve to four major keys. That is eight doors from one room.
+
+T enharmonic modulation :: a change of key through respelling a chord so that it resolves differently
+T symmetrical chord :: a chord that divides the octave equally, such as °7 or augmented triad
+T enharmonic equivalence :: the same sounding pitch with different names
+
+? How many diminished seventh chords differ in sound?
++ Three
+- Four
+- Twelve
+- Two
+? Lowering one note of a °⁷ by a half step gives…
++ a dominant seventh
+- a minor seventh
+- an augmented triad
+- a French sixth
+? The German sixth in C, treated as V⁷, resolves to…
++ D♭
+- B
+- F
+- E♭
+? E♯–G♯–B–D acts as vii°⁷ in…
++ F♯ minor
+- E minor
+- G♯ minor
+- B minor
+? Augmented triads link keys related by…
++ major third
+- fifth
+- half step
+- tritone
+
+% Compose three short modulations beginning in F major: one by °⁷, one by Ger⁺⁶ = V⁷ and one by common tone. State the new key of each.
+
+
+# t2-late
+
+## Beyond the fifth
+
+By the mid-19th century, relations by **third** compete with relations by fifth. **Chromatic mediants** are major or minor triads whose roots lie a third apart and which share just one common tone: C major with E major, A♭ major, A major and E♭ major.
+
+@ key=C nobar tempo=46
+[C4E4G4]h [C4Eb4Ab4]h [C4E4G4]h [B3E4G#4]h [C4E4G4]h
+^ C–A♭–C–E–C. The common tone (C, then E) is held while the rest glides.
+
+They need no preparation, establish no hierarchy and sound marvellous or uncanny: Schubert's visions, Wagner's sleeping Brünnhilde, film scores of outer space.
+
+## Neo-Riemannian moves
+
+A modern theory that takes its name from **Hugo Riemann** describes triads by the *smallest motion* between them and leaves key out of consideration. Three operations keep two common tones:
+
+| Operation | Effect | C major becomes |
+| **P** (parallel) | move the third by a half step | C minor |
+| **R** (relative) | move the fifth (or root in minor) by a whole step | A minor |
+| **L** (leading-tone exchange) | move the root (or fifth in minor) by a half step | E minor |
+
+@ key=C nobar tempo=54
+[C4E4G4]h [C4Eb4G4]h [C4E4G4]h [C4E4A4]h [C4E4G4]h [B3E4G4]h
+^ C major with P, R and L.
+
+Combine them: **PL** and **LP** give major-third cycles (C–A♭–E–C), **PR** and **RP** minor-third cycles. A picture of all triads arranged by common tones is the **Tonnetz**. Such a theory explains passages in which Roman numerals become a string of accidentals without telling us anything.
+
+## The omnibus
+
+In an **omnibus** two voices move chromatically in contrary motion while others hold still.
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[F4G4]q [F4Ab4]q [F4A4]q [F4Bb4]q | [F4B4]w // [B2D4]q [Bb2D4]q [A2D4]q [Ab2D4]q | [G2D4]w
+^ The dominant seventh of C prolonged: G⁶₅ opens step by step to root-position G⁷.
+
+What seem to be several chords (B♭⁷, D minor ⁶₄) are products of the wedge.
+
+## *Tristan*
+
+@ key=C nobar tempo=40
+[F3B3D#4G#4]h [F3B3D#4A4]h [E3G#3D4A#4]h [E3G#3D4B4]h
+^ The first phrase, compressed: the chord, G♯–A, then A♯–B over E⁷.
+
+Hundreds of explanations have been offered: a French sixth in A minor with G♯ as a long appoggiatura to A; a half-diminished seventh, F–A♭–C♭–E♭ in sound, treated as a colour in itself; a product of contrary chromatic lines. Each explains something. The lesson for analysis is that at this date *voice leading creates chords* as much as chords direct voices.
+
+## Weakening the centre
+
+1. Dominants no longer resolve; they succeed each other.
+2. Equal divisions of the octave (°⁷, augmented, whole-tone) have no single root.
+3. Keys are implied without being stated.
+4. Non-chord tones last so long that they count as harmony.
+
+From here, one road leads to Debussy's colour chords, another to Schoenberg.
+
+T chromatic mediant :: a triad a third away sharing one common tone and the same quality
+T neo-Riemannian theory :: an approach describing triads by minimal voice-leading transformations
+T Tonnetz :: a network of pitches or triads arranged by intervals or common tones
+T omnibus :: a chromatic wedge progression that prolongs a dominant
+T hexatonic cycle :: a loop of triads made by alternating P and L
+
+? Which is a chromatic mediant of C major?
++ A♭ major
+- A minor
+- G major
+- E minor
+? The operation P turns C major into…
++ C minor
+- A minor
+- E minor
+- G minor
+? In an omnibus…
++ outer voices move chromatically in opposite directions over held notes
+- all voices move in parallel
+- the bass is a pedal
+- roots move by fifth
+? Neo-Riemannian theory is most useful for…
++ triadic music whose chords do not follow a key
+- twelve-tone rows
+- figured bass
+- strict counterpoint
+? One common reading of the *Tristan* chord is…
++ a French sixth with a long appoggiatura
+- a dominant ninth of C
+- a Neapolitan
+- a sus chord
+
+% Find a progression of chromatic mediants in a film score or a work by Schubert, Liszt or Wagner. Describe the voice leading and its dramatic purpose in 300 words.

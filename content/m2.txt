@@ -1,1 +1,889 @@
+# m2-acoustics
 
+## Vibration, wave, sensation
+
+Sound is a pressure wave. **Frequency**, in hertz (cycles per second), is heard as pitch; **amplitude** as loudness; the **spectrum** and its changes as timbre. We hear roughly 20 to 20,000 Hz, with the top falling with age.
+
+An octave doubles the frequency: A4 = 440 Hz, A5 = 880. We hear *ratios*, not differences.
+
+Loudness is measured in **decibels**, a logarithmic scale: 10 dB more is about twice as loud to the ear, and corresponds to ten times the power.
+
+## The harmonic series
+
+A string or air column vibrates as a whole and in halves, thirds, quarters… The **partials** are whole-number multiples of the fundamental:
+
+| Partial | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Note on C2 | C2 | C3 | G3 | C4 | E4 | G4 | B♭4 (flat) | C5 | D5 | E5 |
+| Interval from previous | – | 8ve | 5th | 4th | M3 | m3 | – | – | M2 | M2 |
+
+@ key=C nobar tempo=80
+C4q E4q G4q Bb4q C5q D5q E5q // C2q C3q G3q C3q C2q G3q C3q
+^ The series: the lower staff has partials 1 to 3 (repeated), the upper staff 4 to 10.
+
+Simple ratios sound consonant because many partials coincide: 2:1 octave, 3:2 fifth, 4:3 fourth, 5:4 major third. If two close frequencies sound together you hear **beats**, at a rate equal to their difference: 440 and 442 give two beats a second. This is how musicians tune.
+
+## The tuning problem
+
+Twelve pure fifths ought to close the circle on seven octaves. They do not: they overshoot by about 23.5 **cents** (hundredths of a half step), the **Pythagorean comma**. And four pure fifths produce a major third 21.5 cents wider than a pure one, the **syntonic comma**. Something must give.
+
+| System | Idea | Result |
+| Pythagorean | pure fifths | bright, harsh thirds; good for melody |
+| Just intonation | pure fifths and thirds | beautiful chords, but pitch drifts and keys fail |
+| Quarter-comma meantone | narrowed fifths, pure major thirds | sweet in a few keys; a "wolf" fifth elsewhere |
+| Well temperaments | unequal compromises | all keys usable, each with its own colour |
+| Equal temperament | every half step 100 cents | all keys the same; thirds 14 cents wide |
+
+Bach wrote *The **Well**-Tempered Clavier*, which does not necessarily mean equal.
+
+## What it means for you
+
+Singers, strings and winds adjust constantly. In a sustained major chord the third should sit *lower* than the piano's (about 14 cents), the fifth very slightly higher. In a melody, leading tones are often played high. Drones make this audible: use the [[ex:intonation|intonation exercise]].
+
+## Timbre, formants, rooms
+
+Attack transients tell us much of an instrument's identity; without them a flute and a violin are easily confused. **Formants**, fixed regions of resonance, make vowels. Trained singers cluster formants near 3,000 Hz, where an orchestra is weak, and so are heard without amplification. Rooms add **reverberation**: about 2 seconds suits a symphony, 1 second or less speech.
+
+## Protect your hearing
+
+Damage depends on level *and* time. A common guideline: 85 dB for eight hours, halving the time for each extra 3 dB, so 100 dB for only about fifteen minutes. A band rehearsal may exceed it. Lost hearing does not come back. Use musicians' earplugs.
+
+T partial (acoustics) :: a component frequency of a sound; harmonics are whole-number multiples of the fundamental
+T cent :: one hundredth of an equal-tempered half step
+T beats :: a pulsation heard when two close frequencies sound together
+T Pythagorean comma :: the gap of about 23.5 cents between twelve pure fifths and seven octaves
+T equal temperament :: division of the octave into twelve equal half steps
+T formant :: a fixed frequency region strengthened by resonance
+
+? Two notes of 440 Hz and 443 Hz produce…
++ three beats per second
+- 443 beats per second
+- no beats
+- one beat every three seconds
+? A pure fifth has the ratio…
++ 3:2
+- 4:3
+- 5:4
+- 2:1
+? Compared with a pure major third, an equal-tempered one is…
++ about 14 cents too wide
+- about 14 cents too narrow
+- identical
+- 50 cents wide
+? Which partial of C2 is E4?
++ The fifth
+- The third
+- The fourth
+- The seventh
+? By the 3 dB rule, 91 dB is allowed for about…
++ two hours
+- eight hours
+- fifteen minutes
+- twelve hours
+
+% Record a sustained note on your instrument, view its spectrum in free software and identify the first eight partials. Write a page on what you see at soft and loud dynamics.
+
+
+# m2-keyboard
+
+## Why everyone should play
+
+A keyboard shows harmony at a glance. Singers, conductors, composers, teachers and theorists all use it. You do not need virtuosity. You need to *find, hear and connect chords* without stopping.
+
+## Term 1: patterns
+
+- All major and minor scales, one octave, hands separately; correct fingering.
+- Triads and inversions in every key.
+- The five-finger pattern with I–V⁷–I accompaniment.
+
+**The master progression.** Learn it in all twelve major keys, then in minor:
+
+@ key=C meter=4/4 tempo=63
+[E4G4C5]h [F4A4C5]h | [E4G4C5]h [D4G4B4]h | [E4G4C5]w // C3h F2h | G2h G2h | C3w
+^ I–IV–I⁶₄–V–I in keyboard style: one note left, three right.
+
+Then vary: add ii⁶, V⁷, a V/V.
+
+## Term 2: harmonising
+
+Take a tune such as "Twinkle, Twinkle". Play the melody with the right hand and a root in the left. Then add chord tones *below* the melody.
+
+Rules of thumb: chords change on strong beats; try I, V and IV first; approach the cadence with IV or ii.
+
+@ key=G meter=4/4 tempo=92
+G4q G4q D5q D5q | E5q E5q D5h | C5q C5q B4q B4q | A4q A4q G4h // [G3B3]h [G3B3]h | [C3E3]h [G3B3]h | [C3E3]h [G3B3]h | [D3F#3]h [G3B3]h
+^ A simple harmonisation.
+
+## Term 3: figured bass
+
+Return to [[t1-inversion|First Inversion & Figured Bass]] and play it. Right hand in close position, left hand the bass. Say the figures aloud. Start with exercises using only ⁵₃ and ⁶, then sevenths, suspensions. Handel wrote such exercises for the daughters of George II.
+
+## Term 4: score reading and transposition
+
+1. Two treble staves.
+2. Treble and bass.
+3. Four-part chorales in open score.
+4. **Alto clef** (middle C on the middle line) and **tenor clef** (fourth line).
+5. String quartet: outer voices first.
+6. One transposing instrument, then the reduction of a Classical score. Leave notes out! Keep the bass, melody and rhythm.
+
+For **transposition** think in numerals and not in letter names. Play a familiar song in C, G and F, then in all keys.
+
+## Jazz and popular skills
+
+Read a lead sheet: left-hand roots, right-hand thirds and sevenths. Learn ii–V–I in every key ([[jazz-251|guide tones]]). Accompany yourself singing.
+
+## Daily fifteen minutes
+
+| Minutes | Task |
+| 3 | master progression in two new keys |
+| 4 | harmonise or transpose a tune |
+| 4 | figured bass or lead sheet |
+| 4 | sight-reading well below your level, **without stopping** |
+
+> Sing while you play: the bass, then an inner voice. If you can sing it you can hear it.
+
+! Hear progressions in the keys you practise > progressions
+
+T keyboard style :: a texture with three notes in the right hand and one in the left
+T alto clef :: a C clef on the middle line
+T tenor clef :: a C clef on the fourth line
+T score reading :: playing several staves of a score at the piano
+T lead sheet :: melody, chord symbols and words
+
+? Where is middle C in alto clef?
++ On the middle line
+- On the fourth line
+- Below the staff
+- In the top space
+? In keyboard style the left hand normally plays…
++ the bass alone
+- three notes
+- the melody
+- nothing
+? For sight-reading practice it is best to use music that is…
++ easy enough to play without stopping
+- as hard as possible
+- memorised
+- only in C major
+? The easiest way to transpose harmony is to think in…
++ Roman numerals
+- note names
+- frequencies
+- fingerings
+
+% By the end of the term, record: the master progression in 12 keys, one harmonised tune in 3 keys, 8 bars of figured bass, and a four-part chorale from open score.
+
+
+# m2-conducting
+
+## What a conductor does
+
+A conductor's work is mostly done before the first rehearsal: forming an exact inner sound of the piece. In rehearsal the conductor compares what is heard with that sound, and helps the players close the gap. In performance the gesture shows *what comes next*.
+
+## Posture and preparation
+
+Stand balanced, shoulders low, arms in front of the body at about chest height. The baton extends the forearm. Practise in front of a mirror, and film yourself.
+
+The **preparatory beat** is the most important gesture. It is one beat before the entry and shows **tempo, dynamic and character**. Breathe with it. If the ensemble comes in together, your upbeat was good.
+
+## Patterns
+
+| Meter | Path |
+| 1 | down, rebound |
+| 2 (2/4, 6/8) | down (and slightly out), up |
+| 3 | down, right, up |
+| 4 | down, left (across), right, up |
+| 5 | as 4 with a repeated beat: 3+2 or 2+3 |
+| 6 (slow) | down, left, left, right, right, up |
+
+(As seen by a right-hander. The *first* beat is always down, the *last* always up.) The point at which the beat happens is the **ictus**. Legato: smooth curves; staccato: small, sharp motion from the wrist. Louder is larger, usually.
+
+## The left hand
+
+Independent of the right, it cues, shapes phrases, balances, and indicates cut-offs and dynamics. Do not merely mirror.
+
+- **Cue**: look first, breathe, then gesture.
+- **Fermata**: stop the motion; decide whether a cut-off or only a new upbeat follows.
+- **Eyes** matter more than hands. Get your head out of the score.
+
+## Score study
+
+1. History, text, form: mark phrases (e.g. "4+4+6").
+2. Harmony: cadences and the goal.
+3. Sing every line. Play a reduction.
+4. Mark cues, balance problems, likely errors.
+5. Decide on tempo; conduct through in silence.
+
+## Rehearsing
+
+- Plan by minutes: known → difficult → known.
+- **Play first, speak little.** Say *who, where, what*: "Second clarinets, bar 34, softer."
+- Fix one thing at a time: notes and rhythm, then intonation, balance, phrasing.
+- Isolate, slow down, build up, then put it *back into context*.
+- Say what you want and not only what was wrong. Show it by singing.
+- Work so that nobody sits idle for long.
+- End with something that sounds good.
+
+For choirs: warm up body, breath, vowel, blend. Tune by listening from the bass upward. Vowels are the key to intonation.
+
+## Error detection
+
+The conductor's special ear skill: hearing that *one* thing is wrong and knowing what. Train it with [[ex:errors|the error-detection exercise]], and by listening to amateur recordings with the score.
+
+T ictus :: the exact point at which a beat occurs
+T preparatory beat :: the gesture before an entry showing tempo, dynamic and character
+T cue :: a sign inviting a player or section to enter
+T cut-off :: the gesture ending a sound
+T fermata :: a sign to hold a note or rest beyond its value
+
+? What should the preparatory beat show?
++ Tempo, dynamic and character
+- Only the tempo
+- The key
+- The number of bars
+? In all standard patterns the last beat goes…
++ up
+- down
+- left
+- outward
+? The most useful correction is…
++ specific about who, where and what
+- "Again, please"
+- a long historical explanation
+- "It was bad"
+? The left hand should mostly…
++ act independently for cues, shape and dynamics
+- mirror the right
+- hold the score
+- stay in a pocket
+? In what order should problems be addressed?
++ Notes and rhythm before balance and phrasing
+- Phrasing before notes
+- All at once
+- Intonation only
+
+% Prepare a four-minute piece: annotated score, a minute-by-minute 30-minute rehearsal plan, and a video of you conducting it. Better still, conduct five friends.
+
+
+# m2-performance
+
+## What does "as written" mean?
+
+Notation is a sketch that relied on shared habits. When the habits change, the same signs mean something else. **Historically informed performance** (HIP) attempts to recover those habits, for inspiration rather than for museum-like exactness.
+
+## Kinds of evidence
+
+| Source | Tells us | Caution |
+| Treatises (Quantz, C. P. E. Bach, Leopold Mozart) | rules, tempo, ornaments | one place, one taste |
+| Instruments | sound, balance, technique | restored, rare |
+| Scores and parts | bowings, numbers of players | incomplete |
+| Letters, reviews | expectations | subjective |
+| Pictures | posture, seating | conventions of painting |
+| Recordings (after about 1890) | everything! | technical limits |
+
+## Baroque
+
+- **Notes inégales**: in French style, stepwise eighths are played unequally, long–short.
+- **Overdotting** in French overtures (debated).
+- **Trills** usually begin *on the upper note, on the beat*, above all at cadences.
+- **Hierarchy** of beats: "good" and "bad" notes. Not all are equal in weight.
+- **Vibrato** treated mostly as an ornament.
+- **Continuo** must be realised.
+- Repeats and slow movements invite **ornamentation**.
+
+@ key=C meter=4/4 tempo=66
+E5h D5h | C5w
+^ A plain cadence in a slow movement…
+
+@ key=C meter=4/4 tempo=66
+E5e. F5s E5s D5s C5s D5s E5s D5s E5s D5s E5s D5s C5s D5s | C5w
+^ …and one possible decoration, ending with an upper-note trill.
+
+## Classical
+
+Short slurs in pairs, light bows and quick decay. **Appoggiaturas** written as small notes frequently take half the value of the main note. Players improvised **cadenzas** and lead-ins. The fortepiano's bass is clear and its sustain short, which is why Beethoven's pedal marks work differently on a modern piano.
+
+## Romantic
+
+Early recordings surprise us: audible **portamento** (slides), flexible tempo, hands not together, arpeggiated chords, little continuous vibrato before around 1920. What we call "Romantic style" is often a 20th-century idea.
+
+## Pitch and tuning
+
+A = 440 was agreed on internationally only in the 20th century. Today's period groups use 415 for Baroque and 430 for Classical music as practical standards. Real pitches varied from town to town.
+
+## The debate
+
+**Richard Taruskin** argued that "authentic" performance is really a modern style, clean and fast, projected onto the past. Others reply that asking historical questions has opened a great range of possibilities. A balanced view: *evidence informs, taste decides, and you are responsible for both.*
+
+## Making a decision
+
+1. What exactly does the source (a good **urtext** edition) show?
+2. What would a player of that place and time have assumed?
+3. What are my instrument, hall and audience like?
+4. Which choice makes the music speak?
+
+T historically informed performance :: performance guided by evidence of period practice
+T notes inégales :: unequal playing of evenly written notes, mainly French Baroque
+T urtext :: an edition aiming to present the composer's text without editorial additions
+T portamento :: an audible slide between notes
+T treatise :: a historical instruction book
+
+? A Baroque cadential trill usually begins on…
++ the upper note
+- the main note
+- the lower note
+- a rest
+? Why are recordings from around 1900 so valuable?
++ They document playing habits that notation doesn't show
+- Their sound is better
+- They prove there was no rubato
+- They are all authentic Baroque
+? Quantz, C. P. E. Bach and Leopold Mozart all wrote…
++ instrumental treatises
+- operas for Paris
+- symphonic poems
+- twelve-tone works
+? Taruskin's criticism was that HIP often reflects…
++ modern taste
+- medieval taste
+- poor technique
+- too much vibrato
+? Modern Baroque ensembles commonly tune A to…
++ 415 Hz
+- 440 Hz
+- 466 Hz only
+- 392 kHz
+
+% Choose one movement. Compare three recordings (one HIP) by tempo, articulation, ornament and vibrato, consult one treatise in translation, and write 800 words defending your own approach.
+
+
+# m2-composition
+
+## Learning by making
+
+You learn to compose by finishing small pieces, hearing them, and beginning again. This workshop gives a year's sequence. Each project has a **limit**, since limits invite imagination.
+
+## Autumn: lines and limits
+
+1. **Monody.** 16 bars for one instrument using five notes. Shape it by contour and silence.
+2. **Rhythm.** One minute for clapping duo from two cells.
+3. **Two voices.** A canon, or a free duet based on contrary motion.
+4. **Period and sentence.** Write one of each in Classical style; compare how they feel.
+
+@ key=C mode=minor meter=3/4 tempo=66
+G4q. F4e Eb4q | D4q Eb4q G4q | C4h rq | G4q. Ab4e Bn4q | C5h rq
+^ A five-bar melodic seed: where would you take it?
+
+## Winter: harmony and form
+
+5. **Four chords, three ways**: the same progression as chorale, as nocturne figuration, and as pop groove.
+6. **Theme and four variations.**
+7. **Song.** Set a short poem in the public domain. Speak it in rhythm first.
+8. **Mode or collection.** A piano piece in octatonic or whole-tone sound.
+
+## Spring: colour and voice
+
+9. **Quartet movement** (three minutes) in ABA.
+10. **A process piece** with one rule.
+11. **Electroacoustic study** from recordings of a single object.
+12. **Free project** (five minutes) for real performers, with rehearsal and concert.
+
+## A method that works
+
+- **Gather**: improvise, sketch, record ideas on your telephone. Don't judge.
+- **Choose** one idea with a question in it.
+- **Generate**: write ten continuations, keep one.
+- **Plan**: draw the shape on one line: where is the climax? Where the quiet?
+- **Draft** fast to the end, even badly.
+- **Revise**: cut what is there only because it was hard to write.
+- **Prepare** clean parts; listen; note what surprised you.
+
+## Developing an idea
+
+Repeat, transpose, sequence, invert, extend, fragment, change mode, change register, change accompaniment, slow it down, overlap it, strip it to its rhythm. Then **contrast**: what is *not* in the idea? Balance is found between too much repetition (boredom) and too much novelty (confusion).
+
+## When stuck
+
+- Work on another section.
+- Change instrument, or sing.
+- Set a ten-minute timer and write without stopping.
+- Copy a page by a composer you love; replace every pitch, keep every rhythm.
+- Go for a walk.
+
+## Taking criticism
+
+Ask players: "What is awkward?" Ask listeners: "Where did your attention wander?" These two questions give more than "Did you like it?"
+
+T motivic development :: deriving new material by transforming a small idea
+T sketch :: an unfinished written idea or plan
+T cell :: a very small rhythmic or melodic unit used for building
+T process piece :: a work generated by a consistently applied rule
+T model composition :: writing in the style of an existing repertory in order to learn from it
+
+? Why use limits in composition exercises?
++ They stimulate invention and make finishing possible
+- They guarantee beauty
+- They avoid the need to revise
+- They are required by publishers
+? A useful question for a listener is…
++ "Where did your attention wander?"
+- "Was it perfect?"
+- "Do you like me?"
+- "What key was it in?"
+? When drafting, it is usually best to…
++ get to the end quickly, then revise
+- perfect each bar before going on
+- begin with the title page
+- orchestrate first
+? Before setting a poem you should…
++ speak it aloud in rhythm
+- find the highest note
+- pick a key at random
+- translate it
+
+% Complete at least eight of the twelve projects. Keep a log with date, idea, problem and lesson for each, and gather them in a portfolio with recordings.
+
+
+# m2-research
+
+## Begin with a question
+
+Good research starts from curiosity made precise. "Clara Schumann" is a topic. "How did Clara Schumann's choice of repertory after 1856 shape the reputation of Robert's piano music?" is a question. It has limits and an answer that evidence might give.
+
+## Sources
+
+- **Primary**: scores, manuscripts, letters, reviews of the time, recordings, interviews.
+- **Secondary**: books and articles interpreting them.
+- **Tertiary**: encyclopaedias and textbooks, for getting oriented.
+
+| Need | Where to look |
+| Overview and bibliography | *Grove Music Online*; *MGG Online* |
+| Articles | RILM Abstracts, JSTOR, Google Scholar |
+| Scores | IMSLP (check the edition's date and quality), collected editions |
+| Manuscripts | RISM; library digital collections such as Bach Digital |
+| Old newspapers | Gallica, ANNO, Chronicling America |
+| Recordings | Naxos Music Library, archives, discographies |
+
+Ask your librarian. It is the best-kept secret of student life.
+
+## Evaluating
+
+Who wrote this, when, for whom, and on what evidence? Was it peer reviewed? Do others agree? Trace a story back to its source: much-loved anecdotes about composers (Mozart's rival with the poison, Beethoven's "fate knocking") often go back to unreliable witnesses. Online summaries and AI tools can point the way but make errors and invent citations. **Verify every fact and reference in a source that you have actually seen.** That goes for this app as well.
+
+## Notes and citation
+
+Keep for each source: full reference, page numbers, exact quotations in quotation marks, your thoughts in a different colour. Use a manager such as Zotero.
+
+**Plagiarism** is presenting others' words *or ideas* as yours. Cite quotations, paraphrases and particular ideas. Common knowledge needs no citation.
+
+Musicology usually uses **Chicago** notes:
+
+- Book: First Last, *Title* (Place: Publisher, Year), page.
+- Article: First Last, "Title," *Journal* volume, no. issue (Year): pages.
+
+## Building an argument
+
+1. Question → working thesis.
+2. Outline claims, one per paragraph.
+3. Give evidence for each; explain *how* it supports the claim.
+4. Meet the strongest objection.
+5. Conclude: so what?
+
+## Program notes
+
+A different skill: 250–400 words for an intelligent listener without training. Begin with something vivid. Give just enough context. Tell people **what to listen for**, in order. Avoid jargon, superlatives and a list of dates. Read it aloud.
+
+## Ethics with living people
+
+For interviews and fieldwork get informed consent, explain use, offer anonymity, and share results. Students need approval from their institution's ethics board.
+
+T primary source :: a document or object from the time or people being studied
+T secondary source :: a later interpretation of primary material
+T peer review :: evaluation by independent experts before publication
+T plagiarism :: presenting another's words or ideas as one's own
+T RISM :: an international inventory of musical sources
+T literature review :: a survey of what scholars have already said on a question
+
+? Which is a primary source for studying Verdi?
++ A letter by Verdi
+- A 2010 biography
+- An encyclopaedia article
+- A textbook chapter
+? A good research question is…
++ specific and answerable with evidence
+- as broad as possible
+- one with a known answer
+- a matter of taste only
+? Paraphrasing an author's special idea…
++ requires a citation
+- needs no citation
+- is forbidden
+- counts as common knowledge
+? What helps the listener most in a program note?
++ What to listen for, in order
+- A complete list of works
+- Technical analysis of every chord
+- Superlatives
+? You find a famous anecdote on a website. First you should…
++ trace it to its original source
+- quote it
+- discard it
+- shorten it
+
+% Write a 2,500-word paper with at least eight sources (three primary), Chicago notes and a bibliography, together with a 300-word program note on the same work.
+
+
+# m2-practice
+
+## Practice is learning, not repeating
+
+Playing something until it goes well feels like progress. The question is whether it goes well *tomorrow*. Research on learning suggests a few principles that are strong, simple and often ignored.
+
+| Principle | Instead of… | Try… |
+| **Spacing** | 1 hour on a passage today | 10 minutes on six days |
+| **Interleaving** | A A A A B B B B | A B C A C B |
+| **Retrieval** | reading it again | playing or singing from memory, then checking |
+| **Variability** | the same tempo and dynamics | change rhythm, key, articulation |
+| **Specific goals** | "work on the Bach" | "bars 9–12, even left hand at 72" |
+| **Feedback** | hoping | record, listen, adjust |
+
+Interleaving and spacing feel *worse* while you do them. Those "desirable difficulties" (**Robert Bjork**) are a sign that the brain is working. This app's review feature uses spacing in the same way.
+
+## Deliberate practice
+
+**Anders Ericsson** described practice with a clear aim just beyond present ability, full attention, immediate feedback and repeated refinement, ideally guided by a teacher. The popular "10,000 hours" is a simplification: hours differ in quality, and later analyses show that practice explains only part of the difference between people.
+
+## A session
+
+1. **Decide** (2 minutes): what will be better at the end?
+2. **Warm up** with attention to sound and ease.
+3. **Hardest first**, in blocks of 10–25 minutes with short breaks.
+4. Find the *cause* of an error, not only its place. Is it the fingering? A jump of the eye? Breath?
+5. Isolate → slow → correct three to five times → reconnect.
+6. **Play through** something for joy.
+7. **Write** two lines: what worked, what is next.
+
+## Memory
+
+Use several kinds: **kinaesthetic** (fingers), **aural**, **visual** and **conceptual** (form and harmony). Finger memory alone breaks under pressure. Test yourself: begin at any of ten marked places; write out a line; play the left hand alone; imagine the whole piece without your instrument.
+
+## Mental practice
+
+Hearing and feeling a passage in the imagination activates much of the same system as playing. A mixture of mental and physical work is nearly as good as physical work alone, and it saves your hands.
+
+## Nerves
+
+Arousal is normal and helps up to a point. What helps: thorough preparation; **practice performances**, from a phone recording to friends to a small hall; slow exhalation; a fixed routine; attention to the *music* and to what you wish to share. Reinterpreting the feeling as excitement helps some people. If anxiety is severe, a doctor or a specialised therapist can help, and you would be in very good company.
+
+## Body
+
+Pain is a warning, not a badge. Warm up, take breaks, check posture and height of chair, vary repertoire, sleep. Sleep is when memory consolidates. See a professional early about numbness or lasting pain.
+
+T spacing effect :: better long-term memory when study is spread over time
+T interleaving :: mixing different tasks instead of finishing one at a time
+T retrieval practice :: strengthening memory by recalling rather than rereading
+T deliberate practice :: focused work just beyond present ability with feedback
+T desirable difficulty :: a condition that slows practice but improves lasting learning
+T mental practice :: rehearsing in imagination without playing
+
+? Spreading practice over several days generally produces…
++ better long-term retention
+- quicker loss
+- the same result as one long session
+- worse intonation
+? Why does interleaved practice feel less effective?
++ It is harder in the moment, though learning lasts longer
+- It is a waste of time
+- It uses only easy pieces
+- It avoids mistakes
+? The most reliable memory for performance is…
++ based on several systems, including understanding of structure
+- finger memory only
+- a photographic image
+- reading the score the night before
+? What should you do after finding a mistake?
++ Identify its cause
+- Start the piece again
+- Play faster
+- Ignore it
+? The claim that 10,000 hours makes an expert…
++ oversimplifies the research
+- is a proven law
+- applies only to pianists
+- was made by Bach
+
+% Keep a practice log for four weeks. In weeks 3 and 4 use spacing and interleaving. Compare recordings of day 1 and day 28 and write a two-page report.
+
+
+# m2-teaching
+
+## Teaching starts with sound
+
+An old principle, formulated by **Pestalozzi**'s followers and shared by most modern methods: **sound before symbol**. Children speak before they read. Let pupils sing, move and play an idea before they see its notation and name.
+
+## The great methods
+
+| Approach | Origin | Core |
+| **Dalcroze** | Switzerland | rhythm through movement (eurhythmics), solfège, improvisation |
+| **Kodály** | Hungary | singing, folk song, movable *do*, hand signs, rhythm syllables |
+| **Orff** | Germany | speech, movement, play, pitched percussion and ostinato |
+| **Suzuki** | Japan | listening and imitation from early childhood, parents, shared repertory |
+| **Gordon** | USA | *audiation* (hearing in the mind), skill sequence |
+
+@ key=C meter=2/4 tempo=88
+G4q:so E4q:mi | G4e:so G4e:so E4q:mi | A4e:la A4e:la G4e:so G4e:so | E4h:mi
+^ Kodály teachers begin with *so–mi*, then add *la*.
+
+No method is complete. Good teachers know several and choose by pupil and purpose.
+
+## Planning a lesson
+
+- **Objective**: "By the end the pupil can clap a dotted rhythm from notation." Observable, small.
+- **Review → new → practise → use → recap.**
+- One new thing at a time. Join it to something known.
+- *Model*, then *do together*, then *let the pupil do it alone*.
+- End with a success and an exact plan for home: what, how, how often.
+
+## Feedback
+
+- Specific: "Your left hand was steady all the way through bar 8."
+- About the *task and strategy*, not the person: avoid "you're so talented".
+- Few points. Choose the one which would help most.
+- **Ask first**: "What did you notice?" The aim is a pupil who can teach themselves.
+
+## Motivation
+
+Self-determination theory (**Deci** and **Ryan**) names three needs: **autonomy** (some choice of pieces), **competence** (tasks at the right level) and **relatedness** (a warm relationship, playing with others). Rewards can help a start but rarely sustain interest.
+
+## Different learners
+
+Popular claims about fixed "learning styles" (visual, auditory, kinaesthetic) are not backed by evidence; *everyone* gains from several routes. But people do differ in prior knowledge, attention, hearing, sight, mobility, language and confidence. Ask what helps. Offer large print, colour, shorter tasks, patterns instead of reading, adapted instruments.
+
+## Groups
+
+Get music going in the first minute. Establish routines for beginning and stopping. Give every pupil a part at their level: a three-note ostinato can sound with a virtuoso line. Choose repertoire that mirrors your students and opens windows onto others.
+
+## Responsibility
+
+Know and follow the child-protection rules where you teach: background checks, open doors or visibility, communication through parents, care about physical contact. Keep records, clear policies on cancellation and payment, and a boundary between teacher and friend.
+
+T sound before symbol :: the principle of hearing and doing before notation
+T audiation :: Edwin Gordon's term for hearing and understanding music in the mind
+T eurhythmics :: Dalcroze's training in rhythm through movement
+T Kodály approach :: teaching based on singing, folk song and movable do
+T scaffolding :: temporary support that is removed as the learner gains skill
+T formative assessment :: checking understanding during learning in order to adjust teaching
+
+? "Sound before symbol" recommends…
++ experiencing music before its notation
+- learning note names first
+- never reading music
+- starting with theory
+? Which method is chiefly based on listening, imitation and parental involvement?
++ Suzuki
+- Dalcroze
+- Orff
+- Gordon
+? Which is the most useful feedback?
++ "Keep the pulse in bar 6 by counting eighths"
+- "Good job"
+- "You are gifted"
+- "That was wrong"
+? The evidence for matching teaching to fixed "learning styles" is…
++ weak
+- conclusive
+- limited to music
+- from Kodály
+? The three needs in self-determination theory are…
++ autonomy, competence, relatedness
+- rhythm, melody, harmony
+- praise, prizes, pressure
+- sound, symbol, theory
+
+% Plan a series of four 30-minute lessons for a named (imaginary) pupil. If possible teach one, film it with permission, and write a reflection.
+
+
+# m2-technology
+
+## The signal chain
+
+Source → room → microphone → preamplifier → converter → computer → loudspeaker. Quality is set mostly at the *start*: a good player in a good room with a modest microphone beats the reverse.
+
+## Microphones
+
+| Type | Character | Typical use |
+| **Dynamic** | sturdy, less sensitive | drums, amplifiers, stage vocals |
+| **Condenser** | detailed; needs 48 V phantom power | voice, strings, piano, overheads |
+| **Ribbon** | smooth top; fragile | brass, guitar amps, vintage sound |
+
+**Polar patterns**: omnidirectional (all around), **cardioid** (front), figure-of-eight (front and back). Near a directional microphone the bass increases: the **proximity effect**.
+
+Stereo methods: **XY** (two cardioids crossed at one point), **ORTF** (17 cm, 110°), **spaced pair**, **M/S**. For an ensemble start with one stereo pair, move it until the balance is right, and only then consider spot microphones. The **3:1 rule**: with several microphones, the distance between them should be three times that to their sources, to limit phase problems.
+
+## Digital audio
+
+- **Sample rate**: measurements per second. By the **Nyquist** theorem it must be over twice the highest frequency: 44.1 kHz captures up to about 22 kHz.
+- **Bit depth**: resolution of each sample, about 6 dB of dynamic range per bit: 16 bits ≈ 96 dB; record at 24.
+- **Clipping** happens above 0 dBFS and cannot be repaired. Aim for peaks around −12 to −6.
+- **Latency** is delay through the system; a smaller buffer reduces it but costs processing power.
+- **Formats**: WAV and FLAC are lossless; MP3 and AAC are lossy.
+
+## MIDI
+
+MIDI carries *instructions* (which key, how hard, when), not sound. **Velocity** ranges from 0 to 127 and middle C is note 60. You can change instrument or tempo after recording. Humanise by varying timing and velocity by musical reasoning, not at random.
+
+## Mixing
+
+1. **Balance** with faders only; get 80% of the way.
+2. **Panning**: place sources across the stereo image.
+3. **EQ**: *cut* what clutters before boosting. A high-pass filter removes rumble.
+4. **Compression** reduces the difference between loud and soft: threshold, ratio, attack, release.
+5. **Reverb and delay** give depth. Less than you think.
+6. Compare with reference tracks, on headphones, small speakers and in the car. Take breaks.
+
+**Mastering** is the last stage: tonal balance, loudness, order, consistency. Streaming services normalise loudness, so crushing a mix gains nothing.
+
+## Notation software
+
+MuseScore (free), Dorico, Sibelius. Learn keyboard input and styles. Default output is a beginning: check spacing, collisions, cues and page turns.
+
+## New tools
+
+Machine-learning tools separate stems, transcribe, suggest and generate. Questions to ask: whose music trained it? Who owns the result? Does it do the part you wanted to *learn*?
+
+T cardioid :: a heart-shaped pickup pattern that favours the front
+T phantom power :: 48 volts sent along the cable to a condenser microphone
+T sample rate :: how many times per second a signal is measured
+T compression (audio) :: reducing the range between loud and soft
+T MIDI :: a protocol carrying performance instructions, not sound
+T proximity effect :: bass boost when a directional microphone is close
+
+? To record frequencies up to 20 kHz, the sample rate must exceed…
++ 40 kHz
+- 20 kHz
+- 10 kHz
+- 96 kHz
+? What does a MIDI file contain?
++ Performance instructions such as pitch, timing and velocity
+- Recorded sound
+- A compressed MP3
+- Only lyrics
+? Phantom power is needed by most…
++ condenser microphones
+- dynamic microphones
+- loudspeakers
+- headphones
+? A signal that exceeds 0 dBFS…
++ clips
+- gets warmer
+- is compressed musically
+- is lost entirely
+? The first step in a mix should generally be…
++ balancing levels
+- adding reverb
+- mastering
+- boosting treble
+
+% Record a two-minute performance with one stereo pair in three positions. Compare, choose, edit and mix. Deliver a WAV and a one-page report on your decisions.
+
+
+# m2-career
+
+## A portfolio life
+
+Most musicians combine work: performing, teaching, writing, church or community work, administration, technology. It is the normal pattern, not a sign of failure. Plan it on purpose.
+
+> Laws, fees and institutions differ from country to country and change. This chapter explains concepts. For a contract or tax decision, ask a qualified adviser or your union.
+
+## Two copyrights
+
+Every recorded song involves **two** separate rights:
+
+1. the **composition** (melody, words): owned by writers and publishers;
+2. the **sound recording** (master): owned by performers or a label.
+
+Copyright begins when a work is fixed in tangible form; registration brings benefits in some countries. It usually lasts for the author's life plus 70 years (in many countries). After that the work is in the **public domain**. But a modern *edition* or *recording* of an old work may be protected.
+
+| Income | Paid for | Typically collected by |
+| **Performance royalties** | concerts, radio, streaming of the composition | PROs: ASCAP, BMI, PRS, GEMA, SACEM |
+| **Mechanical royalties** | copies, downloads, streams of the composition | The MLC (US), MCPS (UK) and others |
+| **Neighbouring rights** | broadcast or digital radio play of the recording | SoundExchange, PPL |
+| **Synchronisation** | use with moving pictures | negotiated directly |
+| **Master use** | use of the recording | label or artist |
+
+To arrange or record someone else's protected work you need permission or a licence. Playing a cover live is normally covered by the *venue's* licence.
+
+## Contracts
+
+Put it in writing, even by e-mail: who, what, when, where, fee, when payable, expenses, cancellation, recording rights. Read before signing:
+
+- **Exclusivity**: may you work with others?
+- **Term**: how long?
+- **Rights**: licensed or assigned? For which territory?
+- **Recoupment**: which costs are deducted first?
+
+If you don't understand a clause, don't sign. Work "for exposure" should be a decision, not a habit.
+
+## Money
+
+Separate accounts for work; record income and costs; put aside part of each fee for tax; insure your instrument; think about pensions early. Set a fee by counting preparation, travel and rehearsal, not only time on stage.
+
+## Materials
+
+- Biography in 50, 150 and 300 words.
+- A few good photographs.
+- Two or three excellent recordings instead of ten average ones.
+- A simple website with contact details.
+- A tailored CV.
+
+## Funding
+
+A grant application answers: *What? Why now? Why you? For whom? How? How much?* Follow the instructions exactly. The budget should tell the same story as the text. Ask for feedback if you are refused.
+
+## Reputation
+
+Be on time, prepared, kind and easy to reach. Learn names. Answer e-mail. Thank technicians. Most work comes through people who have already worked with you.
+
+## Auditions
+
+Know the excerpts and their context. Simulate: one attempt, a cold start, strangers listening. Record it. Afterwards write down what went well first.
+
+## Looking after yourself
+
+Hours are irregular and rejection is frequent. Protect sleep, friendships, hearing and at least one day off. Organisations such as BAPAM and Help Musicians (UK) or MusiCares (US) support musicians.
+
+T performance royalties :: payments for the public performance of a composition
+T mechanical royalties :: payments for reproducing a composition in copies, downloads or streams
+T synchronisation licence :: permission to use a composition with moving images
+T master :: the original sound recording and the rights in it
+T public domain :: works no longer protected by copyright
+T recoupment :: a label's deduction of costs before paying royalties
+T portfolio career :: a working life made up of several kinds of work
+
+? A recorded song involves which two copyrights?
++ Composition and sound recording
+- Lyrics and title
+- Performance and venue
+- Label and radio
+? Using a song in a film requires, for the composition,…
++ a synchronisation licence
+- only a mechanical licence
+- a performance licence from the cinema only
+- nothing if it is short
+? "Recoupment" means that…
++ costs are deducted before royalties are paid
+- the artist owns the master
+- fees are doubled
+- the contract is cancelled
+? A Beethoven symphony is in the public domain, but…
++ a recent recording of it may be protected
+- it may never be recorded
+- its scores are illegal
+- it needs a sync licence for concerts
+? When should agreements be put in writing?
++ Always, before the work
+- After the concert
+- Only for large fees
+- Never among friends
+
+% Assemble a professional pack: three biographies, CV, two recordings, web page draft, a one-year budget and a mock grant application for a project you truly want to do.

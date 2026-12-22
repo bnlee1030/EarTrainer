@@ -1,1 +1,531 @@
+# t3-line
 
+## Learning from chant and Palestrina
+
+**Counterpoint**, *punctus contra punctum*, note against note, is the art of combining independent melodies. Since **Johann Joseph Fux**'s *Gradus ad Parnassum* (1725) it has been taught through five **species** over a **cantus firmus** ("fixed song"), a slow, plain melody in equal notes. Haydn, Mozart and Beethoven worked through it. The aim is an ear that hears two lines at once and a hand that writes singable melody.
+
+## What makes a good line
+
+A cantus firmus has about eight to fourteen notes and obeys these principles:
+
+1. **Begin and end on the final (tonic)**; the last note is approached by step.
+2. **Range** within a tenth, commonly a sixth to an octave.
+3. **Mostly steps**, with a few leaps for life.
+4. **One climax**: a single highest note, best placed past the middle.
+5. **Leap, then recover**: after a leap larger than a third, turn and move by step.
+6. **Permitted leaps**: thirds, fourths, fifths, ascending minor sixth, octave. No sevenths, no augmented or diminished intervals.
+7. **No repeated notes**, no repeated patterns.
+8. **Avoid outlining a tritone** between turning points.
+
+@ key=C nobar clef=treble tempo=80
+D4w F4w E4w D4w G4w F4w A4w G4w F4w E4w D4w
+^ Fux's Dorian cantus. A climax on A, one leap of a fourth, a stepwise descent home.
+
+Sing it. Notice that the leap F–A is balanced by the long descent.
+
+@ key=C nobar clef=treble tempo=80
+C4w D4w F4w E4w D4w G4w F4w E4w D4w C4w
+^ A cantus in major (written for this course).
+
+@ key=C nobar clef=treble tempo=80
+C4w G4w C5w B4w F4w G4w F4w G4w D4w C4w
+^ A poor line: two leaps in one direction, B–F is a tritone, F–G is repeated.
+
+## Direction
+
+A line should seem to know where it is going. Trace the contour with your finger: you want one large arch, or a wave with one crest, and small waves within it. If the line circles round one note, it has no direction. If it always goes straight, it has no surprise.
+
+## Modes
+
+Species exercises use the church modes, with final D (Dorian), E (Phrygian), F (Lydian), G (Mixolydian), A (Aeolian) and C (Ionian). At a cadence the seventh degree is raised in Dorian, Mixolydian and Aeolian to make a leading tone.
+
+> Write five cantus firmi in ten minutes, sing each one, and keep only the best. Fluency comes by quantity first.
+
+T counterpoint :: the combination of independent melodic lines
+T cantus firmus :: a given melody in equal long notes, to which other voices are added
+T species counterpoint :: a graded method of five rhythmic relationships
+T climax :: the single highest point of a line
+T Fux :: the author of *Gradus ad Parnassum* (1725)
+
+? How should a large leap be followed?
++ By stepwise motion in the opposite direction
+- By another leap the same way
+- By a repeated note
+- By a rest
+? How many times should the highest note occur in a good cantus?
++ Once
+- Twice
+- In every bar
+- Never at all
+? Which melodic leap is not allowed in this style?
++ A minor seventh
+- A perfect fourth
+- An ascending minor sixth
+- An octave
+? A cantus firmus normally ends…
++ by step to the final
+- by leap to the fifth
+- on the third
+- on its highest note
+? Fux's method was…
++ a graded series of five species
+- a treatise on figured bass
+- a book of organ preludes
+- a theory of harmony by roots
+
+% Write one cantus firmus each in Dorian, Mixolydian and Ionian. Under each, note the climax, the leaps and how each leap is recovered.
+
+
+# t3-species12
+
+## First species: note against note
+
+Each note of the cantus gets one note. **Only consonances** are allowed:
+
+- **perfect**: unison, fifth, octave (stable but hollow);
+- **imperfect**: thirds and sixths, tenths (sweet and mobile).
+
+The fourth counts as a dissonance in two voices.
+
+Rules:
+
+1. Begin and end with a perfect consonance (unison or octave; a fifth at the start if your voice is on top).
+2. No parallel fifths, octaves or unisons.
+3. No **direct** motion into a fifth or octave (approach perfect consonances by contrary or oblique motion).
+4. No more than three parallel thirds or sixths in a row.
+5. Prefer contrary motion, and imperfect consonances in the middle.
+6. End with a **clausula vera**: sixth to octave, or third to unison, one voice with the leading tone.
+
+@ key=C meter=4/4 tempo=112
+A4w:5 | A4w:3 | G4w:3 | A4w:5 | B4w:3 | C5w:5 | C5w:3 | B4w:3 | D5w:6 | C#5w:6 | D5w:8 // D4w | F4w | E4w | D4w | G4w | F4w | A4w | G4w | F4w | E4w | D4w
+^ First species above Fux's cantus. Numbers show the interval above it.
+
+Look at the crossing of contour: when the cantus falls, the added voice generally rises.
+
+## Second species: two against one
+
+Now two half notes against each whole note. The **downbeat must be consonant**. The second half may be:
+
+- a consonance, reached by step or leap;
+- a **passing tone**: a dissonance approached *and* left by step in the same direction.
+
+Start with a half rest. Check perfect intervals on successive downbeats as well: a fifth on one downbeat and a fifth on the next, with only one note between, still sound parallel.
+
+@ key=C meter=4/4 tempo=112
+rh D5h | A4h B4h | C5h G4h | B4h D5h | B4h C5h | D5h A4h | C5h D5h | E5h B4h | D5h A4h | B4h C#5h | D5w // D4w | F4w | E4w | D4w | G4w | F4w | A4w | G4w | F4w | E4w | D4w
+^ Second species. Dissonant passing tones occur in bars 2 (B over F), 5 (C over G) and 7 (D over A).
+
+## Tools for the job
+
+Make a small table before you begin: for every cantus note list its possible consonances within your range. Then find a path. Plan the **ending** first, then the **climax**, then connect.
+
+| Over D4 | Over E4 | Over F4 | Over G4 | Over A4 |
+| F A B D | G B C E | A C D F | B D E G | C E F A |
+
+## Common faults
+
+- The line leaps too much, because you are thinking of intervals and not melody.
+- The same interval appears again and again.
+- Both voices reach their climax together.
+- Similar motion to a fifth at the start of a bar.
+
+! Practise with instant checking > counterpoint
+
+T first species :: one note against one, all consonant
+T second species :: two notes against one, with dissonant passing tones on weak beats
+T clausula vera :: a stepwise two-voice cadence from a sixth to an octave or third to unison
+T imperfect consonance :: a third or sixth
+T direct fifths or octaves :: similar motion into a perfect consonance
+
+? Which interval counts as dissonant in two-part species writing?
++ The perfect fourth
+- The major sixth
+- The minor third
+- The octave
+? Where may a dissonance occur in second species?
++ On the second half note, as a passing tone
+- On the downbeat
+- In the first bar
+- Anywhere if short
+? How are perfect consonances best approached?
++ By contrary or oblique motion
+- By similar motion
+- By parallel motion
+- By leap in both voices
+? A clausula vera above the cantus is…
++ a major sixth expanding to an octave
+- a fifth moving to a fifth
+- a fourth resolving to a third
+- a seventh to an octave
+? How many consecutive parallel thirds are acceptable?
++ Up to about three
+- None
+- Exactly one
+- Without limit
+
+% Write first and second species above and below the major cantus from the last chapter. Label every interval and mark passing tones.
+
+
+# t3-species345
+
+## Third species: four against one
+
+Four quarter notes over each whole note. The first is consonant. Others may be dissonant if they are **passing** or **neighbour** tones. Two idioms:
+
+- **Double neighbour**: C–D–B–C, with the main note at both ends.
+- **Cambiata** (nota cambiata): a five-note figure in which a dissonance is left by a *leap of a third* downward, then the line turns back up: C–B–G–A–B.
+
+@ key=C meter=4/4 tempo=80 endBar=single
+C5q B4q G4q A4q | B4w // C4w | G3w
+^ The cambiata: B is dissonant over C and leaps to G. The one licensed exception.
+
+Long runs in one direction become dull; change direction every four to eight notes and keep one overall climax.
+
+## Fourth species: syncopation
+
+The added voice is displaced by half a bar, held over the bar line. This is the species of **suspensions**. On the downbeat a held note may be dissonant if it resolves **down by step**.
+
+| Position | Good suspensions |
+| Above the cantus | 7–6, 4–3, 9–8 |
+| Below the cantus | 2–3 (and 4–5) |
+
+@ key=C meter=4/4 tempo=88
+rh C5h | C5h B4h | B4h A4h | A4h G#4h | A4w // A3w | D4w | C4w | B3w | A3w
+^ A chain of 7–6 suspensions. Read repeated notes across the bar line as ties.
+
+If a tied note happens to be consonant on the downbeat, it is free to leap. When you cannot go on, you may "break species" by using two untied halves.
+
+The effect is remarkable: each dissonance generates the need for the next note. The line leans continually forward. Corelli, Bach and Palestrina live on this.
+
+## Fifth species: florid counterpoint
+
+All of the above combined into a real melody, with half, quarter and occasional pairs of eighth notes.
+
+- Eighths only in pairs, on weak beats, by step.
+- Begin with longer values and grow livelier.
+- Use ties across bar lines often.
+- Decorate suspensions: 7–(5)–6 or with an anticipating quarter.
+
+@ key=C meter=4/4 tempo=88
+rh A4h | D5q C5q B4q A4q | G4q A4q B4q C5q | D5h D5q C5q | B4h C#5h | D5w // D4w | F4w | E4w | D4w | E4w | D4w
+^ A brief florid line. It rests, runs, holds and closes.
+
+## Three voices
+
+In three parts each pair obeys two-part rules with some relief: fourths between upper voices are free; full triads are desired on downbeats; ⁶₃ and ⁵₃ alternate. Compose outer voices first.
+
+## From species to style
+
+Do real pieces sound like this? Strip the figuration from a Bach chorale prelude or a Mozart quartet and you find a slower framework in which dissonances behave as in the species. That insight is the basis of Schenker's analytical method, which you will meet in [[t4-schenker|Theory IV]].
+
+T third species :: four notes against one
+T cambiata :: a five-note figure leaving a dissonance by downward third
+T fourth species :: syncopated counterpoint based on suspensions
+T fifth species :: florid counterpoint mixing all rhythmic values
+T double neighbour :: a figure touching both neighbours before returning
+
+? In the cambiata, the unusual feature is…
++ a dissonance left by leap
+- a repeated note
+- a dissonant downbeat
+- parallel fifths
+? Which suspension is typical when the added voice is *below* the cantus?
++ 2–3
+- 7–6
+- 9–8
+- 4–3
+? In fourth species a dissonant suspension must…
++ resolve down by step
+- resolve up by step
+- leap away
+- be repeated
+? If the tied note is consonant on the downbeat…
++ it may leave by leap
+- it must rise
+- it is an error
+- the bar must be rewritten
+? In fifth species, eighth notes…
++ come in stepwise pairs on weak beats
+- fill whole bars
+- are forbidden
+- begin every bar
+
+% Over Fux's cantus write a complete fourth-species counterpoint above, then turn it into fifth species by decoration. Sing the result.
+
+
+# t3-invertible
+
+## Imitation
+
+In **imitation** one voice repeats what another has just stated. Consider three variables:
+
+- **Time interval**: how soon? The closer, the more intense.
+- **Pitch interval**: unison and octave copy exactly; fifth and fourth preserve shape but may alter steps.
+- **Strictness**: *real* (exact intervals) or *tonal* (adjusted to the key).
+
+## Canon
+
+A **canon** is strict imitation throughout. The first voice is the *dux* (leader), the second the *comes* (follower).
+
+@ key=C meter=4/4 tempo=108
+C5q D5q E5q C5q | C5q D5q E5q C5q | E5q F5q G5h | E5q F5q G5h // rw | rw | C4q D4q E4q C4q | C4q D4q E4q C4q
+^ A canon at the octave below, two bars later.
+
+Types: at any interval; by **inversion** (the follower goes up when the leader goes down); by **augmentation** or **diminution** (longer or shorter values); **retrograde** or *crab* canon; **perpetual** canon (a round); and **mensuration** canon.
+
+How to write one: compose one bar in the leader. Copy it into the follower at the chosen distance. Write the leader's second bar to fit *above that copy*. Copy that. Continue. To close, abandon the imitation in the last bars.
+
+## Invertible counterpoint
+
+Two lines are **invertible** if either can serve as the bass. At the octave, intervals change as follows:
+
+| Original | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Inverted | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+
+Thirds and sixths stay consonant. The danger is the **fifth**, which becomes a dissonant **fourth**. So treat fifths as if they were dissonances: pass through them, or avoid them on strong beats.
+
+@ key=C meter=4/4 tempo=92 endBar=single
+E5q D5q C5q D5q | E5w // C4q B3q A3q B3q | C4w
+^ Parallel tenths: invertible, but not very independent.
+
+@ key=C meter=4/4 tempo=92 endBar=single
+E5q F5e E5e D5q C5q | B4q D5q C5h // C4h B3q A3q | G3h A3h
+^ Better: contrary shapes and different rhythms.
+
+@ key=C meter=4/4 tempo=92 endBar=single
+C5h B4q A4q | G4h A4h // E4q F4e E4e D4q C4q | B3q D4q C4h
+^ The same two lines exchanged: tenths have become sixths, and the one fifth is now a fourth.
+
+Counterpoint can also invert at the **tenth** (parallel thirds then give octaves, so avoid them) and the **twelfth** (where sixths become sevenths). Bach explores both in *The Art of Fugue*.
+
+## Good partners
+
+Design the second voice as a complement. Where one moves, the other holds; where one leaps, the other steps; where one climbs, the other descends. If you can recognise each line by its rhythm alone, you have two characters and not one with a shadow.
+
+## Other transformations
+
+**Melodic inversion** mirrors intervals up and down; **retrograde** plays backward; **stretto** overlaps entries. These devices are tested *before* composing, since a subject must be made to permit them.
+
+T canon :: strict imitation of one voice by another
+T dux and comes :: the leading and following voices of a canon
+T invertible counterpoint :: two lines either of which can be the bass
+T tonal answer :: an imitation adjusted to stay within the key
+T augmentation :: restating a melody in longer values
+T melodic inversion :: turning rising intervals into falling ones and vice versa
+
+? At the octave a fifth inverts to…
++ a fourth
+- a third
+- a sixth
+- a second
+? Why must fifths be handled with care in invertible counterpoint?
++ They become dissonant fourths
+- They cause parallel octaves
+- They sound empty
+- They cannot be sung
+? In a canon by augmentation the follower…
++ moves in longer note values
+- moves in shorter note values
+- goes backward
+- is louder
+? The leading voice of a canon is called…
++ dux
+- comes
+- tenor
+- subject
+? Which pair is best for invertible counterpoint at the octave?
++ Thirds and sixths
+- Fifths and octaves
+- Seconds and sevenths
+- Fourths and fifths
+
+% Write a four-bar pair of lines that inverts at the octave. Write out both versions and label every interval.
+
+
+# t3-invention
+
+## A compact masterclass
+
+Bach wrote fifteen two-part **Inventions** (1723) for his pupils, to teach them to play two voices cleanly, to have good ideas, and to develop them well. Each grows from a small motive or theme. They are a perfect bridge from exercises to composition.
+
+## Anatomy of No. 1 in C
+
+@ key=C meter=4/4 tempo=72
+rs C4s D4s E4s F4s D4s E4s C4s G4e C5e B4e C5e | D5q rq rh // rh rs C3s D3s E3s F3s D3s E3s C3s | G3e G2e rq rh
+^ The motive and its imitation at the octave below, a half bar later.
+
+Everything comes from one **motive** of seven sixteenths and a tail of eighths. In twenty-two bars the motive appears, upright or inverted, in almost every beat.
+
+| Bars | What happens | Key |
+| 1–2 | motive imitated at the octave, on I then V | C |
+| 3–4 | sequence, with the motive *inverted*, descending | → G |
+| 5–6 | cadential approach | G |
+| 7–14 | hands exchange roles; the first section's plan is reused | G → A minor |
+| 15–18 | inverted and upright motives alternate, long held notes | A minor → C |
+| 19–22 | rising and falling sequences, cadence | C |
+
+Three sections, three cadences (V, vi, I), each approached by sequence.
+
+## The vocabulary
+
+- **Exposition** of the motive in both voices.
+- **Episode**: sequential passage built from fragments.
+- **Counter-motive**: the accompanying figure.
+- **Inversion** of parts (hands exchanged) and of the motive.
+- **Fragmentation**: using only the first four notes.
+
+## Three kinds of invention
+
+1. *Imitative*: No. 1, No. 8 (a canon at first), No. 2 (a strict canon for many bars).
+2. *Two themes at once*, in invertible counterpoint: No. 6 in E, No. 9 in F minor.
+3. *Longer subjects* treated much as in fugue: No. 10, No. 12, No. 15.
+
+## How to analyse one
+
+1. Bracket every appearance of the motive; use an arrow up or down for inversion.
+2. Find the cadences; label keys.
+3. Between cadences, separate motive statements from sequences.
+4. Mark where material from the first section comes back transposed or with hands exchanged.
+5. Ask why the last section feels like an ending.
+
+## Write your own
+
+- Invent a motive of one bar with **two rhythmic ideas** and a clear harmonic outline (I or I–V).
+- Test it: does it work against its own tail? Does its inversion sound good?
+- Plan: I–V, V–vi, vi–I.
+- For the first section: statement, answer in the other hand, two-bar sequence, cadence.
+- Reuse it with hands exchanged for the second.
+
+@ key=C meter=4/4 tempo=80 endBar=single
+E5s D5s C5s D5s E5e G5e F5s E5s D5s E5s F5e A5e | G5s F5s E5s F5s G5e B5e C6h // C4e E4e G4e E4e D4e F4e A4e F4e | E4e G4e B3e D4e C4h
+^ One motive, sequenced upward over a simple bass: raw material for a first invention.
+
+> Learn one Invention at the keyboard hands separately, then sing one hand while playing the other. It is the best two-voice ear training there is.
+
+T invention :: a short contrapuntal keyboard piece developing one idea
+T motive :: the smallest recognisable musical idea
+T fragmentation :: developing only part of a motive
+T episode :: a sequential passage between main statements
+T counter-motive :: a recurring figure accompanying the motive
+
+? For whom were the Inventions written?
++ Bach's pupils
+- The Leipzig council
+- Public concerts
+- Frederick the Great
+? The first section of a major-key invention usually ends in the…
++ dominant
+- subdominant
+- tonic minor
+- supertonic
+? What technique links the main statements?
++ Sequence
+- Chorale quotation
+- Cadenza
+- Ostinato
+? In Invention No. 1, the motive is imitated at first…
++ an octave lower after half a bar
+- a fifth higher after two bars
+- in inversion at once
+- by augmentation
+? A good test for an invention motive is whether…
++ it combines with itself and still works when inverted
+- it lasts four bars
+- it has no leaps
+- it uses all twelve notes
+
+% Compose a sixteen-bar two-part invention following the plan above. Submit it with your own analysis.
+
+
+# t3-fugue
+
+## Procedure, not form
+
+A **fugue** is a way of composing in which one theme, the **subject**, is imitated and explored by a fixed number of voices. There is no single scheme, but there are common elements.
+
+## The exposition
+
+Voices enter in turn. The first states the **subject** in the tonic. The second gives the **answer**, the subject at the fifth above (or fourth below). As the second voice answers, the first continues with a **countersubject** if that material returns consistently, or with **free counterpoint**. Voices go on entering, subject and answer in alternation, until all have entered.
+
+@ key=C mode=minor meter=4/4 tempo=80
+re C5s Bn4s C5e G4e Ab4e C5s Bn4s C5e D5e | G4e C5s Bn4s C5e D5e F4s G4s Ab4q G4s F4s
+^ Subject: C minor, *Well-Tempered Clavier* I.
+
+@ key=C mode=minor meter=4/4 tempo=80
+re G5s F#5s G5e C5e Eb5e G5s F#5s G5e An5e | D5e G5s F#5s G5e An5e C5s D5s Eb5q D5s C5s
+^ The answer. Its fourth note is C, not D: a **tonal answer**.
+
+## Real or tonal?
+
+A **real answer** transposes exactly. A **tonal answer** changes one or more notes near the start. The rule: where the subject *begins with, or soon emphasises,* scale degree 5, the answer responds with 1 (and 1 with 5), so that the key is not left too abruptly. If the subject modulates to the dominant, the answer returns.
+
+## After the exposition
+
+- **Episodes** develop fragments, usually in sequence, and lead to new keys.
+- **Middle entries** bring the subject in related keys, the relative major first in a minor fugue.
+- **Stretto**: entries overlap before the previous one is complete.
+- **Augmentation, diminution, inversion** of the subject.
+- **Pedal point** on the dominant or tonic near the end.
+- **Final entry** in the tonic.
+
+| Bars (C minor, WTC I) | Event | Key |
+| 1–8 | exposition: alto, soprano, (link), bass | c, g, c |
+| 9–10 | episode 1 | → E♭ |
+| 11–12 | entry, soprano | E♭ |
+| 13–14 | episode 2 | → g |
+| 15–16 | entry, alto | g |
+| 17–19 | episode 3 | → c |
+| 20–21 | entry, soprano | c |
+| 22–26 | episodes | c |
+| 26–28 | entry, bass | c |
+| 29–31 | last entry over a tonic pedal | c, ending in major |
+
+## Types
+
+**Double** and **triple** fugues have two or three subjects, either presented together or combined later. A **fughetta** is short; a **fugato** is a fugal passage within another form, like the development of a symphony. A **permutation fugue** rotates a set of fixed lines.
+
+## What makes a good subject
+
+A strong profile at the head, something flowing in the tail, clear harmonic implication, a range of about an octave, and an ending that lets the answer enter. Sing three of Bach's and note how quickly you can recognise each within a crowd.
+
+## Listening
+
+Follow with these questions: which voice has it now? In what key? Is that an entry or an episode? How does the texture thin and thicken? Bach's timing of the *absence* of the subject is as artful as its return.
+
+! Tell subjects, answers and other themes by ear > themes
+
+T subject :: the principal theme of a fugue
+T answer :: the imitation of the subject at the fifth
+T real answer :: an exact transposition of the subject
+T countersubject :: a counterpoint that regularly accompanies the subject
+T stretto :: overlapping entries of the subject
+T fugato :: a fugal passage in a non-fugal work
+T exposition (fugue) :: the opening section in which each voice first states subject or answer
+
+? The answer is normally at the…
++ fifth above or fourth below
+- octave
+- third
+- second
+? When is a tonal answer required?
++ When the subject prominently features scale degree 5 near the beginning
+- When the subject is in minor
+- When there are four voices
+- When the subject is long
+? In a stretto…
++ a new entry begins before the last is finished
+- the tempo increases
+- the subject is slower
+- the bass holds a note
+? Episodes usually…
++ use fragments of the subject in sequence to modulate
+- present the full subject
+- introduce unrelated melodies
+- return to the tonic at once
+? A consistent accompaniment to the subject is called a…
++ countersubject
+- codetta
+- comes
+- fugato
+
+% Write a four-bar subject, decide whether it needs a tonal answer, add a countersubject, and complete a two-voice exposition. Then test for possible stretto.

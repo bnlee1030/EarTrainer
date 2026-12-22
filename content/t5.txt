@@ -1,1 +1,547 @@
+# t5-collections
 
+## Pitch centres without keys
+
+After 1900 many composers kept a **centre** but gave up functional harmony. A piece may be "on C" without being "in C major". A centre can be made by repetition, long notes, pedal, register, loudness, or first and last position. This is called **centricity**.
+
+A useful first step in analysing such music is to ask: *which notes are being used?* A **collection** (or scale) is a stock of pitch classes, considered without a tonic.
+
+## The main collections
+
+| Collection | Notes | Character |
+| Diatonic | 7 | modes; one tritone |
+| Pentatonic | 5 (C D E G A) | no half steps or tritones |
+| Whole-tone | 6 (C D E F♯ G♯ B♭) | no perfect fifth, no pull |
+| Octatonic | 8 (C D♭ E♭ E F♯ G A B♭) | alternating half and whole steps |
+| Hexatonic | 6 (C E♭ E G A♭ B) | alternating half steps and minor thirds |
+| Acoustic | 7 (C D E F♯ G A B♭) | Lydian with a flat seventh |
+| Chromatic | 12 | everything |
+
+@ key=C nobar tempo=120
+C4q D4q E4q F#4q G#4q A#4q C5q
+^ Whole-tone. Only two different transpositions exist.
+
+@ key=C nobar tempo=120
+C4q Db4q Eb4q E4q F#4q G4q A4q Bb4q C5q
+^ Octatonic. Only three transpositions exist.
+
+@ key=C nobar tempo=120
+C4q Eb4q E4q G4q Ab4q B4q C5q
+^ Hexatonic: four transpositions.
+
+**Messiaen** called scales with few transpositions **modes of limited transposition**: the first is whole-tone and the second octatonic; he used seven. He liked their "charm of impossibilities".
+
+## Modes as colours
+
+@ key=C nobar tempo=120
+D4q E4q F4q G4q A4q B4q C5q D5q
+^ Dorian: minor with a raised sixth.
+
+Modal music avoids the raised leading tone and V–I. Its cadences are ♭VII–I, IV–I or ii–I. Ordered from bright to dark: Lydian, Ionian, Mixolydian, Dorian, Aeolian, Phrygian, Locrian. Each step lowers one note.
+
+## Harmony from collections
+
+- **Planing**: a chord moves in parallel (Debussy). *Diatonic* planing keeps to the scale; *exact* planing keeps the chord's quality.
+- **Quartal and quintal** chords stack fourths or fifths (Hindemith, Copland).
+- **Clusters** stack seconds (Cowell, Bartók).
+- **Polychords** superimpose triads: E♭⁷ over F♭ in *The Rite of Spring*, C over F♯ in *Petrushka*. Both notes of the *Petrushka* chord belong to one octatonic collection.
+- **Added-note** chords.
+
+@ key=C nobar tempo=72
+[C4F4Bb4]h [D4G4C5]h [Eb4Ab4Db5]h [C4F4Bb4]h
+^ Quartal harmony moved in parallel.
+
+## Interaction
+
+Composers change collections as Classical composers change key: one section whole-tone, the next pentatonic. Mark the changes and the notes held in common. The notes that differ do the expressive work.
+
+! Hear modes and scales > scales
+
+T collection :: a stock of pitch classes used by a passage, with no tonic implied
+T centricity :: the focus of a passage on one pitch without functional harmony
+T octatonic :: a scale of alternating half and whole steps
+T planing :: parallel motion of a chord shape
+T mode of limited transposition :: a scale that repeats itself after fewer than twelve transpositions
+T quartal harmony :: chords built of fourths
+
+? How many different whole-tone collections exist?
++ Two
+- Three
+- Six
+- Twelve
+? Which collection alternates half and whole steps?
++ Octatonic
+- Hexatonic
+- Pentatonic
+- Acoustic
+? The *Petrushka* chord combines…
++ C major and F♯ major triads
+- C major and G major triads
+- two diminished sevenths
+- C and D minor
+? Dorian differs from natural minor by…
++ a raised sixth
+- a lowered second
+- a raised fourth
+- a raised seventh
+? Centricity may be created by…
++ repetition, register and emphasis
+- V–I cadences only
+- key signatures
+- the title
+
+% Analyse Debussy's "Voiles" (Préludes I): map collections, centre and register on one page.
+
+
+# t5-sets
+
+## Why numbers?
+
+When chords no longer come from triads, names such as "C minor" fail. **Pitch-class set theory**, developed by **Milton Babbitt**, **Allen Forte** and others, names any group of notes and shows how groups are related. It is a tool for precise hearing. The arithmetic is easy; the music lies in choosing which groups matter.
+
+## Pitch class and mod 12
+
+Octaves and spelling are ignored. Numbers: C = 0, C♯/D♭ = 1, D = 2 … B♭ = 10 (t), B = 11 (e). Count like a clock: 10 + 5 = 3.
+
+**Interval class** (ic) is the shortest distance between two pitch classes, from 1 to 6: a major seventh, a minor ninth and a half step are all ic1.
+
+| ic | 1 | 2 | 3 | 4 | 5 | 6 |
+| Intervals | m2, M7 | M2, m7 | m3, M6 | M3, m6 | P4, P5 | tritone |
+
+## Normal order
+
+The most compact arrangement of a set:
+
+1. Write the pitch classes ascending, without duplicates.
+2. Try each rotation; find the one with the smallest span from first to last.
+3. If there is a tie, choose the one most packed to the left.
+
+Take B, C♯, G as an example. In order: 1, 7, 11. The rotations are 1–7–11 (span 10), 7–11–1 (span 6), 11–1–7 (span 8). Normal order: **[7, 11, 1]**.
+
+## Prime form
+
+The name of the whole family, starting on 0:
+
+1. Transpose normal order to begin on 0: [0, 4, 6].
+2. Invert the set, find its normal order, start on 0: [0, 2, 6].
+3. Choose the one more packed to the left: **(026)**.
+
+@ key=C nobar tempo=66
+[G4B4C#5]h [C4D4F#4]h [C4E4F#4]h
+^ G–B–C♯; the set starting on C as (026); and its inversion. All belong to one set class.
+
+## Transposition and inversion
+
+**Tₙ** adds n to every note. **TₙI** subtracts every note from n. Sets related in either way belong to the same **set class**.
+
+Example: T₄ of [0, 1, 4] = [4, 5, 8]. T₄I of [0, 1, 4] = [4, 3, 0], or [0, 3, 4].
+
+## Interval vector
+
+List how many of each interval class there are. For (014): the intervals are 1, 3 and 4, and the vector is ⟨101100⟩. For the major or minor triad (037): ⟨001110⟩. The vector describes *colour*: many ic1 are harsh, many ic5 open.
+
+## Trichords worth knowing
+
+| Set | Example | Sound |
+| (012) | C C♯ D | chromatic cluster |
+| (014) | C C♯ E | Schoenberg, Webern |
+| (015) | C C♯ F | incomplete major seventh |
+| (016) | C C♯ F♯ | "Viennese" fourth and tritone |
+| (025) | C D F | pentatonic, bluesy |
+| (027) | C D G | quartal, sus |
+| (036) | C E♭ F♯ | diminished |
+| (037) | C E♭ G | major and minor |
+| (048) | C E G♯ | augmented |
+
+! Practise normal order and prime form > written
+
+T pitch class :: all notes with the same name in any octave, enharmonic equivalents included
+T interval class :: the shortest distance between two pitch classes, 1 to 6
+T normal order :: the most compact arrangement of a set
+T prime form :: the standard name of a set class, starting from 0
+T set class :: all sets related by transposition or inversion
+T interval vector :: a list of how many of each interval class a set contains
+
+? What is the interval class of a major seventh?
++ 1
+- 11
+- 7
+- 5
+? The major triad and the minor triad…
++ belong to the same set class, (037)
+- have different interval vectors
+- cannot be compared
+- are both (048)
+? T₅ of [0, 1, 6] is…
++ [5, 6, 11]
+- [5, 4, 11]
+- [0, 5, 6]
+- [1, 6, 11]
+? What is the prime form of C–E–F?
++ (015)
+- (045)
+- (014)
+- (016)
+? The interval vector of (048) is…
++ ⟨000300⟩
+- ⟨001110⟩
+- ⟨111000⟩
+- ⟨100110⟩
+
+% Find ten three-note groups in the opening of Schoenberg's Op. 11 No. 1. Give normal order and prime form of each, and say which recur.
+
+
+# t5-relations
+
+## From labels to analysis
+
+Naming sets is only the beginning. An atonal analysis explains *how groups of notes make a piece coherent and expressive*. Everything depends on **segmentation**: which notes belong together?
+
+Good reasons for grouping notes:
+
+- they sound together, or in immediate succession;
+- one instrument or register carries them;
+- a slur, rest or dynamic sets them apart;
+- the same shape occurs elsewhere.
+
+Do not go hunting for a favourite set in notes nobody can hear as a group.
+
+## Relations
+
+- **Identity** under Tₙ or TₙI.
+- **Inclusion**: a smaller set within a larger; (014) within (0145).
+- **Common tones**: transposing a set by interval n leaves as many notes in common as its vector shows in place n (doubled for the tritone).
+- **Complement**: the notes that are absent. The complement of a pentatonic set is diatonic. Complements have similar vectors.
+- **Symmetry**: a set which maps onto itself. (027), (048) and the octatonic are symmetrical, and balanced around an **axis**. Bartók composes with such axes.
+- **Z-relation**: two sets with the same vector that are *not* Tₙ or TₙI related, such as the all-interval tetrachords (0146) and (0137).
+
+@ key=C nobar tempo=60
+[C4C#4E4F#4]h [C4C#4Eb4G4]h
+^ (0146) and (0137): each contains every interval class exactly once.
+
+## A model analysis
+
+Webern, *Five Movements for String Quartet* Op. 5, and Schoenberg's Op. 11 No. 1 both draw constantly on (014). In the first bars of Op. 11:
+
+@ key=C nobar tempo=66 clef=treble
+B4q. G#4e G4h A4q. F4e E4h
+^ The opening melody. B–G♯–G is (014). G♯–G–A is (012); A–F–E is (015).
+
+The first three notes make (014), and the first two chords beneath the melody are G♭–F–B, a (016), and B♭–A–D♭, which is (014) again. Follow (014) through the first eleven bars: it appears as melody, chord and accompaniment, transposed and inverted. That is how Schoenberg achieved unity while giving up key.
+
+## Voice leading without tonality
+
+Lines still matter. Look at **registral extremes**: does the highest note climb over the piece? Do bass notes form a series? Do certain pitches stay fixed in one octave? **Contour**, up and down irrespective of exact interval, is what listeners often recognise first.
+
+## Hearing it
+
+Sing (014) in both orders from any note; then (016), (015), (012), (027). Learn each as a *flavour*. A one-page analysis based on five sets you can hear is worth more than ten pages of labels.
+
+T segmentation :: deciding which notes form analytical groups
+T complement :: the pitch classes not in a given set
+T Z-relation :: having the same interval vector without being related by transposition or inversion
+T all-interval tetrachord :: a four-note set containing each interval class once: (0146) or (0137)
+T inversional axis :: the point around which a symmetrical set balances
+T contour :: the pattern of ups and downs in a line
+
+? Segmentation should be based chiefly on…
++ audible features such as timing, register and articulation
+- finding as many (014)s as possible
+- key signatures
+- page layout
+? Two sets with the same vector but not related by Tₙ or TₙI are…
++ Z-related
+- complementary
+- symmetrical
+- identical
+? The complement of a diatonic collection is…
++ pentatonic
+- whole-tone
+- octatonic
+- chromatic
+? (0146) is special because…
++ it contains every interval class once
+- it is symmetrical
+- it is a major chord
+- it has five notes
+? The vector tells you, for transposition by n,…
++ how many notes stay in common
+- the new bass note
+- the tempo
+- the correct spelling
+
+% Choose a short piece by Webern or Schoenberg (up to 20 bars). Produce a segmented score and an 800-word argument about what holds it together.
+
+
+# t5-rows
+
+## The idea
+
+In **twelve-tone** music a **row** (series) orders all twelve pitch classes. Everything, melody and harmony, is derived from it. The row is not a theme, though it may become one: it is a source of characteristic intervals, as a key is.
+
+## Four forms
+
+| Form | Meaning |
+| **P** | prime: the original |
+| **I** | inversion: every interval turned upside down |
+| **R** | retrograde: P backwards |
+| **RI** | retrograde of the inversion |
+
+Each has twelve transpositions, giving 48. A label shows the first note: P₀ starts on C, P₄ on E. R and RI are named after the row that they reverse, so R₀ *ends* on C.
+
+@ key=C nobar tempo=112
+E4q F4q G4q Db4q Gb4q Eb4q Ab4q D4q B4q C5q A4q Bb4q
+^ The row of Schoenberg's Suite Op. 25: P₄. It ends A–B♭, and P₄ spans the tritone E–B♭.
+
+Its last four notes backwards are B♭–A–C–B: B-A-C-H in German names.
+
+## The matrix
+
+A 12 × 12 square shows all forms.
+
+1. Write P along the top as numbers, beginning with 0.
+2. Down the left column write I: subtract each number from 12.
+3. Each further row adds its first number to the top row (mod 12).
+
+Read P left to right, R right to left, I downward and RI upward. For Op. 25:
+
+| Form | Notes 1–3 | 4–6 | 7–9 | 10–12 |
+| P (from 0) | 0 1 3 | 9 2 e | 4 t 7 | 8 5 6 |
+| I (from 0) | 0 e 9 | 3 t 1 | 8 2 5 | 4 7 6 |
+
+Check: any number of P and the one below it in I sum to 0 or 12.
+
+## Properties of rows
+
+- **Segmental structure**: look at the trichords, tetrachords and hexachords. Webern's row for the Concerto Op. 24 has four trichords, *all* (014), themselves in P, RI, R and I relation: a **derived row**.
+- **Invariance**: groups which stay together under a transformation. Composers use these as links.
+- **Combinatoriality**: two row forms whose first hexachords together make all twelve notes (an **aggregate**). Schoenberg uses a P and its inversion a fifth lower for this purpose. It lets him combine rows without repeating notes too soon.
+- **Tonal hints**: Berg's Violin Concerto row stacks G minor, D, A minor and E triads, then part of a whole-tone scale.
+
+@ key=G mode=minor nobar tempo=100
+G3q Bb3q D4q F#4q A4q C5q E5q G#5q B5q C#6q D#6q F6q
+^ The row of Berg's Violin Concerto.
+
+## Counting a piece
+
+1. Number the notes of one clear statement, generally the melody.
+2. Make a matrix.
+3. Find forms by their first few intervals; label on the score.
+4. Ask *why these forms?* Common tones, hexachords, symmetry, registers.
+5. Return to phrases, rhythm, texture. The row is where you begin, and it is not the piece.
+
+! Build and recognise row forms > written
+
+T row :: an ordering of all twelve pitch classes
+T matrix :: a 12 × 12 table showing all forms of a row
+T aggregate :: a set of all twelve pitch classes
+T combinatoriality :: the property of row forms whose hexachords combine into an aggregate
+T derived row :: a row built from one trichord or other small set and its transformations
+T invariance :: the preservation of groups of notes under a row operation
+
+? How many forms can a row have at most?
++ 48
+- 12
+- 24
+- 144
+? In a matrix the inversions are read…
++ from top to bottom
+- from left to right
+- from right to left
+- diagonally
+? If P begins 0 1 3, I₀ begins…
++ 0 11 9
+- 0 1 9
+- 3 1 0
+- 0 11 3
+? Combinatoriality concerns…
++ hexachords that complete an aggregate together
+- combining timbres
+- combining tempos
+- canons at the fifth
+? Webern's Op. 24 row is "derived" since…
++ all its trichords belong to one set class
+- it comes from a folk song
+- it repeats notes
+- it is taken from Bach
+
+% Construct a row with a special property (derived, symmetrical or tonal hints). Make its matrix and compose twelve bars for solo instrument.
+
+
+# t5-rhythm
+
+## New time
+
+Much of the originality of modern music lies in its **rhythm**. The Classical bar with its regular levels of strong and weak gives way to many other ways to organise time.
+
+## Changing and irregular metre
+
+- **Asymmetrical metre**: 5/8, 7/8, 8/8 grouped 3+3+2 ("additive").
+- **Changing metre**: Stravinsky's "Sacrificial Dance" alters the bar constantly around a short unit.
+- **Displaced accents** within a steady notation, as in the "Augurs of Spring".
+- **Polymetre**: two metres at the same time.
+
+Count irregular metres by the *smallest constant unit*. Say "one-two-three-one-two" at the same speed; never stretch.
+
+## Added values and non-retrogradable rhythm
+
+**Messiaen** rejected the regular bar. He adds a short value to a plain rhythm (a dot, a sixteenth, a rest), and loves palindromes that read the same both ways. He took patterns from the Indian theorist Śārṅgadeva.
+
+@ notime key=C nobar tempo=80
+xe xs xe xq xe xs xe
+^ A non-retrogradable rhythm: its middle value is free, and its sides mirror.
+
+## Metric modulation
+
+In the music of **Elliott Carter** a note value of the old tempo becomes a different value in the new. If triplet eighths at ♩ = 80 become ordinary eighths, the new tempo is 80 × 3/2 = 120.
+
+**New tempo = old tempo × (old notes per beat ÷ new notes per beat).**
+
+## Polyrhythm, phase, process
+
+- **Polyrhythm**: 3:2, 4:3, 5:4 and layers beyond. Nancarrow's canons reach ratios like 60:61.
+- **Phase shifting**: Reich moves two identical patterns apart gradually.
+- **Additive process**: Glass lengthens a pattern by one unit at a time.
+- **Isorhythm**: a rhythm (talea) repeated against a melody (color) of other length, an idea of the 14th century used again by Messiaen.
+
+@ meter=12/8 key=E tempo=60
+E4e F#4e B4e C#5e D5e F#4e E4e C#5e B4e F#4e D5e C#5e
+^ The twelve-note pattern of Reich's *Piano Phase*, written here in eighths (the score has sixteenths). Against itself, moved by one note, it creates new melodies.
+
+## Duration as structure
+
+Composers have shaped works by numbers: the Fibonacci series (1, 2, 3, 5, 8, 13…) in some Bartók analyses and in Stockhausen; square-root plans in Cage, where 16 bars × 16 make both the phrase and the whole. **Total serialism** put rows of durations beside rows of pitches. Whether the listener hears the proportion or only the balance it produces is a matter of dispute.
+
+## Analysing rhythm
+
+| Question | Tool |
+| Is there a pulse? How fast? | tap and measure |
+| Is there metre? At how many levels? | grouping diagrams |
+| How dense is it? | count attacks per beat or second |
+| What repeats? | list durations in units |
+| How are layers related? | ratios, common multiples |
+
+! Practise irregular metres and polyrhythm > rhythmtap
+
+T additive rhythm :: groups of unequal length built from a constant small unit
+T metric modulation :: a tempo change in which an old note value becomes a different new one
+T non-retrogradable rhythm :: a rhythmic palindrome
+T added value :: a short duration inserted into a regular pattern
+T phase shifting :: gradually moving identical patterns out of alignment
+T attack density :: the number of note beginnings in a unit of time
+
+? At ♩ = 90, triplet eighths become normal eighths. The new tempo is…
++ 135
+- 60
+- 120
+- 180
+? A non-retrogradable rhythm is…
++ the same forwards and backwards
+- impossible to notate
+- never repeated
+- only for percussion
+? To keep 7/8 steady you should count…
++ the constant eighth note
+- the bars
+- quarter notes
+- the melody
+? Phase shifting is associated with…
++ Steve Reich
+- Elliott Carter
+- Pierre Boulez
+- Paul Hindemith
+? Isorhythm originally belongs to the…
++ 14th century
+- 18th century
+- 19th century
+- 20th century
+
+% Compose a clapping piece for two players that uses either phase shifting or metric modulation. Notate it exactly.
+
+
+# t5-texture
+
+## When sound leads
+
+In the works of Varèse, Ligeti, Penderecki, Xenakis and Saariaho, notes and chords are not the main bearers of form: **texture, timbre, register and density** are. The conventional tools say little about them, so analysts have developed others.
+
+## Describing texture
+
+| Parameter | From … to |
+| Density | sparse … saturated |
+| Register | narrow band … full range |
+| Surface | smooth, sustained … pointillist |
+| Internal motion | still … swarming |
+| Harmonicity | pure pitch … noise |
+| Loudness | silence … extreme |
+| Layers | one … many |
+
+Track each across time and you will see where the form is. A section ends where *several parameters change together*.
+
+## Terms
+
+- **Micropolyphony** (Ligeti): many canonic lines merge into a cloud.
+- **Sound mass**: a block perceived as a whole.
+- **Klangfarbenmelodie**: a line made of changing timbres.
+- **Stochastic music** (Xenakis): masses governed by probability.
+- **Spectral harmony**: chords derived from analysis of sounds.
+- **Extended techniques**: multiphonics, key clicks, bowing behind the bridge, prepared piano.
+
+@ key=C nobar tempo=50
+[E4G#4B4]w // [E2E3B3]w
+^ The first six partials of a low E, sounded as a chord. Compare Grisey's *Partiels*.
+
+## Drawing a listening score
+
+1. Listen twice, doing nothing else.
+2. On a horizontal time line, mark moments of change with minutes and seconds.
+3. Use the vertical dimension for pitch height. Draw bands, points, lines, clouds.
+4. Add words for timbre.
+5. Compare with the real score or a **spectrogram**. Free programs such as Sonic Visualiser display frequency over time.
+
+## A worked sketch: *Atmosphères*
+
+Ligeti's work begins with a chromatic cluster covering some five octaves held very softly. Over nine minutes, blocks of different texture follow without pause: inner movement grows, the band climbs to piercing piccolos, falls suddenly to double basses, passes into a 48-part string canon and dissolves in the sound of brushed piano strings. There is no theme, no pulse, no cadence. Yet everyone hears the drop from piccolos to basses as the *event* of the piece. A contrast of register does the work of a modulation.
+
+## Timbre in other music
+
+These methods also serve elsewhere. Orchestration in Debussy, production in hip-hop and electronic music, and "sound" in film are questions of texture. Philip Tagg, Albin Zak, Robert Fink and others discuss recorded sound as composition. In a rock song, map the *mix*: which instrument is left, right, near, far, filtered?
+
+## The end of theory I–V
+
+You can now approach a chorale, a fugue, a sonata, a song, a row and a cloud of sound. The question in each case is the same: *what changes, what stays, and why does it matter to someone listening?*
+
+T micropolyphony :: dense canonic polyphony heard as a single moving texture
+T sound mass :: a block of sound perceived as one object
+T spectrogram :: a picture of frequency content over time
+T density :: the amount of simultaneous or successive activity in a texture
+T extended technique :: an unconventional way of playing an instrument or singing
+T stochastic music :: music whose masses are controlled by probability
+
+? What usually marks a new section in texture-based music?
++ Several parameters changing at once
+- A V–I cadence
+- A new key signature
+- A repeat sign
+? What occurs in the middle of *Atmosphères* as a striking event?
++ A drop from extreme high register to low basses
+- A chorale quotation
+- A drum solo
+- A tonic arrival
+? Micropolyphony is…
++ many canonic voices fused into a cloud
+- soft two-part counterpoint
+- a very short fugue
+- counterpoint in microtones only
+? Which tool shows the frequencies of a recording over time?
++ A spectrogram
+- A matrix
+- A Tonnetz
+- A figured bass
+? In Xenakis's stochastic works, masses are governed by…
++ probability
+- twelve-tone rows
+- plainchant
+- improvisation
+
+% Make a listening score of three minutes of a work by Ligeti, Penderecki, Saariaho or an electronic artist. Add 500 words that explain its form.

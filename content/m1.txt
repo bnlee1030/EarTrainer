@@ -1,1 +1,457 @@
+# m1-strings
 
+## The heart of the orchestra
+
+Strings can play longest without tiring the ear, cover the widest range and blend perfectly with one another. Most orchestral scores are string music with additions. Learn to write for them first.
+
+| Instrument | Open strings (low to high) | Safe orchestral range | Clefs |
+| Violin | G3 D4 A4 E5 | G3–E7 | treble |
+| Viola | C3 G3 D4 A4 | C3–A5 | alto, treble |
+| Cello | C2 G2 D3 A3 | C2–A4 (soloists far higher) | bass, tenor, treble |
+| Double bass | E1 A1 D2 G2 (sounding) | written E2–B♭4 | bass |
+
+The **double bass is written an octave higher than it sounds**. Many have an extension down to C1.
+
+@ key=C nobar tempo=80 clef=treble
+G3h D4h A4h E5h
+^ The violin's open strings, tuned in fifths.
+
+## Bowing
+
+- A **slur** means one bow. **Down-bow** (∏) is naturally stronger; **up-bow** (∨) leads.
+- **Détaché**: separate bows, connected sound. **Legato**: several notes in a bow.
+- **Staccato, martelé**: stopped, accented strokes on the string.
+- **Spiccato, sautillé**: bouncing strokes. **Ricochet**: several bounces in a bow.
+- **Tremolo**: fast repeated bows, from menace to shimmer.
+- **Sul ponticello**: near the bridge, glassy. **Sul tasto**: over the fingerboard, veiled. **Col legno**: with the wood.
+- A loud note uses up bow quickly: a long *fortissimo* slur is a contradiction.
+
+## Left hand
+
+- **Vibrato** is normal; write *senza vibrato* for a pale sound.
+- **Harmonics**: *natural* (a string touched at a node) and *artificial* (one finger stops, another touches a fourth above; sounds two octaves above the stopped note).
+- **Glissando** works along one string.
+- **Pizzicato** is plucked; allow a moment to change to *arco*. Bartók pizzicato snaps against the fingerboard.
+
+## Double stops
+
+Two adjacent strings can sound together. With one open string nearly anything within reach is possible. Safe for violin: sixths, thirds, octaves in low positions. Fifths are awkward to tune. Three- and four-note chords are broken.
+
+@ key=G nobar tempo=66
+[G3D4B4G5]w [D4A4F#5]w [A4E5]w
+^ Resonant violin chords with open strings.
+
+In the orchestra, chords can also be shared: mark **div.** (divided) or **non div.**
+
+## Character by string
+
+The violin's G string is dark and rich; the D gentle; the A clear; the E brilliant. Violas have a veiled, slightly nasal warmth. Cellos sing on the A string and give weight on the C. Basses lend depth when doubling cellos an octave lower; give them pizzicato for lightness.
+
+## Common mistakes
+
+1. Writing every part in the same register: use space.
+2. No dynamics or bowings.
+3. Endless high violins without support an octave below.
+4. Basses always doubling cellos: let them rest.
+5. Fast passages in awkward keys. Sharps up to four suit strings best.
+
+T arco :: with the bow, after pizzicato
+T sul ponticello :: bowing near the bridge for a glassy sound
+T artificial harmonic :: a harmonic with one finger stopping and another touching a fourth higher
+T divisi :: a section split to play different notes
+T spiccato :: a bouncing bow stroke
+T double stop :: two strings sounded together
+
+? The double bass sounds…
++ an octave lower than written
+- as written
+- a fifth lower
+- an octave higher
+? The viola's lowest string is…
++ C3
+- G3
+- E2
+- A2
+? Which clef does the viola normally use?
++ Alto
+- Tenor
+- Bass
+- Treble only
+? "Col legno" means…
++ with the wood of the bow
+- near the bridge
+- without vibrato
+- plucked
+? Touching the string a fourth above a stopped note sounds…
++ two octaves above the stopped note
+- a fourth higher
+- one octave above
+- the same note
+? Tremolo is produced by…
++ rapid repeated bow strokes
+- wide vibrato
+- plucking
+- sliding
+
+% Arrange sixteen bars of a Bach chorale for string quartet, then make a second version with pizzicato, tremolo and divided parts. Get players to try it if you possibly can.
+
+
+# m1-winds
+
+## A family of individuals
+
+Unlike strings, every woodwind has its own personality, and each changes from register to register. Think of them as soloists, two or three of each.
+
+| Instrument | Written range (practical) | Sounds |
+| Flute | C4–C7 | as written |
+| Piccolo | D4–C7 | an octave higher |
+| Alto flute (G) | C4–G6 | a fourth lower |
+| Oboe | B♭3–F6 | as written |
+| Cor anglais (F) | B3–E6 | a fifth lower |
+| Clarinet in B♭ | E3–G6 | a whole step lower |
+| Clarinet in A | E3–G6 | a minor third lower |
+| Bass clarinet (B♭, treble clef) | E♭3–E6 | a major ninth lower |
+| Bassoon | B♭1–B♭4 | as written |
+| Contrabassoon | B♭1–F4 | an octave lower |
+| Alto saxophone (E♭) | B♭3–F6 | a major sixth lower |
+| Tenor saxophone (B♭) | B♭3–F6 | a major ninth lower |
+
+## Transposition
+
+A transposing instrument is named for the pitch it *sounds* when it plays a written C. On a clarinet in B♭, written C sounds B♭. So **write a whole step higher** than you want to hear, and add two sharps to the key.
+
+@ key=C nobar tempo=88
+C4q D4q E4q F4q G4h
+^ What you want to hear…
+
+@ key=D nobar tempo=88
+D4q E4q F#4q G4q A4h
+^ …is what you write for a clarinet in B♭.
+
+For horn in F and cor anglais write a perfect fifth higher; for alto saxophone, a major sixth.
+
+## Registers
+
+- **Flute**: low is breathy, warm and easily covered; the middle is gentle; the top is brilliant and carries.
+- **Oboe**: low notes are thick and difficult to play softly; the middle octave sings; above C6 it is thin.
+- **Clarinet**: the **chalumeau** (lowest) is dark and hollow; the **throat** notes (G4–B♭4) are paler; the **clarion** is clear; the **altissimo** is shrill. Because it overblows at the twelfth, the **break** lies between written B♭4 and B4. It has the widest dynamic range of all, down to near silence.
+- **Bassoon**: rich below, slightly dry in the middle, strained and moving at the top (the opening of *The Rite of Spring*).
+
+## Breath and tongue
+
+Wind players must breathe. Leave room or overlap two players. An oboe needs little air and tires from holding it; a flute uses much. Articulation: slurs, single tongue, **double tongue** (easy on flute, harder on reeds), **flutter tongue**. Trills are mostly simple except for some low ones.
+
+## Combining
+
+- **Unison** doubling makes a new colour, and loses the individual: flute + clarinet is round, oboe + clarinet strong.
+- **Octaves** are brilliant and clear: flute above oboe or clarinet, bassoon beneath.
+- For **chords** there are three layouts for pairs: *superimposed* (2 flutes above 2 oboes), *interlocked* and *enclosed*. Interlocking blends best.
+
+> Give an important solo a light accompaniment in a different register. The commonest reason for a lost flute melody is a thick chord in the same octave.
+
+T transposing instrument :: one whose written notes sound at a different pitch
+T chalumeau register :: the lowest register of the clarinet
+T the break :: the change of register on the clarinet between B♭4 and B4 (written)
+T flutter tongue :: a rolled tongue or throat tremolo on a wind instrument
+T interlocked voicing :: chord layout in which two pairs of instruments alternate notes
+T cor anglais :: the alto member of the oboe family, sounding a fifth lower
+
+? To hear concert E♭, a B♭ clarinet must read…
++ F
+- D♭
+- C
+- G
+? A horn in F reading C sounds…
++ F, a fifth lower
+- F, a fourth higher
+- B♭
+- G
+? Which woodwind can play most softly over its whole range?
++ Clarinet
+- Oboe
+- Piccolo
+- Contrabassoon
+? A flute in its lowest octave is…
++ soft and easily covered
+- piercing
+- impossible to play softly
+- loud like a trumpet
+? An alto saxophone sounds…
++ a major sixth lower than written
+- a whole step lower
+- an octave lower
+- a fourth higher
+
+% Score a hymn for wind quintet (flute, oboe, clarinet, horn, bassoon) with transposed parts. Give each instrument the tune once.
+
+
+# m1-brass
+
+## One tube, many notes
+
+A brass player's lips set a column of air vibrating. Without valves or slide only the **harmonic series** is available:
+
+@ key=C nobar tempo=88
+C4q E4q G4q Bb4q C5q D5q E5q // C2q C3q G3q C3q C2q G3q C3q
+^ Upper staff: partials 4 to 10 of a low C (the seventh, B♭, is flat). Lower staff: partials 1 to 3, with repeats.
+
+Three **valves** lower the pitch by two, one and three half steps, separately or combined. The **trombone** slide has seven positions, each a half step lower. Low notes need more air and change slowly; high notes need strength.
+
+| Instrument | Written range (practical) | Sounds |
+| Horn in F | G2–G5 (bass notes in bass clef) | a fifth lower |
+| Trumpet in B♭ | F♯3–B♭5 | a whole step lower |
+| Trumpet in C | F♯3–B♭5 | as written |
+| Tenor trombone | E2–B♭4 | as written |
+| Bass trombone | B♭1–G4 | as written |
+| Tuba | D1–F4 | as written |
+
+## Characters
+
+- **Horn**: bridge between brass and winds. Noble in the middle, heroic high, mysterious when **stopped** (+). Traditionally 1 and 3 play high, 2 and 4 low. Entries on high notes are risky: approach by step or from below.
+- **Trumpet**: brilliant and agile; also tender when soft. Avoid long high passages.
+- **Trombone**: from solemn chorale to threat. Perfect legato needs care; glissando is possible within the slide's length, a tritone at most.
+- **Tuba**: round and surprisingly nimble. It supports trombones an octave below.
+
+## Mutes
+
+**Straight** (metallic, thin), **cup** (soft), **Harmon** (buzzing, or "wah-wah"; Miles Davis removed the stem), **plunger**. Allow two or three bars to insert one. Write *con sordino* and *senza sordino*.
+
+## Balance
+
+At *forte*, count roughly:
+
+**1 trumpet = 1 trombone = 2 horns = many woodwinds.**
+
+A chord for two trumpets, four horns and three trombones will therefore balance if horns are doubled. At *piano* the differences shrink. Mark a softer dynamic for heavy brass than for strings, or leave it equal and trust the conductor: choose one system and be consistent.
+
+## Voicing
+
+Build chords like the harmonic series: **wide at the bottom, close at the top**. Trombones in close position beneath C3 growl. In a chorale, close voicing in the middle sounds rich:
+
+@ key=B♭ nobar tempo=54
+[D4F4Bb4]h [Eb4G4Bb4]h [C4F4A4]h [D4F4Bb4]h // [Bb2F3]h [Eb3G3]h [F2F3]h [Bb2F3]h
+^ A brass chorale: trumpets and horns above, trombones and tuba below.
+
+## Endurance
+
+Lips are muscles. Follow loud, high passages by rest. Let brass be silent for long stretches: when they enter, the effect is worth it. Brahms keeps his trombones waiting until the finale of the First Symphony.
+
+T partial :: one member of the harmonic series
+T stopped horn :: closing the bell with the hand for a nasal, metallic sound
+T Harmon mute :: a mute producing a buzzing or wah-wah effect
+T valve :: a device that lengthens the tube to lower the pitch
+T con sordino :: with mute
+
+? At *forte*, a trumpet balances about…
++ two horns
+- four trombones
+- half a horn
+- one flute
+? Three valves together (nominally) lower the pitch by…
++ six half steps
+- three half steps
+- an octave
+- two half steps
+? Chords for low brass should be spaced…
++ widely at the bottom
+- in close position throughout
+- in seconds
+- only in unison
+? A horn stopped with the hand is marked…
++ +
+- ∏
+- ∨
+- ♯
+? A trombone glissando is limited by…
++ the slide's length, a tritone at most
+- the valve count
+- the key signature
+- nothing
+
+% Score "O Haupt voll Blut und Wunden" or another chorale for two trumpets, horn, trombone and tuba. Prepare transposed parts and mark breaths.
+
+
+# m1-perc
+
+## Pitched percussion
+
+| Instrument | Written range | Sounds | Nature |
+| Timpani | about D2–A3 across the set | as written | five drums or fewer, tuned by pedal |
+| Glockenspiel | G3–C6 | two octaves higher | bright bell |
+| Xylophone | F4–C7 | an octave higher | dry, wooden, sharp |
+| Marimba | A2–C7 (often lower) | as written | warm, soft attack |
+| Vibraphone | F3–F6 | as written | metal, with pedal and motor |
+| Tubular bells | C4–F5 | as written | church bells |
+| Crotales | C4–C6 | two octaves higher | small tuned discs |
+
+Each timpano covers about a fifth. Give players **time to retune** and name the pitches at the start. A roll makes a sustained sound; end it clearly on or before the next beat.
+
+## Unpitched percussion
+
+*Skins*: snare drum, bass drum, tenor drum, tom-toms, tambourine, congas. *Metal*: suspended and clash cymbals, triangle, tam-tam, cowbells. *Wood*: woodblock, temple blocks, castanets, claves, whip. Others: maracas, guiro, wind machine.
+
+@ meter=4/4 notime tempo=100
+xe xs xs xq xe xs xs xq
+^ A snare-drum pattern. Write unpitched parts on one line or at fixed positions, with a key.
+
+Specify the **beater**: soft, medium, hard, wire brushes, metal, bow. The choice changes the sound more than the choice of cymbal does.
+
+## Thinking like a percussionist
+
+- How many **players** do you have? Draw a chart of who plays what, and leave time to walk.
+- Less is more. One triangle stroke at the right moment is heard; twenty are ignored.
+- Use percussion to *colour an attack* (glockenspiel with flute), *mark structure* (a cymbal at the climax), or *drive rhythm*.
+- Say whether notes ring (**l.v.**, let vibrate) or are damped.
+
+## The harp
+
+47 strings, from C♭1 to G♯7, tuned in C♭ major. **Seven pedals**, one for each letter name, raise all strings of that name by one or two half steps: flat, natural, sharp. So:
+
+- a harp cannot have F and F♯ together unless spelled F and G♭;
+- only one or two pedals can change at a time; chromatic music is difficult;
+- players use **four fingers** of each hand, not the little one; chords span up to a tenth.
+
+Give the pedal setting before a glissando. Harmonics sound an octave higher than the string touched. *Près de la table* (near the soundboard) is guitar-like.
+
+@ key=C nobar tempo=100
+C4e E4e G4e C5e E5e G5e C6h
+^ An arpeggio, the native language of the harp.
+
+## Keyboards
+
+**Piano** in the orchestra is above all a percussion colour, doubling basses or high winds (Stravinsky, Shostakovich). **Celesta** has a delicate bell sound and is written an octave lower than it sounds ("Dance of the Sugar Plum Fairy"). **Organ** and **harpsichord** require you to find out which instrument the hall owns.
+
+## Drum kit
+
+Bass drum, snare, hi-hat, ride and crash cymbals, toms. For jazz and pop write a *guide*: style, slashes, important hits. A good drummer will do better than your exact notation.
+
+T l.v. :: let vibrate: allow the sound to ring on
+T celesta :: a keyboard of struck metal plates sounding an octave above the written notes
+T crotales :: small tuned metal discs sounding two octaves higher than written
+T harp pedals :: seven pedals, each altering all strings of one letter name
+T près de la table :: playing the harp close to the soundboard
+
+? How many fingers of each hand do harpists use?
++ Four
+- Five
+- Three
+- Two
+? The glockenspiel sounds…
++ two octaves higher than written
+- as written
+- an octave lower
+- an octave higher
+? Each harp pedal alters…
++ every string with one letter name
+- one string
+- a whole octave
+- the volume
+? Which instrument gives a dry, wooden sound?
++ Xylophone
+- Vibraphone
+- Celesta
+- Tubular bells
+? The beater for a cymbal or drum should be…
++ specified by the composer
+- always wood
+- left out
+- chosen by the conductor
+
+% Write a one-minute piece for three percussionists with a stage plan showing every instrument, beater and movement.
+
+
+# m1-scoring
+
+## Orchestration is composition
+
+To orchestrate is to decide what the listener should hear first, second and hardly at all. At any moment ask: what is **foreground**, **middleground** and **background**? Three layers are plenty.
+
+| Layer | Contents | How to project it |
+| Foreground | main melody | own register, own colour, louder |
+| Middleground | countermelody, inner motion | different rhythm |
+| Background | harmony, pedal, pulse | soft, sustained or repeated |
+
+## Seven textures
+
+1. **Orchestral unison** and octaves
+2. **Melody and accompaniment**
+3. **Secondary melody** joined with it
+4. **Part writing** (chorale)
+5. **Contrapuntal** texture
+6. **Chords**
+7. **Complex**: several of these at once
+
+(After Walter Piston.)
+
+## Doubling
+
+**At the unison** it adds weight and dulls individuality; **at the octave** it adds brightness and clarity. Violins and cellos in octaves *sing* in Romantic scores. A solo is more personal than a tutti. Doubling everything all the time makes grey: the commonest fault of beginners.
+
+## Spacing a full chord
+
+- Follow the overtone series: octaves and fifths low, thirds and smaller intervals higher.
+- Each family should sound complete by itself (strings, winds, brass), so that balance does not depend on accident.
+- Put few thirds in a loud tutti; they are plainly heard anyway.
+- Double the root and fifth more than the third. Leave the leading tone alone.
+
+@ key=C nobar tempo=50
+[G4C5E5G5]w // [C2C3G3E4]w
+^ A resonant C-major tutti: open at the bottom, close above.
+
+## Handling a melody
+
+Change the scoring at structural points: a new phrase, a new colour. Give a line to one instrument that sounds good **in that register**. If the tune crosses registers, hand it over with an overlap of one note (**dovetailing**).
+
+## From piano to orchestra
+
+A piano piece cannot be copied note by note.
+
+1. Analyse phrase, layers and climax.
+2. Replace the **pedal** with sustained notes in horns, winds or strings.
+3. Turn piano figures into idiomatic ones: Alberti bass into repeated notes, pizzicato or clarinet arpeggios.
+4. Choose which bar is the *biggest*, and score away from it in both directions.
+5. Keep something in reserve.
+
+Compare Mussorgsky's *Pictures at an Exhibition* with Ravel's version: saxophone for the old castle, tuba for the ox-cart, muted trumpet for Schmuÿle.
+
+## Making the score and parts
+
+Order: woodwinds, brass, timpani, percussion, harp and keyboards, soloists, strings. Mark dynamics in *every* part, cues after long rests, rehearsal letters, tempo in words and metronome mark. Good parts have page turns in rests. Proofread each one as if you must sight-read it: rehearsal time is expensive.
+
+## How to learn
+
+Copy a page of a score by hand. Follow recordings with the score. Score a passage from a piano reduction and compare with the original. Sit in rehearsals. Ask players: *what is easy, what is hard, what do you love to play?*
+
+T foreground :: the layer meant to be heard first
+T dovetailing :: passing a line between instruments with a shared note
+T tutti :: the whole ensemble playing
+T short score :: a draft on a few staves showing the main layers with instrument cues
+T piano reduction :: an orchestral piece arranged for piano
+
+? Octave doubling of a melody usually adds…
++ clarity and brilliance
+- intimacy
+- silence
+- dissonance
+? What should replace a piano's sustaining pedal in orchestration?
++ Held notes in some instruments
+- A cymbal roll
+- Nothing
+- More tempo
+? The lowest part of a full chord should be spaced…
++ widely
+- in close thirds
+- in clusters
+- randomly
+? The number of layers a listener can follow comfortably is…
++ about three
+- one
+- ten
+- six
+? In Ravel's *Pictures*, the melody of "The Old Castle" is played by…
++ alto saxophone
+- oboe
+- tuba
+- cor anglais
+
+% Orchestrate one minute of a piano work by Schumann, Debussy or Bartók for Classical orchestra. Write a paragraph for each decision about foreground colour.

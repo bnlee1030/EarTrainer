@@ -1,1 +1,687 @@
+# t1-satb
 
+## Why four parts?
+
+Four-part writing is to theory what drawing the figure is to art: a compact exercise that trains skills used everywhere else. The style is modelled on the chorales of Bach's time. Its rules are observations about how independent voices stay independent, and how chords connect smoothly. They are conventions of one repertory, not laws of nature, and later chapters show composers setting them aside with good reason.
+
+## Ranges
+
+| Voice | Usual range | Stem on a shared staff |
+| Soprano | C4–G5 | up |
+| Alto | G3–C5 | down |
+| Tenor | C3–G4 | up |
+| Bass | E2–C4 | down |
+
+Soprano and alto are written on the treble staff, tenor and bass on the bass staff.
+
+## Spacing
+
+Keep soprano and alto within an octave of each other, and alto and tenor within an octave. The distance between tenor and bass is free, because low notes need room: the overtone series itself is widely spaced at the bottom. **Close position** means that the three upper voices are as near as they can be; **open position** leaves gaps of a chord tone.
+
+@ key=C meter=4/4 tempo=60
+[E4C5]h [G4E5]h | [C4G4]h [E4C5]h // [C3G3]h [C3C4]h | [C3E3]h [C3G3]h
+^ Four spacings of the C-major triad. Which are close and which open?
+
+## Doubling
+
+A triad has three notes and we have four voices, so one is doubled.
+
+- In root position double the **root**.
+- In first inversion double any note that makes the lines smooth, often the soprano's note.
+- In second inversion double the **bass** (the fifth).
+- Never double the **leading tone** or a chordal seventh. Both have a fixed resolution, and two voices resolving in the same way would move in parallel octaves.
+
+You may omit the fifth of a root-position chord. Never omit the third: without it there is no major or minor.
+
+## Four kinds of motion
+
+| Motion | Description |
+| Contrary | voices move in opposite directions: the most independent |
+| Oblique | one voice stays while the other moves |
+| Similar | same direction, different intervals |
+| Parallel | same direction, same interval |
+
+Parallel thirds and sixths are welcome. **Parallel fifths and octaves** are avoided, because the two voices fuse and sound for a moment like one. Hear it:
+
+@ key=C meter=4/4 tempo=60 endBar=single
+[E4C5]h [F4D5]h | [G4E5]w // [C3G3]h [D3A3]h | [E3B3]w
+^ To avoid: bass and tenor in parallel fifths, bass and soprano in parallel octaves.
+
+Also avoid **crossed voices** (alto above soprano), **overlap** (a voice moving past the place its neighbour has just left), and **direct octaves or fifths** in the outer voices, which are approached by similar motion with a leap in the soprano.
+
+## Melodic motion
+
+Move each voice as little as you can. Inner voices mostly hold or step. Avoid augmented seconds and tritone leaps. The leading tone in an outer voice goes up to the tonic. The bass leaps more than the rest, since it carries the roots.
+
+> Sing each voice of your exercise separately. A line that is awkward to sing is usually where the mistake is.
+
+T close position :: upper three voices as near together as possible
+T doubling :: giving one chord note to two voices
+T contrary motion :: two voices moving in opposite directions
+T parallel fifths :: two voices moving in the same direction from one perfect fifth to another
+T voice crossing :: a lower voice placed above a higher one
+T overlap :: a voice moving beyond the previous position of its neighbour
+
+? Which note of a triad should not be omitted?
++ The third
+- The fifth
+- The root of a doubled chord
+- The top note
+? Why is the leading tone not doubled?
++ Both voices would need to resolve the same way, giving parallel octaves
+- It is too high for the alto
+- It makes the chord minor
+- It belongs to the bass only
+? The largest usual distance between soprano and alto is…
++ an octave
+- a fifth
+- a tenth
+- two octaves
+? In a second-inversion triad, double…
++ the bass
+- the third
+- the leading tone
+- nothing
+? Which motion best preserves independence?
++ Contrary
+- Parallel
+- Similar
+- Unison
+
+% Write the C-major, F-major and G-major triads for four voices, each in three spacings. Check ranges, spacing and doubling, then sing or play them.
+
+
+# t1-root
+
+## Roots a fifth apart
+
+Two triads with roots a fifth (or fourth) apart share **one common tone**. The standard connection: hold the common tone in the same voice and move the other two upper voices by step.
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[E4C5]h [F4C5]h | [E4C5]w // [C3G3]h [F2A3]h | [C3G3]w
+^ I–IV–I. C is held; E–F and G–A move by step.
+
+An alternative, useful when the soprano must move, takes all three upper voices in the same direction to the nearest chord tones, *contrary* to the bass.
+
+## Roots a third apart
+
+These share **two common tones**. Hold both and move the third voice by step. The change is gentle, almost a change of light: I–vi, vi–IV, I–iii.
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[E4C5]h [E4C5]h | [F4C5]w // [C3G3]h [A2A3]h | [F2A3]w
+^ I–vi–IV: only one upper voice moves each time.
+
+## Roots a second apart
+
+No common tones, and the greatest danger of parallels. Move the upper voices **contrary to the bass**.
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[F4C5]h [D4B4]h | [E4C5]w // [F2A3]h [G2G3]h | [C3G3]w
+^ IV–V–I: bass up, upper voices down.
+
+The exception is **V–vi**. The leading tone must rise to the tonic, so the soprano goes with the bass, and the vi chord doubles its *third*:
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[D4B4]h [C4C5]h // [G2G3]h [A2E3]h
+^ V–vi: B rises to C; the others fall.
+
+## A complete progression
+
+@ key=C meter=4/4 tempo=72
+[E4C5]h [E4C5]h | [F4C5]h [D4B4]h | [E4C5]w // [C3G3]h [A2A3]h | [F2A3]h [G2G3]h | [C3G3]w
+^ I–vi–IV–V–I. Play it, then sing the bass while playing the rest.
+
+## A procedure
+
+1. Write the bass (the roots) with a good contour, mixing leaps up and down.
+2. Voice the first chord carefully.
+3. For each next chord ask: how far apart are the roots? Apply the matching rule.
+4. Check **bass–soprano** first for parallels, then the other five pairs of voices.
+5. Check leading tones and doubled thirds.
+
+There are six pairs in four voices: B–T, B–A, B–S, T–A, T–S, A–S. With practice you will see parallels at a glance; at first, check all six.
+
+## Harmonic grammar
+
+Progressions of roots falling by fifth are strongest (vi–ii–V–I), falling thirds are smooth (I–vi–IV–ii), rising seconds are common (IV–V, V–vi). In minor use the raised leading tone in V, so that V is major; let the unraised seventh degree appear in descending lines and in III and VII.
+
+T common tone :: a note shared by two successive chords
+T root motion :: the interval between the roots of successive chords
+T doubled third :: exceptional doubling used in V–vi to avoid parallels
+
+? How many notes do C major and A minor share?
++ Two
+- One
+- Three
+- None
+? Connecting chords with roots a second apart, the upper voices should…
++ move contrary to the bass
+- hold common tones
+- follow the bass in parallel
+- leap by sixths
+? In V–vi, the third of vi is doubled because…
++ the leading tone rises while the other voices fall to avoid parallels
+- vi has no root
+- the fifth is dissonant
+- the bass must hold
+? How many pairs of voices must be checked in four parts?
++ Six
+- Four
+- Three
+- Eight
+? V in a minor key usually has…
++ a raised leading tone
+- a lowered fifth
+- no third
+- a doubled seventh
+
+% Harmonise this bass in four parts in G major: G–E–C–D–E–C–D–G. Label chords and check all six pairs.
+
+
+# t1-inversion
+
+## Why invert?
+
+Chords in root position make a bass that leaps. **First inversion** (the third in the bass) yields stepwise basses, lighter chords and variety. The cost is some stability, and so inversions belong to the middle of phrases while root position marks beginnings and ends.
+
+## Figured bass
+
+Baroque players read a bass line with **figures**, showing intervals above the bass.
+
+| Figure | Means | Chord |
+| (none) or 5 3 | third and fifth | root position |
+| 6 | third and sixth | first inversion |
+| 6 4 | fourth and sixth | second inversion |
+| 7 | seventh chord | root position |
+| 6 5 | – | first inversion of a seventh chord |
+| 4 3 | – | second inversion |
+| 4 2 or 2 | – | third inversion |
+
+An accidental alone refers to the third above the bass. A sharp, plus sign or slash through a figure raises that note. A line means "keep the harmony". Figures say what sounds, not where: spacing is the player's choice.
+
+Theory textbooks combine figures with Roman numerals: **V⁶** is a dominant triad in first inversion, **V⁶₅** a dominant seventh in first inversion.
+
+## Doubling in first inversion
+
+For **I⁶, IV⁶, V⁶** double the root or fifth, often what the soprano has. For **ii⁶** doubling the bass (scale degree 4) is excellent. In **vii°⁶** double the bass (degree 2); never the leading tone. The diminished triad almost always appears in first inversion, since there nothing is dissonant with the bass.
+
+@ key=C meter=4/4 tempo=69
+[G4E5]q [F4D5]q [G4C5]q [F4A4]q | [D4G4]h [E4G4]h // [C3C4]q [D3B3]q [E3C4]q [F3C4]q | [G3B3]h [C3C4]h
+^ I–vii°⁶–I⁶–IV–V–I. The bass climbs a fifth by step while the soprano falls.
+
+The pattern I–vii°⁶–I⁶, with the outer voices exchanging C–D–E and E–D–C, is called a **voice exchange**. It *prolongs* tonic: one harmony, decorated.
+
+## Parallel sixth chords
+
+A series of first-inversion triads can move in parallel, since the fourths between upper voices are harmless. In three voices this is simple; in four, vary the doubling. The sound descends from fauxbourdon.
+
+@ key=C meter=4/4 tempo=80 endBar=single
+[G4C5]q [F4B4]q [E4A4]q [D4G4]q | [C4F4]q [B3E4]q [C4E4]h // E4q D4q C4q B3q | A3q G3q C3h
+^ Parallel sixth chords over a descending bass.
+
+## Realising a figured bass
+
+1. Play the bass and hear the key.
+2. Name each chord from the figures.
+3. Place the first chord in the right hand in close position.
+4. Move to the nearest notes, contrary to the bass if in doubt.
+5. Once correct, improve the top line and add ornaments.
+
+This was the core of a musician's education for 150 years, and it is still the fastest way to join theory to your hands. See [[m2-keyboard|Keyboard Skills]].
+
+T first inversion :: a chord with its third in the bass
+T figured bass :: numbers showing the intervals to be played above a bass
+T realisation :: playing or writing out chords from a figured bass
+T voice exchange :: two voices trading notes, as 1–2–3 against 3–2–1
+T prolongation :: keeping a harmony in effect by means of other chords
+
+? The figure 6 under a bass note E in C major indicates…
++ C major in first inversion
+- E minor in root position
+- A minor in second inversion
+- E major seventh
+? vii° usually appears in first inversion because…
++ its bass then forms no dissonance with the other notes
+- its root is unknown
+- it cannot be doubled otherwise
+- figured bass had no sign for root position
+? In vii°⁶ which note is best doubled?
++ The bass, scale degree 2
+- The leading tone
+- The root
+- Any, without restriction
+? What does an isolated ♯ under a bass note alter?
++ The third above the bass
+- The bass itself
+- The fifth
+- The sixth
+? I–vii°⁶–I⁶ with exchanged outer voices functions as…
++ a prolongation of tonic
+- a cadence
+- a modulation
+- a sequence
+
+% Realise this figured bass in four parts, in F major: F, G(6), A(6), B♭, C(4–3), F.
+
+
+# t1-six4
+
+## An unstable chord
+
+In a **second-inversion** triad the fifth is in the bass, and a fourth sounds above it. In this style a fourth above the bass is a dissonance. So the ⁶₄ chord is never a free choice: it appears only in four situations, each with a clear job. The bass is doubled in all of them.
+
+## 1. Cadential ⁶₄
+
+Before V at a cadence, the sixth and fourth above scale degree 5 delay the fifth and third. They fall by step: 6–5 and 4–3.
+
+@ key=C meter=4/4 tempo=66
+[E4C5]h [F4D5]h | [E4C5]h [D4B4]h | [E4C5]w // [C3G3]h [F2A3]h | [G2G3]h [G2G3]h | [C3G3]w
+^ I–ii⁶–V(⁶₄–⁵₃)–I. In the second bar C and E press down onto B and D.
+
+It must fall on a **stronger beat** than its resolution. The notes spell I, yet the chord *acts* as V: many theorists therefore write **V⁶₄–⁵₃** instead of I⁶₄. Try to hear the difference between a restful I and this charged chord, on which concerto soloists begin their cadenzas.
+
+## 2. Passing ⁶₄
+
+The bass passes through the chord by step, usually joining a chord to its inversion: I–V⁶₄–I⁶ or IV–I⁶₄–IV⁶. It is on a weak beat.
+
+@ key=C meter=3/4 tempo=76 endBar=single
+[G4E5]q [G4D5]q [G4C5]q // [C3C4]q [D3B3]q [E3C4]q
+^ Passing: I–V⁶₄–I⁶. The voice exchange again.
+
+## 3. Pedal (neighbour) ⁶₄
+
+The bass stays; two upper voices rise by step and return: I–IV⁶₄–I or V–I⁶₄–V.
+
+@ key=C meter=3/4 tempo=76 endBar=single
+[E4C5]q [F4C5]q [E4C5]q // [C3G3]q [C3A3]q [C3G3]q
+^ Pedal: 5–6–5 and 3–4–3 over a stationary bass.
+
+## 4. Arpeggiated ⁶₄
+
+The bass runs through the notes of a single chord, as in the oom-pah-pah of a waltz or a march. The harmony is not really inverted at all; the ear remembers the root.
+
+@ key=C meter=3/4 clef=bass tempo=126
+C3q [E3G3]q [E3G3]q | G2q [E3G3]q [E3G3]q
+^ A waltz bass: both bars are I.
+
+## Deciding which
+
+Ask three questions: does the **bass** hold, step or leap? Is the chord on a **strong** or **weak** beat? What **follows**?
+
+| Type | Bass | Beat | Followed by |
+| Cadential | holds or drops an octave | strong | V |
+| Passing | steps in one direction | weak | same harmony, other position |
+| Pedal | holds | weak | the same chord as before |
+| Arpeggiated | leaps in the chord | either | same chord |
+
+If a ⁶₄ in your exercise fits none of the four, replace it.
+
+T cadential six-four :: a strong-beat ⁶₄ over scale degree 5 that resolves to V
+T passing six-four :: a weak-beat ⁶₄ whose bass is a passing tone
+T pedal six-four :: a ⁶₄ made by neighbour motion over a held bass
+T arpeggiated six-four :: a ⁶₄ made by the bass moving through a chord
+
+? The cadential ⁶₄ resolves by…
++ sixth to fifth and fourth to third above the bass
+- leaping to the tonic
+- raising the bass by step
+- holding all voices
+? Where does the cadential ⁶₄ fall?
++ On a stronger beat than the V that follows
+- Always on a weak beat
+- On the last chord
+- After V
+? Why do some theorists label it V⁶₄–⁵₃?
++ Because it functions as an embellished dominant
+- Because it contains the leading tone
+- Because its root is the fourth
+- Because it is in the key of V
+? In a passing ⁶₄, the bass…
++ moves by step through the chord
+- stays on one note
+- leaps by fifth
+- rests
+? Which note is doubled in ⁶₄ chords?
++ The bass
+- The sixth
+- The third of the triad
+- None
+
+% Find one example of each ⁶₄ type in music you play. Write down the bar, the type and your evidence.
+
+
+# t1-cadence
+
+## The phrase as an action
+
+A **phrase** is a musical thought that ends with a cadence. Underneath endless variety lies one basic course, the **phrase model**:
+
+**T – PD – D – T** (tonic, predominant, dominant, tonic)
+
+| Function | Chords | Effect |
+| Tonic | I, vi, (I⁶, iii) | stability |
+| Predominant | IV, ii, ii⁶ | departure |
+| Dominant | V, V⁷, vii°⁶ | tension |
+
+Function runs one way. V–IV is rare in this style (and common in rock and blues, which follow other rules). Each area may be long or short: a phrase of eight bars may spend five on tonic, one on predominant and one on dominant.
+
+@ key=C meter=4/4 tempo=69
+[E4C5]h [E4C5]h | [F4D5]h [D4B4]h | [E4C5]w // [C3G3]h [A2A3]h | [F2A3]h [G2G3]h | [C3G3]w
+^ T (I–vi), PD (ii⁶), D (V), T (I).
+
+## Cadences
+
+- **Perfect authentic (PAC)**: V–I, both in root position, soprano ending on 1. A full stop.
+- **Imperfect authentic (IAC)**: as above but the soprano ends on 3 or 5, or a chord is inverted.
+- **Half (HC)**: the phrase ends *on* V. A comma or question.
+- **Deceptive (DC)**: V goes to vi (or another substitute). The goal is withheld, and a repetition usually follows.
+- **Plagal**: IV–I, commonly added after a PAC, as "Amen".
+- **Phrygian half cadence**: iv⁶–V in minor, with the bass falling a half step.
+
+@ key=A mode=minor meter=4/4 tempo=60 endBar=single
+[A4D5]h [G#4E5]h // [F3D4]h [E3B3]h
+^ A Phrygian half cadence in A minor: outer voices open to an octave.
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[E4C5]h [D4B4]h | [C4C5]w // [G2G3]h [G2G3]h | [A2E3]w
+^ A deceptive cadence: V⁶₄–⁵₃ goes to vi.
+
+## The bass and soprano frame
+
+Composers planned outer voices first. The commonest soprano ending is **3–2–1** or **1–7–1** over a bass of 5–5–1. Sketch both lines, then fill in.
+
+## Prolonging tonic
+
+A phrase must usually stay on tonic long enough to establish it. Ways of doing so: I–V⁶–I, I–V⁴₃–I⁶, I–vii°⁶–I⁶, I–IV⁶₄–I. Such chords *serve* the tonic. When you analyse, distinguish these from the real dominant at the cadence. A useful reading writes two levels: every chord below, and the functions T–PD–D–T above.
+
+## Phrase or not?
+
+If there is no cadence there is no complete phrase, however clear the rest or the slur may be. Two bars that return to I within a tonic prolongation do not make a cadence. Look for a *predominant* followed by a root-position dominant.
+
+T phrase model :: the course tonic–predominant–dominant–tonic
+T predominant :: a chord that leads to the dominant, such as ii or IV
+T perfect authentic cadence :: root-position V–I with 1 in the soprano
+T half cadence :: a phrase ending on V
+T deceptive cadence :: V resolving to vi or another substitute for I
+T Phrygian half cadence :: iv⁶–V in minor
+
+? A phrase ending V–I with 3 in the soprano is…
++ an imperfect authentic cadence
+- a perfect authentic cadence
+- a half cadence
+- a plagal cadence
+? Which sequence of functions is normal in common-practice phrases?
++ T–PD–D–T
+- T–D–PD–T
+- PD–T–D–T
+- D–PD–T–D
+? In a Phrygian half cadence the bass…
++ falls a half step to scale degree 5
+- rises a fourth
+- holds the tonic
+- falls a fifth
+? A deceptive cadence usually leads to…
++ another attempt at an authentic cadence
+- the end of the piece
+- a key change
+- a pedal point
+? What defines the end of a phrase?
++ A cadence
+- A rest
+- Four bars
+- A slur
+
+% Take a hymn or chorale. Mark each phrase, name each cadence, and label the functions T, PD and D.
+
+
+# t1-seventh
+
+## The dominant seventh
+
+Add a third to the V triad and you obtain **V⁷**: root, major third, perfect fifth, minor seventh. It contains a tritone between the leading tone (7) and scale degree 4. The tritone pulls outward or inward to the tonic triad:
+
+- the **seventh** of the chord (4) falls to 3;
+- the **leading tone** (7) rises to 1.
+
+@ key=C meter=4/4 tempo=60 endBar=single
+[F4B4]h [E4C5]h // [G2D4]h [C3C4]h
+^ V⁷–I. A complete V⁷ resolves to a tonic without its fifth.
+
+If both chords must be complete, an *inner* leading tone may drop a third to 5. Alternatively omit the fifth of V⁷ and double its root.
+
+## Inversions
+
+| Symbol | Bass | Typical use |
+| V⁶₅ | 7 | rises to I; strong inverted dominant |
+| V⁴₃ | 2 | passes between I and I⁶ |
+| V⁴₂ | 4 | falls to I⁶ |
+
+@ key=C meter=4/4 tempo=66 endBar=single
+[E4C5]q [F4D5]q [E4C5]h | [D4B4]h [C4C5]h // [C3G3]q [B2G3]q [C3G3]h | [F3G3]h [E3G3]h
+^ I–V⁶₅–I, then V⁴₂–I⁶. In V⁴₂ the seventh is in the bass and must fall.
+
+These inversions are chiefly **contrapuntal** chords: they decorate the tonic by neighbour or passing motion in the bass.
+
+## The leading-tone seventh
+
+In minor, **vii°⁷** is fully diminished; in major, **viiø⁷** is half-diminished (and the diminished form is often borrowed). Think of it as V⁹ without its root. All voices resolve by step: 7 up to 1, 6 down to 5, 4 down to 3, 2 to 1 or 3.
+
+@ key=C mode=minor meter=4/4 tempo=60 endBar=single
+[F4Ab4]h [Eb4G4]h // [B2D4]h [C3Eb4]h
+^ vii°⁷–i in C minor. The doubled third avoids parallel fifths.
+
+## Other sevenths
+
+- **ii⁷** and especially **ii⁶₅** are the favourite predominants of Bach and Mozart. The seventh (1) is prepared by the tonic and falls to 7 over V.
+- **IV⁷, vi⁷, iii⁷, I⁷** occur mostly in descending-fifth sequences, where each seventh becomes the third of the following chord.
+
+The **general rule** for any chordal seventh: prepare it (by common tone or step), and resolve it **down by step**. The seventh is a memory of the suspension or passing tone from which it arose.
+
+@ key=C meter=4/4 tempo=63
+[E4C5]h [D4C5]h | [D4B4]h [E4C5]h // [C3G3]h [F2A3]h | [G2G3]h [C3G3]h
+^ I–ii⁶₅–V–I. C is held as the seventh of D, then falls to B.
+
+> At the keyboard, play V⁷ in all inversions in every key and resolve each one. Ten minutes a day for two weeks makes it automatic.
+
+T chordal seventh :: the note a seventh above the root, which resolves down by step
+T V⁶₅ :: the dominant seventh in first inversion, with the leading tone in the bass
+T half-diminished seventh :: a diminished triad with a minor seventh
+T fully diminished seventh :: a chord made of three minor thirds
+T preparation :: sounding a dissonant note beforehand as a consonance
+
+? How does the seventh of V⁷ resolve?
++ Down by step
+- Up by step
+- By leap to the root
+- It is held
+? V⁴₂ normally resolves to…
++ I⁶
+- I in root position
+- vi
+- V⁶₅
+? In C minor vii°⁷ is spelled…
++ B–D–F–A♭
+- B–D–F–A
+- B♭–D–F–A♭
+- G–B–D–F
+? Where does the seventh of ii⁷ usually come from?
++ It is held over from the tonic chord
+- It is the leading tone
+- It is a chromatic note
+- It leaps from the bass
+? In a descending-fifth sequence of seventh chords, each seventh…
++ falls to become the third of the next chord
+- rises to the root
+- is doubled
+- is left unresolved
+
+% Write in four parts, in D minor: i–ii°⁶₅–V–i–V⁴₂–i⁶–vii°⁷–i. Mark each seventh and draw an arrow to its resolution.
+
+
+# t1-nct
+
+## Notes that do not belong
+
+Melody rarely moves only from chord tone to chord tone. **Embellishing tones** (nonharmonic tones) fill space and create expression. Classify them by how they are *approached* and *left*.
+
+| Type | Approach | Departure | Accent |
+| Passing (P) | step | step, same direction | usually weak |
+| Neighbour (N) | step | step, back | usually weak |
+| Suspension (S) | same note, held | step down | **strong** |
+| Retardation (R) | held | step up | strong |
+| Appoggiatura (App) | leap | step, opposite direction | strong |
+| Escape tone (ET) | step | leap, opposite direction | weak |
+| Anticipation (Ant) | step or leap | same note | weak |
+| Pedal (Ped) | held | held | any |
+
+@ key=C meter=4/4 tempo=72 endBar=single
+C5e D5e^P E5q E5e F5e^N E5q | G5q A5e^ET F5e D5q C5e^Ant C5e
+^ Passing, neighbour, escape tone and anticipation.
+
+## Suspensions
+
+The suspension is the most important: a consonance is **prepared**, held into the next beat where it becomes dissonant (**suspension** proper), and **resolves** down by step. It is named by the intervals above the bass.
+
+@ key=C meter=4/4 tempo=60 endBar=single
+C5h C5q B4q | C5w // F3h G3h | C3w
+^ 4–3: C is prepared over F, clashes with G, and resolves to B. (Read the repeated notes as tied.)
+
+@ key=C meter=4/4 tempo=60 endBar=single
+C5h C5q B4q | C5w // A3h D4h | C4w
+^ 7–6.
+
+@ key=C meter=4/4 tempo=60 endBar=single
+D5h D5q C5q // G3h C3h
+^ 9–8.
+
+@ key=C meter=4/4 tempo=60 endBar=single
+E5h D5h | E5w // C4h C4q B3q | C4w
+^ 2–3, a **bass suspension**: the lower voice is held and resolves.
+
+Remove a suspension and a correct progression must remain. That gives a test of parallels: if the simplified version has parallel octaves, the suspension does not cure them.
+
+## Expressive use
+
+The **appoggiatura** is a leap into a dissonance on the beat. It is the sigh of the 18th century and the heartbreak of the 19th. The famous "Tristan chord" may be heard as an appoggiatura on an enormous scale. A **pedal point** holds one note, generally 5 before a return or 1 after a close, while harmonies change above.
+
+## Analysing with embellishments
+
+1. Find the **harmonic rhythm**: how often do chords change?
+2. Circle notes that do not fit.
+3. For each, look one note back and one forward, and name it.
+4. If many notes "do not fit", your chord is probably wrong.
+
+Accented passing and neighbour tones look like chord tones at first glance. Ask which note *resolves* and which is resolved to.
+
+T suspension :: a held note that becomes dissonant on the beat and resolves down by step
+T appoggiatura :: an accented dissonance approached by leap and left by step
+T passing tone :: a note filling the space between two chord tones by step
+T neighbour tone :: a step away from a chord tone and back
+T escape tone :: a dissonance approached by step and left by leap in the opposite direction
+T pedal point :: a held note under or over changing harmonies
+T anticipation :: a note of the next chord sounded early
+
+? Which embellishment is approached by leap and left by step on a strong beat?
++ Appoggiatura
+- Escape tone
+- Passing tone
+- Anticipation
+? The three stages of a suspension are…
++ preparation, suspension, resolution
+- approach, leap, return
+- tonic, dominant, tonic
+- entry, episode, close
+? Which is the typical bass suspension?
++ 2–3
+- 4–3
+- 9–8
+- 7–6
+? A retardation differs from a suspension in…
++ resolving upward
+- being unprepared
+- being on a weak beat
+- lasting longer
+? If a suspension conceals parallel octaves…
++ the error is still there
+- the error is cured
+- it becomes a pedal
+- the bass must be doubled
+
+% Write a plain four-chord progression, then embellish it with at least one passing tone, neighbour, 4–3 and 7–6 suspension. Label all of them.
+
+
+# t1-sequence
+
+## Pattern and motion
+
+A **harmonic sequence** is a model of two or more chords repeated at different pitch levels. During a sequence, function sleeps: we stop hearing T–PD–D and hear *movement*, until a cadence wakes it. Sequences get music from one place to another, extend phrases and build energy.
+
+## Four diatonic types
+
+| Name | Root pattern | Example in C |
+| Descending fifths | down a 5th, up a 4th | I–IV–vii°–iii–vi–ii–V–I |
+| Ascending fifths | up a 5th, down a 4th | I–V–ii–vi–iii |
+| Descending thirds | down a 4th, up a 2nd | I–V–vi–iii–IV–I |
+| Ascending 5–6 | up by step with sixths between | I–vi⁶–ii–vii°⁶–iii |
+
+@ key=C meter=4/4 tempo=88
+[E4G4C5]q [F4A4C5]q [D4F4B4]q [E4G4B4]q | [C4E4A4]q [D4F4A4]q [B3D4G4]q [C4E4G4]q // C3q F3q B2q E3q | A2q D3q G2q C3q
+^ Descending fifths: the most common sequence in tonal music. Every *second* chord moves the pattern down a step.
+
+In root position, one of the fifths must be diminished (F–B) to remain in the key. Only in a sequence may vii° appear in root position and the leading tone be doubled, because the pattern overrides local rules.
+
+@ key=C meter=4/4 tempo=84
+[C5E5]q [B4D5]q [A4C5]q [G4B4]q | [F4A4]q [E4G4]q [C4A4]q [B3G4]q | [C4E4]w // C3q G2q A2q E2q | F2q C2q F2q G2q | C3w
+^ Descending thirds, the "Pachelbel" pattern: outer voices fall by step in the pattern, and the last bar breaks away to cadence.
+
+@ key=C meter=2/4 tempo=80 endBar=single
+[E4G4]q [E4A4]q | [F4A4]q [F4B4]q | [G4B4]q [G4C5]q | [A4C5]h // C3q C3q | D3q D3q | E3q E3q | F3h
+^ Ascending 5–6. The sixths break up what would otherwise be parallel fifths.
+
+## Variants
+
+- **Inversions**: alternating ⁶₃ and ⁵₃ makes a smooth bass.
+- **Sevenths**: interlocking seventh chords, the engine of Vivaldi and of jazz standards.
+- **Applied chords**: turning minor or diminished chords into dominants produces chromatic sequences ([[t2-applied|Applied Chords]]).
+
+## How to analyse one
+
+Find the **model** (the first unit), count its **copies**, name the **interval of transposition**, and note where it breaks off. Two copies are usual; a third commonly begins and is altered: "say it, say it again, change it". Then show what the whole passage does. A sequence from I to V prolongs or connects these two chords; its inner chords do not have individual functions.
+
+@ meter=4/4 key=G mode=minor tempo=88
+D5e C5e Bb4e A4e C5e Bb4e A4e G4e | Bb4e A4e G4e F4e G4h
+^ A **melodic sequence**: the four-note figure descends by step.
+
+T harmonic sequence :: a chord pattern repeated at successive pitch levels
+T model and copy :: the first statement of a sequential pattern and its transpositions
+T descending-fifths sequence :: roots moving down a fifth and up a fourth
+T ascending 5–6 :: rising triads separated by first-inversion chords
+T interval of transposition :: the distance between model and copy
+
+? The commonest harmonic sequence is based on…
++ descending fifths
+- ascending thirds
+- tritones
+- ascending seconds in root position
+? What is the purpose of the sixths in the ascending 5–6 sequence?
++ To avoid parallel fifths between rising triads
+- To modulate
+- To double the leading tone
+- To end the phrase
+? Pachelbel's Canon uses…
++ descending thirds
+- descending fifths
+- ascending fifths
+- a pedal
+? In a sequence the harmonic function of individual chords is…
++ temporarily weakened by the pattern
+- strengthened
+- reversed
+- always dominant
+? How many full repetitions are typical before a change?
++ About two
+- Six
+- None
+- Ten
+
+% Write eight bars in G major: two bars that establish the key, four of a descending-fifths sequence with sevenths, and two of cadence.

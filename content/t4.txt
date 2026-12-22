@@ -1,1 +1,608 @@
+# t4-phrase
 
+## Listening to grammar
+
+Classical music is built of small units that join into larger ones, as words into clauses and clauses into sentences. The terms here follow **William Caplin** and others who revived a tradition coming from Schoenberg.
+
+- **Motive**: the smallest memorable idea.
+- **Basic idea**: usually two bars.
+- **Phrase**: commonly four bars; ends with a cadence, or is part of a theme that does.
+
+## The period
+
+A **period** has two phrases beginning alike: an **antecedent**, closing with a weak cadence, and a **consequent**, closing with a stronger one. Question and answer.
+
+@ key=C meter=4/4 tempo=104
+E5q E5q F5q G5q | G5q F5q E5q D5q | C5q C5q D5q E5q | E5q. D5e D5h | E5q E5q F5q G5q | G5q F5q E5q D5q | C5q C5q D5q E5q | D5q. C5e C5h
+^ Beethoven, Ninth Symphony finale: antecedent (bars 1–4) to a half cadence, consequent (5–8) to a full one.
+
+If the second phrase begins with different material it is a **contrasting** period; if alike, **parallel**. A **double period** puts four phrases into the same relation, with the strong cadence only at the end.
+
+## The sentence
+
+A **sentence** has another logic: *idea, idea again, acceleration, cadence.*
+
+- **Presentation** (4 bars): basic idea (2) + its repetition (2), often on a different harmony.
+- **Continuation** (4 bars): fragments, faster harmony, more motion, then a cadence.
+
+@ key=F mode=minor meter=4/4 tempo=108
+rh rq C4q | F4q Ab4q C5q F5q | Ab5q G5et F5et En5et F5q C4q | G4q C5q En5q G5q | Bb5q Ab5et G5et F5et G5q rq
+^ Presentation of Beethoven's first piano sonata (rhythm simplified): the idea on i, repeated on V⁷. The continuation then uses only the turn figure.
+
+The proportions 2 + 2 + (1 + 1 + 2) give a sense of urgency. Beethoven favours sentences for main themes; Mozart balances the two and often blends them into **hybrids** (an antecedent followed by a continuation, for example).
+
+## Expanding and contracting
+
+Regular phrases are a background against which composers play:
+
+| Device | Effect |
+| **Internal expansion** | a bar is repeated or a harmony lengthened |
+| **Evaded cadence** | the goal is sidestepped and approached again |
+| **Cadential extension** | extra bars after the cadence confirm it |
+| **Elision** | the last bar of one phrase is the first of the next |
+| **Lead-in** | a figure joins the phrases |
+
+When a phrase has seven or eleven bars, ask what the *normal* eight-bar version would be. The difference is where the expression lives.
+
+## Hypermetre
+
+Bars group like beats: strong–weak–strong–weak. Conduct one beat a bar in a fast scherzo, and you will feel hyperbars of four. Phrase grouping and hypermetre may agree or conflict.
+
+## How to work
+
+1. Listen without a score and raise your hand at every cadence.
+2. In the score name the cadences.
+3. Compare beginnings: alike or different?
+4. Find the basic ideas and any fragmentation.
+5. Decide: period, sentence, hybrid or neither.
+
+! Hear cadences and phrase forms > form
+
+T period :: an antecedent with a weak cadence answered by a consequent with a stronger one
+T sentence :: a theme that states and repeats an idea, then fragments and accelerates to a cadence
+T antecedent :: the first phrase of a period
+T continuation :: the second half of a sentence, with fragmentation and faster harmony
+T elision :: an overlap in which one phrase's end is the next one's beginning
+T hypermetre :: the grouping of whole bars into regular strong and weak patterns
+
+? What distinguishes a period from a sentence?
++ Its second phrase restates the opening and closes with a stronger cadence
+- It is longer
+- It has no cadence
+- It is always in minor
+? The first four bars of a sentence are called…
++ presentation
+- antecedent
+- continuation
+- exposition
+? When the end of a phrase is also the start of the next, we call it…
++ elision
+- evasion
+- extension
+- interpolation
+? A *parallel* period is one in which…
++ both phrases begin with the same material
+- the voices move in parallel thirds
+- the keys are parallel
+- both cadences are half cadences
+? A continuation normally shows…
++ fragmentation and quicker harmonic rhythm
+- a new key
+- a return of the opening
+- longer note values
+
+% Analyse the main themes of three Classical sonata movements. State period, sentence or hybrid, with bar numbers and cadences.
+
+
+# t4-small
+
+## Binary form
+
+**Binary** form has two sections, each generally repeated: ‖: A :‖: B :‖. It served nearly all Baroque dances.
+
+| | First section | Second section |
+| Major key | I → V | V → … → I |
+| Minor key | i → III (or v) | III → … → i |
+
+Three questions define the type:
+
+1. **Is the first section harmonically closed?** If it ends on I, the form is **sectional**; if elsewhere, **continuous**.
+2. **Does the opening material return in the tonic** during the second section? If yes, it is **rounded** binary; if not, **simple** binary.
+3. **Do the ends of the two sections match** though in different keys? Then it is **balanced** binary.
+
+@ key=G meter=3/4 tempo=126
+D5q G4e A4e B4e C5e | D5q G4q G4q | E5q C5e D5e E5e F#5e | G5q G4q G4q
+^ The G-major Minuet once attributed to Bach (it is by Christian Petzold): opening of a binary dance.
+
+## Ternary form
+
+**Ternary**, ABA, has a middle section that is complete, contrasting and usually in another key, followed by a full return. The outer A is closed in the tonic. Examples: da capo arias, nocturnes of Chopin, slow movements.
+
+**Minuet and trio** is a *composite* ternary: each part is itself a small rounded binary.
+
+- Minuet: ‖: a :‖: b a′ :‖
+- Trio: ‖: c :‖: d c′ :‖
+- Minuet da capo (often without repeats)
+
+## Rounded binary or small ternary?
+
+‖: a :‖: b a′ :‖ can be described either way. *Rounded binary* stresses the two repeated parts and tonal movement; *small ternary* stresses three parts. The names matter less than the facts: b is commonly a passage "standing on the dominant", and a′ is shortened or altered so that it ends in I.
+
+## Variation form
+
+Theme and variations keep something constant and change the rest.
+
+- **Sectional**: the theme is usually a binary of 16–32 bars; the *harmony and phrase plan* are fixed while texture, rhythm, mode and tempo vary. A minor variation, an adagio and a fast finale are typical in Mozart.
+- **Continuous**: over a short ground bass or progression: **passacaglia**, **chaconne**.
+- **Character** variations change even the length and form (Schumann, Brahms, Elgar).
+
+For each variation, ask: what is kept? What new idea governs it? How does the whole set build?
+
+## Strophic, through-composed, medley
+
+**Strophic**: the same music for each verse. **Modified strophic**: with changes. **Through-composed**: new music throughout. Marches and rags chain strains: AABBACCDD.
+
+## Diagramming
+
+Draw a horizontal line to scale. Mark bars above, keys below, letters for sections, cadences by abbreviations. A good diagram fits on one page and lets a reader understand the shape at a glance.
+
+T binary form :: two sections, each usually repeated, the first moving away and the second returning
+T rounded binary :: binary form in which the opening returns in the tonic late in the second section
+T balanced binary :: binary form whose sections end with matching material
+T composite ternary :: ABA form in which each part is itself a complete form
+T continuous (of a section) :: ending away from the tonic
+T passacaglia :: continuous variations on a repeated bass or progression
+
+? A minor-key Baroque dance typically moves first to…
++ the relative major or minor dominant
+- the parallel major
+- the subdominant
+- the leading tone
+? Rounded binary is defined by…
++ the return of opening material in the tonic within the second section
+- a third repeated section
+- matching ends
+- a slow introduction
+? In Classical variations what most often stays constant?
++ The harmony and phrase structure
+- The tempo
+- The melody note for note
+- The dynamics
+? A first section that ends in the dominant is called…
++ continuous
+- sectional
+- strophic
+- closed
+? The trio of a minuet is followed by…
++ the minuet da capo
+- a new minuet
+- the finale
+- a cadenza
+
+% Diagram three dances from one Baroque suite and one Classical minuet and trio. Classify each binary by all three questions.
+
+
+# t4-sonata
+
+## A drama of keys
+
+**Sonata form** is the great invention of the later 18th century: a way of making a long movement out of tonal conflict. Its essence: material stated *outside* the tonic must come back *in* the tonic.
+
+| Section | Zone | Major key | Minor key |
+| Introduction (optional) | slow | I, ends on V | i, ends on V |
+| **Exposition** | Primary theme (P) | I | i |
+| | Transition (TR) | → V | → III |
+| | Medial caesura | HC | HC |
+| | Secondary theme (S) | V | III (or v) |
+| | Closing (C) | V | III |
+| **Development** | | various | various |
+| | Retransition | V pedal | V pedal |
+| **Recapitulation** | P – TR – S – C | I | i (S in I or i) |
+| Coda (optional) | | I | i |
+
+## Reading the exposition
+
+**James Hepokoski** and **Warren Darcy** describe the exposition as an *action* with goals.
+
+- **P** states and often leaves an unstable question.
+- **TR** gains energy: louder, faster, dissolving regular phrases.
+- The **medial caesura** (MC), a half cadence followed by a gap, opens the door to S. No MC, in their view, no true second theme (a "continuous exposition", common in Haydn).
+- **S** drives towards the **essential expositional closure** (EEC): the first satisfactory PAC in the new key.
+- **C** confirms it.
+
+**Monothematic** expositions of Haydn use the P theme again as S. The *key*, and not a contrast of character, defines the zone.
+
+## Development
+
+There is no required plan. Look for: fragmentation; sequences; a fugato; false returns; new themes (*Eroica*); remote keys. Track the **keys** and the **source** of each passage. The end is prepared by dominant pedal, thinning and expectation: the **retransition**.
+
+## Recapitulation
+
+The **double return** brings back opening theme and tonic together. The transition must now be *rewritten* so as not to modulate; seeing where the composer alters it is one of the pleasures of analysis. S then comes in the tonic.
+
+In Beethoven the *Waldstein* and other works replace V by a mediant (III). Schubert's three-key expositions extend the journey. In minor, S may return in major: a victory, or a brief illusion.
+
+## Variants
+
+- **Sonatina**: without development.
+- **Concerto first movement**: orchestral ritornello added, then a solo exposition; cadenza before the coda.
+- **Sonata-rondo**: see [[t4-rondo|Rondo & Concerto]].
+
+## A worked reading
+
+Mozart, *Eine kleine Nachtmusik*, first movement: P in G begins with a unison fanfare (a "Mannheim rocket"); the transition leads to a half cadence; S in D is soft and graceful; the closing theme has repeated notes. The development is only some twenty bars, and passes through D and C. The recapitulation brings all in G. The coda ends the way the piece began, with arpeggios.
+
+> Listen to one movement every day for a week. On day one count sections; by day seven you will be hearing the retransition from a bar away.
+
+T exposition (sonata) :: the first part, presenting material in tonic and a second key
+T medial caesura :: the break, normally after a half cadence, that opens the secondary-theme zone
+T retransition :: the end of the development, preparing the tonic's return
+T recapitulation :: the return of the exposition's material, resolved to the tonic
+T double return :: opening theme and tonic arriving together
+T monothematic exposition :: one that uses its first theme again in the second key
+
+? What must happen to the secondary theme in the recapitulation?
++ It returns in the tonic
+- It is omitted
+- It returns in the dominant
+- It becomes the coda
+? In a minor-key sonata, S usually appears first in…
++ the relative major
+- the parallel major
+- the subdominant
+- the Neapolitan
+? The retransition usually prolongs…
++ the dominant
+- the submediant
+- the tonic
+- the supertonic
+? The medial caesura separates…
++ transition and secondary theme
+- exposition and development
+- development and recapitulation
+- coda and closing
+? Haydn's monothematic expositions show that S is defined by…
++ key
+- melody
+- tempo
+- dynamics
+
+% Write a complete analysis (one-page diagram and 800 words) of the first movement of a Classical sonata, including P, TR, MC, S, EEC, C, retransition and every change made in the recapitulation.
+
+
+# t4-rondo
+
+## Rondo
+
+A **rondo** has a **refrain** (A) that returns in the tonic, alternating with contrasting **episodes**.
+
+- **Five-part**: A B A C A
+- **Seven-part**: A B A C A B′ A
+
+The refrain is usually a closed theme, light in character. Its return is the pleasure. Composers tease: long retransitions, false starts, varied or shortened refrains.
+
+## Sonata-rondo
+
+This hybrid was a favourite for finales of Mozart and Beethoven:
+
+| A | B | A | C | A | B | A + coda |
+| I | V | I | development or episode | I | I | I |
+
+It differs from sonata form in one place above all: after the first B the refrain returns *in the tonic*, before the middle section. From rondo it differs in that B comes back transposed to the tonic.
+
+## Ritornello form
+
+Fast movements of Baroque concertos alternate **tutti** (the ritornello, whole or in part, in various keys) and **solo** episodes that modulate.
+
+| R1 | S1 | R2 | S2 | R3 | S3 | R4 |
+| I | → | V | → | vi | → | I |
+
+Unlike a rondo's refrain, the ritornello appears in *different keys*, and is complete only at the ends. Bach treats it with such freedom that solo and tutti material interpenetrate.
+
+## Classical concerto first movement
+
+Mozart joined ritornello and sonata thinking:
+
+1. **Opening ritornello** (orchestra): presents several themes, stays in I.
+2. **Solo exposition**: P (sometimes after a new entry theme), TR, S in V (often with a theme reserved to the soloist), ending with a brilliant trill.
+3. **Ritornello 2** in V.
+4. **Development**, frequently fantasia-like.
+5. **Recapitulation**: orchestra and soloist combined.
+6. **Ritornello 3**, broken by the **cadenza** upon a I⁶₄; trill; close.
+
+Beethoven's Fourth and Fifth piano concertos let the soloist in at the start. Mendelssohn abolishes the opening ritornello and moves the cadenza to the end of the development.
+
+## The other movements
+
+Slow movements use ternary, variation, sonata (often without development) or rondo plans. The finale of the early Classical symphony is usually a sonata or a sonata-rondo.
+
+## Cyclic and one-movement forms
+
+Nineteenth-century works link movements through shared themes (*cyclic* form), or compress four into one. In Liszt's B-minor Sonata a single sonata plan embraces a slow movement and a fugal scherzo: "**double-function form**". When you analyse large forms, ask how each part functions at both levels.
+
+T rondo :: a form with a refrain returning in the tonic between episodes
+T sonata-rondo :: a rondo whose first episode returns in the tonic, as in sonata form
+T ritornello form :: alternation of orchestral returns in various keys and solo episodes
+T cadenza :: a solo passage in free time before the close of a concerto movement
+T double-function form :: one design serving as both a single movement and a cycle of movements
+
+? The clearest difference between sonata form and sonata-rondo is…
++ the refrain's return in the tonic before the middle section
+- the absence of a second theme
+- a slower tempo
+- the lack of a coda
+? Unlike a rondo refrain, a ritornello…
++ appears in different keys and often in part
+- is played by the soloist
+- is always complete
+- comes only once
+? The Classical cadenza traditionally begins from…
++ a tonic ⁶₄ chord
+- a Neapolitan
+- a deceptive cadence
+- a diminished seventh on 4
+? ABACABA is a…
++ seven-part rondo
+- five-part rondo
+- rounded binary
+- ternary
+? Which concerto puts the cadenza at the end of the development?
++ Mendelssohn's Violin Concerto
+- Mozart's A major, K. 488
+- Vivaldi's "Spring"
+- Haydn's Trumpet Concerto
+
+% Compare the finales of a Mozart piano sonata and a Beethoven piano sonata of your choice. Diagram both and decide if each is rondo or sonata-rondo.
+
+
+# t4-song
+
+## Words come first
+
+Analysing a song begins with the **poem**. Read it aloud. Note metre, rhyme, stanza, speaker and addressee, the turn of thought, and key images. Then ask: *how does the music read this poem?* The composer is an interpreter who may emphasise, contradict or deepen.
+
+## Poetic metre
+
+| Foot | Pattern | Example |
+| Iamb | ˘ ¯ | a-WAY |
+| Trochee | ¯ ˘ | GAR-den |
+| Dactyl | ¯ ˘ ˘ | MER-ri-ly |
+| Anapest | ˘ ˘ ¯ | in-ter-VENE |
+
+Four-foot lines fall easily into two- or four-bar phrases. Setting a stressed syllable on a weak beat is either clumsy or meaningful.
+
+## Tools of the composer
+
+- **Form**: strophic keeps the poem's regularity; modified strophic singles out a verse; through-composed follows the story.
+- **Accompaniment**: a figure can stand for something in the poem (a brook, hooves, a spinning wheel) or for a state of mind.
+- **Harmony**: mode, distance from the tonic, delay of the cadence.
+- **Voice**: register, syllabic or melismatic setting, repeated words, silences.
+- **Piano prelude and postlude**: who is "speaking" when the singer is silent?
+
+## A case: "Gute Nacht"
+
+Schubert opens *Winterreise* in D minor with even, trudging eighth notes: a man walking out at night. The first two verses have the same music, the third varies the melody, and the last, in which he writes "good night" on her gate, turns to **D major**. Then at the end minor returns. In Schubert, major is often the more painful: it is the world of memory or dream.
+
+@ key=D mode=minor meter=2/4 tempo=56
+F5e E5e D5e A4e | A4e F4e Bb4e A4e | A4e G4e E5e D5e | D5e C#5e D5q
+^ A descending line in this manner (an illustration, not a quotation): weariness in a contour.
+
+## A case: "Im wunderschönen Monat Mai"
+
+Schumann's song begins and ends on a **dominant seventh of F♯ minor** that is never resolved within the song. The voice sings mostly in A major. Between longing and its fulfilment there is no cadence: the form itself says so.
+
+## Popular song
+
+Verse, pre-chorus, chorus and bridge are functions of narrative and energy. The verse tells, the pre-chorus lifts, the chorus states, the bridge alters the view. Ask how melody range, density and harmony change among them, and whether the chorus begins on or off the tonic. A **thirty-two-bar AABA** song puts its hook in A and its journey in the bridge.
+
+## Writing about songs
+
+Don't only list "word painting". Make a claim: "The setting treats the last verse as something the traveller cannot say aloud." Then prove it with harmony, rhythm, register and texture.
+
+T modified strophic :: a setting that repeats with changes for certain verses
+T syllabic :: setting with one note per syllable
+T melisma :: many notes on one syllable
+T iamb :: a poetic foot of a weak then a strong syllable
+T postlude :: music for the piano after the singer has finished
+
+? In "Gute Nacht" the last verse is marked by…
++ a change to the major mode
+- a faster tempo
+- the loss of the piano
+- a modulation to E♭
+? What is unusual about "Im wunderschönen Monat Mai"?
++ It begins and ends on an unresolved dominant
+- It has no words
+- It is in five-four time
+- It is a duet
+? A trochee is…
++ strong–weak
+- weak–strong
+- strong–weak–weak
+- weak–weak–strong
+? The first step in analysing a song is…
++ reading the poem closely
+- naming the key
+- counting bars
+- finding word painting
+? The usual function of a bridge in a popular song is…
++ to offer contrast before the last return
+- to state the title first
+- to replace the verse
+- to end the song
+
+% Compare two settings of the same poem (for example "Erlkönig" by Schubert and Loewe). Write 1,000 words with a clear thesis.
+
+
+# t4-schenker
+
+## Structure beneath the surface
+
+**Heinrich Schenker** (1868–1935) proposed that tonal masterpieces are elaborations of simple contrapuntal frameworks. His method, *reduction*, removes notes level by level to reveal the lines that hold a piece together. You need not accept all his claims to gain from it: no other method is as good at showing *how a passage goes somewhere*.
+
+## Three levels
+
+- **Foreground**: near the surface.
+- **Middleground**: intermediate levels.
+- **Background**: the fundamental structure or **Ursatz**.
+
+The Ursatz consists of an upper line, the **Urlinie**, falling by step from 3, 5 or 8 to 1, over a **bass arpeggiation** I–V–I.
+
+@ key=C nobar tempo=54
+E5w D5w C5w // C3w G2w C3w
+^ The simplest Ursatz: 3–2–1 over I–V–I.
+
+## Key ideas
+
+- **Prolongation**: a harmony or note remains in force though others sound.
+- **Structural and passing**: a chord's importance depends on context, not on its type. A root-position triad may be merely passing.
+- **Linear progression** (*Zug*): a stepwise motion that spans an interval of a chord, e.g. a third-progression.
+- **Neighbour, arpeggiation, unfolding**: other basic elaborations.
+- **Register transfer** and **coupling**: a line continues in another octave.
+- **Interruption**: 3–2 ‖ 3–2–1. This explains the period and, on a huge scale, sonata form.
+
+@ key=C nobar tempo=60
+E5h D5h E5h D5h C5h // C3h G2h C3h G2h C3h
+^ Interruption: the line reaches 2 over V, begins again, and completes itself.
+
+## Reading a graph
+
+Notation is borrowed but its meaning is new. **Stems and open notes** show structural weight, not duration. **Slurs** group a prolongation. **Beams** join members of the structural line. **Broken slurs** show a note retained.
+
+## Making one
+
+1. Reduce to chords with clear voice leading; remove repetitions, ornaments and doublings.
+2. Do a Roman-numeral analysis and find the real cadences.
+3. Decide which harmonies are prolonged and by what.
+4. Find a stepwise line in the upper voice between structural points.
+5. Draw the bass and the soprano; test by *playing* it. If the reduction does not sound like a skeleton of the piece, revise.
+
+Take the "Ode to Joy" theme above. Its first phrase rises from E to G and descends to D; the second phrase falls to C. A reduction gives E – D ‖ E – D – C: an interruption.
+
+## Criticism
+
+Schenker's theory was made for a small canon, chiefly German, from Bach to Brahms. Critics find it circular (the background is assumed before it is found) and too little concerned with rhythm, theme and timbre. His writings also contain openly racist and German-nationalist statements; **Philip Ewell**'s work of 2019–2020 prompted a wide debate about how far these views touch the theory and how it should be taught. Know the debate, use the tool knowingly, and remember that every analytical method asks some questions and hides others.
+
+T Ursatz :: Schenker's fundamental structure: a descending line over a bass I–V–I
+T Urlinie :: the fundamental upper line, descending by step to 1
+T linear progression :: a stepwise line filling an interval of an underlying harmony
+T interruption :: a structural line that stops at 2 over V and begins again
+T reduction :: removing ornamental notes to reveal a simpler framework
+T middleground :: levels of structure between surface and background
+
+? The Urlinie may begin on…
++ 3, 5 or 8
+- 2, 4 or 6
+- 1 only
+- 7
+? In a Schenkerian graph an open notehead with a stem shows…
++ structural importance
+- a half note
+- a loud note
+- an accent
+? Interruption offers a model for…
++ the antecedent–consequent period
+- the twelve-bar blues
+- fugal answers
+- ground bass
+? "Prolongation" means that…
++ a harmony stays in effect though other chords occur
+- a note is held physically
+- the tempo slows
+- a cadence is evaded
+? One common criticism is that the theory…
++ presumes the background structure it claims to find
+- applies only to atonal music
+- ignores the bass
+- cannot treat cadences
+
+% Reduce an eight-bar theme by Mozart to a two-voice framework in three levels. Play each level and defend your choices in 300 words.
+
+
+# t4-writing
+
+## Analysis is an argument
+
+A bar-by-bar description ("then in bar 9 there is a V⁷") is not yet analysis. An analysis **answers a question** about the music, and uses observations as evidence. The best question is one you honestly have: *Why does this return feel like a shock? Why does the ending seem unfinished?*
+
+## From observation to thesis
+
+1. **Listen** several times, without the score, and write down reactions with timings.
+2. **Annotate** the score: form, keys, cadences, motives, oddities.
+3. **Collect oddities.** What breaks a norm? A strange chord, an extra bar, an accent on a wrong beat.
+4. **Connect** them. Does the strange note of bar 3 come back later as a key?
+5. **State a thesis** in one or two sentences that someone could dispute.
+
+Weak: "This movement is in sonata form and has many interesting harmonies."
+Strong: "The C♯ in bar 7, unexplained when first heard, sets up a problem which the coda solves by reinterpreting it as D♭."
+
+## Structure of an essay
+
+- **Introduction**: the puzzle, thesis, route.
+- **Context**, only as far as needed.
+- **Body**: each paragraph has a claim, evidence with bar numbers, and interpretation.
+- **Counter-evidence**: what could be said against you?
+- **Conclusion**: what do we hear differently now?
+
+## Evidence
+
+Use **musical examples** sparingly, each with a number, caption and annotations that show just what the text discusses. Refer by bar and beat ("b. 12³"). Use tables for form. State the edition.
+
+Useful verbs: *delays, evades, reinterprets, prolongs, undermines, confirms, recalls*. Avoid claiming that the music "is sad"; say what creates the effect and for whom.
+
+## Different lenses
+
+| Lens | Asks |
+| Formal | what are the parts and how do they relate? |
+| Harmonic / Schenkerian | what is structural? |
+| Motivic | what unifies the material? |
+| Topic theory | which styles (march, hunt, hymn) does it refer to? |
+| Narrative | who acts, and what changes? |
+| Performance | how do players shape it? |
+| Social / critical | whose values does it carry, how was it used? |
+
+Choose the lens that fits the question.
+
+## Style and honesty
+
+- Write simply. Define technical terms if readers may not know them.
+- Present tense for the music, past for history.
+- Credit every idea that is not yours: see [[m2-research|Research]].
+- Read aloud. Cut 10%.
+
+## A short checklist
+
+- Is there a thesis someone could dispute?
+- Does each paragraph support it?
+- Do all bar numbers and chords check out *at the piano*?
+- Have you *listened* again after writing?
+
+> Write your first paragraph last. You will not know what you are introducing until you have found it.
+
+T thesis :: the disputable central claim of an essay
+T topic theory :: the study of conventional styles and references within music
+T counter-evidence :: facts that seem to speak against your claim, which should be addressed
+T annotation :: markings on a score that record observations
+
+? Which is the strongest thesis?
++ "The unexpected silence in bar 12 becomes the movement's main idea"
+- "The piece is in C major"
+- "Mozart was a great composer"
+- "There are many cadences"
+? A body paragraph should contain…
++ a claim, evidence and interpretation
+- a list of all chords
+- a biography
+- only quotations
+? Topic theory studies…
++ conventional styles and references such as march or hunt
+- essay subjects
+- the main key
+- tuning systems
+? Which should you do first?
++ Listen and record your reactions
+- Write the introduction
+- Label every chord
+- Read reviews
+
+% Write a 1,500-word analytical essay on a movement you love, with a thesis, three annotated examples and at least two scholarly sources.

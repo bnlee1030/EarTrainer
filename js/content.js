@@ -7,6 +7,7 @@
 //   > tip                   practice tip
 //   | a | b                 table row; the first row is the head
 //   @ key=C meter=4/4 …     music example: options, then the notes on the following line(s)
+//                          two staves: "upper | upper // lower | lower" (lower=treble changes its clef)
 //   ^ caption               caption for the table or example above
 //   T term :: definition    glossary entry (also becomes a review card)
 //   L work | date | what    listening-list entry
@@ -41,7 +42,7 @@ export function parseContent(text) {
     else if (line.startsWith('- ')) (last('list') && !prev.ordered ? prev : add({ list: [] })).list.push(rest);
     else if (/^\d+\. /.test(line)) (last('list') && prev.ordered ? prev : add({ list: [], ordered: true })).list.push(line.replace(/^\d+\. /, ''));
     else if (line.startsWith('> ')) add({ tip: rest });
-    else if (tag === '|') { const cells = rest.split(' | ').map((c) => c.trim()); if (last('table')) prev.table.rows.push(cells); else add({ table: { head: cells, rows: [] } }); }
+    else if (tag === '|') { const cells = line.replace(/^\||\|$/g, '').split(' | ').map((c) => c.trim()); if (last('table')) prev.table.rows.push(cells); else add({ table: { head: cells, rows: [] } }); }
     else if (tag === '^') { if (last('music')) prev.music.caption = rest; else if (last('table')) prev.caption = rest; else fail('caption without example'); }
     else if (line.startsWith('@')) {
       const mu = { n: '' };
