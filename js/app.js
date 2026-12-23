@@ -1,6 +1,7 @@
 import { h, clear, openExSettings, settingsForm, toast } from './ui.js';
 import { getSettings, saveSettings, getExSettings, getStats, streakDays, resetStats, exportAll, importAll, dayKey, setActiveLevel, levelStatus, LEVEL_WINDOW, LEVEL_PASS, onRecord, confusions, backupStatus, markBackup, hasExSettings, saveExSettings } from './storage.js';
-import { preloadPiano, setVolume, unlockAudio, pianoStatus, playChord, now } from './audio.js';
+import { preloadInstrument, setVolume, unlockAudio, sampleStatus, playChord, playSeq, now } from './audio.js';
+import { SOUNDS } from './instruments.js';
 import { DEGREE_NUM, INTERVALS, CHORDS, SCALES, chordLabel } from './theory.js';
 import { mountTools } from './exercises/tools.js';
 import { cellLabel } from './rhythm.js';
@@ -35,6 +36,8 @@ import themes from './exercises/themes.js';
 import style from './exercises/style.js';
 import reading from './exercises/reading.js';
 import keyharmony from './exercises/keyharmony.js';
+import drill, { TASKS, taskName } from './exercises/drill.js';
+import { CALCULATORS, calculatorPage } from './calculators.js';
 import { CHAPTERS, COURSES, courseById } from './courses.js';
 import { catalogue, composersPage, coursePage, chapterPage, examPage, degreePage } from './course-pages.js';
 import { LEVELS, levelOf } from './levels.js';
@@ -54,13 +57,16 @@ const PARTS = [
   ['Rhythm, Form & Style', [rhythmtap, form]],
   ['Pitch & Intonation', [notenames, pitchdiff, intonation]],
   ['Jazz', [jazz]],
-  ['Written Theory', [written, counterpoint]],
+  ['Written Theory', [drill, written, counterpoint]],
   ['Score & Keyboard', [reading, keyharmony]],
   ['Courses', [histreview, themes, style]],
 ];
 const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX'];
+
+/** Tiles that each open one task of the drill study. */
+const drillTiles = (group) => TASKS.filter((t) => t.group === group).map((t) => [drill, t.hint, null, { title: t.title, task: t.id }]);
 
 // The Tools page: every ear-training study by skill, with direct links to the parts of the larger ones ([task, label]).
 const TOOL_GROUPS = [
@@ -94,6 +100,9 @@ const TOOL_GROUPS = [
   ['Pitch', [
     [notenames, 'absolute pitch'],
     [pitchdiff, 'which note is higher?']]],
+  ['Identify on the Staff', drillTiles('id')],
+  ['Build on the Staff', drillTiles('make')],
+  ['On the Keyboard', drillTiles('kb')],
 ];
 
 const app = document.getElementById('app');
@@ -190,8 +199,11 @@ function renderExercise(id, level) {
   host.before(bar.el, levelHost);
   let lb = null, unmount = null;
   const offRecord = onRecord(() => setTimeout(() => lb && lb.draw()));
+  const quickHost = h('div', { class: 'quick' });
+  if (ex.quick) host.before(quickHost);
   const mount = () => {
     if (unmount) unmount();
+    if (ex.quick) clear(quickHost).append(settingsForm(ex.quick, s, () => { saveExSettings(id, s); mount(); }));
     clear(host); clear(levelHost);
     const cur = graded ? levelOf(id, s) : null;
     setActiveLevel(id, cur);
@@ -219,6 +231,7 @@ function itemLabel(exId, key) {
   if (exId === 'voicing' || exId === 'form') return b ? `${{ top: 'Top note', bass: 'Bass note', t: 'Tension', meter: 'Meter', form: 'Form', mode: 'Mode' }[a] || a}: ${b}` : key;
   if (exId === 'jazz') return { q: 'Chord', c: 'Cadence', t: 'Turnaround', s: 'Feel' }[a] + ': ' + b;
   if (exId === 'style') return STYLES[key]?.[0] || key;
+  if (exId === 'drill') return `${taskName(a)}: ${b}`;
   if (exId === 'reading') return { clef: `${CLEFS[b]?.name} clef`, play: `Playing in ${CLEFS[b]?.name.toLowerCase()} clef`, inst: b, score: `In score: ${b}` }[a] || key;
   if (exId === 'keyharmony') return { num: 'Chord ', mel: 'Under a melody: ', fig: 'Figures ', lead: 'Lead sheet: ' }[a] + (a === 'num' || a === 'mel' ? chordLabel(b + (key.split(':')[2] || '')) : b);
   if (exId === 'histreview') return CHAPTERS[a]?.title || key;
@@ -273,7 +286,7 @@ function renderSettings() {
   app.append(titleBlock('C.', 'Settings', 'sound, notation and voice'));
   const s = { ...getSettings() };
   const schema = [
-    { key: 'instrument', label: 'Instrument', type: 'select', options: [['piano', 'Grand piano (sampled)'], ['synthpiano', 'Piano (synthesised, offline)'], ['epiano', 'Electric piano'], ['organ', 'Organ'], ['strings', 'Strings'], ['sine', 'Sine tone']] },
+    { key: 'instrument', label: 'Instrument', type: 'select', options: SOUNDS, help: 'With a violin, cello or wind instrument, the piano plays the chords and cadences and your instrument plays the notes to name.' },
     { key: 'volume', label: 'Volume', type: 'number', min: 0, max: 1.5, step: 0.05, fmt: (v) => Math.round(v * 100) + '%' },
     { key: 'a4', label: 'Tuning (A4 in Hz)', type: 'number', min: 415, max: 466, step: 1 },
     { key: 'theme', label: 'Appearance', type: 'seg', options: [['auto', 'Match device'], ['light', 'Light'], ['dark', 'Dark']] },
@@ -284,10 +297,10 @@ function renderSettings() {
     { key: 'autoAdvance', label: 'Continue automatically after a correct answer', type: 'toggle' },
     { key: 'sounds', label: 'Right / wrong signal tones', type: 'toggle' },
   ];
-  app.append(h('section', { class: 'card' }, settingsForm(schema, s, () => { saveSettings(s); setVolume(s.volume); preloadPiano(); applyTheme(); })));
+  app.append(h('section', { class: 'card' }, settingsForm(schema, s, () => { saveSettings(s); setVolume(s.volume); preloadInstrument(); applyTheme(); })));
   app.append(h('section', { class: 'card' }, h('h3', {}, 'Sound check'),
-    h('p', { class: 'caption' }, 'Piano samples: ', pianoStatus()),
-    h('div', { class: 'controls', style: { marginTop: '8px' } }, h('button', { class: 'btn', onclick: () => { unlockAudio(); playChord([48, 60, 64, 67, 72], now(), 1.8); } }, 'Play a chord'))));
+    h('p', { class: 'caption' }, 'Recordings: ', sampleStatus()),
+    h('div', { class: 'controls', style: { marginTop: '8px' } }, h('button', { class: 'btn', onclick: () => { unlockAudio(); playChord([48, 60, 64, 67, 72], now(), 1.8); } }, 'Play a chord'), h('button', { class: 'btn', onclick: () => { unlockAudio(); playSeq([60, 62, 64, 65, 67], now(), 0.4); } }, 'Play a tune'))));
   app.append(h('section', { class: 'card' }, h('h3', {}, 'Your data'),
     h('div', { class: 'controls' },
       h('button', { class: 'btn', onclick: () => {
@@ -299,7 +312,7 @@ function renderSettings() {
         try { importAll(JSON.parse(await e.target.files[0].text())); toast('Imported'); applyTheme(); setVolume(getSettings().volume); route(); } catch (err) { toast(`Nothing was imported: ${err.message}`); }
       } })),
       h('button', { class: 'btn danger', onclick: () => { if (confirm('Erase ALL progress?')) { resetStats(); toast('Progress erased'); } } }, 'Erase progress'))));
-  app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano (CC-BY 3.0).'));
+  app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano, other instruments from tonejs-instruments, adapted (both CC-BY 3.0).'));
 }
 
 function renderLessonPage(id) {
@@ -368,20 +381,26 @@ function levelBar(ex, current, choose) {
 
 function renderTools() {
   pageno.textContent = 'A';
-  app.append(titleBlock('A.', 'Tools', 'every ear-training exercise, and a piano, drone, metronome and tuner'));
+  app.append(titleBlock('A.', 'Tools', 'exercises, calculators, and a piano, drone, metronome and tuner'));
   const jump = h('p', { class: 'tool-jump' });
   app.append(jump);
+  const jumpTo = (el, label) => h('button', { class: 'chip', onclick: () => el.scrollIntoView({ block: 'start' }) }, label);
   for (const [group, list] of TOOL_GROUPS) {
     let col = 0; // a tile with nothing to stand beside it takes the whole row
     const wide = list.map(([, , parts], i) => { const w = !!parts || (col === 0 && (!list[i + 1] || !!list[i + 1][2])); col = w ? 0 : 1 - col; return w; });
-    app.append(h('section', { class: 'tool-group' }, h('h3', { class: 'part-h' }, group), h('div', { class: 'tool-grid' }, list.map(([e, hint, parts], i) => h('div', { class: 'tool-tile' + (wide[i] ? ' wide' : '') },
-      h('a', { class: 'tool-link', href: `#/ex/${e.id}` }, h('b', {}, e.title.replace(' (Absolute Pitch)', '')), h('small', {}, hint)),
-      parts ? h('div', { class: 'tool-parts' }, parts.map(([task, label]) => h('a', { href: `#/ex/${e.id}/${task}` }, label))) : null)))));
+    const section = h('section', { class: 'tool-group' }, h('h3', { class: 'part-h' }, group), h('div', { class: 'tool-grid' }, list.map(([e, hint, parts, one], i) => h('div', { class: 'tool-tile' + (wide[i] ? ' wide' : '') },
+      h('a', { class: 'tool-link', href: `#/ex/${e.id}${one ? '/' + one.task : ''}` }, h('b', {}, one ? one.title : e.title.replace(' (Absolute Pitch)', '')), h('small', {}, hint)),
+      parts ? h('div', { class: 'tool-parts' }, parts.map(([task, label]) => h('a', { href: `#/ex/${e.id}/${task}` }, label))) : null))));
+    app.append(section);
+    jump.append(jumpTo(section, group));
   }
+  const calc = h('section', { class: 'tool-group' }, h('h3', { class: 'part-h' }, 'Calculators'), h('div', { class: 'tool-grid' }, CALCULATORS.map(([id, title, hint]) => h('div', { class: 'tool-tile' }, h('a', { class: 'tool-link', href: '#/calc/' + id }, h('b', {}, title), h('small', {}, hint))))));
+  app.append(calc);
+  jump.append(jumpTo(calc, 'Calculators'));
   const host = h('div', { class: 'tool-aids' }, h('h3', { class: 'part-h' }, 'Practice Aids'));
   app.append(host);
   cleanup = mountTools(host);
-  jump.append(...[...host.querySelectorAll('.tool')].map((c) => h('button', { class: 'chip', onclick: () => c.scrollIntoView({ block: 'start' }) }, c.querySelector('h3').textContent)));
+  jump.append(...[...host.querySelectorAll('.tool')].map((c) => jumpTo(c, c.querySelector('h3').textContent)));
 }
 
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -400,6 +419,7 @@ function pageName(path) {
   if (page === 'ex') return byId[arg]?.title || 'Contents';
   if (page === 'course') return courseById[arg]?.title || 'Contents';
   if (page === 'exam') return courseById[arg] ? 'Examination' : 'Contents';
+  if (page === 'calc') return CALCULATORS.find(([id]) => id === arg)?.[1] || 'Tools';
   if (page === 'learn' && arg) return LEARN_PAGES[arg] || CHAPTERS[arg]?.title || (byId[arg] ? `Lesson: ${byId[arg].title}` : 'Lessons');
   return TABS[page] || 'Contents';
 }
@@ -409,6 +429,7 @@ function parentsOf(path) {
   if (page === 'ex') return [lastOf(['', 'tools']) || ''];
   if (page === 'exam') return ['learn', 'course/' + arg];
   if (page === 'course') return ['learn'];
+  if (page === 'calc') return ['tools'];
   if (page === 'learn' && arg) return CHAPTERS[arg] ? ['learn', 'course/' + CHAPTERS[arg].course.id] : ['learn'];
   return [];
 }
@@ -437,6 +458,7 @@ function route() {
   else if (page === 'glossary') { setNav('glossary'); glossaryPage(app, titleBlock, alive); }
   else if (page === 'stats') { setNav('stats'); renderStats(); }
   else if (page === 'settings') { setNav('settings'); renderSettings(); }
+  else if (page === 'calc' && CALCULATORS.some(([id]) => id === arg)) { setNav('tools'); cleanup = calculatorPage(app, arg, titleBlock); }
   else if (page === 'tools') { setNav('tools'); renderTools(); }
   else { setNav('home'); renderHome(); }
   if (alive()) restoreScroll(y, alive);
@@ -457,7 +479,7 @@ window.addEventListener('hashchange', route);
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
 // The rhythm study used to keep its own latency setting; carry it over once.
 { const old = getExSettings('rhythmtap', {}).offset; if (old && !getSettings().latency) { saveSettings({ latency: old }); const { offset, ...rest } = getExSettings('rhythmtap', {}); saveExSettings('rhythmtap', rest); } }
-document.addEventListener('pointerdown', function first() { unlockAudio(); preloadPiano(); document.removeEventListener('pointerdown', first); }, { once: true });
+document.addEventListener('pointerdown', function first() { unlockAudio(); preloadInstrument(); document.removeEventListener('pointerdown', first); }, { once: true });
 // Notation is drawn with the music font, so wait for it before the first render.
 (document.fonts ? Promise.race([document.fonts.load('40px Bravura'), new Promise((r) => setTimeout(r, 1500))]) : Promise.resolve()).then(route);
 

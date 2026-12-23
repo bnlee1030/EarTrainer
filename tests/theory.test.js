@@ -1,7 +1,11 @@
 import './browser-stubs.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CHORDS, KEY_NAMES, makeKey } from '../js/theory.js';
+import { existsSync } from 'node:fs';
+import { CHORDS, SCALES, KEY_NAMES, makeKey, parseName } from '../js/theory.js';
+import { above as spellAbove, nameOf as spellName, midiOf as spellMidi, scaleNotes, chordNotes, intervalBetween, SPELLED_INTERVALS, diatonicChords, numeralOf, secondaryOf, matrixOf } from '../js/spell.js';
+import drill, { TASKS, make as makeDrill } from '../js/exercises/drill.js';
+import { SAMPLED, sampledFor } from '../js/instruments.js';
 import { inversionIssue } from '../js/exercises/chords.js';
 import { primeForm, rowForm, GEN } from '../js/exercises/written.js';
 import { CANTI, checkCounterpoint, solve } from '../js/exercises/counterpoint.js';
@@ -129,4 +133,44 @@ test('MIDI messages', () => {
   assert.deepEqual(decode([0x93, 60, 0]), { on: false, midi: 60 });
   assert.deepEqual(decode([0x80, 60, 64]), { on: false, midi: 60 });
   assert.equal(decode([0xb0, 64, 127]), null);
+});
+
+test('spelled intervals, scales and chords', () => {
+  const n = (name, oct = 4) => ({ ...parseName(name), oct }), names = (l) => l.map(spellName).join(' ');
+  assert.equal(spellName(spellAbove(n('F♯'), 4, 7)), 'C♯'); assert.equal(spellName(spellAbove(n('C'), -2, -3)), 'A');
+  assert.equal(names(scaleNotes(n('E♭'), 'major')), 'E♭ F G A♭ B♭ C D E♭');
+  assert.equal(names(scaleNotes(n('C'), 'altered')), 'C D♭ E♭ F♭ G♭ A♭ B♭ C');
+  assert.equal(names(chordNotes(n('C'), 'dim7')), 'C E♭ G♭ B𝄫'); assert.equal(names(chordNotes(n('G'), 'dom13')), 'G B F A E');
+  for (const l of 'CDEFGAB') for (const a of ['♭', '', '♯']) {
+    const r = n(l + a);
+    for (const k of Object.keys(SCALES)) { const s = scaleNotes(r, k); assert.deepEqual(s.map((x) => spellMidi(x) - spellMidi(r)), [...SCALES[k].iv, 12], k); }
+    for (const k of Object.keys(CHORDS)) assert.deepEqual(chordNotes(r, k).map((x) => spellMidi(x) - spellMidi(r)), CHORDS[k].iv, k);
+    for (const [name, st, se] of SPELLED_INTERVALS) if (st < 7) assert.equal(intervalBetween(r, spellAbove(r, st, se)), name);
+  }
+});
+test('analysis: numerals of the chords of a key, and outside it', () => {
+  const C = makeKey('C'), a = makeKey('A', 'minor'), n = (x) => ({ ...parseName(x), oct: 4 });
+  assert.equal(diatonicChords(C).map((c) => c.numeral).join(' '), 'I ii iii IV V vi vii°');
+  assert.equal(diatonicChords(C, 4).map((c) => c.numeral).join(' '), 'Iᵐᵃʲ⁷ ii⁷ iii⁷ IVᵐᵃʲ⁷ V⁷ vi⁷ viiø⁷');
+  assert.equal(diatonicChords(a).map((c) => c.numeral).join(' '), 'i ii° III iv V VI vii°');
+  assert.equal(numeralOf(C, n('G'), 'dom7', 1), 'V⁶₅'); assert.equal(numeralOf(C, n('A♭'), 'maj'), '♭VI'); assert.equal(numeralOf(C, n('B'), 'm7b5', 2), 'viiø⁴₃');
+  assert.equal(secondaryOf(C, n('D'), 'dom7'), 'V⁷/V'); assert.equal(secondaryOf(C, n('G'), 'dom7'), null); assert.equal(secondaryOf(C, n('C'), 'dom7'), 'V⁷/IV'); assert.equal(secondaryOf(C, n('F'), 'maj'), null);
+});
+test('twelve-tone matrix: rows and columns are the forms of the row', () => {
+  const row = [4, 5, 7, 1, 6, 3, 8, 2, 11, 0, 9, 10], m = matrixOf(row);
+  m.forEach((r) => { assert.deepEqual(r, rowForm(row, 'P', r[0])); assert.equal(new Set(r).size, 12); });
+  row.forEach((n, j) => assert.deepEqual(m.map((r) => r[j]), rowForm(row, 'I', n)));
+});
+test('every drill asks answerable questions', () => {
+  for (const { id } of TASKS) for (const over of [{}, { accidentals: true, ledger: 3, keyMode: 'both', clefs: ['alto', 'tenor'], inversions: true, chords: Object.keys(CHORDS), scales: Object.keys(SCALES), intervals: SPELLED_INTERVALS.map((x) => x[0]) }]) for (let i = 0; i < 150; i++) {
+    const g = makeDrill({ ...drill.defaults, ...over, task: id });
+    assert.ok(g.prompt && g.text && g.item.startsWith(id + ':') && !/undefined|NaN/.test(g.prompt + g.text + g.item + (g.why || '')), id);
+    if (g.choices) g.parts.forEach((p, k) => assert.equal(g.choices(k).filter((c) => c.value === p).length, 1, `${id} ${p}`));
+    else if (g.build && g.build.key == null) assert.ok(g.build.ok(g.build.solution), id);
+    else assert.ok(g.press != null || Math.abs(g.build.key) <= 7);
+  }
+});
+test('every instrument sample exists, and notes out of reach go to the piano', () => {
+  for (const [k, v] of Object.entries(SAMPLED)) { assert.ok(v.notes.every((n, i) => !i || n.midi > v.notes[i - 1].midi), k); for (const n of v.notes) assert.ok(existsSync(new URL(`../audio/${n.id}.mp3`, import.meta.url)), n.id); }
+  assert.equal(sampledFor('flute', 45), 'piano'); assert.equal(sampledFor('flute', 72), 'flute');
 });

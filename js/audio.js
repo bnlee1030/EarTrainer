@@ -1,5 +1,6 @@
-// Web Audio engine: sampled piano (with synthesized fallback), other timbres, percussion.
+// Web Audio engine: sampled instruments (with a synthesized fallback), other timbres, percussion.
 import { getSettings } from './storage.js';
+import { SAMPLED, sampledFor } from './instruments.js';
 
 let ctx = null;
 let master = null;
@@ -29,29 +30,19 @@ const mark = (t) => { if (t > busy) busy = t; };
 
 const freqOf = (midi) => getSettings().a4 * Math.pow(2, (midi - 69) / 12);
 
-// ---------- Piano samples (Salamander Grand, CC-BY) ----------
-const SAMPLE_BASE = 'audio/piano/';
-const SAMPLE_PC = { C: 0, Ds: 3, Fs: 6, A: 9 };
-const samples = new Map(); // midi -> {buf, loading}
-const sampleDefs = [];
-for (let oct = 0; oct <= 8; oct++) {
-  for (const [n, pc] of Object.entries(SAMPLE_PC)) {
-    const midi = (oct + 1) * 12 + pc;
-    if (midi >= 24 && midi <= 99) sampleDefs.push({ midi, file: `${n}${oct}.mp3` });
-  }
-}
-let samplesFailed = false;
-let sampleErrors = 0;
+// ---------- Recorded instruments ----------
+const samples = new Map(); // "piano/C4" -> { buf, onset, ready }
+const errors = {}; // instrument -> samples that could not be loaded; after four, stop asking
 
-function loadSample(def) {
-  if (samples.has(def.midi) || samplesFailed) return;
+function loadSample(inst, def) {
+  if (samples.has(def.id) || errors[inst] >= 4) return;
   const entry = { buf: null, onset: 0, ready: null };
-  samples.set(def.midi, entry);
-  entry.ready = fetch(SAMPLE_BASE + def.file)
+  samples.set(def.id, entry);
+  entry.ready = fetch(`audio/${def.id}.mp3`)
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
     .then((ab) => new Promise((res, rej) => ac().decodeAudioData(ab, res, rej)))
     .then((buf) => { entry.onset = onsetOf(buf); entry.buf = buf; })
-    .catch(() => { samples.delete(def.midi); if (++sampleErrors >= 4) samplesFailed = true; });
+    .catch(() => { samples.delete(def.id); errors[inst] = (errors[inst] || 0) + 1; });
 }
 
 /** Seconds of near-silence before the hammer strikes: 10 to 15 ms in these samples, enough to matter when taps are timed. */
@@ -64,25 +55,20 @@ function onsetOf(buf) {
   return Math.max(0, i / buf.sampleRate - 0.002);
 }
 
-export function preloadPiano(lo = 28, hi = 100) {
-  if (getSettings().instrument !== 'piano') return;
-  for (const d of sampleDefs) if (d.midi >= lo - 3 && d.midi <= hi + 3) loadSample(d);
+/** Load the chosen instrument, and the piano that accompanies it. */
+export function preloadInstrument(inst = getSettings().instrument) {
+  if (!SAMPLED[inst]) return;
+  for (const i of new Set([inst, 'piano'])) for (const d of SAMPLED[i].notes) loadSample(i, d);
 }
 
-export function pianoStatus() {
-  if (samplesFailed) return 'unavailable (using synth)';
-  const loaded = [...samples.values()].filter((e) => e.buf).length;
-  return `${loaded}/${samples.size} samples loaded`;
+export function sampleStatus() {
+  const inst = getSettings().instrument, defs = SAMPLED[inst]?.notes;
+  if (!defs) return 'this sound needs none';
+  if (errors[inst] >= 4) return 'not available offline yet; a synthesised piano stands in';
+  return `${defs.filter((d) => samples.get(d.id)?.buf).length} of ${defs.length} loaded`;
 }
 
-function nearestSample(midi) {
-  let best = null, bd = 99;
-  for (const d of sampleDefs) {
-    const dist = Math.abs(d.midi - midi);
-    if (dist < bd) { bd = dist; best = d; }
-  }
-  return best;
-}
+const nearestSample = (inst, midi) => SAMPLED[inst].notes.reduce((a, d) => (Math.abs(d.midi - midi) < Math.abs(a.midi - midi) ? d : a));
 
 function track(nodes, endTime, out) {
   const v = {
@@ -97,10 +83,10 @@ function track(nodes, endTime, out) {
   return v;
 }
 
-function playSampled(midi, t, dur, vel, { release = 0.35, exact = false } = {}) {
-  const def = nearestSample(midi);
-  const entry = samples.get(def.midi);
-  if (!entry || !entry.buf) { loadSample(def); return false; }
+function playSampled(inst, midi, t, dur, vel, { release = SAMPLED[inst].release, exact = false } = {}) {
+  const def = nearestSample(inst, midi);
+  const entry = samples.get(def.id);
+  if (!entry || !entry.buf) { loadSample(inst, def); return false; }
   const src = ctx.createBufferSource();
   src.buffer = entry.buf;
   src.playbackRate.value = Math.pow(2, (midi - def.midi) / 12) * (getSettings().a4 / 440);
@@ -217,17 +203,17 @@ function synthGeneric(midi, t, dur, vel, kind) {
 export function playNote(midi, t = now(), dur = 0.8, vel = 0.8, instrument = null) {
   ac();
   const inst = instrument || getSettings().instrument;
-  if (inst === 'piano') {
-    if (!playSampled(midi, t, dur, vel)) synthPiano(midi, t, dur, vel);
+  if (SAMPLED[inst]) {
+    if (!playSampled(sampledFor(inst, midi), midi, t, dur, vel)) synthPiano(midi, t, dur, vel);
   } else if (inst === 'synthpiano') synthPiano(midi, t, dur, vel);
   else synthGeneric(midi, t, dur, vel, inst);
   mark(t + dur);
   return t + dur;
 }
 
-export function playChord(midis, t = now(), dur = 1.2, vel = 0.65, strum = 0) {
+export function playChord(midis, t = now(), dur = 1.2, vel = 0.65, strum = 0, instrument = null) {
   const v = vel / Math.max(1, Math.sqrt(midis.length) * 0.75);
-  midis.forEach((m, i) => playNote(m, t + i * strum, dur - i * strum, v));
+  midis.forEach((m, i) => playNote(m, t + i * strum, dur - i * strum, v, instrument));
   return t + dur;
 }
 
@@ -240,9 +226,10 @@ export function playSeq(midis, t = now(), step = 0.6, dur = null, vel = 0.8) {
   return t + midis.length * step;
 }
 
-/** Voiced chord sequence [{bass, upper}] */
+/** Voiced chord sequence [{bass, upper}]; the piano accompanies when the chosen instrument plays one note at a time. */
 export function playVoicedProgression(chords, t = now(), step = 0.9) {
-  chords.forEach((c, i) => playChord([c.bass, ...c.upper], t + i * step, step * 0.97, 0.7));
+  const inst = SAMPLED[getSettings().instrument]?.solo ? 'piano' : null;
+  chords.forEach((c, i) => playChord([c.bass, ...c.upper], t + i * step, step * 0.97, 0.7, 0, inst));
   return t + chords.length * step;
 }
 
@@ -268,7 +255,7 @@ const RHYTHM_NOTE = 72, BEAT_LOW = 48, BEAT_HIGH = 55;
 /** One sampled (or, until the sample has loaded, synthesised) piano note that starts exactly at t and stops cleanly, so that rests are heard. */
 function pianoTap(midi, t, dur, vel) {
   ac();
-  if (!playSampled(midi, t, dur, vel, { release: 0.12, exact: true })) synthPiano(midi, t, dur, Math.min(1, vel * 0.6));
+  if (!playSampled('piano', midi, t, dur, vel, { release: 0.12, exact: true })) synthPiano(midi, t, dur, Math.min(1, vel * 0.6));
 }
 
 /** A note of a rhythm, held for its written length. */
@@ -282,9 +269,9 @@ export function rhythmBeat(t, accent = false, vol = 0.5) { pianoTap(accent ? BEA
 
 /** Load the samples rhythms need, whatever instrument is chosen. Resolves when they are ready, or after `wait` ms. */
 export async function preloadRhythm(wait = 2000) {
-  const defs = [RHYTHM_NOTE, BEAT_LOW, BEAT_HIGH].map(nearestSample);
-  defs.forEach(loadSample);
-  await Promise.race([Promise.all(defs.map((d) => samples.get(d.midi)?.ready)), new Promise((r) => setTimeout(r, wait))]);
+  const defs = [RHYTHM_NOTE, BEAT_LOW, BEAT_HIGH].map((m) => nearestSample('piano', m));
+  defs.forEach((d) => loadSample('piano', d));
+  await Promise.race([Promise.all(defs.map((d) => samples.get(d.id)?.ready)), new Promise((r) => setTimeout(r, wait))]);
 }
 
 export function stopAll() {

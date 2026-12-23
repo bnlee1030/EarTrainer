@@ -124,13 +124,15 @@ export function timers() {
 
 /**
  * Generic multiple-choice quiz.
- * def: { id, choices(s,q) -> [{value,label,sub}], makeQuestion(s, session) -> q, cols? }
+ * def: { id, choices(s,q) -> [{value,label,sub}], makeQuestion(s, session) -> q, cols?,
+ *        input?(s, q, part, answer) -> null, or in place of the choice buttons { el, stop?(), done?(ok), mark?(value, ok) } }
  * q:   { parts, answer(i), item(i), play(), refs?:[{label,fn}], playChoice?(v,i), onDone?(ok)->delayMs, prompt?, visual?, reveal?() }
  */
 export function runQuiz(root, def, s) {
   const T = timers();
   const score = scoreBar();
   const session = { count: 0, data: {} };
+  let input = null;
   let q = null, part = 0, partOk = [], firstWrong = [], done = false, choiceEls = new Map();
 
   const promptEl = h('div', { class: 'prompt' });
@@ -161,6 +163,9 @@ export function runQuiz(root, def, s) {
 
   function renderChoices() {
     clear(choicesEl); choiceEls.clear();
+    if (input?.stop) input.stop();
+    input = def.input ? def.input(s, q, part, (v) => answer(v, true)) : null;
+    if (input) { currentChoices = []; choicesEl.style.setProperty('--cols', 1); choicesEl.append(input.el); return; }
     currentChoices = def.choices(s, q, part);
     choicesEl.style.setProperty('--cols', def.cols ? def.cols(s, currentChoices) : Math.min(4, currentChoices.length));
     currentChoices.forEach((c, i) => {
@@ -193,11 +198,13 @@ export function runQuiz(root, def, s) {
     record(def.id, q.item(i), partOk[i], partOk[i] || !q.itemFor ? null : q.itemFor(firstWrong[i], i));
   }
 
-  function answer(v) {
+  /** heard: the way of answering has already sounded the note */
+  function answer(v, heard = false) {
     if (!q) return;
-    if (done) { if (q.playChoice) q.playChoice(v, Math.max(0, q.parts - 1)); return; }
+    if (done) { if (q.playChoice && !heard) q.playChoice(v, Math.max(0, q.parts - 1)); return; }
     const correct = q.answer(part);
     const btn = choiceEls.get(v);
+    if (input?.mark) input.mark(v, v === correct);
     if (v === correct) {
       if (partOk[part] === undefined) partOk[part] = true;
       if (btn) { btn.classList.add('good'); setTimeout(() => btn.classList.remove('good'), 350); }
@@ -210,7 +217,7 @@ export function runQuiz(root, def, s) {
       if (firstWrong[part] === undefined) firstWrong[part] = v;
       if (btn) { btn.classList.add('bad'); setTimeout(() => btn.classList.remove('bad'), 500); }
       if (getSettings().sounds && !q.playChoice) blip(false);
-      if (q.playChoice) q.playChoice(v, part);
+      if (q.playChoice && !heard) q.playChoice(v, part);
       if (s.onWrong === 'reveal') {
         save(part);
         feedbackEl.textContent = `It was ${partLabel(part)}.`;
@@ -227,6 +234,7 @@ export function runQuiz(root, def, s) {
     const ok = partOk.every(Boolean);
     score.add(ok);
     renderSlots();
+    if (input?.done) input.done(ok);
     const ans = Array.from({ length: q.parts }, (_, i) => partLabel(i)).join(' – ');
     feedbackEl.innerHTML = '';
     feedbackEl.className = 'feedback ' + (ok ? 'good' : 'bad');
@@ -250,10 +258,10 @@ export function runQuiz(root, def, s) {
   document.addEventListener('keydown', onKey);
 
   // Wait for a tap before first playback (browsers require a gesture for audio).
-  const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); next(); } }, 'Begin');
+  const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); next(); if (input) choicesEl.scrollIntoView({ block: 'nearest' }); } }, 'Begin');
   choicesEl.append(start);
 
-  return () => { T.clear(); stopAll(); document.removeEventListener('keydown', onKey); };
+  return () => { T.clear(); stopAll(); if (input?.stop) input.stop(); document.removeEventListener('keydown', onKey); };
 }
 
 /** "Wrong answer" setting shared by quizzes. */
