@@ -37,6 +37,9 @@ L *Symphony of Psalms* | 1930 | no violins or violas; the endless “Laudate”
 L *Les noces* | 1923 | four pianos, percussion and voices
 L *Pulcinella* | 1920 | 18th-century music with altered harmony
 L *Agon* | 1957 | the step from modal to serial
+L *The Firebird* | 1910 | from shimmering garden to a broad final hymn
+L *Oedipus rex* | 1927 | a frozen tragedy in Latin
+L Octet for winds | 1923 | cool wit and Baroque outlines
 
 T Ballets Russes :: Diaghilev’s company, for which Stravinsky wrote his first ballets
 T neoclassicism :: renewed use of older forms and gestures in a modern idiom
@@ -101,6 +104,9 @@ L *Préludes*, Book I | 1910 | “Voiles”, “La cathédrale engloutie”
 L *Pelléas et Mélisande* | 1902 | Act IV, the declaration of love in near silence
 L String Quartet | 1893 | one theme across movements
 L Sonata for flute, viola and harp | 1915 | a new classicism
+L *Images*, Book I: “Reflets dans l’eau” | 1905 | circles spreading on water
+L *Children’s Corner* | 1908 | a joke at Clementi’s expense, and at Wagner’s
+L *Jeux* | 1913 | a ballet that never settles on a theme
 
 T planing :: parallel movement of chords
 T Symbolism :: a literary movement of suggestion that influenced Debussy
@@ -162,6 +168,9 @@ L *Pierrot lunaire* | 1912 | “Nacht”, a passacaglia on three notes
 L *Erwartung* | 1909 | half an hour inside one mind
 L Variations for Orchestra, Op. 31 | 1928 | the row as theme, B-A-C-H included
 L *A Survivor from Warsaw* | 1947 | narrator, orchestra, and the Shema
+L *Gurre-Lieder* | 1911 | a huge farewell to Romanticism
+L String Quartet No. 2 | 1908 | a soprano enters as the key dissolves
+L *Moses und Aron* | 1932 | one speaks and one sings
 
 T emancipation of the dissonance :: treating dissonance as free of the need to resolve
 T Sprechstimme :: vocal delivery between speech and song
@@ -217,6 +226,9 @@ L *Concerto for Orchestra* | 1943 | pairs of instruments; an interrupted serenad
 L String Quartet No. 4 | 1928 | five movements in an arch
 L *Bluebeard’s Castle* | 1911 | the fifth door in C major
 L *Mikrokosmos*, Book VI | 1939 | dances in Bulgarian rhythm
+L Sonata for Two Pianos and Percussion | 1937 | night sounds between two storms
+L Violin Concerto No. 2 | 1938 | a giant set of variations
+L *The Miraculous Mandarin* | 1919 | city noise and violence
 
 T arch form :: a symmetrical design such as ABCBA
 T night music :: Bartók’s evocation of nocturnal sounds
@@ -264,6 +276,9 @@ L *Gaspard de la nuit* | 1908 | “Scarbo”, meant to surpass *Islamey* in diff
 L *Le tombeau de Couperin* | 1917 | each piece for a friend killed in the war
 L *Boléro* | 1928 | one crescendo
 L Piano Trio | 1914 | Basque rhythm
+L Piano Concerto for the Left Hand | 1930 | five fingers that sound like ten
+L *Ma mère l’Oye* | 1910 | fairy tales with very few notes
+L *L’enfant et les sortilèges* | 1925 | furniture and animals sing back at a naughty child
 
 ? Ravel described his *Boléro* as…
 + a masterpiece with no music in it
@@ -301,6 +316,9 @@ L String Quartet No. 8 | 1960 | DSCH, quotations, knocks at the door
 L Symphony No. 10 | 1953 | a violent scherzo; DSCH victorious
 L Cello Concerto No. 1 | 1959 | written for Rostropovich
 L *Lady Macbeth of Mtsensk* | 1934 | the passacaglia after the murder
+L Piano Trio No. 2 in E minor | 1944 | a cello in ghostly harmonics
+L Symphony No. 7 “Leningrad” | 1941 | a small march grows monstrous
+L 24 Preludes and Fugues, Op. 87 | 1951 | Bach’s plan in a Soviet winter
 
 ? “Muddle Instead of Music” attacked…
 + *Lady Macbeth of Mtsensk*
@@ -349,6 +367,9 @@ L Six Pieces for Orchestra, Op. 6 | 1909 | a funeral march of percussion
 L Six Bagatelles, Op. 9 | 1913 | the smallest dramas
 L Symphony, Op. 21 | 1928 | double canon and palindrome
 L Bach, *Ricercar a 6*, arranged | 1935 | the theme divided among colours
+L *Passacaglia*, Op. 1 | 1908 | his last work close to tonality
+L Five Movements for string quartet, Op. 5 | 1909 | whispers and shocks
+L Concerto, Op. 24 | 1934 | three-note cells passed between nine players
 
 ? Webern’s complete works with opus number last about…
 + three to four hours
@@ -387,6 +408,9 @@ L *Wozzeck* | 1925 | Act III: the crescendo on B, the D-minor interlude, the chi
 L Violin Concerto | 1935 | Bach’s chorale in the clarinets
 L *Lyric Suite* | 1926 | a love story in six movements
 L Piano Sonata, Op. 1 | 1908 | a single intense arch
+L *Lulu* | 1935 | an opera that turns back on itself at its centre
+L Three Pieces for Orchestra, Op. 6 | 1915 | ends in a crushing march
+L *Altenberg Lieder* | 1912 | tiny texts, vast orchestra
 
 ? Each scene of *Wozzeck* is built as…
 + a strict instrumental form
@@ -422,6 +446,9 @@ L Symphony No. 1 “Classical” | 1917 | Haydn with a raised eyebrow
 L *Peter and the Wolf* | 1936 | instruments as characters
 L Piano Sonata No. 7 | 1942 | a finale in seven-eight
 L *Alexander Nevsky* | 1938 | the Battle on the Ice
+L Piano Concerto No. 3 | 1921 | a clarinet begins, then sparks fly
+L Symphony No. 5 | 1944 | broad and heroic, with a biting end
+L *The Love for Three Oranges*: March | 1919 | a fairy tale at mocking pace
 
 ? Prokofiev returned to the USSR for good in…
 + 1936
@@ -457,6 +484,9 @@ L *War Requiem* | 1962 | the tritone C–F♯; “Let us sleep now”
 L *Serenade* for tenor, horn and strings | 1943 | natural harmonics; “Dirge”
 L *The Young Person’s Guide to the Orchestra* | 1946 | Purcell’s theme, then fugue
 L *A Ceremony of Carols* | 1942 | boys’ voices and harp
+L *Billy Budd* | 1951 | an opera for men’s voices only
+L *The Turn of the Screw* | 1954 | variations on a twelve-note theme join the scenes
+L Cello Symphony | 1963 | soloist and orchestra as equals
 
 ? The *War Requiem* combines the Latin Mass with poems by…
 + Wilfred Owen
@@ -494,6 +524,9 @@ L Violin Concerto | 1905 version | a cold, glittering start
 L Symphony No. 7 | 1924 | one movement, one trombone theme
 L *Tapiola* | 1926 | the forest god in nearly one theme
 L *Finlandia* | 1899 | protest and hymn
+L Symphony No. 2 | 1902 | fragments gather into a hymn
+L *The Swan of Tuonela* | 1895 | a cor anglais on a dark river
+L Symphony No. 4 | 1911 | bleak, and built from a tritone
 
 ? How do Sibelius’s symphonic themes often arise?
 + From fragments that gradually join
@@ -529,6 +562,9 @@ L *Three Places in New England* | c. 1912–21 | two bands meeting in “Putnam�
 L Piano Sonata No. 2 “Concord” | c. 1915 | Beethoven’s Fifth transformed; “The Alcotts”
 L Symphony No. 4 | c. 1910–25 | needing extra conductors
 L “General William Booth Enters into Heaven” | 1914 | a drum on the piano
+L *Variations on “America”* | 1891 | a teenager’s irreverent organ piece
+L String Quartet No. 2 | 1913 | four men argue, then look at the sky
+L “The Housatonic at Stockbridge” | 1921 | mist and a distant hymn
 
 ? What was Ives’s main profession?
 + Insurance
@@ -567,6 +603,9 @@ L *Appalachian Spring* | 1944 | the opening triads laid over each other
 L *Fanfare for the Common Man* | 1942 | brass, drums and space
 L *Piano Variations* | 1930 | four notes, uncompromising
 L Clarinet Concerto | 1948 | for Benny Goodman
+L *Billy the Kid* | 1938 | cowboy tunes and a gunfight
+L Piano Sonata | 1941 | bare, bell-like chords
+L *Lincoln Portrait* | 1942 | a speaker with orchestra
 
 ? Copland studied in Paris with…
 + Nadia Boulanger
@@ -602,6 +641,9 @@ L *The Cunning Little Vixen* | 1924 | nature’s renewal in the last scene
 L String Quartet No. 2 “Intimate Letters” | 1928 | his love story
 L *Sinfonietta* | 1926 | twelve trumpets
 L *Glagolitic Mass* | 1926 | Old Slavonic text, a wild organ solo
+L *Káťa Kabanová* | 1921 | eight drumbeats of fate
+L *From the House of the Dead* | 1928 | a prison opera without a hero
+L *On an Overgrown Path* | 1911 | short piano pieces full of memory
 
 ? Janáček’s vocal style derives from…
 + the melody of spoken Czech
@@ -637,6 +679,9 @@ L *Rhapsody on a Theme of Paganini* | 1934 | Variation 18: the theme inverted
 L *All-Night Vigil* | 1915 | unaccompanied choir with basses to low B♭
 L Symphony No. 2: Adagio | 1907 | a clarinet melody that never seems to breathe
 L *Vocalise* | 1912 | a song without words
+L Piano Concerto No. 3 | 1909 | a chant-like theme leads to vast difficulties
+L *Études-tableaux*, Op. 39 | 1917 | pictures he preferred not to name
+L *Symphonic Dances* | 1940 | his last work, with an alto saxophone
 
 ? Variation 18 of the *Rhapsody* is based on…
 + the inversion of Paganini’s theme
@@ -673,6 +718,9 @@ L *Trois Gymnopédies* | 1888 | stillness
 L *Gnossiennes* | c. 1890 | melody over a rocking bass
 L *Parade* | 1917 | noise as decor
 L *Socrate* | 1918 | Plato in plain, white music
+L *Embryons desséchés* | 1913 | comic notes to the player and a mock funeral march
+L *Relâche* | 1924 | includes music for a silent film
+L *Vexations* | c. 1893 | one page, with a note about 840 repetitions
 
 ? “Furniture music” was meant…
 + to be part of the surroundings and not attended to
@@ -705,6 +753,9 @@ L *Enigma Variations* | 1899 | “Nimrod”, for his friend Jaeger
 L Cello Concerto | 1919 | the opening recitative returning at the end
 L *The Dream of Gerontius* | 1900 | a soul’s journey
 L Symphony No. 1 | 1908 | a noble theme disturbed and regained
+L Violin Concerto in B minor | 1910 | an accompanied cadenza of memories
+L *Introduction and Allegro* | 1905 | quartet against string orchestra
+L Piano Quintet in A minor | 1918 | autumn colours from the end of the war
 
 ? “Nimrod” portrays…
 + his friend and editor Jaeger
@@ -738,6 +789,9 @@ L *The Lark Ascending* | 1914, orchestrated 1920 | free, pentatonic violin
 L Symphony No. 4 | 1934 | “I don’t know whether I like it, but it’s what I meant”
 L Symphony No. 5 | 1943 | peace in wartime
 L *Songs of Travel* | 1904 | “The Vagabond”
+L *Serenade to Music* | 1938 | sixteen solo singers, each with a phrase
+L *Job* | 1930 | a masque after William Blake
+L *On Wenlock Edge* | 1909 | tenor, piano and quartet in wind and mist
 
 ? The *Pastoral Symphony* was inspired by…
 + wartime France
@@ -770,6 +824,9 @@ L Symphony *Mathis der Maler* | 1934 | “Angelic Concert”
 L *Symphonic Metamorphosis* | 1943 | jazzy scherzo on a Weber theme
 L Viola Sonata Op. 11 No. 4 | 1919 | lyrical and free
 L *Trauermusik* | 1936 | written in a day for George V
+L *Ludus tonalis* | 1942 | fugues in twelve keys, linked by interludes
+L *Kammermusik* No. 1 | 1922 | siren, sand and foxtrot
+L *Der Schwanendreher* | 1935 | folk songs told by a viola
 
 ? Gebrauchsmusik means…
 + music for practical use
@@ -802,6 +859,9 @@ L *Bachianas brasileiras* No. 5 | 1938, 1945 | a wordless vocal line over plucke
 L *Chôros* No. 10 | 1926 | forest, chant and city
 L Prelude No. 1 for guitar | 1940 | a cello-like tune on the low strings
 L *Bachianas brasileiras* No. 2: “The Little Train” | 1930 | a locomotive for orchestra
+L *Bachianas brasileiras* No. 1 | 1930 | eight or more cellos singing Bach in Brazilian
+L Chôros No. 5, “Alma brasileira” | 1925 | a sad street song for piano
+L Twelve Études for guitar | 1929 | technique turned into landscape
 
 ? The *Bachianas brasileiras* unite Bach with…
 + Brazilian music
@@ -837,6 +897,9 @@ L *Faust et Hélène* | 1913 | dream music and prophecy
 L *Vieille prière bouddhique* | 1917 | a prayer for all beings
 L *D’un matin de printemps* | 1917–18 | brightness in five minutes
 L *Pie Jesu* | 1918 | soprano, quartet, harp and organ
+L *Les sirènes* | 1911 | female voices over rippling water
+L *Clairières dans le ciel* | 1914 | thirteen songs of a love that vanishes
+L *D’un soir triste* | 1918 | a dark twin of the spring piece
 
 ? In 1913 Lili Boulanger became the first woman to…
 + win the Prix de Rome in composition
@@ -868,6 +931,9 @@ L Symphony No. 3 in C minor | 1940 | a more modern harmony
 L Piano Concerto in One Movement | 1934 | three linked sections ending in a juba
 L Violin Concerto No. 2 | 1952 | found in the house in St Anne
 L “Songs to the Dark Virgin” | 1941 | on a poem by Langston Hughes
+L Piano Sonata in E minor | 1932 | spirituals in Romantic dress
+L *Fantasie nègre* No. 1 | 1929 | a virtuoso treatment of “Sinner, please don’t let this harvest pass”
+L “My soul’s been anchored in de Lord” | 1937 | Marian Anderson often sang it
 
 ? Which orchestra premiered Price’s First Symphony?
 + The Chicago Symphony

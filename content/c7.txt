@@ -22,6 +22,9 @@ L *Black, Brown and Beige* | 1943 | “Come Sunday”
 L “Concerto for Cootie” | 1940 | one trumpeter, three kinds of sound
 L *Such Sweet Thunder* | 1957 | Shakespeare’s characters
 L *Ellington at Newport* | 1956 | Paul Gonsalves’s 27 choruses
+L “Take the ‘A’ Train” | 1941 | Billy Strayhorn’s tune became the band’s signature
+L “Diminuendo and Crescendo in Blue” | 1937 | blues choruses as an orchestral study
+L *The Far East Suite* | 1966 | impressions of a tour
 
 T Ellington effect :: orchestral colour from blending the individual sounds of particular players
 T Cotton Club :: the Harlem nightclub where Ellington’s band became famous
@@ -66,6 +69,9 @@ L “Potato Head Blues” | 1927 | the stop-time chorus
 L “Heebie Jeebies” | 1926 | early scat
 L “Weather Bird” | 1928 | a duel with Earl Hines
 L “(What Did I Do to Be So) Black and Blue” | 1929 | a show song turned into protest
+L “Hotter Than That” | 1927 | scat answered by Lonnie Johnson’s guitar
+L “Star Dust” | 1931 | a melody taken apart and rebuilt
+L “What a Wonderful World” | 1967 | the late voice, simple and warm
 
 ? Armstrong’s main contribution to jazz was to…
 + make the improvising soloist its centre
@@ -103,6 +109,9 @@ L *Porgy and Bess* | 1935 | “Summertime”, “My Man’s Gone Now”
 L Piano Concerto in F | 1925 | Charleston rhythm in classical form
 L *An American in Paris* | 1928 | real taxi horns
 L “The Man I Love” | 1924 | a repeated figure over sinking harmony
+L “I Got Rhythm” | 1930 | its chords fed decades of jazz
+L Three Preludes for piano | 1926 | blues between two quick outer pieces
+L “Embraceable You” | 1930 | a small motive that keeps answering itself
 
 ? What was his first job in music?
 + Demonstrating songs for a publisher
@@ -145,6 +154,9 @@ L “Parker’s Mood” | 1948 | slow blues as speech
 L “Now’s the Time” | 1945 | a riff that all can sing
 L *Charlie Parker with Strings*: “Just Friends” | 1949 | invention against a soft background
 L “Confirmation” | recorded 1953 | a melody full of counterpoint with itself
+L “Billie’s Bounce” | 1945 | a blues with a modern accent
+L “Embraceable You” | 1947 | he hardly touches the original tune
+L “Donna Lee” | 1947 | bebop line on “Indiana”
 
 ? A contrafact is…
 + a new melody on an existing chord progression
@@ -188,6 +200,9 @@ L *Sketches of Spain* | 1960 | Rodrigo’s Adagio recomposed
 L “My Funny Valentine”, live | 1964 | a song reduced to its shadow
 L *Bitches Brew* | 1970 | studio editing as composition
 L *Nefertiti* | 1968 | the horns repeat while the drums improvise
+L *Birth of the Cool* | 1949–50 | nine players and quiet colours
+L *Miles Ahead* | 1957 | flugelhorn with Gil Evans’s orchestra
+L *In a Silent Way* | 1969 | electric calm before *Bitches Brew*
 
 ? *Kind of Blue* is a model of…
 + modal jazz
@@ -232,6 +247,9 @@ L “Giant Steps” | 1960 | three tonal centres at breakneck speed
 L *My Favorite Things* | 1961 | waltz, drone and soprano saxophone
 L “Alabama” | 1963 | for four girls murdered in a church bombing
 L *Ascension* | 1966 | eleven players in collective ecstasy
+L *Blue Train* | 1957 | hard bop with a memorable riff
+L “Naima” | 1959 | a ballad over a held bass
+L *Crescent* | 1964 | the quartet at its most lyrical
 
 ? “Giant Steps” moves among keys that are…
 + a major third apart
@@ -267,6 +285,9 @@ L “Blue Monk” | 1954 | a blues of climbing half steps
 L *Brilliant Corners* | 1957 | so difficult that the record was assembled from many takes
 L “Misterioso” | 1948 | walking sixths
 L *Thelonious Monk with John Coltrane* | recorded 1957 | teacher and seeker
+L “Straight, No Chaser” | 1951 | one phrase shifted around the beat
+L “Epistrophy” | 1948 | a riff that climbs by half steps
+L “Ruby, My Dear” | 1947 | a tender tune in rich chords
 
 ? Why could Monk not play in New York clubs for years?
 + His cabaret card had been taken away
@@ -308,6 +329,9 @@ L *Candide*: overture | 1956 | joy at top speed
 L *Chichester Psalms* | 1965 | Hebrew text, a boy soloist
 L *Serenade* after Plato | 1954 | speeches in praise of love
 L Symphony No. 2 “The Age of Anxiety” | 1949 | solo piano as wanderer
+L *Fancy Free* | 1944 | three sailors on leave
+L *Mass* | 1971 | a theatre piece where faith breaks and mends
+L *On the Town*: “New York, New York” | 1944 | a city in three notes
 
 ? Which interval holds *West Side Story* together?
 + The tritone
@@ -339,6 +363,9 @@ L *The Black Saint and the Sinner Lady* | 1963 | layers of accelerating sound
 L “Better Git It in Your Soul” | 1959 | church in six-eight
 L “Fables of Faubus” | 1959, 1960 | satire with and without words
 L *Epitaph* | first performed 1989 | a life’s testament
+L “Haitian Fight Song” | 1957 | begins with bass alone and builds
+L *Pithecanthropus Erectus* | 1956 | a story of rise and fall
+L “Self-Portrait in Three Colors” | 1959 | a composed ballad with no solos
 
 ? How did Mingus often teach his music to the band?
 + By ear, singing or playing the parts
@@ -370,6 +397,9 @@ L *Company* | 1970 | “Being Alive”: an argument that becomes a prayer
 L *Sunday in the Park with George* | 1984 | dots of paint, dots of sound
 L *Into the Woods* | 1987 | a five-note bean motive
 L *A Little Night Music* | 1973 | “Send In the Clowns”, with short breaths for an actress
+L *Pacific Overtures* | 1976 | “Someone in a Tree” builds history from witnesses
+L *Merrily We Roll Along* | 1981 | a story told backwards, with music to match
+L *Passion* | 1994 | an obsessive love in one long span
 
 ? Who was Sondheim’s mentor as a youth?
 + Oscar Hammerstein II
@@ -407,6 +437,9 @@ L *The Entertainer* | 1902 | call and response between octaves
 L *Solace* | 1909 | a “Mexican serenade”, slow and tender
 L *Magnetic Rag* | 1914 | bold minor-key strain
 L *Treemonisha* | 1911 | “A Real Slow Drag”
+L “Bethena” | 1905 | a ragtime waltz
+L “Elite Syncopations” | 1902 | the title says it
+L “Pine Apple Rag” | 1908 | sunny and well balanced
 
 ? In a classic rag the trio strain usually moves to…
 + the subdominant
@@ -448,6 +481,9 @@ L *Jaws* | 1975 | acceleration as fear
 L *E.T.* | 1982 | the last fifteen minutes, for which the film was cut to fit the music
 L *Schindler’s List* | 1993 | violin solo for Perlman
 L *Close Encounters of the Third Kind* | 1977 | conversation in five notes
+L *Raiders of the Lost Ark*: March | 1981 | two themes that fit together
+L *Harry Potter*: “Hedwig’s Theme” | 2001 | celesta and strange minor chords
+L *Catch Me If You Can* | 2002 | cool saxophone in sixties style
 
 ? How does the *Jaws* motive create tension?
 + Two notes accelerate and grow louder
@@ -483,6 +519,9 @@ L *Ennanga* | 1956 | harp, piano and strings after an African harp
 L Suite for Violin and Piano | 1943 | after three Black visual artists
 L *And They Lynched Him on a Tree* | 1940 | two choirs, one white and one Black
 L *Lyric Quartette* | 1960 | three portraits of friends
+L *Festive Overture* | 1944 | a prize-winning celebration
+L *Troubled Island* | 1941 | an opera on Haiti’s revolution, staged in 1949
+L *Summerland* | 1935 | a gentle vision, from *Three Visions*
 
 ? The first theme of the *Afro-American Symphony* is…
 + a twelve-bar blues
@@ -524,6 +563,9 @@ L *Libertango* | 1974 | a manifesto in one ostinato
 L *Las cuatro estaciones porteñas* | 1965–70 | the seasons in Buenos Aires
 L *Oblivion* | 1982 | a slow, floating milonga
 L *Histoire du Tango* | 1985 | flute and guitar from brothel to concert hall
+L *María de Buenos Aires* | 1968 | a tango opera
+L “Milonga del ángel” | 1965 | slow and tender
+L *Tango: Zero Hour* | 1986 | the quintet in its prime
 
 ? What did Nadia Boulanger advise him?
 + To build on the tango

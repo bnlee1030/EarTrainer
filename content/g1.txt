@@ -46,6 +46,10 @@ L Brahms, Symphony No. 1 | 1876 | the long way to the finale’s theme
 L Mahler, Symphony No. 3 | 1896 | six movements from rock to divine love
 L Sibelius, Symphony No. 7 | 1924 | everything in one span
 L Shostakovich, Symphony No. 5 | 1937 | what kind of victory?
+L C. P. E. Bach, Symphony in B minor, Wq. 182 No. 5 | 1773 | restlessness before the genre settled
+L Berwald, *Sinfonie singulière* | 1845 | a Swedish original, unplayed until 1905
+L Nielsen, Symphony No. 4 “Inextinguishable” | 1916 | two sets of timpani in battle
+L Górecki, Symphony No. 3 | 1976 | three slow songs of sorrow
 
 T finale symphony :: a symphony whose weight and resolution lie in its last movement
 T cyclic form :: the return of themes from earlier movements later in a work
@@ -114,6 +118,10 @@ L Schubert, “Death and the Maiden” | 1824 | variations on his own song
 L Ravel, String Quartet | 1903 | the pizzicato second movement
 L Bartók, String Quartet No. 5 | 1934 | symmetry and Bulgarian rhythm
 L Shostakovich, String Quartet No. 8 | 1960 | five linked movements signed DSCH
+L Haydn, Op. 33 No. 3 “The Bird” | 1781 | chirping grace notes
+L Borodin, String Quartet No. 2 | 1881 | the famous Nocturne
+L Janáček, “Kreutzer Sonata” Quartet | 1923 | a story of jealousy after Tolstoy
+L Carter, String Quartet No. 2 | 1959 | four characters who behave differently
 
 T thematic work :: breaking themes into motives shared among all parts, as in Haydn’s Op. 33
 T snap pizzicato :: a pluck so strong that the string rebounds from the fingerboard
@@ -172,6 +180,10 @@ L Beethoven, Piano Concerto No. 4 | 1806 | the slow movement’s confrontation
 L Brahms, Violin Concerto | 1878 | a symphony with a soloist
 L Berg, Violin Concerto | 1935 | twelve tones and a chorale
 L Lutosławski, Cello Concerto | 1970 | the soloist against authority
+L C. P. E. Bach, Harpsichord Concerto in D minor, Wq. 23 | 1748 | drama between the generations
+L Mozart, Piano Concerto No. 9, K. 271 | 1777 | the soloist enters in bar two
+L Bartók, Piano Concerto No. 2 | 1931 | a first movement without strings
+L Ligeti, Violin Concerto | 1992 | ocarinas and strange tunings
 
 T ritornello :: a returning passage for full ensemble that frames solo sections
 T cadenza :: a solo passage, once improvised, near the end of a concerto movement
@@ -233,6 +245,10 @@ L Schubert, Sonata in A, D. 959 | 1828 | the outbreak in the slow movement
 L Franck, Violin Sonata | 1886 | a canon as finale
 L Liszt, Sonata in B minor | 1853 | themes transformed
 L Scriabin, Sonata No. 5 | 1907 | ecstasy in one movement
+L Biber, “Mystery” Sonatas: Passacaglia | c. 1676 | four falling notes, sixty-five times
+L Clementi, Sonata in F♯ minor, Op. 25 No. 5 | 1790 | a serious rival to his contemporaries
+L Prokofiev, Violin Sonata No. 1 | 1946 | scales “like wind in a graveyard”
+L Boulez, Piano Sonata No. 2 | 1948 | the old form attacked from within
 
 T duo sonata :: a sonata for one melody instrument and piano as partners
 
@@ -297,6 +313,10 @@ L Verdi, *La traviata* | 1853 | society against a woman
 L Wagner, *Die Walküre* | 1870 | Wotan’s farewell
 L Berg, *Wozzeck* | 1925 | fifteen scenes, no pause within acts
 L Britten, *Peter Grimes* | 1945 | the crowd as antagonist
+L Purcell, *Dido and Aeneas* | by 1689 | a tragedy in one hour
+L Musorgsky, *Boris Godunov* | 1872 | the crowd as a main character
+L Janáček, *Jenůfa* | 1904 | melody from the rhythm of speech
+L Benjamin, *Written on Skin* | 2012 | a medieval tale told by modern angels
 
 T opera buffa :: Italian comic opera of the 18th century
 T ensemble finale :: an extended act ending in which characters enter and act in continuous music
@@ -368,6 +388,10 @@ L Fauré, “Clair de lune” | 1887 | the voice enters as if by chance on a min
 L Mahler, *Rückert-Lieder* | 1901 | “Ich bin der Welt abhanden gekommen”
 L Copland, *Twelve Poems of Emily Dickinson* | 1950 | wide leaps and plainness
 L Barber, *Knoxville: Summer of 1915* | 1947 | a child’s evening
+L Beethoven, *An die ferne Geliebte* | 1816 | the first great linked song cycle
+L Debussy, *Chansons de Bilitis* | 1898 | nearly speech, over soft parallel chords
+L Musorgsky, *Sunless* | 1874 | six songs of isolation
+L Crumb, *Ancient Voices of Children* | 1970 | Lorca, a boy’s voice and a toy piano
 
 T strophic :: using the same music for every verse
 T through-composed :: having new music throughout, without repeating by verse
@@ -434,6 +458,10 @@ L Beethoven, *Missa solemnis* | 1823 | the violin in the Benedictus
 L Verdi, *Requiem* | 1874 | an opera house facing eternity
 L Fauré, *Requiem* | 1900 | “In paradisum”
 L Ramírez, *Misa Criolla* | 1964 | Gloria
+L Ockeghem, *Missa prolationum* | 15th c. | canons at every interval, inaudible as such
+L Haydn, *Missa in tempore belli* | 1796 | drums in the Agnus Dei
+L Janáček, *Glagolitic Mass* | 1926 | Slavonic words and a wild organ solo
+L Martin, Mass for Double Choir | 1922–26 | kept in a drawer for forty years
 
 T Ordinary :: the unchanging texts of the Mass
 T Proper :: the texts of the Mass that change with the day
@@ -494,6 +522,10 @@ L Haydn, *The Creation* | 1798 | “The heavens are telling”
 L Mendelssohn, *Elijah* | 1846 | the contest with the priests of Baal
 L Tippett, *A Child of Our Time* | 1941 | “Steal Away”
 L Golijov, *La Pasión según San Marcos* | 2000 | drums and street procession
+L Handel, *Saul* | 1739 | the Dead March and a carillon
+L Haydn, *The Seasons* | 1801 | hunting, wine and a village storm
+L Elgar, *The Dream of Gerontius* | 1900 | a soul’s journey in continuous music
+L Honegger, *Jeanne d’Arc au bûcher* | 1935 | a spoken heroine
 
 T oratorio :: a large sacred drama for voices and orchestra, normally unstaged
 T turba :: the crowd choruses in a Passion
@@ -555,6 +587,10 @@ L Smetana, “Vltava” | 1874 | a map in sound
 L Strauss, *Don Juan* | 1889 | desire and sudden emptiness
 L Dukas, *L’apprenti sorcier* | 1897 | the broom that will not stop
 L Debussy, *La mer* | 1905 | sketches without a story
+L Franck, *Le chasseur maudit* | 1882 | a hunter who rides on Sunday, and pays
+L Musorgsky, *Night on the Bare Mountain* | 1867 | hear the rough original
+L Sibelius, *Tapiola* | 1926 | a forest from one theme
+L Schoenberg, *Pelleas und Melisande* | 1903 | many themes at once in a huge orchestra
 
 T programme music :: instrumental music linked by its composer to a story, image or idea
 T symphonic poem :: a one-movement orchestral work on a poetic idea, created by Liszt
@@ -618,6 +654,10 @@ L Ravel, *Daphnis et Chloé* | 1912 | daybreak
 L Prokofiev, *Romeo and Juliet* | 1935–36 | the balcony scene
 L Copland, *Appalachian Spring* | 1944 | a wedding on the frontier
 L Stravinsky, *Agon* | 1957 | twelve dancers, twelve tones
+L Delibes, *Coppélia* | 1870 | a doll comes to life
+L Tchaikovsky, *The Nutcracker* | 1892 | the celesta’s famous début in ballet
+L Falla, *The Three-Cornered Hat* | 1919 | Spanish dance with Picasso’s designs
+L Bartók, *The Miraculous Mandarin* | 1919 | banned after one night in Cologne
 
 T pas de deux :: a dance for two, in classical ballet often with a fixed sequence of sections
 T ballet d’action :: ballet that tells a dramatic story through movement alone
@@ -677,6 +717,10 @@ L Bach, Orchestral Suite No. 3 | c. 1730 | the Air
 L Grieg, *Holberg* Suite | 1884 | “from Holberg’s time”
 L Ravel, *Le tombeau de Couperin* | 1917 | forlane and rigaudon
 L Schoenberg, Suite, Op. 25 | 1923 | a row in a powdered wig
+L Froberger, Suite in A minor, with *Plainte* | 17th c. | the dances find their order
+L Rameau, *Nouvelles suites de pièces de clavecin* | c. 1728 | dances beside portraits
+L Holst, *The Planets* | 1916 | a suite of seven characters
+L Bartók, *Dance Suite* | 1923 | invented folk dances joined by a refrain
 
 T style brisé :: broken-chord texture developed by French lutenists and adopted on the harpsichord
 T galanterie :: an optional lighter dance between sarabande and gigue
@@ -739,6 +783,10 @@ L Brahms, *Variations on a Theme by Haydn* | 1873 | a passacaglia as finale
 L Webern, Variations, Op. 27 | 1936 | symmetry at the piano
 L Rzewski, *The People United* | 1975 | thirty-six ways of insisting
 L Coltrane, “Blue Train” | 1957 | variations on twelve bars
+L Byrd, “The Carman’s Whistle” | 16th c. | a street tune dressed ever more richly
+L Mozart, Variations on “Ah, vous dirai-je, maman”, K. 265 | c. 1781 | a nursery tune as a lesson in style
+L Elgar, *Enigma Variations* | 1899 | portraits of friends
+L Britten, *Variations on a Theme of Frank Bridge* | 1937 | parodies and a serious funeral march
 
 T ground bass :: a short bass phrase repeated throughout a piece while the upper parts change
 T passacaglia :: continuous variations over a repeated bass or harmonic pattern, usually in triple metre
@@ -798,6 +846,10 @@ L Schumann, *Kinderszenen* | 1838 | a poet speaks at the end
 L Chopin, Preludes, Op. 28 | 1839 | all keys
 L Brahms, Intermezzo in A, Op. 118 No. 2 | 1893 | tenderness with inner canons
 L Schoenberg, Six Little Pieces, Op. 19 | 1911 | the sixth: bells in nine bars
+L Beethoven, Bagatelles, Op. 126 | 1824 | small pieces meant as a set
+L Chaminade, “Automne”, Op. 35 No. 2 | 1886 | a concert étude with a calm frame
+L Scriabin, Preludes, Op. 11 | 1896 | twenty-four keys after Chopin
+L Kurtág, *Játékok* | from 1973 | games, gestures and tiny messages
 
 T character piece :: a short Romantic piece, usually for piano, expressing one mood or idea
 T Romantic fragment :: a deliberately incomplete form that suggests more than it states
@@ -861,6 +913,10 @@ L Mendelssohn, Octet | 1825 | two quartets as one
 L Brahms, Piano Quintet | 1864 | born as a string quintet, then a duo for two pianos
 L Nielsen, Wind Quintet | 1922 | five characters
 L Messiaen, *Quatuor pour la fin du temps* | 1941 | the clarinet alone in the abyss
+L Schubert, “Trout” Quintet | 1819 | sunlight, with a double bass
+L Fauré, Piano Quartet No. 1 | 1879 | elegance with a grieving slow movement
+L Ravel, Piano Trio | 1914 | a Basque rhythm to begin
+L Bartók, *Contrasts* | 1938 | written for Benny Goodman and Szigeti
 
 T Pierrot ensemble :: flute, clarinet, violin, cello and piano, after Schoenberg’s work of 1912
 T piano quintet :: normally a piano with a string quartet

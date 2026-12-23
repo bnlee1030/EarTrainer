@@ -45,6 +45,9 @@ L *Götterdämmerung*: Siegfried’s Funeral March | 1876 | a life retold in lei
 L *Die Meistersinger*: Prelude | 1868 | three themes combined
 L *Parsifal*: Prelude | 1882 | time almost suspended
 L *Siegfried Idyll* | 1870 | a birthday gift for Cosima, played on the stairs
+L *Das Rheingold*: Prelude | 1854 | one E♭ chord for over four minutes
+L *Lohengrin*: Prelude to Act I | 1848 | divided violins descend from great height
+L *Wesendonck Lieder* | 1858 | two of the songs are studies for *Tristan*
 
 T Gesamtkunstwerk :: the total work of art uniting music, poetry and stage
 T leitmotif :: a recurring musical idea linked to a person, object or feeling
@@ -110,6 +113,9 @@ L Symphony in B minor “Unfinished” | 1822 | the cello melody that breaks off
 L String Quintet in C | 1828 | the still Adagio and its violent middle
 L Piano Sonata in B♭, D. 960 | 1828 | the low trill in bar 8
 L “Gretchen am Spinnrade” | 1814 | the wheel stops at the memory of a kiss
+L String Quartet in D minor, “Death and the Maiden” | 1824 | variations on his own song
+L Symphony in C, “Great” | 1826 | huge spans on simple rhythms
+L Fantasie in F minor for four hands, D. 940 | 1828 | the opening theme returns to close the circle
 
 T Schubertiad :: an evening of Schubert’s music among friends
 T Lied :: a German art song for voice and piano
@@ -178,6 +184,9 @@ L Clarinet Quintet | 1891 | autumnal, and ending where it began
 L Intermezzi, Op. 117–119 | 1892–93 | whole worlds in three pages
 L Piano Concerto No. 2 | 1881 | horn and piano at the opening
 L Violin Concerto | 1878 | written for Joachim
+L Symphony No. 1 | 1876 | drums, then a long road to C major
+L Piano Quintet in F minor | 1864 | restless themes in dense counterpoint
+L *Alto Rhapsody* | 1869 | a lonely voice, then a men’s choir brings comfort
 
 T developing variation :: continuous growth of material by altering motives from phrase to phrase
 T hemiola :: three groups of two in the time of two groups of three
@@ -240,6 +249,9 @@ L Nocturne in D♭, Op. 27 No. 2 | 1835 | thirds and sixths like an opera duet
 L Études, Op. 10 and 25 | 1833, 1837 | poetry out of technique
 L Mazurka in C♯ minor, Op. 50 No. 3 | 1842 | counterpoint in a dance
 L Sonata No. 2 in B♭ minor | 1839 | funeral march; a finale in bare octaves
+L Barcarolle in F♯ | 1846 | a boat song on a grand scale
+L Polonaise in A♭, Op. 53 | 1842 | octaves galloping in the left hand
+L Sonata No. 3 in B minor | 1844 | a nocturne inside a sonata
 
 T tempo rubato :: flexible timing of a melody against a steadier accompaniment
 T nocturne :: a lyrical piano piece suggesting night, developed from John Field
@@ -301,6 +313,9 @@ L *Requiem*: “Dies irae” | 1874 | bass drum against full orchestra
 L *Otello*: opening storm | 1887 | no overture, straight into danger
 L *Falstaff*: final fugue | 1893 | “Everything in the world is a jest”
 L *Don Carlos*: “Ella giammai m’amò” | 1867 | a king alone at dawn
+L *Aida*: Nile Scene | 1871 | exotic woodwind and night air
+L *Macbeth*: sleepwalking scene | 1847 | halting music for a broken mind
+L *Nabucco*: “Va, pensiero” | 1842 | a whole chorus in unison
 
 T parola scenica :: Verdi’s term for the word that crystallises a dramatic situation
 T Risorgimento :: the movement for Italian unification in the 19th century
@@ -354,6 +369,9 @@ L *Carnaval* | 1835 | a gallery of masks
 L Piano Concerto in A minor | 1845 | one theme transformed throughout
 L *Kinderszenen*: “Träumerei” | 1838 | four rising phrases, each different
 L Piano Quintet | 1842 | the first great work for this combination
+L Symphony No. 3 “Rhenish” | 1850 | the fourth movement is a cathedral in sound
+L *Liederkreis*, Op. 39 | 1840 | moonlight and unease in Eichendorff’s forest
+L *Kreisleriana* | 1838 | two characters alternate, one wild and one inward
 
 ? Florestan and Eusebius are…
 + imagined personalities representing sides of Schumann
@@ -392,6 +410,9 @@ L *Romeo and Juliet* | 1880 version | the love theme’s delayed climax
 L *Eugene Onegin*: Letter Scene | 1879 | a night of confession
 L *The Sleeping Beauty* | 1890 | his own favourite among the ballets
 L Violin Concerto | 1878 | declared unplayable, now everyone’s
+L Piano Concerto No. 1 | 1875 | the famous opening theme never returns
+L Symphony No. 4 | 1878 | a fanfare of Fate
+L Serenade for Strings | 1880 | a chorale frames a waltz and a Russian finale
 
 ? What was unusual about Tchaikovsky’s relation to Nadezhda von Meck?
 + They agreed never to meet
@@ -436,6 +457,9 @@ L Symphony No. 5: Adagietto | 1902 | strings and harp, a love letter to Alma
 L *Das Lied von der Erde*: “Der Abschied” | 1909 | fading on the word “ewig”
 L *Kindertotenlieder* | 1904 | grief with the fewest notes
 L Symphony No. 9 | 1909 | a last page that dissolves
+L Symphony No. 1 | 1888 | nature wakes over one held note
+L Symphony No. 4: finale | 1900 | a child’s view of heaven
+L *Lieder eines fahrenden Gesellen* | 1885 | songs whose tunes went into the First Symphony
 
 ? How did Mahler find time to compose?
 + He worked in summers between conducting seasons
@@ -476,6 +500,9 @@ L *Les préludes* | 1854 | one motive in many moods
 L *La campanella* | 1851 version | Paganini’s bell on the piano
 L *Nuages gris* | 1881 | the edge of tonality
 L *Années de pèlerinage*: “Les jeux d’eau à la Villa d’Este” | 1877 | fountains that Ravel remembered
+L Hungarian Rhapsody No. 2 | 1847 | slow *lassan*, wild *friska*
+L Piano Concerto No. 1 | 1855 | one span, with a famous triangle
+L *Bagatelle sans tonalité* | 1885 | a waltz that refuses a key
 
 ? Which concert institution did Liszt create?
 + The solo piano recital
@@ -516,6 +543,9 @@ L *Symphonie fantastique* | 1830 | the idée fixe and its fate
 L *Les nuits d’été* | 1841, orchestrated by 1856 | “Le spectre de la rose”
 L *Requiem*: “Tuba mirum” | 1837 | brass from four directions
 L *Les Troyens*: love duet | 1858 | “Nuit d’ivresse”
+L *Harold en Italie* | 1834 | a solo viola wanders through scenes
+L *L’enfance du Christ* | 1854 | the gentle “Shepherds’ Farewell”
+L *Roméo et Juliette*: “Queen Mab” | 1839 | the lightest scherzo of its time
 
 ? The *idée fixe* is…
 + a recurring melody standing for the beloved
@@ -553,6 +583,9 @@ L Overture *The Hebrides* | 1830–32 | one bar becomes the sea
 L Violin Concerto | 1844 | three linked movements
 L *Elijah* | 1846 | drama for a huge choir
 L *A Midsummer Night’s Dream* | 1826, 1842 | fairies, donkey and wedding
+L Symphony No. 4 “Italian” | 1833 | begins in A major, ends in A minor
+L Piano Trio No. 1 in D minor | 1839 | a singing cello opens
+L *Variations sérieuses* | 1841 | strict and passionate in turn
 
 ? In 1829 Mendelssohn conducted a historic revival of…
 + Bach’s *St Matthew Passion*
@@ -592,6 +625,9 @@ L Cello Concerto | 1895 | the quiet memory before the end
 L String Quartet “American” | 1893 | pentatonic tunes and a birdsong
 L *Slavonic Dances* | 1878, 1886 | invented folk music
 L *Rusalka*: Song to the Moon | 1901 | a water spirit’s wish
+L Symphony No. 7 | 1885 | his darkest, tightly built
+L Piano Quintet No. 2 in A | 1887 | a dumka with changing moods
+L Serenade for Strings | 1875 | the opening returns at the end
 
 ? What did Dvořák recommend to American composers?
 + To build on African American melodies
@@ -631,6 +667,9 @@ L *Salome*: final scene | 1905 | beauty and horror in one chord
 L *Der Rosenkavalier*: final trio | 1911 | three sopranos and one farewell
 L *Four Last Songs* | 1948 | “Im Abendrot”
 L *Metamorphosen* | 1945 | the *Eroica* march emerging at the end
+L *Don Juan* | 1888 | a leap upward to begin, a shiver to end
+L *Elektra* | 1909 | the furthest he went into dissonance
+L *Ein Heldenleben* | 1898 | the hero’s critics chatter in the woodwind
 
 ? Strauss’s librettist for *Der Rosenkavalier* was…
 + Hofmannsthal
@@ -671,6 +710,9 @@ L *Boris Godunov*: Coronation and Boris’s monologue | 1874 | bells, guilt and 
 L *Pictures at an Exhibition* | 1874 | the changing Promenade
 L *Songs and Dances of Death* | 1875–77 | Death as a singer of lullabies
 L *Night on the Bare Mountain* | 1867 | compare the original with Rimsky’s version
+L *Khovanshchina*: Prelude “Dawn over the Moscow River” | 1874 | one melody coloured anew each time
+L *The Nursery* | 1872 | a child’s speech turned into song
+L “Song of the Flea” | 1879 | Mephistopheles laughs
 
 ? Musorgsky modelled vocal lines on…
 + the rhythm and contour of Russian speech
@@ -705,6 +747,9 @@ L Symphony No. 7: Adagio | 1883 | Wagner tubas mourning Wagner’s death
 L Symphony No. 8 | 1890 version | the finale combining themes of all movements
 L Symphony No. 4 “Romantic” | 1880 version | a horn call at daybreak
 L *Locus iste* | 1869 | a motet of perfect simplicity
+L Symphony No. 9 | 1896 | left unfinished; a slow movement of farewell
+L *Te Deum* | 1884 | string figures under blazing choir
+L *Christus factus est* | 1884 | a motet with one enormous climax
 
 ? The “Bruckner problem” concerns…
 + the many versions of his symphonies
@@ -740,6 +785,9 @@ L *Tosca*: “Te Deum” | 1900 | lust and liturgy at once
 L *Madama Butterfly*: Humming Chorus | 1904 | waiting
 L *Gianni Schicchi* | 1918 | his only comedy
 L *Turandot*: “Nessun dorma” | 1926 | a brief aria that breaks off into action
+L *Manon Lescaut*: Intermezzo | 1893 | a journey to exile in the orchestra
+L *Il tabarro* | 1918 | river mist and jealousy
+L *Suor Angelica*: “Senza mamma” | 1918 | grief in one long line
 
 ? Which opera did he leave unfinished?
 + *Turandot*
@@ -772,6 +820,9 @@ L *Il barbiere di Siviglia*: “Largo al factotum”; Act I finale | 1816 | spee
 L *Guillaume Tell*: overture | 1829 | four scenes in twelve minutes
 L *La Cenerentola*: final rondo | 1817 | coloratura as forgiveness
 L *Petite messe solennelle* | 1863 | neither little nor very solemn
+L *L’italiana in Algeri*: Act I finale | 1813 | everyone sings nonsense noises, perfectly in time
+L *Semiramide*: overture | 1823 | a quartet of horns sings in the introduction
+L *Stabat Mater* | 1841 | sacred words, operatic heart
 
 ? The Rossini crescendo works by…
 + repeating a phrase while adding instruments
@@ -804,6 +855,9 @@ L Piano Trio in G minor, Op. 17 | 1846 | a songful Andante, a fugal finale
 L Piano Concerto in A minor, Op. 7 | 1835 | a slow movement for piano and solo cello
 L Three Romances for violin and piano, Op. 22 | 1853 | dedicated to Joachim
 L “Liebst du um Schönheit” | 1841 | from a cycle shared with Robert
+L Variations on a Theme of Robert Schumann, Op. 20 | 1853 | a birthday gift to her husband
+L *Soirées musicales*, Op. 6 | 1836 | character pieces by a girl of sixteen
+L Prelude and Fugue in G minor, Op. 16 No. 1 | 1845 | fruit of studying Bach together
 
 ? How did Clara Schumann influence concert life?
 + She helped establish serious recitals played from memory
@@ -838,6 +892,9 @@ L *Das Jahr* | 1841 | “March” with an Easter chorale; “December”
 L Piano Trio in D minor, Op. 11 | 1847 | a storm in the first movement
 L String Quartet in E♭ | 1834 | free forms Felix criticised
 L “Schwanenlied” | published 1846 | the first song of her Op. 1
+L Overture in C | c. 1832 | a slow start, then a burst of energy
+L *Lieder für das Pianoforte*, Op. 2 | pub. 1846 | songs without words by the other Mendelssohn
+L *Faust*: Part II, opening scene | 1843 | women’s voices as spirits
 
 ? *Das Jahr* depicts…
 + the months of the year
@@ -874,6 +931,9 @@ L *Der Freischütz* | 1821 | the overture and the Wolf’s Glen
 L Clarinet Concerto No. 1 in F minor | 1811 | a dramatic start, a hushed horn chorale
 L *Invitation to the Dance* | 1819 | a gentleman asks, a lady accepts
 L *Oberon*: overture | 1826 | the magic horn’s three notes
+L *Konzertstück* in F minor | 1821 | a knight returns from the crusade
+L *Euryanthe*: overture | 1823 | ghostly muted violins in the middle
+L Bassoon Concerto in F | 1811 | dignity and jokes
 
 ? What is special about the Wolf’s Glen scene?
 + Spoken words over orchestral horror effects
@@ -909,6 +969,9 @@ L *La bonne chanson* | 1894 | nine songs on Verlaine
 L Piano Quartet No. 1 in C minor | 1879 | vigour and grace
 L “Après un rêve” | 1877 | a melody in Italian style
 L Nocturne No. 13 | 1921 | a severe, moving farewell
+L *Pavane* | 1887 | a flute over plucked strings
+L *Pelléas et Mélisande* suite | 1898 | the “Sicilienne” and a quiet death
+L Violin Sonata No. 1 in A | 1876 | a youthful rush of melody
 
 ? Fauré’s *Requiem* is unusual in that it…
 + largely avoids the “Dies irae”
@@ -947,6 +1010,9 @@ L *Carmen* | 1875 | Habanera, Flower Song, final duet
 L Symphony in C | 1855 | youthful Haydn and Rossini
 L *L’Arlésienne* suites | 1872, 1879 | early orchestral use of the saxophone
 L *Les pêcheurs de perles*: duet | 1863 | two friends in thirds over a harp
+L *Jeux d’enfants* | 1871 | twelve pictures of children’s games for piano duet
+L *Djamileh* | 1872 | a one-act opera in delicate colours
+L “Adieux de l’hôtesse arabe” | 1866 | a farewell with sinuous turns
 
 ? The first critics of *Carmen* objected mainly to…
 + its immoral heroine and violent realism
@@ -983,6 +1049,9 @@ L Piano Concerto in A minor | 1868 | the opening flourish
 L *Peer Gynt* | 1876 | written for Ibsen’s play
 L *Lyric Pieces* | 1867–1901 | “Wedding Day at Troldhaugen”, “Bell Ringing”
 L *Haugtussa* | 1898 | songs of a mountain girl’s visions
+L *Holberg* Suite | 1884 | Baroque dances with a Norwegian accent
+L Violin Sonata No. 3 in C minor | 1887 | drama and a singing slow movement
+L “Jeg elsker dig” | 1864 | a love song for his future wife
 
 ? *Peer Gynt* was originally…
 + incidental music for a play by Ibsen
@@ -1021,6 +1090,9 @@ L *Scheherazade* | 1888 | the solo violin as storyteller
 L *Capriccio espagnol* | 1887 | cadenzas for whole sections
 L *The Golden Cockerel* suite | 1907 | exotic chromaticism
 L *Sadko*: “Song of India” | 1896 | curling chromatic melody
+L *Russian Easter Festival Overture* | 1888 | Orthodox chant grows into bells
+L *The Snow Maiden* | 1881 | a fairy tale of spring and frost
+L *The Tale of Tsar Saltan*: “Flight of the Bumblebee” | 1900 | a chromatic whirl
 
 ? How did he separate human and magical worlds in his operas?
 + Diatonic music for humans, octatonic and chromatic for magic
@@ -1059,6 +1131,9 @@ L *Má vlast*: “Vltava” | 1874 | the river’s course
 L *The Bartered Bride* | 1866, revised 1870 | overture; furiant
 L String Quartet No. 1 “From My Life” | 1876 | the high E
 L Piano Trio in G minor | 1855 | written after his daughter’s death
+L *Dalibor* | 1867 | a rebel opera with a leading theme
+L String Quartet No. 2 in D minor | 1883 | abrupt fragments by a deaf and ill composer
+L *Czech Dances* | 1879 | national dances raised to concert pieces
 
 ? What does the high E in the First Quartet’s finale represent?
 + The ringing he heard as deafness began
@@ -1092,6 +1167,9 @@ L Piano Concerto No. 2 | 1868 | “from Bach to Offenbach”
 L *Danse macabre* | 1874 | a violin tuned to a tritone
 L *The Carnival of the Animals* | 1886 | “Aquarium”, “Fossils”
 L *Samson et Dalila*: “Mon cœur s’ouvre à ta voix” | 1877 | a seduction in descending scales
+L Cello Concerto No. 1 | 1872 | one movement with a minuet inside
+L *Introduction and Rondo capriccioso* | 1863 | Spanish spirit for violin
+L Clarinet Sonata | 1921 | clarity in his last year
 
 ? Why did he hold back *The Carnival of the Animals*?
 + He feared it would harm his serious reputation
@@ -1126,6 +1204,9 @@ L “Gaelic” Symphony | 1896 | an oboe tune in the second movement
 L Piano Quintet in F♯ minor | 1907 | homage to Brahms
 L *Hermit Thrush* pieces | 1921 | birdsong transcribed in the woods
 L “Ah, Love, but a Day!” | 1900 | a song popular in its day
+L Piano Concerto in C♯ minor | 1899 | her own songs hidden in the themes
+L Mass in E♭ | 1890 | a large sacred work completed in her early twenties
+L Violin Sonata in A minor | 1896 | broad lines and a quick scherzo
 
 ? The “Gaelic” Symphony was a response to…
 + Dvořák’s ideas about American music
@@ -1159,6 +1240,9 @@ L Mass in D | 1893 | a Gloria placed at the end
 L “The March of the Women” | 1910 | the suffrage anthem
 L Serenade in D | 1890 | her orchestral début
 L String Quartet in E minor | 1902–12 | long in the making
+L Concerto for Violin, Horn and Orchestra | 1927 | an unusual pair of soloists
+L *The Boatswain’s Mate* | 1914 | a comic opera with a quoted suffrage song
+L Cello Sonata in A minor | 1887 | Brahms’s influence, warmly absorbed
 
 ? “The March of the Women” was the anthem of…
 + the suffragettes
@@ -1192,6 +1276,9 @@ L *Ballade in A minor* | 1898 | driving orchestral energy
 L Clarinet Quintet in F♯ minor | 1895 | a student’s answer to a challenge after Brahms
 L *24 Negro Melodies*, Op. 59 | 1905 | “Deep River” for piano
 L Violin Concerto | 1912 | written for Maud Powell
+L *Four Characteristic Waltzes* | 1899 | light music with rich inner parts
+L *Symphonic Variations on an African Air* | 1906 | a spiritual expanded for orchestra
+L *Othello* Suite | 1909 | theatre music, with a willow song for Desdemona
 
 ? Why did he not profit from *Hiawatha’s Wedding Feast*?
 + He had sold the rights for a small fee

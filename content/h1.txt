@@ -123,6 +123,8 @@ L *Epitaph of Seikilos* | 1st–2nd c. CE | the rising fifth on the first word, 
 L Mesomedes, *Hymn to the Muse* | 2nd c. CE | a composer known by name, at the court of Hadrian
 L *Hurrian Hymn No. 6* (compare two reconstructions) | c. 1400 BCE | how far the transcriptions differ from each other
 L Euripides, *Orestes* fragment (reconstruction) | 5th c. BCE | short agitated rhythms suited to the text
+L Mesomedes, *Hymn to the Sun* | 2nd c. | long notes for the rising chariot
+L Delphic Hymn to Apollo (attributed to Athenaeus) | 128 BCE | listen for the five-beat metre
 
 ? Why do modern recordings of the Hurrian hymn sound so different from each other?
 + Its interval notation can be interpreted in several ways
@@ -207,6 +209,8 @@ L *Epitaph of Seikilos* | c. 1st c. CE | a complete ancient Greek song
 L Gregorian chant: *Viderunt omnes* (Gradual for Christmas) | chant tradition | melismatic solo–choir alternation
 L Sequence *Victimae paschali laudes* | 11th c. | paired verses
 L Hildegard, *Ordo virtutum*; *O virtus Sapientiae* | 12th c. | wide range, ecstatic melismas
+L *Dies irae* | 13th c. | the sequence of the Requiem Mass
+L Hymn *Veni creator spiritus* | 9th c. | one tune for each verse
 
 ? Which part of the Mass keeps the same text every day?
 - The Proper
@@ -307,6 +311,9 @@ L Alleluia *Pascha nostrum* | chant tradition | the jubilus, then the soloist's 
 L Wipo of Burgundy (attributed), *Victimae paschali laudes* | 11th c. | paired phrases, dialogue with Mary Magdalene
 L Hildegard, *Ordo virtutum*, closing scene | c. 1151 | wide leaps; the Devil speaks and never sings
 L *Play of Daniel* (Beauvais) | 12th–13th c. | processional songs called conductus
+L *Salve Regina* (solemn tone) | 11th c. | the best-known Marian antiphon
+L Kyrie from the *Missa de angelis* | late, 15th–16th c. | already close to F major
+L *Planctus Mariae* or *Quem quaeritis* dialogue | 10th c. on | the seed of church drama
 
 ? What political aim lay behind the spread of Roman chant north of the Alps?
 + The Carolingian kings wanted a uniform rite to unite their lands
@@ -409,6 +416,8 @@ T plagal mode :: a mode whose range extends about a fourth below its final
 L *Ut queant laxis* | chant tradition | each line begins a step higher
 L Kyrie *Cunctipotens genitor* | 10th c. | Dorian: hear the final D and tenor A
 L Introit *Resurrexi* | chant tradition | plagal Phrygian: a quiet Easter in a narrow range
+L Alleluia *Justus ut palma* | medieval | a melisma on a single vowel
+L Hymn *Pange lingua* | medieval | Phrygian: hear the half step above the final
 
 ? What could a singer NOT learn from early unheighted neumes?
 + The exact intervals
@@ -484,6 +493,8 @@ L Aquitanian organum, *Jubilemus, exultemus* | 12th c. | florid upper voice
 L Pérotin, *Viderunt omnes* (organum quadruplum) | 1198 | four voices in rhythmic modes over long tenor notes
 L Motet *Amours mi font / En mai / Flos filius eius* | 13th c. | three texts at once
 L Adam de la Halle, *Jeu de Robin et de Marion* | c. 1280s | trouvère pastoral play with songs
+L Raimbaut de Vaqueiras, *Kalenda maya* | c. 1200 | words fitted to a dance tune
+L *Sumer is icumen in* | c. 1260 | a round over a two-voice bass
 
 ? Which treatise describes parallel organum?
 + *Musica enchiriadis*
@@ -574,6 +585,9 @@ L Adam de la Halle, *Robins m'aime* | c. 1285 | rondeau-like refrain, tuneful an
 L Walther von der Vogelweide, *Palästinalied* | c. 1228 | bar form, Dorian
 L Alfonso X, *Cantigas de Santa Maria* No. 100, *Santa Maria, strela do dia* | c. 1280 | refrain and verses
 L *La quinte estampie real* | 13th c. | open and closed endings
+L Raimbaut de Vaqueiras, *Kalenda maya* | c. 1200 | a troubadour text on a fiddle tune
+L Thibaut de Champagne, *Ausi conme unicorne sui* | 13th c. | the unicorn as a lover
+L Martin Codax, *Ondas do mar de Vigo* | 13th c. | a woman speaks to the sea
 
 ? What is unusual about *A chantar m'er*?
 + It is the only trobairitz song whose melody survives
@@ -671,6 +685,9 @@ L Léonin, *Viderunt omnes* | c. 1170 | contrast of held-tenor and discant secti
 L Pérotin, *Viderunt omnes* | 1198 | voice exchange over an immense pedal
 L Pérotin, *Sederunt principes* | c. 1199 | how the tenor changes reset the harmony
 L *Ave virgo virginum* (conductus) | 13th c. | all three voices declaim together
+L Pérotin, *Alleluia Nativitas* | c. 1200 | three voices in dance-like modes
+L Pérotin, *Beata viscera* | c. 1200 | a single conductus line with a refrain
+L *Dic, Christi veritas* | early 13th c. | a conductus with long flourishes
 
 ? In early parallel organum at the fourth, why does the added voice sometimes stay still?
 + To avoid a tritone with the chant
@@ -770,6 +787,8 @@ L Adam de la Halle, *De ma dame vient / Dieus, comment porroie / Omnes* | late 1
 L Petrus de Cruce, *Aucun ont trouvé / Lonc tans / Annuntiantes* | c. 1290 | the triplum's speech-like patter
 L *Sumer is icumen in* | mid-13th c. | four-part canon over a two-voice pes
 L *In seculum longum* (hocket) | 13th c. | notes tossed between voices
+L *On parole de batre / A Paris / Frese nouvele* | 13th c. | a street seller’s cry as tenor
+L Anonymous, *Alle psallite cum luya* | 13th c. | the word Alleluia pulled apart
 
 ? How did the earliest motets come into being?
 + By adding words to the upper voice of discant clausulae
@@ -840,6 +859,8 @@ L Machaut, *Messe de Nostre Dame* | c. 1360s | four voices, isorhythm in several
 L Machaut, *Douce dame jolie* (virelai) | mid-14th c. | monophonic courtly song
 L Landini, *Non avrà ma’ pietà* | later 14th c. | ballata with Landini cadences
 L Cordier, *Belle, bonne, sage* | c. 1400 | ars subtilior; heart-shaped notation
+L Vitry, *Vos quid admiramini / Gratissima* | 14th c. | praise in interlocking patterns
+L *Stella splendens* (Llibre Vermell) | late 14th c. | pilgrims singing and dancing
 
 ? In isorhythm, the repeating rhythm is the…
 - color
@@ -934,6 +955,9 @@ L Machaut, *Messe de Nostre Dame*, Gloria | c. 1360s | block chords; sudden stil
 L Machaut, *Ma fin est mon commencement* | mid-14th c. | a palindrome you can check with the score
 L Machaut, *De toutes flours* | mid-14th c. | the open ending on the second degree
 L Machaut, *Douce dame jolie* | mid-14th c. | a one-voice dance song
+L Machaut, *Puis qu’en oubli sui de vous* | 14th c. | a rondeau in a very low range
+L Machaut, *Je vivroie liement* | 14th c. | a sprightly solo virelai
+L Vitry, *Tuba sacre fidei* | 14th c. | hocket and strong isorhythm
 
 ? In isorhythm, what happens if color and talea have different lengths?
 + The melody returns in a different rhythm
@@ -1023,6 +1047,9 @@ L Landini, *Non avrà ma' pietà* | later 14th c. | three voices, under-third ca
 L Solage, *Fumeux fume par fumée* | c. 1390 | very low range, chromatic sequence
 L Baude Cordier, *Belle, bonne, sage* | c. 1400 | shifts of proportion marked by red notes
 L Ciconia, *Una panthera* | c. 1399 | canon-like exchange, a civic compliment to Lucca
+L Landini, *Ecco la primavera* | 14th c. | a short welcome to spring
+L Jacob Senleches, *La harpe de mellodie* | late 14th c. | notated in the shape of a harp
+L Lorenzo da Firenze, *A poste messe* | 14th c. | a hunt with real canon
 
 ? A caccia typically has…
 + two upper voices in canon above a free tenor
@@ -1085,6 +1112,8 @@ L Binchois, *De plus en plus* | c. 1420s | rondeau, Burgundian chanson
 L Du Fay, *Nuper rosarum flores* | 1436 | isorhythmic motet, two tenors in canon at the fifth
 L Du Fay, *Missa Se la face ay pale* | c. 1450s | cantus firmus cyclic Mass
 L Ockeghem, *Missa prolationum* | later 15th c. | mensuration canons
+L Busnoys, *In hydraulis* | c. 1467 | praise of Ockeghem over a rising and falling tenor
+L Power, *Salve Regina* | early 15th c. | the sweet English thirds
 
 ? The *contenance angloise* refers to…
 - English rhythmic complexity
@@ -1185,6 +1214,9 @@ L Du Fay, *Conditor alme siderum* | c. 1430 | chant and fauxbourdon verses alter
 L Du Fay, *Nuper rosarum flores* | 1436 | duets answered by the full choir with tenors
 L Du Fay, *Se la face ay pale* (chanson), then the Mass's Gloria | 1430s; c. 1450s | hunt for the tune in the tenor
 L Ockeghem, *Missa prolationum*, Kyrie | later 15th c. | one line sung at two speeds
+L Dunstable, *Veni sancte spiritus* | early 15th c. | isorhythm made to sound smooth
+L Ockeghem, *Ma bouche rit* | 15th c. | “my mouth laughs and my thoughts weep”
+L Busnoys, *Je ne puis vivre* | 15th c. | the poem hides a lady’s name
 
 ? In fauxbourdon, the unwritten voice sings…
 + a fourth below the top voice
@@ -1285,6 +1317,9 @@ L Josquin, *Mille regretz* (attribution debated) | c. 1520 | grief in four plain
 L Josquin, *El grillo* (attribution debated) | c. 1500 | a cricket in rapid chatter
 L Isaac, *Innsbruck, ich muss dich lassen* | c. 1500 | melody on top, chordal harmony
 L Obrecht, *Missa Sub tuum praesidium* | c. 1500 | the number of voices grows movement by movement
+L Isaac, *Quis dabit capiti meo aquam* | 1492 | lament for Lorenzo de’ Medici
+L Brumel, *Missa Et ecce terrae motus* | c. 1500 | an “earthquake” in twelve voices
+L Mouton, *Nesciens mater* | early 16th c. | a quadruple canon that sounds effortless
 
 ? In imitation as practised by Josquin…
 + all voices share the thematic material as equals
@@ -1351,6 +1386,8 @@ L Palestrina, *Pope Marcellus Mass* | published 1567 | clear declamation, smooth
 L Tallis, *Spem in alium* | c. 1570 | 40 independent voices in eight choirs
 L Victoria, *O magnum mysterium* | 1572 | expressive restraint
 L Byrd, *Ave verum corpus* | 1605 | English Catholic devotion
+L Taverner, *Western Wind* Mass | early 16th c. | thirty-six passes through one tune
+L Gombert, *Musae Jovis* | pub. 1545 | mourning for Josquin
 
 ? The first book of polyphony printed from movable type was published by…
 + Petrucci
@@ -1452,6 +1489,9 @@ L Goudimel, *Psalm 42* or *Psalm 100* | 1560s | psalm tune in chords
 L Tallis, *If ye love me* | c. 1549 | one note per syllable; AB B form
 L Tallis, *Spem in alium* | c. 1570 | forty voices entering in turn, then all at once
 L Byrd, *Sing joyfully* | c. 1600 | a full anthem for six voices
+L Taverner, *Dum transisset Sabbatum* | early 16th c. | the rich style that reform cut down
+L Praetorius, *Es ist ein Ros entsprungen* | 1609 | a chorale in calm harmony
+L Gibbons, *O clap your hands* | 1622 | an eight-voice anthem
 
 ? How did Luther's view of music differ from Calvin's?
 + Luther welcomed polyphony and new hymn texts; Calvin allowed only unison biblical song in church
@@ -1553,6 +1593,9 @@ L Victoria, *O magnum mysterium* | 1572 | the falling fifth; triple-time allelui
 L Victoria, *Officium defunctorum* | 1605 | chant embedded in six voices
 L Byrd, *Mass for Four Voices*, Agnus Dei | c. 1592 | a duet, a trio, then four voices in suspensions
 L Byrd, *Ave verum corpus* | 1605 | a clash between F♯ and F♮ in the opening phrase
+L Morales, *Parce mihi, Domine* | 16th c. | almost nothing but slow chords
+L Guerrero, *Ave virgo sanctissima* | pub. 1566 | two top voices in close canon
+L Tallis, *Lamentations of Jeremiah* | c. 1565 | private grief in low voices
 
 ? Which feature is typical of Palestrina's style?
 + Leaps are balanced by motion in the opposite direction
@@ -1621,6 +1664,8 @@ L Weelkes, *As Vesta Was from Latmos Hill Descending* | 1601 | English word-pain
 L Dowland, *Flow, my tears* | 1600 | lute song
 L Janequin, *La guerre* | c. 1528 | onomatopoeic chanson
 L G. Gabrieli, *Sonata pian’ e forte* | 1597 | polychoral brass, marked dynamics
+L Marenzio, *Solo e pensoso* | pub. 1599 | a slow chromatic climb over a whole tenth
+L Gibbons, *The Silver Swan* | pub. 1612 | a farewell in a few lines
 
 ? Word-painting means…
 - painting the score
@@ -1723,6 +1768,9 @@ L Marenzio, *Solo e pensoso* | 1599 | the soprano's slow chromatic climb
 L Gesualdo, *Moro, lasso* | 1611 | slow chromatic chords against quick diatonic runs
 L Weelkes, *As Vesta was from Latmos hill descending* | 1601 | find ten word-paintings
 L Dowland, *Flow, my tears* | 1600 | the descending "tear" motive
+L Wert, *Giunto alla tomba* | pub. 1581 | Tasso set close to speech
+L Monteverdi, *Ecco mormorar l’onde* | pub. 1590 | a dawn painted voice by voice
+L Wilbye, *Draw on, sweet night* | pub. 1609 | major and minor trade places
 
 ? What does it mean that a madrigal is through-composed?
 + Each line of text receives new music
@@ -1834,6 +1882,9 @@ L Byrd, *The Carman's Whistle* | c. 1590 | keyboard variation, growing figuratio
 L Merulo, *Toccata* (any) | 1598 | free and imitative sections alternate
 L Giovanni Gabrieli, *Sonata pian' e forte* | 1597 | two choirs; loud when together
 L Giovanni Gabrieli, *In ecclesiis* | 1615 (publ.) | refrain form with soloists, choir and brass
+L Attaingnant (publisher), dance collections | 1530s | pavane and galliard pairs
+L Cabezón, *Diferencias sobre el canto del Caballero* | pub. 1578 | a song in ever new counterpoint
+L Gibbons, *Lord Salisbury’s Pavan* | c. 1612 | grave keyboard writing
 
 ? What two features make the *Sonata pian' e forte* a landmark?
 + Specified instruments and printed dynamics

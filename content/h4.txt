@@ -40,6 +40,8 @@ L Webern, *Symphony* Op. 21 | 1928 | canons, pointillism
 L Stravinsky, *The Rite of Spring*: “Augurs of Spring”, “Sacrificial Dance” | 1913 | irregular accents, ostinato, polychords
 L Bartók, *Music for Strings, Percussion and Celesta* | 1936 | fugal opening, “night music”
 L Ives, *The Unanswered Question* | 1906 | layers in different tempos and keys
+L Scriabin, *Prometheus: The Poem of Fire* | 1910 | one mystic chord, with coloured light
+L Falla, *Nights in the Gardens of Spain* | 1915 | piano and orchestra after dark
 
 ? Which scale has no half steps?
 - pentatonic
@@ -149,6 +151,9 @@ L Debussy, *Pelléas et Mélisande*, Act IV, scene 4 | 1902 | silence at the dec
 L Ravel, *Daphnis et Chloé*, Suite No. 2, "Lever du jour" | 1912 | orchestral sunrise
 L Ravel, *Le tombeau de Couperin* | 1917 | Baroque dances, modern harmony
 L Lili Boulanger, *Vieille prière bouddhique* | 1917 | modal choral writing
+L Debussy, *Images* for orchestra: “Ibéria” | 1908 | Spain by a composer who had barely set foot in it
+L Debussy, Études | 1915 | dedicated to Chopin’s memory
+L Ravel, *Miroirs*: “Une barque sur l’océan” | 1905 | waves in the pedal
 
 ? What is the interval outlined by the faun's flute theme?
 + A tritone
@@ -252,6 +257,9 @@ L Schoenberg, *Five Pieces for Orchestra*, Op. 16 No. 3 | 1909 | a chord changin
 L Schoenberg, *Pierrot lunaire*, "Mondestrunken", "Nacht", "O alter Duft" | 1912 | Sprechstimme; near-tonal nostalgia at the end
 L Schoenberg, *Suite for Piano*, Op. 25, Gavotte and Musette | 1923 | Baroque dance, twelve-tone notes
 L Schoenberg, *A Survivor from Warsaw* | 1947 | the unison entry of the *Shema*
+L Schoenberg, Chamber Symphony No. 1 | 1906 | fourths leap from the horn
+L Schoenberg, *Das Buch der hängenden Gärten* | 1909 | the step beyond the key
+L Schoenberg, Piano Concerto | 1942 | a row that waltzes
 
 ? What does "emancipation of the dissonance" claim?
 + Dissonances need no resolution to be understood
@@ -349,6 +357,9 @@ L Berg, *Lyric Suite*, third movement | 1926 | whispering "Allegro misterioso", 
 L Webern, *Six Bagatelles*, Op. 9 | 1913 | count the colours in thirty seconds
 L Webern, *Symphony*, Op. 21 | 1928 | canon scattered among instruments
 L Bach–Webern, *Ricercar a 6* | 1935 | a theme divided between timbres
+L Berg, *Seven Early Songs* | 1908, orch. 1928 | between Brahms and Debussy
+L Webern, *Das Augenlicht* | 1935 | canons for choir and chamber orchestra
+L Webern, Variations for piano, Op. 27 | 1936 | mirror hands
 
 ? What governs the murder scene in *Wozzeck*?
 + A single pitch, B
@@ -460,6 +471,9 @@ L Stravinsky, *L'histoire du soldat* | 1918 | violin, percussion and ragtime
 L Stravinsky, *Pulcinella Suite* | 1920 | which notes are not 18th-century?
 L Stravinsky, *Symphony of Psalms*, third movement | 1930 | slow ostinato against changing choir
 L Stravinsky, *Agon* | 1957 | canons, castanets and rows
+L Stravinsky, *Les noces* | 1923 | four pianos and a peasant wedding
+L Stravinsky, Symphony in Three Movements | 1945 | reactions to newsreels
+L Stravinsky, *Requiem Canticles* | 1966 | a pocket Requiem
 
 ? What makes the "Augurs" chord passage so disorienting?
 + Irregular accents over even repeated eighths
@@ -569,6 +583,9 @@ L Bartók, *String Quartet No. 4*, movements 3 and 4 | 1928 | night music; all p
 L Bartók, *Bluebeard's Castle*, Fifth Door | 1911 | an organ-backed C major
 L Bartók, *Concerto for Orchestra*, second and fourth movements | 1943 | instruments in pairs; an interrupted serenade
 L Kodály, *Sonata for Solo Cello*, first movement | 1915 | one player as an entire village band
+L Bartók, *Out of Doors*: “The Night’s Music” | 1926 | frogs, birds and a distant pipe
+L Bartók, Piano Concerto No. 3: slow movement | 1945 | a chorale answered by birds
+L Kodály, *Dances of Galánta* | 1933 | village fiddlers in full orchestra
 
 ? What did Bartók discover about "gypsy" café music?
 + It was not the same as old Hungarian peasant song
@@ -673,6 +690,9 @@ L Ives, *Concord Sonata*, "The Alcotts" | c. 1915 | Beethoven at the family pian
 L Cowell, *The Banshee* | 1925 | fingernails along bass strings
 L Varèse, *Ionisation* | 1931 | layers of percussion; piano only at the end
 L Crawford Seeger, *String Quartet 1931*, third movement | 1931 | a melody made of dynamics
+L Ives, *Central Park in the Dark* | 1906 | still strings and passing ragtime
+L Ruggles, *Sun-Treader* | 1931 | giant dissonant strides
+L Varèse, *Amériques* | 1921 | sirens and a vast orchestra
 
 ? What happens to the strings in *The Unanswered Question*?
 + They continue unaffected by the other parts
@@ -738,6 +758,8 @@ L Copland, *Appalachian Spring* (Simple Gifts variations) | 1944 | open fifths, 
 L Crawford Seeger, *String Quartet 1931*, mvt 3 | 1931 | “dissonant counterpoint”, dynamic waves
 L Britten, *Peter Grimes*: Four Sea Interludes | 1945 | evocative orchestration
 L Messiaen, *Quartet for the End of Time*: “Louange à l’éternité de Jésus” | 1941 | extremely slow, ecstatic
+L Orff, *Carmina Burana* | 1936 | medieval verse in driving rhythm
+L Barber, *Adagio for Strings* | 1936 | one line climbing to silence
 
 ? Neoclassicism generally means…
 + a return to clarity and older forms after Romantic excess
@@ -835,6 +857,9 @@ L Weill, *The Threepenny Opera*, "Ballad of Mack the Knife" | 1928 | sweet tune,
 L Hindemith, *Mathis der Maler Symphony*, "Engelkonzert" | 1934 | a medieval song in a modern tonality
 L Ullmann, *Der Kaiser von Atlantis*, final chorale | 1943 | "Ein feste Burg" transformed
 L Tailleferre, *Piano Trio* or *Violin Sonata No. 1* | 1917–21 | clarity and wit
+L Poulenc, *Les biches* | 1923 | a smiling house party
+L Krenek, *Jonny spielt auf* | 1927 | jazz on the opera stage
+L Honegger, *Pacific 231* | 1923 | a locomotive gathers speed
 
 ? Epic theatre aims to…
 + make the audience reflect critically
@@ -930,6 +955,9 @@ L Prokofiev, *Symphony No. 1*, "Classical" | 1917 | Haydn with wrong turnings
 L Prokofiev, *Romeo and Juliet*, "Dance of the Knights" | 1935 | heavy dotted arpeggios
 L Weinberg, *Symphony No. 3* or *The Passenger* (excerpt) | 1950; 1968 | folk song and memory
 L Ustvolskaya, *Piano Sonata No. 6* | 1988 | clusters at extreme volume
+L Shostakovich, Symphony No. 13 “Babi Yar” | 1962 | a poem against antisemitism and silence
+L Schnittke, Concerto Grosso No. 1 | 1977 | Baroque ghosts and a tango
+L Prokofiev, *War and Peace* | 1943 | Tolstoy on stage
 
 ? What triggered the 1936 attack on Shostakovich?
 + Stalin's visit to *Lady Macbeth of the Mtsensk District*
@@ -1038,6 +1066,9 @@ L Copland, *Appalachian Spring* | 1944 | the opening chord; variations on *Simpl
 L Villa-Lobos, *Bachianas brasileiras No. 5*, Aria | 1938 | wordless voice with eight cellos
 L Revueltas, *Sensemayá* | 1938 | tuba ostinato in seven
 L Ginastera, *Estancia*, "Malambo" | 1941 | 6/8 against 3/4
+L Chávez, *Sinfonía india* | 1936 | Indigenous melodies and instruments
+L Barber, Piano Concerto | 1962 | a 5/8 finale like a machine
+L Dett, *In the Bottoms*: “Juba” | 1913 | a piano suite of Black Southern life
 
 ? What replaces the scherzo in Florence Price's First Symphony?
 + A Juba dance
@@ -1117,6 +1148,9 @@ L Reich, *Music for 18 Musicians* | 1976 | pulsing harmonic cycle
 L Pärt, *Spiegel im Spiegel* | 1978 | tintinnabuli
 L Saariaho, *L’amour de loin* | 2000 | luminous spectral harmony
 L Shaw, *Partita for 8 Voices* | c. 2009–11 | extended vocal techniques
+L Kurtág, *Kafka Fragments* | 1987 | voice and violin, seconds at a time
+L Andriessen, *De Staat* | 1976 | Plato in loud, hard rhythm
+L Dutilleux, *Métaboles* | 1964 | ideas that change into one another
 
 ? Extending serial control to rhythm, dynamics and attack is called…
 - minimalism
@@ -1221,6 +1255,9 @@ L Stockhausen, *Gesang der Jünglinge* | 1956 | words that come in and out of un
 L Schaeffer, *Étude aux chemins de fer* | 1948 | trains as rhythm
 L Babbitt, *Philomel* | 1964 | voice answered by itself
 L Nono, *Il canto sospeso* | 1956 | words spread across the choir
+L Dallapiccola, *Il prigioniero* | 1948 | a twelve-note opera about false hope
+L Barraqué, Piano Sonata | 1952 | serialism on an epic scale
+L Varèse, *Poème électronique* | 1958 | sound for a pavilion of loudspeakers
 
 ? Why was Messiaen's 1949 piano study so influential?
 + It fixed duration, loudness and attack for each pitch
@@ -1327,6 +1364,9 @@ L Cage, *4′33″* | 1952 | the room
 L Feldman, *Rothko Chapel* | 1971 | soft choir, viola, a sudden simple tune
 L Lutosławski, *Jeux vénitiens* | 1961 | freely repeating wind groups
 L Oliveros, *Bye Bye Butterfly* | 1965 | electronics transforming a Puccini record
+L Brown, *December 1952* | 1952 | a score that looks like a painting
+L Feldman, *Triadic Memories* | 1981 | quiet patterns that change by a hair
+L Wolff, *Burdocks* | 1971 | rules for a changing group
 
 ? What is the difference between chance and indeterminacy in Cage's usage?
 + Chance is used in composing; indeterminacy leaves choices to performance
@@ -1425,6 +1465,9 @@ L Ligeti, *Études*, "Désordre" | 1985 | white keys against black keys, driftin
 L Berio, *Sinfonia*, third movement | 1969 | hold on to the Mahler
 L Crumb, *Black Angels* | 1970 | electric insects; a ghostly sarabande
 L Saariaho, *Lichtbogen* or *L'amour de loin* (excerpt) | 1986; 2000 | from pure tone to noise
+L Scelsi, *Quattro pezzi su una nota sola* | 1959 | one note, seen from inside
+L Lachenmann, *Pression* | 1969 | a cello without ordinary notes
+L Penderecki, *St Luke Passion* | 1966 | clusters and one shining major chord
 
 ? What did Xenakis criticise in serial music?
 + Its complexity is heard only as a mass, so mass should be composed directly
@@ -1531,6 +1574,9 @@ L Adams, *Nixon in China*, "News" aria | 1987 | stuttering excitement
 L Eastman, *Gay Guerrilla* | 1979 | a Lutheran chorale emerges
 L Pärt, *Cantus in Memory of Benjamin Britten* | 1977 | one scale in five speeds
 L Monk, *Dolmen Music* | 1979 | the voice before words
+L Young, *The Well-Tuned Piano* | from 1964 | hours in just intonation
+L Riley, *A Rainbow in Curved Air* | 1969 | overdubbed keyboards
+L Lang, *The Little Match Girl Passion* | 2007 | Bach’s model with four singers
 
 ? What principle does Reich insist on?
 + That the process should be audible
@@ -1638,6 +1684,10 @@ L Tania León, *Stride* | 2020 | brass calls inspired by Susan B. Anthony and by
 L Anna Thorvaldsdottir, *Metacosmos* | 2017 | dark mass and emerging lyricism
 L Raven Chacon, *Voiceless Mass* | 2021 | organ and space in a cathedral, with no voices
 L Terence Blanchard, *Fire Shut Up in My Bones*, "Peculiar Grace" | 2019 | jazz harmony in operatic form
+L Haas, *in vain* | 2000 | parts of it are played in complete darkness
+L Neuwirth, *Lost Highway* | 2003 | an opera after David Lynch
+L Adès, *Asyla* | 1997 | a symphonic dance club
+L Abrahamsen, *let me tell you* | 2013 | Ophelia sings in snow
 
 ? Spectral composers derive harmony from…
 + the overtones of analysed sounds

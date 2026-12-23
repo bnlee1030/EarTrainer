@@ -26,6 +26,9 @@ L *Vingt regards sur l’Enfant-Jésus* | 1944 | two hours of piano
 L *Catalogue d’oiseaux* | 1958 | birds in their landscapes
 L *Des canyons aux étoiles…* | 1974 | from the desert of Utah to heaven
 L *Saint François d’Assise* | 1983 | his only opera
+L *Oiseaux exotiques* | 1956 | birds of several continents in one aviary
+L *Trois petites liturgies* | 1944 | women’s voices with an ondes Martenot
+L *Couleurs de la cité céleste* | 1963 | chords heard as colours
 
 T modes of limited transposition :: symmetrical scales with fewer than twelve distinct transpositions
 T non-retrogradable rhythm :: a rhythm that is the same forwards and backwards
@@ -72,6 +75,9 @@ L *Lux aeterna* | 1966 | sixteen voices in slow canon
 L Études, Book I | 1985 | “Désordre”, “Automne à Varsovie”
 L *Musica ricercata* | 1953 | one more note in each piece
 L *Le Grand Macabre* | 1978 | an overture for car horns
+L Chamber Concerto | 1970 | clouds and clocks for thirteen players
+L Requiem | 1965 | a dense web used in *2001*
+L Horn Trio | 1982 | a homage to Brahms with bent tuning
 
 ? Micropolyphony results in…
 + a slowly changing texture in which individual lines vanish
@@ -114,6 +120,9 @@ L *4′33″* | 1952 | play it yourself, attentively
 L *Music of Changes* | 1951 | composed with the *I Ching*
 L *In a Landscape* | 1948 | a simple, floating piece
 L *Roaratorio* | 1979 | Joyce, Irish music and a thousand sounds
+L *Imaginary Landscape* No. 1 | 1939 | record players as instruments
+L String Quartet in Four Parts | 1950 | still, vibrato-free chords
+L *Ryoanji* | 1983 | sliding lines around a dry percussion
 
 T prepared piano :: a piano altered with objects between its strings
 T indeterminacy :: leaving aspects of a piece open in performance
@@ -163,6 +172,9 @@ L *Gruppen* | 1957 | brass chords moving round the room
 L *Stimmung* | 1968 | overtone singing
 L *Tierkreis* | 1975 | twelve simple zodiac melodies
 L *Klavierstück IX* | 1961 | one chord repeated 140 times or so
+L *Kontakte* | 1960 | electronic pulses slow down until they become pitches, and the reverse
+L *Mantra* | 1970 | one formula for two pianos and ring modulators
+L *Kreuzspiel* | 1951 | notes cross from the extremes to the middle
 
 ? *Gruppen* requires…
 + three orchestras with separate conductors
@@ -202,6 +214,9 @@ L *Clapping Music* | 1972 | two people and one pattern
 L *Different Trains* | 1988 | speech melody
 L *Piano Phase* | 1967 | patterns emerging from the process
 L *Drumming* | 1971 | one rhythm for an hour
+L *Come Out* | 1966 | a spoken phrase slides out of phase
+L *Tehillim* | 1981 | Hebrew psalms with clapping and drums
+L *Electric Counterpoint* | 1987 | one guitar with many recorded guitars
 
 T phasing :: two identical patterns moving gradually out of step
 T resulting pattern :: a melody heard in the combination of several parts
@@ -242,6 +257,9 @@ L *Répons* | 1981–84 | six soloists around the hall transformed by computer
 L *Notations* for orchestra | 1978 onward | huge growth from tiny piano pieces
 L *Rituel in memoriam Bruno Maderna* | 1975 | gongs and solemn procession
 L *Sur Incises* | 1998 | three pianos, three harps, three percussionists
+L Piano Sonata No. 2 | 1948 | violent counterpoint
+L *Pli selon pli* | 1962 | a portrait of Mallarmé
+L *Dérive 1* | 1984 | six players and a chord made from a name
 
 ? Total serialism means…
 + ordering duration, dynamics and attack as well as pitch
@@ -279,6 +297,9 @@ L *Sequenza III* | 1965 | the voice between speech and song
 L *Folk Songs* | 1964 | eleven songs in new light
 L *Rendering* | 1990 | Schubert restored with visible seams
 L *Thema (Omaggio a Joyce)* | 1958 | a reading dissolved into sound
+L *Sequenza I* for flute | 1958 | the start of a famous series
+L *Coro* | 1976 | forty voices, each beside an instrument
+L *Circles* | 1960 | poems by E. E. Cummings moving between word and sound
 
 ? The third movement of *Sinfonia* is based on…
 + the Scherzo of Mahler’s Second Symphony
@@ -320,6 +341,9 @@ L *Satyagraha* | 1980 | the final aria, a rising scale thirty times
 L *Glassworks* | 1982 | a gentle introduction
 L *Koyaanisqatsi* | 1982 | film without words
 L Violin Concerto No. 1 | 1987 | written with his father in mind
+L *Music in Twelve Parts* | 1974 | hours of slow transformation
+L *Akhnaten* | 1983 | a countertenor pharaoh sings to the sun
+L String Quartet No. 3 “Mishima” | 1985 | film music made into a quartet
 
 ? Additive process works by…
 + lengthening or shortening a pattern by small units
@@ -357,6 +381,9 @@ L *Pléïades* | 1978 | six percussionists
 L *Rebonds* | 1989 | a solo for drums and woodblocks
 L *Nomos Alpha* | 1966 | a cello organised by group theory
 L *Persephassa* | 1969 | percussion surrounding the audience
+L *Pithoprakta* | 1956 | a cloud of plucked and tapped strings
+L *Tetras* | 1983 | a quartet of scrapes and glides
+L *Jonchaies* | 1977 | a huge orchestra in waves
 
 ? Stochastic music is controlled by…
 + probability
@@ -394,6 +421,9 @@ L *Jeux vénitiens* | 1961 | first use of controlled chance
 L String Quartet | 1964 | four people, no common score
 L Cello Concerto | 1970 | one individual against the brass
 L Symphony No. 3 | 1983 | four hammered E’s
+L Piano Concerto | 1988 | a late meeting with Chopin’s spirit
+L *Livre pour orchestre* | 1968 | chapters with resting places between
+L *Musique funèbre* | 1958 | in memory of Bartók
 
 ? In limited aleatoricism…
 + pitches are fixed but the coordination is free
@@ -435,6 +465,9 @@ L *Cantus in memoriam Benjamin Britten* | 1977 | a falling scale at five speeds 
 L *Fratres* | 1977 | a chant-like sequence over a drone
 L *Passio* | 1982 | St John’s words without theatrical emotion
 L *Tabula rasa* | 1977 | two violins and prepared piano
+L *Für Alina* | 1976 | the first piece in his bell-like style
+L *Te Deum* | 1985 | three choirs over a wind-harp drone
+L *Summa* | 1977 | a Creed under strict rules
 
 ? In tintinnabuli style, one voice moves by step while the other…
 + sounds notes of the tonic triad
@@ -470,6 +503,9 @@ L *Harmonielehre* | 1985 | an E-minor hammering dreamt of as a tanker taking off
 L *Nixon in China*: “News has a kind of mystery” | 1987 | a president stammers
 L *Shaker Loops* | 1978 | trembling strings
 L *Doctor Atomic*: “Batter my heart” | 2005 | Donne before the bomb
+L *Phrygian Gates* | 1977 | piano waves that change without warning
+L Violin Concerto | 1993 | an endless melody over a grid
+L *On the Transmigration of Souls* | 2002 | city sounds and names after 11 September
 
 ? How does Adams differ from early minimalism?
 + He uses surprise, climax and rich harmony
@@ -510,6 +546,9 @@ L *From me flows what you call Time* | 1990 | five percussionists in five colour
 L *Toward the Sea* | 1981 | alto flute and guitar
 L *Rain Tree Sketch* | 1982 | drops for piano
 L *Ran* | 1985 | the silent battle with Mahlerian music
+L *A Flock Descends into the Pentagonal Garden* | 1977 | five-note harmony from a dream
+L *Rain Coming* | 1982 | a chamber orchestra as weather
+L *All in Twilight* | 1987 | four guitar pieces after Paul Klee
 
 ? The concept of *ma* refers to…
 + an expressive interval of space or silence
@@ -543,6 +582,9 @@ L *In croce* | 1979 | cello and bayan (or organ) crossing
 L *Seven Words* | 1982 | cello, bayan and strings
 L *St John Passion* | 2000 | for the 250th anniversary of Bach’s death
 L *In tempus praesens* | 2007 | a concerto for Anne-Sophie Mutter
+L Concerto for Bassoon and Low Strings | 1975 | one voice hemmed in by a dark crowd
+L *Sonnengesang* | 1997 | St Francis’s hymn with cello and choir
+L String Quartet No. 4 | 1993 | live players against two recorded quartets
 
 ? What did Shostakovich advise her?
 + To continue on her “incorrect” path
@@ -578,6 +620,9 @@ L *Graal théâtre* | 1994 | a violin concerto for Kremer
 L *Nymphéa* | 1987 | string quartet with electronics
 L *Orion* | 2002 | hunter and constellation
 L *Six Japanese Gardens* | 1994 | percussion and electronics
+L *Lichtbogen* | 1986 | northern lights for chamber group and electronics
+L *Notes on Light* | 2006 | a cello concerto from dark to eclipse
+L *Innocence* | 2018 | an opera in nine languages about a shooting
 
 ? Saariaho used the opposition of pure tone and noise in place of…
 + consonance and dissonance

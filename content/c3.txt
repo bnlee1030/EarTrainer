@@ -41,6 +41,9 @@ L Piano Sonata Op. 57 “Appassionata” | 1805 | pianissimo menace, then erupti
 L Symphony No. 9 | 1824 | the finale rejecting earlier movements before the voice enters
 L Piano Sonata Op. 111 | 1822 | variations dissolving into trills
 L String Quartet in C♯ minor, Op. 131 | 1826 | seven linked movements, beginning with a fugue
+L Piano Trio in B♭, “Archduke” | 1811 | wide, calm themes among equals
+L Symphony No. 6 “Pastoral” | 1808 | storm and shepherds’ thanks
+L *Missa solemnis* | 1823 | a prayer for inner and outer peace
 
 T Heiligenstadt Testament :: Beethoven’s unsent letter of 1802 about his deafness
 T conversation books :: notebooks in which visitors wrote to the deaf Beethoven
@@ -118,6 +121,9 @@ L Symphony No. 41 “Jupiter”: finale | 1788 | fugal combination in the coda
 L *Don Giovanni*: Commendatore scene | 1787 | trombones and rising scales
 L Clarinet Quintet, K. 581 | 1789 | serenity with shadows
 L Requiem: Introitus and Lacrimosa | 1791 | the Lacrimosa draft breaks off after eight bars
+L *Sinfonia concertante*, K. 364: Andante | 1779 | violin and viola console each other
+L Fantasia in C minor, K. 475 | 1785 | sudden changes, like an improvisation
+L Serenade “Gran Partita”, K. 361: Adagio | early 1780s | long notes rising over a rocking pulse
 
 T Köchel catalogue :: the numbered list of Mozart’s works, abbreviated K. or KV
 T subscription concert :: a concert financed by selling seats in advance
@@ -184,6 +190,9 @@ L Symphony No. 104 “London” | 1795 | a folk-like finale over a drone
 L *The Creation* | 1798 | Chaos and Light
 L String Quartet Op. 76 No. 3 “Emperor” | 1797 | variations that leave the tune untouched
 L Trumpet Concerto | 1796 | written for a new keyed trumpet
+L Symphony No. 49 “La passione” | 1768 | a dark slow movement comes first
+L Piano Trio in G, “Gypsy Rondo” | 1795 | a finale in the Hungarian manner
+L *Missa in angustiis* (“Nelson” Mass) | 1798 | trumpets and drums in a time of fear
 
 T Hoboken number :: the catalogue numbering of Haydn’s works, by genre
 T monothematic exposition :: a sonata exposition that uses its first theme again in the second key
@@ -236,6 +245,9 @@ In Act II of *Orfeo* the harp and strings stand for the singer’s lyre while a 
 L *Orfeo ed Euridice* | 1762 | the Furies; “Che farò”; Dance of the Blessed Spirits
 L *Alceste*: “Divinités du Styx” | 1776 version | defiance with trombones
 L *Iphigénie en Tauride* | 1779 | the storm that opens the opera; Orestes claims calm while the violas deny it
+L *Don Juan* | 1761 | a ballet that ends among furies
+L *Armide* | 1777 | Lully’s libretto set anew
+L *Paride ed Elena*: “O del mio dolce ardor” | 1770 | an arching aria known to every singing student
 
 ? Gluck’s reform aimed above all to…
 + make music serve the drama
@@ -270,6 +282,9 @@ L Fantasia in C minor, Wq. 63/6 | 1753 | speech without words or bars
 L Symphony in E minor, Wq. 178 | 1756 | nervous energy and abrupt pauses
 L *Magnificat* | 1749 | his father’s world meets the new style
 L Rondos and fantasias *für Kenner und Liebhaber* | 1779–87 | wit for connoisseurs and amateurs
+L Cello Concerto in A, Wq. 172: Largo | 1753 | sighs in A minor with muted strings
+L Flute Concerto in D minor, Wq. 22 | 1747 | a stormy finale
+L *Heilig* | 1776 | choirs of angels and of nations in distant keys
 
 ? The *empfindsamer Stil* is characterised by…
 + rapid changes of feeling and expressive pauses
@@ -304,6 +319,9 @@ L Violin Concerto in A, Op. 5 No. 2 | 1775 | high positions and a tender Largo
 L *Symphonie concertante* in G, Op. 13 | 1778 | two violins in dialogue
 L Symphony in G, Op. 11 No. 1 | 1779 | crisp opening and singing second theme
 L *L’Amant anonyme* | 1780 | overture and arias
+L String Quartet in C minor, Op. 1 No. 4 | c. 1773 | an early French quartet in the minor
+L Violin Concerto in G, Op. 2 No. 1 | pub. 1773 | high passages that show his skill as a player
+L Symphony in D, Op. 11 No. 2 | pub. 1779 | shares its overture with *L’Amant anonyme*
 
 ? Why was he not made director of the Opéra?
 + Leading singers objected on grounds of race

@@ -52,6 +52,9 @@ L *Brandenburg Concerto* No. 5 | by 1721 | the harpsichord takes over
 L Partita No. 2 for solo violin: Chaconne | 1720 | a whole world from four strings
 L Cantata *Wachet auf*, BWV 140 | 1731 | the chorale beneath an independent melody
 L *The Art of Fugue* | 1740s | one theme, every technique; the last fugue unfinished
+L *Goldberg Variations* | pub. 1741 | a canon at every third variation
+L Suite No. 3 in D: Air | c. 1731 | a long line over a walking bass
+L Concerto for Two Violins in D minor, BWV 1043: slow movement | c. 1730 | two voices passing one breath
 
 T BWV :: the catalogue numbering of J. S. Bach’s works
 T Collegium Musicum :: the student and civic ensemble Bach directed in Leipzig
@@ -120,6 +123,9 @@ L *Zadok the Priest* | 1727 | the long orchestral crescendo before the choir ent
 L *Water Music* | 1717 | dances for a royal barge party
 L Concerti grossi, Op. 6 | 1739 | a dozen different solutions in Corelli’s genre
 L *Jephtha*: “How dark, O Lord” | 1752 | fate, written as his sight was failing
+L *Israel in Egypt*: plague choruses | 1739 | frogs, flies and hail in the orchestra
+L *Music for the Royal Fireworks* | 1749 | a wind band for a crowd outdoors
+L *Acis and Galatea* | 1718 | “O ruddier than the cherry”, for a clumsy giant
 
 ? *Messiah* had its first performance in…
 + Dublin
@@ -170,6 +176,9 @@ L Vespers of 1610 | 1610 | the opening, which reuses the toccata of *Orfeo*
 L *Lamento della Ninfa* | 1638 | free voice over a fixed bass
 L *L’incoronazione di Poppea* | 1643 | “Pur ti miro” (perhaps by a younger colleague)
 L *Zefiro torna* | 1632 | two tenors over a dancing bass
+L *Cruda Amarilli* | pub. 1605 | the dissonances that angered Artusi
+L *Il combattimento di Tancredi e Clorinda* | 1624 | repeated notes for the fury of battle
+L *Beatus vir* | pub. 1641 | a psalm over a dancing bass
 
 T second practice :: Monteverdi’s principle that words govern harmony
 T stile concitato :: rapid repeated notes representing agitation or war
@@ -221,6 +230,9 @@ L *L’estro armonico*, Op. 3 No. 8 | 1711 | two violins in dialogue; Bach arran
 L *Gloria* in D, RV 589 | c. 1715 | octave leaps at the opening
 L Concerto for four violins, Op. 3 No. 10 | 1711 | Bach’s version for four harpsichords
 L *Nisi Dominus*: “Cum dederit” | c. 1713–17 | sleep in a slow siciliano
+L *Stabat Mater*, RV 621 | 1712 | an alto voice and very spare strings
+L Concerto for Two Trumpets in C, RV 537 | early 18th c. | fanfares thrown back and forth
+L *Juditha triumphans* | 1716 | an oratorio in unusual colours, for the girls of the Pietà
 
 ? For whom did Vivaldi write most of his concertos?
 + The young women musicians of the Pietà
@@ -262,6 +274,9 @@ L Funeral music for Queen Mary | 1695 | muffled drums and slow brass
 L *King Arthur*: Frost Scene | 1691 | shivering repeated notes
 L Fantasia upon One Note | c. 1680 | one viol holds middle C throughout
 L “Sound the Trumpet” | 1694 | a duet over a ground for two high voices
+L *Abdelazer*: Rondeau | 1695 | the tune Britten borrowed for his *Guide*
+L *Hail, Bright Cecilia* | 1692 | an ode that shows off each instrument
+L “Music for a While” | 1692 | a rising ground bass
 
 ? “When I am laid in earth” is built over…
 + a chromatic descending ground bass
@@ -296,6 +311,9 @@ L *Les Indes galantes*: “Les sauvages” | 1735–36 | a rondeau inspired by N
 L *Hippolyte et Aricie* | 1733 | the Trio of the Fates with its enharmonic harmony
 L *Castor et Pollux*: “Tristes apprêts” | 1737 | lament with bassoons
 L *Gavotte et six doubles* | c. 1727 | variations of growing brilliance
+L *Platée* | 1745 | a marsh nymph who believes that Jupiter loves her
+L “La poule” | c. 1728 | a hen clucks at the harpsichord
+L *Les Boréades*: “Entrée de Polymnie” | c. 1763 | falling lines in slow suspension
 
 ? The “fundamental bass” explains…
 + the roots of chords, whatever their inversion
@@ -332,6 +350,9 @@ L *Saul, Saul, was verfolgst du mich* | 1650 | from two basses to three choirs a
 L *Musikalische Exequien* | 1636 | a German funeral Mass written for a prince’s burial
 L *Psalmen Davids* | 1619 | many choirs in the Venetian manner
 L *St Matthew Passion* | 1666 | bare, chant-like narration
+L *Weihnachtshistorie* | 1660 | each scene of the Christmas story has its own instruments
+L *Kleine geistliche Konzerte* | 1636–39 | small forces for a time of war
+L *Selig sind die Toten* | pub. 1648 | six voices on “Blessed are the dead”
 
 ? Schütz studied in Venice with…
 + Giovanni Gabrieli
@@ -371,6 +392,9 @@ Start with the *Christmas* Concerto. In the opening Grave, marked to be played a
 L Violin Sonata Op. 5 No. 12, *La Follia* | 1700 | variations on a famous bass
 L Concerto grosso Op. 6 No. 8, “Christmas” | published 1714 | the closing pastorale
 L Trio Sonata Op. 3 No. 2 | 1689 | suspensions over a walking bass
+L Concerto grosso Op. 6 No. 4 in D | pub. 1714 | a brilliant exchange between small and large group
+L Violin Sonata Op. 5 No. 1 in D | pub. 1700 | free opening, then fugue on one violin
+L Trio Sonata Op. 4 No. 1 | pub. 1694 | a chamber suite of dances
 
 ? Corelli’s works are historically important as models of…
 + clear tonal harmony and idiomatic string writing
@@ -407,6 +431,9 @@ L Sonata in E, K. 380 | 1750s | distant horns and a procession
 L Sonata in D minor, K. 141 | c. 1740s–50s | repeated notes and guitar chords
 L Sonata in B minor, K. 27 | 1738 | hand-crossing in a lyrical piece
 L Sonata in F minor, K. 466 | 1750s | melancholy triplets
+L Sonata in C, K. 159 | 18th c. | hunting horns in thirds
+L Sonata in G minor, K. 30 | pub. 1738 | the “Cat’s Fugue”, with its odd subject
+L Sonata in A, K. 208 | 18th c. | a free melody over even chords
 
 ? Most of Scarlatti’s sonatas were written for…
 + Maria Bárbara of Portugal and Spain
@@ -442,6 +469,9 @@ In the monologue “Enfin il est en ma puissance” Armide stands with a dagger 
 L *Armide* | 1686 | the monologue “Enfin il est en ma puissance”
 L *Le bourgeois gentilhomme* | 1670 | the Turkish ceremony
 L *Atys*: sleep scene | 1676 | recorders and rocking rhythm
+L *Te Deum* | 1677 | first heard at the christening of Lully’s son, with the king as godfather
+L *Phaëton*: Chaconne | 1683 | a long dance over a repeating bass
+L *Marche pour la cérémonie des Turcs* | 1670 | mock-Turkish pomp
 
 ? The French overture begins with…
 + a slow section in dotted rhythm
@@ -478,6 +508,9 @@ L *Les baricades mistérieuses* | 1717 | overlapping suspensions in the middle o
 L *Leçons de ténèbres* | c. 1714 | melismas on Hebrew letters
 L *Le tic-toc-choc* | 1722 | two hands on two keyboards in the same register
 L *L’apothéose de Corelli* | 1724 | a trio sonata that tells a story
+L *La Ménestrandise* | pub. 1717 | a satire in five acts on the minstrels’ guild
+L *Passacaille* in B minor | pub. 1717 | a dark refrain that keeps coming back
+L *Concerts royaux* | pub. 1722 | chamber music for the old king’s Sundays
 
 ? An *ordre* is Couperin’s word for…
 + a group of pieces like a suite
@@ -514,6 +547,9 @@ L *Tafelmusik* | 1733 | suites and concertos for all tastes
 L Viola Concerto in G | c. 1716–21 | one of the first for the instrument
 L Twelve Fantasias for solo flute | c. 1732–33 | several voices from one line
 L *Paris* Quartets | 1730, 1738 | flute, violin, viola da gamba in conversation
+L *Don Quixote* Suite | 18th c. | windmills and sighs of love
+L *Der Tag des Gerichts* | 1762 | the Last Judgement, written at eighty-one
+L Concerto for Recorder and Flute in E minor | 18th c. | ends with a Polish drone dance
 
 ? Telemann was notable for including the influence of…
 + Polish folk music
@@ -551,6 +587,9 @@ In *Lagrime mie* the voice begins alone on a high note, with an outburst before 
 L *Lagrime mie* | 1659 | the opening fall
 L *L’Eraclito amoroso* | 1651 | a lament over a repeating bass
 L *Che si può fare* | 1664 | resigned song on a falling ground
+L *Amor dormiglione* | pub. 1651 | a lively scolding of a sleeping Cupid
+L *Sino alla morte* | pub. 1659 | a long cantata of faithful love
+L *Sul Rodano severo* | pub. 1651 | the death of a favourite at the French court
 
 ? How did Strozzi mainly reach her public?
 + Through printed collections

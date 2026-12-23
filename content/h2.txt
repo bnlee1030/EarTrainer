@@ -41,6 +41,8 @@ L Monteverdi, *L’incoronazione di Poppea*: “Pur ti miro” | 1643 | love due
 L Strozzi, *Lagrime mie* | 1659 | expressive solo cantata
 L Schütz, *Saul, Saul, was verfolgst du mich* | 1650 | dramatic concertato motet
 L Frescobaldi, toccatas from *Toccate … libro primo* | 1615 | free, sectional keyboard writing
+L Allegri, *Miserere* | c. 1638 | the high C is a later accident of copying
+L Castello, *Sonate concertate in stil moderno* | 1621 | virtuosity in short, contrasting sections
 
 ? Basso continuo consists of…
 - a sustained drone
@@ -137,6 +139,9 @@ L Caccini, *Amarilli, mia bella* | 1602 | supple rhythm; ornaments on key words
 L Peri, *Euridice*, Dafne's narration "Per quel vago boschetto" | 1600 | a static bass; sudden harmonic change at the death
 L Cavalieri, *Rappresentatione di Anima, et di Corpo*, opening | 1600 | dance-like choruses and speech-song
 L Monteverdi, *Cruda Amarilli* | 1605 | unprepared dissonance on "cruda" and "ahi lasso"
+L Caccini, *Dolcissimo sospiro* | pub. 1602 | the ornaments are written out
+L Francesca Caccini, *La liberazione di Ruggiero* | 1625 | an opera by a woman at the Medici court
+L Sigismondo d’India, *Piangono al pianger mio* | 1609 | bold dissonance over a bass
 
 ? Vincenzo Galilei criticised madrigals chiefly because…
 + many voices at once and literal word-painting weaken emotion
@@ -233,6 +238,9 @@ L Monteverdi, *Lamento della ninfa* | 1638 | phrases overlapping the four-note b
 L Monteverdi, *Combattimento di Tancredi e Clorinda* | 1624 | stile concitato, pizzicato
 L Monteverdi and others, *L'incoronazione di Poppea*, final scene | 1643 | the descending ground turned to love
 L Cavalli, *Giasone*, "Lassa, che far degg'io" | 1649 | lament and incantation in opera's new language
+L Monteverdi, *Hor che ’l ciel e la terra* | pub. 1638 | a still night, then war within
+L Monteverdi, *Lamento d’Arianna* | 1608 | all that survives of an opera
+L Cavalli, *La Calisto* | 1651 | gods in disguise and a bear
 
 ? In *L'Orfeo*, how is the Underworld characterised?
 + By cornetts, trombones and regal
@@ -331,6 +339,9 @@ L Carissimi, *Jephte*, final lament and chorus | c. 1648 | echo effects; suspens
 L Cozzolani, *Magnificat* (first setting) | 1650 | dialogue refrains
 L Schütz, *Saul, was verfolgst du mich* | 1650 | from depths to double choir, then echo
 L Schütz, *O lieber Herre Gott* or *Eile mich, Gott, zu erretten* | 1636 | a single voice in recitative
+L Grandi, *O quam tu pulchra es* | pub. 1625 | solo motet between speech and song
+L Benevolo or Biber, *Missa Salisburgensis* | 1682 | fifty-three parts in a cathedral
+L Schein, *Israelis Brünnlein* | 1623 | the Italian madrigal in German Bible texts
 
 ? What separates an oratorio from an opera?
 + It is not staged and usually has a sacred subject
@@ -397,6 +408,8 @@ L Jacquet de La Guerre, Suite in D minor (harpsichord) | 1687 | French dance sui
 L Handel, *Giulio Cesare*: “V’adoro, pupille” | 1724 | da capo aria
 L Handel, *Messiah*: “Hallelujah”; “Every valley” | 1742 | oratorio chorus and aria
 L Rameau, *Hippolyte et Aricie* | 1733 | French opera, rich harmony
+L Marais, *Pièces de viole*, *La Rêveuse* | pub. 1717 | the viola da gamba dreaming
+L Blow, *Venus and Adonis* | c. 1683 | England’s first surviving opera of its kind
 
 ? A French overture typically begins with…
 - a fast fugue
@@ -504,6 +517,9 @@ L Jacquet de La Guerre, *Suite in A minor* | 1687 | an unmeasured prelude, then 
 L Couperin, *Les barricades mystérieuses* | 1717 | style brisé in the low register
 L Rameau, *Hippolyte et Aricie*, "Trio des Parques" | 1733 | enharmonic changes that performers found almost impossible
 L Rameau, *Les Indes galantes*, "Les Sauvages" | 1736 | a rondeau, and a colonial fantasy worth questioning
+L Marais, *Sonnerie de Sainte-Geneviève du Mont de Paris* | 1723 | three bell notes repeated over and over
+L Sainte-Colombe, *Le Tombeau des regrets* | 17th c. | two viols in mourning
+L Clérambault, *Orphée* | pub. 1710 | a cantata in place of an opera
 
 ? Why does the meter of Lully's recitative change so often?
 + To place accented syllables on downbeats
@@ -595,6 +611,9 @@ L Purcell, *Funeral Music for Queen Mary*, "Thou knowest, Lord" | 1695 | simple 
 L Sanz, *Canarios* | 1674 | alternation of 6/8 and 3/4
 L Padilla, *Missa Ego flos campi* | mid-17th c. | double choir in triple time
 L Torrejón y Velasco, *La púrpura de la rosa* (excerpt) | 1701 | strophic song and continuo guitars
+L Locke, *Music for His Majesty’s Sackbuts and Cornetts* | c. 1661 | sound of the restored court
+L Purcell, *Fantazia* No. 7 in C minor | 1680 | old viol counterpoint with new harmony
+L Araujo, *Los coflades de la estleya* | late 17th c. | a Christmas villancico from South America
 
 ? How does Dido's vocal line relate to the ground bass?
 + Its phrases deliberately do not coincide with the bass repetitions
@@ -705,6 +724,9 @@ L Buxtehude, *Praeludium in G minor*, BuxWV 149 | c. 1680s | ostinato opening, t
 L Buxtehude, *Membra Jesu nostri*, "Ad cor" | 1680 | viols in throbbing chords
 L Pachelbel, *Canon and Gigue in D* | c. 1690 | follow one violin through each variation
 L Böhm, *Vater unser im Himmelreich* | c. 1700 | the ornamented chorale
+L Sweelinck, *Mein junges Leben hat ein End* | c. 1600 | variations for keyboard
+L Bruhns, Praeludium in E minor (“Great”) | c. 1690 | sudden changes and a stamping fugue
+L Reincken, *An Wasserflüssen Babylon* | 1663 | the huge fantasia Bach learned from
 
 ? What characterises Buxtehude's praeludia?
 + Alternation of free and fugal sections
@@ -774,6 +796,8 @@ L Bach, Cantata *Wachet auf*, BWV 140 | 1731 | chorale-based cantata
 L Bach, *St Matthew Passion*: “Erbarme dich” | 1727 | aria with violin obbligato
 L Bach, *Goldberg Variations* | 1741 | variations on a bass; canons
 L D. Scarlatti, Sonata in D major, K. 119 | c. 1749 | Spanish guitar-like effects
+L Zelenka, Trio Sonata No. 5 in F | c. 1721 | drive and strange turns
+L Handel, *Concerti grossi*, Op. 6 No. 10 | 1739 | a French overture and a walking air
 
 ? In a concerto grosso, the small solo group is called the…
 - ripieno
@@ -889,6 +913,9 @@ L Corelli, *Concerto Grosso* Op. 6 No. 8, "Christmas" | publ. 1714 | the closing
 L Vivaldi, *Concerto* Op. 3 No. 8 in A minor for two violins | 1711 | fragments of ritornello return
 L Vivaldi, *The Four Seasons*, "Winter" | 1725 | chattering teeth; rain as pizzicato
 L Marcello, *Oboe Concerto in D minor*, Adagio | c. 1717 | compare Bach's ornamented version, BWV 974
+L Tartini, “Devil’s Trill” Sonata | 1740s | a dream of the devil’s violin
+L Geminiani, *La Follia* | 1729 | Corelli’s variations as a concerto grosso
+L Veracini, *Sonate accademiche*, Op. 2 | 1744 | the soloist as eccentric
 
 ? How many players normally perform a trio sonata?
 + Four
@@ -991,6 +1018,9 @@ L Handel, *Saul*, "Dead March" and "Mourn, Israel" | 1739 | grief in a major key
 L Handel, *Messiah*, "Comfort ye", "He was despised", "Hallelujah" | 1742 | recitative, da capo aria, chorus
 L Handel, *Concerto Grosso* Op. 6 No. 6 | 1739 | the musette
 L Gay and Pepusch, *The Beggar's Opera* | 1728 | known tunes, new satire
+L Handel, *Rodelinda*: “Dove sei” | 1725 | a king in hiding sings
+L Handel, *Alcina*: “Ah! mio cor” | 1735 | a sorceress in love
+L Handel, *Theodora* | 1750 | the composer’s own favourite, and a failure
 
 ? Where does dramatic action mostly take place in opera seria?
 + In recitative
@@ -1093,6 +1123,9 @@ L Bach, *Partita No. 2 for violin*, Chaconne | 1720 | the turn to major and back
 L Bach, *The Well-Tempered Clavier* I, C major and C minor | 1722 | entries of the subject
 L Bach, *Passacaglia and Fugue in C minor* | c. 1710 | twenty variations on an eight-bar theme
 L Bach, *Goldberg Variations*, Aria, Var. 25, Var. 30, Aria | 1741 | the unchanged bass
+L Bach, English Suite No. 2 in A minor: Prelude | c. 1715 | a concerto for one player
+L Bach, Toccata, Adagio and Fugue in C, BWV 564 | c. 1710 | an Italian aria on the organ
+L Bach, *Chromatic Fantasia and Fugue* | c. 1720 | recitative without words
 
 ? What did Bach learn from transcribing Vivaldi?
 + Clear large-scale planning through ritornello and key
@@ -1199,6 +1232,9 @@ L Bach, *St Matthew Passion*, opening chorus and "Erbarme dich" | 1727 | double 
 L Bach, *Mass in B minor*, "Crucifixus" to "Et resurrexit" | assembled 1749 | the shift from E minor to D major
 L Bach, *The Art of Fugue*, Contrapunctus I and XIV | 1740s | the subject; the unfinished end
 L Bach, *Coffee Cantata* | c. 1734 | comic recitative and aria
+L Bach, *Magnificat* in D | 1733 | twelve short, brilliant movements
+L Bach, *Actus tragicus*, BWV 106 | c. 1707 | death in soft recorders and viols
+L Bach, *Christmas Oratorio*, Part I | 1734 | drums open a feast
 
 ? In the first movement of BWV 140, the sopranos…
 + sing the chorale in long notes
@@ -1276,6 +1312,8 @@ L Haydn, Symphony No. 94 (“Surprise”), mvt 2 | 1791 | variations; the famous
 L Mozart, Piano Concerto No. 20 in D minor, K. 466 | 1785 | double exposition, dramatic minor key
 L Mozart, *Don Giovanni*: Act I ensemble; “Là ci darem la mano” | 1787 | operatic characterisation
 L Mozart, Symphony No. 40 in G minor, K. 550 | 1788 | sonata form in a minor key
+L Boccherini, String Quintet in E, Op. 11 No. 5: Minuet | 1771 | the famous muted tune
+L Martines, Keyboard Sonata in A | 1765 | a Viennese pupil of Haydn
 
 ? In a major-key sonata-form exposition, the second theme group is normally in the…
 - tonic
@@ -1371,6 +1409,9 @@ L C. P. E. Bach, *Fantasia in C minor*, H. 75 | 1753 | no bar lines; speech at t
 L J. C. Bach, *Keyboard Sonata* Op. 5 No. 2 | 1766 | contrasting themes; a young Mozart arranged it
 L Stamitz, *Symphony in D*, Op. 3 No. 2 | c. 1755 | crescendo and tremolo
 L Gluck, *Orfeo ed Euridice*, Act II opening | 1762 | the Furies' "No!"
+L Sammartini, Symphony in G minor | c. 1740s | the symphony before Haydn
+L Leopold Mozart, *Violin School* examples and *Toy Symphony* (attributed) | mid-18th c. | teaching and play
+L Hasse, *Cleofide* | 1731 | serious opera at Dresden
 
 ? Which is NOT typical of the galant style?
 + Dense imitative counterpoint
@@ -1473,6 +1514,9 @@ L Haydn, *Symphony No. 45*, "Farewell" | 1772 | players leave one at a time
 L Haydn, *Symphony No. 88*, finale | 1787 | a rondo theme and a canon
 L Haydn, *Symphony No. 104*, first movement | 1795 | one theme in two keys
 L Haydn, *The Creation*, "Chaos" to "Let there be light" | 1798 | evaded cadences, then C major
+L Haydn, Symphony No. 6 “Le matin” | 1761 | a sunrise, and solos for new colleagues
+L Haydn, *The Seven Last Words* | 1786 | seven slow movements in a row
+L Haydn, Piano Sonata in C minor, Hob. XVI:20 | 1771 | passion before Beethoven
 
 ? Haydn explained his originality by…
 + his isolation at the Esterházy court
@@ -1575,6 +1619,9 @@ L Mozart, *Piano Concerto No. 21 in C*, K. 467, Andante | 1785 | irregular phras
 L Mozart, *String Quartet in C*, K. 465, introduction | 1785 | A♭ against A♮
 L Mozart, *String Quintet in G minor*, K. 516 | 1787 | a slow introduction to the finale
 L Mozart, *Symphony No. 41*, finale | 1788 | five motives combined in the coda
+L Mozart, Symphony No. 29 in A, K. 201 | 1774 | chamber-music elegance
+L Mozart, Symphony No. 38 “Prague” | 1786 | counterpoint in high spirits
+L Mozart, Piano Sonata in A minor, K. 310 | 1778 | written in the summer of his mother’s death
 
 ? In a Mozart concerto, the opening orchestral section usually…
 + stays mainly in the tonic
@@ -1677,6 +1724,9 @@ L Mozart, *Don Giovanni*, Act I ballroom and Act II statue scene | 1787 | three 
 L Mozart, *Così fan tutte*, "Soave sia il vento" | 1790 | the chord on "desir"
 L Mozart, *Die Zauberflöte*, "Der Hölle Rache" and "In diesen heil'gen Hallen" | 1791 | extremes of voice and character
 L Mozart, *Requiem*, Introit and Lacrimosa | 1791 | basset horns and the archaic style
+L Mozart, *Idomeneo*: quartet “Andrò ramingo” | 1781 | four people, four griefs
+L Mozart, *Die Entführung aus dem Serail*: “Martern aller Arten” | 1782 | an aria like a concerto
+L Mozart, *Ave verum corpus* | 1791 | forty-six bars of stillness
 
 ? Why does Figaro sing "Se vuol ballare" as a minuet?
 + He mocks the Count by using the aristocracy's dance

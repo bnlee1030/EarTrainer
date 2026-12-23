@@ -44,6 +44,8 @@ L Ornette Coleman, *Lonely Woman* | 1959 | free-jazz melody without fixed change
 L Bernstein, *West Side Story*: “Tonight” quintet | 1957 | Broadway ensemble
 L The Beatles, *A Day in the Life* | 1967 | studio as instrument
 L Grandmaster Flash and the Furious Five, *The Message* | 1982 | early socially conscious hip hop
+L Robert Johnson, *Cross Road Blues* | 1936 | one man, two parts on a guitar
+L Aretha Franklin, *Respect* | 1967 | Otis Redding’s song turned around
 
 ? A classic blues lyric stanza follows the pattern…
 - ABA
@@ -148,6 +150,9 @@ L Bessie Smith with Louis Armstrong, *St. Louis Blues* | 1925 | cornet replies t
 L Robert Johnson, *Cross Road Blues* | 1936 | irregular bar lengths; several parts on one guitar
 L Mahalia Jackson, *Take My Hand, Precious Lord* | 1956 | free tempo and shaped vowels
 L Blind Willie Johnson, *Dark Was the Night, Cold Was the Ground* | 1927 | wordless moan and slide guitar
+L Blind Lemon Jefferson, *Matchbox Blues* | 1927 | free guitar replies
+L Golden Gate Quartet, *Golden Gate Gospel Train* | 1937 | four voices as a locomotive
+L Skip James, *Devil Got My Woman* | 1931 | an eerie minor tuning
 
 ? Why did rhythm in North America turn to body percussion?
 + Drums were restricted by law in many places
@@ -246,6 +251,9 @@ L Coleman Hawkins, *Body and Soul* | 1939 | solo built on harmony
 L Count Basie, *One O'Clock Jump* | 1937 | blues choruses growing by riffs
 L Duke Ellington, *Ko-Ko* | 1940 | plunger mutes; mounting tension
 L Billie Holiday, *Strange Fruit* | 1939 | restraint as power
+L Bix Beiderbecke and Frankie Trumbauer, *Singin’ the Blues* | 1927 | a cool solo that others memorised
+L Mary Lou Williams with Andy Kirk, *Walkin’ and Swingin’* | 1936 | an arranger’s wit
+L Benny Goodman, *Sing, Sing, Sing* (Carnegie Hall) | 1938 | drums, and an unexpected piano solo
 
 ? What did Armstrong's recordings of 1925–28 establish?
 + The improvised solo as the centre of jazz
@@ -346,6 +354,10 @@ L Charles Mingus, *Better Git It in Your Soul* | 1959 | church in 6/8
 L Ornette Coleman, *Lonely Woman* | 1959 | two tempos at once
 L Herbie Hancock, *Chameleon* | 1973 | bass line as theme
 L Esperanza Spalding, *Little Fly* | 2010 | voice, bass and strings on Blake
+L Dave Brubeck Quartet, *Take Five* | 1959 | Paul Desmond’s tune in 5/4
+L Art Blakey, *Moanin’* | 1958 | hard bop with church roots
+L Mary Lou Williams, *Zodiac Suite* | 1945 | twelve portraits
+L Bill Evans, *Peace Piece* | 1958 | two chords and a free right hand
 
 ? What is a contrafact?
 + A new melody written on existing chord changes
@@ -459,6 +471,10 @@ L Donna Summer, *I Feel Love* | 1977 | electronic pulse
 L King Tubby and Augustus Pablo, *King Tubby Meets Rockers Uptown* | 1976 | dub echo and dropout
 L Public Enemy, *Fight the Power* | 1989 | density of samples
 L Kendrick Lamar, *Alright* | 2015 | flow, jazz saxophone, protest
+L Marvin Gaye, *What’s Going On* | 1971 | layered voices and protest
+L Joni Mitchell, *Blue* | 1971 | open tunings and plain confession
+L Stevie Wonder, *Living for the City* | 1973 | one man plays almost everything
+L Kraftwerk, *Trans-Europe Express* | 1977 | a source for hip-hop
 
 ? What is meant by "the studio as an instrument"?
 + Creating music through recording techniques that cannot be reproduced simply live
@@ -570,6 +586,10 @@ L Miranda, *Hamilton*, "Satisfied" | 2015 | rewinding the story
 L Herrmann, *Vertigo*, "Prelude" | 1958 | spirals of thirds in contrary motion
 L Williams, *The Empire Strikes Back*, "The Imperial March" | 1980 | minor triads a third apart
 L Morricone, *The Good, the Bad and the Ugly*, "The Ecstasy of Gold" | 1966 | voice as instrument
+L Rodgers and Hammerstein, *Oklahoma!*, “Oh, What a Beautiful Mornin’” | 1943 | opens with one voice and no chorus line
+L Loesser, *Guys and Dolls*, “Fugue for Tinhorns” | 1950 | three gamblers in canon
+L Steiner, *King Kong* | 1933 | a full symphonic score for film
+L Guðnadóttir, *Joker* | 2019 | a solo cello leads the story
 
 ? What made *Oklahoma!* a model?
 + Song and dance carried the plot and character

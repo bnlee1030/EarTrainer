@@ -39,6 +39,9 @@ L *Missa Pange lingua* | c. 1515 | the hymn’s first phrase entering in every v
 L *Miserere mei, Deus* | 1503–04 | the refrain that climbs down and up the scale by step
 L *Mille regretz* | early 16th century | (attribution debated) descending lines and bare cadences
 L *Nymphes des bois* | after 1497 | a lament for Ockeghem with the Requiem chant in the tenor
+L *Missa L’homme armé super voces musicales* | pub. 1502 | the old tune starts a step higher in each movement
+L *De profundis clamavi* | early 16th c. | a low opening “out of the depths”
+L *Benedicta es, caelorum regina* | early 16th c. | six voices around a chant in canon
 
 T soggetto cavato :: a theme derived from the vowels of a name or phrase
 T paired imitation :: two voices answered by another two with the same material
@@ -95,6 +98,9 @@ L *Missa Papae Marcelli* | published 1567 | clear chordal declamation in the Glo
 L *Sicut cervus* | published 1604 | one long arch of imitation on each phrase
 L *Stabat Mater* | c. 1590 | two choirs in plain, solemn chords
 L *Missa brevis* | 1570 | four voices, transparent throughout
+L *Super flumina Babylonis* | pub. 1581 | exiles weeping, in quiet overlapping entries
+L *Tu es Petrus* | pub. 1572 | six voices, bright and festive
+L *Missa Assumpta est Maria* | late 16th c. | high voices set against low ones
 
 ? Why was Palestrina dismissed from the papal chapel in 1555?
 + He was married
@@ -144,6 +150,9 @@ L *Messe de Nostre Dame* | c. 1360s | isorhythm in the Kyrie, chordal Gloria
 L *Douce dame jolie* | mid-14th century | a virelai with a dancing single line
 L *Ma fin est mon commencement* | mid-14th century | a musical palindrome
 L *Rose, liz, printemps, verdure* | mid-14th century | four-voice rondeau with rich syncopation
+L *De toutes flours* | 14th c. | a ballade about Fortune and a single rose
+L *Quant en moy / Amour et biauté / Amara valde* | 14th c. | hocket at the end of each talea
+L *Le lay de la fonteinne* | 14th c. | twelve stanzas, half of them three-voice canons
 
 ? What makes the *Messe de Nostre Dame* historically important?
 + It is the earliest known complete Ordinary by a single composer
@@ -189,6 +198,9 @@ L *O viridissima virga* | c. 1150s | images of greenness, a favourite theme of h
 L *Ordo virtutum* | c. 1151 | sung Virtues against a shouting Devil
 L *Columba aspexit* | c. 1160s | a sequence with varied paired verses
 L *O ecclesia* | c. 1160s | soaring range and ecstatic text
+L *O vis aeternitatis* | 12th c. | the melody opens out over the word for eternity
+L *O Euchari* | 12th c. | wide leaps from the lowest to the highest notes
+L *Ave generosa* | 12th c. | a hymn that climbs in each verse
 
 ? In the *Ordo virtutum*, how is the Devil set apart?
 + He speaks or shouts and never sings
@@ -228,6 +240,9 @@ L *Nuper rosarum flores* | 1436 | two tenors with the chant in different values
 L *Se la face ay pale* | 1430s | a graceful ballade
 L *Missa Se la face ay pale* | c. 1450s | the same tune as tenor of a Mass
 L *Ave regina celorum* (four voices) | c. 1464 | his personal prayer woven into the text
+L *Ce moys de may* | 15th c. | a cheerful rondeau with cross-rhythms
+L *Vergene bella* | 15th c. | Petrarch’s prayer in a flowing solo line
+L *Lamentatio sanctae matris ecclesiae Constantinopolitanae* | after 1453 | mourning for the fall of Constantinople
 
 ? *Nuper rosarum flores* was written for…
 + the consecration of Florence Cathedral
@@ -269,6 +284,9 @@ L *Prophetiae Sibyllarum* | c. 1550s | chromatic opening chords
 L *Penitential Psalms of David* | c. 1559 | grave rhetoric and changing scoring
 L *Matona mia cara* | published 1581 | a comic serenade by a soldier with poor Italian
 L *Lagrime di San Pietro* | 1594 | twenty-one numbers for seven voices
+L “Bon jour, mon cœur” | pub. 1564 | a love greeting in simple chords
+L *Missa Bell’ Amfitrit’ altera* | late 16th c. | two choirs in Venetian style
+L *Timor et tremor* | pub. 1564 | fear and trembling in strange chords and broken rhythm
 
 ? Lassus spent most of his career in…
 + Munich
@@ -305,6 +323,9 @@ L Mass for Four Voices: Agnus Dei | c. 1592–93 | suspensions piling up on “d
 L *Ave verum corpus* | 1605 | the false relation at the opening
 L *Ye sacred muses* | 1585 | an elegy for Tallis
 L *The Bells* | late 16th century | keyboard variations on a two-note ground
+L *Haec dies* | pub. 1591 | six voices dancing in triple time
+L *Infelix ego* | pub. 1591 | a long meditation on Savonarola’s prayer
+L *Ne irascaris, Domine* | pub. 1589 | “Jerusalem is desolate” sinks to bare chords
 
 ? Why did Byrd print his Masses without title pages?
 + Catholic worship was illegal in England
@@ -341,6 +362,9 @@ L *O magnum mysterium* | 1572 | wonder in the falling fifth of the opening, then
 L *O vos omnes* | 1585 | sorrow by simple means in a Holy Week responsory
 L *Officium defunctorum* | 1605 | glowing six-voice sound around plainchant
 L *Missa O magnum mysterium* | 1592 | the motet’s material reworked as a Mass
+L *Missa Ave maris stella* | pub. 1576 | the chant runs through each movement
+L *Tenebrae* Responsories | pub. 1585 | four voices, great intensity with few notes
+L *Vere languores* | pub. 1572 | a short motet on the wounds of Christ
 
 ? The *Officium defunctorum* was written for…
 + the Dowager Empress Maria
@@ -381,6 +405,9 @@ L *Flow my tears* | 1600 | falling fourths and a bitter climax
 L *In darkness let me dwell* | 1610 | bold dissonance, ending unresolved with the first line
 L *Lachrimae, or Seaven Teares* | 1604 | seven pavans on one motive
 L *Come again, sweet love doth now invite* | 1597 | rising sequence on “to see, to hear, to touch, to kiss, to die”
+L “Fine knacks for ladies” | pub. 1600 | a pedlar’s bright song
+L *Forlorn Hope Fancy* | c. 1600 | a chromatic descent treated in counterpoint
+L *The Frog Galliard* | c. 1600 | a tune in lilting triple time
 
 ? The *Lachrimae* motive is…
 + a falling fourth
@@ -420,6 +447,9 @@ Take *Moro, lasso* with the text before you. “I die, alas” is set low, slowl
 L *Moro, lasso, al mio duolo* | 1611 | the sliding opening chords
 L *Beltà, poi che t’assenti* | 1611 | sudden contrasts of speed
 L *Tenebrae* responsories | 1611 | the same language applied to the Passion
+L *O vos omnes* | pub. 1603 | grief in slow, sliding chords
+L “Mercè, grido piangendo” | pub. 1611 | cries broken by silence
+L *Io parto, e non più dissi* | pub. 1611 | dead chords return to life at the word “vivo”
 
 ? How does Gesualdo typically set opposed ideas in a poem?
 + Slow chromatic chords against quick diatonic counterpoint

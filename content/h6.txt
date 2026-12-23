@@ -168,6 +168,8 @@ L Afunakwa, *Rorogwela* (Solomon Islands lullaby) | recorded 1970 | hear the sou
 L Hukwe musician with hunting bow (Namibia/Botswana region) | recorded 1950s | overtones above a drone string
 L Paul Simon with Ladysmith Black Mambazo, *Homeless* | 1986 | isicathamiya harmony; who is credited?
 L Any two recordings of one folk song from your own region | – | what stays the same?
+L Inuit throat singing (katajjaq), Nunavut | field recordings | two singers in a playful contest
+L Georgian Orthodox and table songs, *Chakrulo* | traditional | three-part singing that went into space on Voyager
 
 ? Merriam's three-part model consists of…
 + concepts, behaviour and sound
@@ -287,6 +289,9 @@ L M. S. Subbulakshmi, Tyagaraja's *Endaro mahanubhavulu* | 1960s | composed text
 L Zakir Hussain, tabla solo in tintal | 1990s | count sixteen; find the *tihai*
 L Nusrat Fateh Ali Khan, *Allah Hoo* | 1980s | accumulating intensity
 L Lata Mangeshkar, *Lag Ja Gale* | 1964 | film song with classical ornament
+L Ali Akbar Khan, Raga Chandranandan | 1960s | a raga of his own making on sarod
+L Nikhil Banerjee, Raga Malkauns | 1960s–80s | a sitar in deep concentration
+L L. Subramaniam, Carnatic violin | recordings | gliding ornaments on a Western instrument
 
 ? What distinguishes a raga from a scale?
 + It prescribes characteristic phrases, emphases and mood
@@ -396,6 +401,9 @@ L Kim So-hee, *Chunhyangga* (excerpt) | 1970s | rough tone; the drummer's cries
 L *Etenraku* (gagaku) | trad. | shō clusters; elastic beat
 L *Rokudan no shirabe* (koto) | 17th c. | gradual acceleration
 L Yamaguchi Gorō, *Tsuru no sugomori* (shakuhachi) | 1960s | nesting cranes in breath sounds
+L Hua Yanjun (Abing), *Erquan yingyue* (Moon Reflected on Second Spring) | 1950 | a street musician’s erhu
+L Hwang Byungki, *Chimhyangmu* | 1974 | new music for gayageum
+L *Sinawi* ensemble, Korea | traditional | collective improvisation from shaman ritual
 
 ? Why must a qin player interpret rhythm?
 + The tablature gives fingering but not durations
@@ -512,6 +520,9 @@ L *Kecak*, Bali | 1960s–70s | interlocking voices
 L Pinpeat ensemble, Cambodia, *Sathukar* | trad. | opening homage to teachers
 L Sinn Sisamouth, *Champa Battambang* | 1960s | Khmer popular song
 L Lou Harrison, *La Koro Sutro* | 1972 | American-built gamelan
+L Kebyar *Oleg Tumulilingan* | 1952 | bumblebees in dance
+L Angklung ensemble, West Java | recordings | each player has one or two notes
+L Thai *piphat* ensemble, *Sathukan* | traditional | the piece that opens a ceremony
 
 ? In Javanese gamelan the heaviest beat of a four-note group is…
 + the last
@@ -627,6 +638,9 @@ L Mohammad-Reza Shajarian, *Bidad* | 1985 | *tahrir* ornament
 L Fairuz, *Nassam alayna el-hawa* | 1968 | Lebanese popular song and nostalgia
 L Huun-Huur-Tu, *Kongurei* | 1993 | overtone singing
 L Alim Qasimov, *mugham* | 1990s | father and daughter improvising together
+L Riyad al-Sunbati and Umm Kulthum, *Al-Atlal* | 1966 | an hour of longing in one song
+L Tanburi Cemil Bey, taksim recordings | c. 1910 | Ottoman art on early discs
+L Kayhan Kalhor, *Night Silence Desert* | 2000 | Persian kamancheh with Khorasani song
 
 ? Why cannot maqam Rast be played correctly on a piano?
 + It uses intervals smaller than a tone but larger than a semitone
@@ -735,6 +749,9 @@ L Aka people, *Diye* (Central African Republic) | recorded 1970s–80s | yodelle
 L Ladysmith Black Mambazo, *Nomathemba* | 1973 | call and response, soft attacks
 L Fela Kuti, *Zombie* | 1976 | ridicule of soldiers; layers of percussion
 L Miriam Makeba, *Pata Pata* | 1967 | township dance; clicks of Xhosa in "Qongqothwane"
+L Ali Farka Touré, *Savane* | 2006 | guitar and Songhai song
+L Hugh Masekela, *Stimela* | 1974 | a train that brings miners
+L Hamza El Din, *Escalay* (The Water Wheel) | 1971 | an oud turns like the wheel
 
 ? What is the function of the bell in an Ewe ensemble?
 + It gives a timeline by which other parts orient themselves
@@ -857,6 +874,9 @@ L Astor Piazzolla, *Libertango* | 1974 | 3+3+2
 L Mercedes Sosa, *Gracias a la vida* (Violeta Parra) | 1971 | simplicity and authority
 L Bob Marley and the Wailers, *Redemption Song* and *One Drop* | 1979–80 | voice alone; bass and drum
 L Trinidad steel orchestra (Panorama recording) | any year | a hundred pans in polyphony
+L Violeta Parra, *Volver a los 17* | 1966 | a poem over a plain strum
+L Antonio Carlos Jobim and Elis Regina, *Águas de março* | 1974 | a list that becomes a smile
+L Juan Luis Guerra, *Ojalá que llueva café* | 1989 | Dominican rhythms with a social dream
 
 ? What does "being in clave" mean?
 + All parts agree with the direction of the five-stroke pattern

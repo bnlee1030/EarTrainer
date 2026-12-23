@@ -15,7 +15,7 @@ An all-in-one ear training web app, styled like a printed music edition. The not
 | Dictation | **Melodic Dictation** | Pitches only, or **pitch and rhythm**: pick note values from a palette, and bars fill with barlines and rests. Graded separately for pitch and rhythm. |
 | Dictation | **Rhythmic Dictation** | A count-in, then a rhythm you rebuild beat by beat. Simple and compound meters, up to syncopation and triplets. |
 | Dictation | **Error Detection** | Follow the engraved score while it's played with mistakes, and tap the notes that were wrong in pitch or in rhythm. |
-| Playing by ear | **Play by Ear** | 18 public-domain tunes, phrase by phrase. Find each phrase on the keyboard; it checks every note instantly and offers hints. The title can stay hidden until you finish (name that tune). |
+| Playing by ear | **Play by Ear** | 40 public-domain tunes, phrase by phrase. Find each phrase on the keyboard; it checks every note instantly and offers hints. The title can stay hidden until you finish (name that tune). |
 | Playing by ear | **Transposition** | Hear a tune or a generated melody in one key, then play it back in another key, starting on the note given. |
 | Intervals, chords & scales | **Intervals / Chord Qualities / Scales & Modes** | Melodic and harmonic intervals to two octaves, 31 chord types with inversions, and 31 scales. |
 | Intervals, chords & scales | **Voicing & Texture** | Which chord member is on top, which is in the bass, close vs open spacing, and the tension on a dominant 7th (♭9, 9, ♯9, ♯11, ♭13, 13). |
@@ -44,21 +44,21 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 
 **Jazz Harmony** is an ear-training study with four modes: jazz chord qualities as rootless voicings over the bass; ii–V–Is, major and minor, with the tritone sub, the backdoor and the deceptive ii–V; turnarounds; and swung vs straight eighths.
 
-**Know the Theme** plays the openings of public-domain works and asks for the piece or the composer.
+**Know the Theme** plays the openings of 75 public-domain works and asks for the piece or the composer.
 
-**Written Theory** drills key signatures, interval and chord spelling, Roman numerals, chromatic chords, set theory and twelve-tone rows. **Clef & Score Reading** covers alto and tenor clef, transposing instruments, chords in open score, and lines to play as you read them. **Keyboard Harmony** asks for numerals, cadences, figured bass, harmonised melodies and ii–V–I, and checks each chord and any parallel fifths or octaves. Both take a MIDI piano (in Chrome, Edge or Firefox; Safari, and so every browser on an iPhone or iPad, has no MIDI) or the on-screen keys. **Name the Style** plays short excerpts, composed for the app in twelve styles from plainchant to minimalism, and asks which style each is in.
+**Written Theory** drills key signatures, interval and chord spelling, Roman numerals, chromatic chords, set theory and twelve-tone rows. **Clef & Score Reading** covers alto and tenor clef, transposing instruments, chords in open score, and lines to play as you read them. **Keyboard Harmony** asks for numerals, cadences, figured bass, harmonised melodies and ii–V–I, and checks each chord and any parallel fifths or octaves. Both take a MIDI piano (in Chrome, Edge or Firefox; Safari, and so every browser on an iPhone or iPad, has no MIDI) or the on-screen keys. **Name the Style** plays 60 short excerpts, composed for the app in twelve styles from plainchant to minimalism, and asks which style each is in.
 
 **Species Counterpoint** lets you write a line against a cantus firmus and checks it against the traditional rules.
 
 ## Courses
 
-Twenty-eight courses, 319 chapters and about 243,000 words of reading, with 417 engraved examples you can play. Every chapter ends with a self-check and an assignment. The Music History chapters also have a foldable "Good to know" section of optional extras, which are never tested.
+Twenty-eight courses, 319 chapters and about 256,000 words of reading, listening lists with nearly 2,000 entries, and 417 engraved examples you can play. Every chapter ends with a self-check and an assignment. The Music History chapters also have a foldable "Good to know" section of optional extras, which are never tested.
 
 | Group | Courses |
 |---|---|
 | Music History | I: antiquity to 1600 · II: 1600 to 1800 · III: the nineteenth century · IV: 1890 to the present · American music and jazz · Musics of the world |
 | Composers | 109 biographies in seven sets: medieval & Renaissance · Baroque · Classical · Romantic · 1890 to 1945 · since 1945 · jazz, stage & screen |
-| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: 284 works in all, ranked by importance, every one given its historical context and analysed for form, melody and harmony, with studies and excerpts · The pianist's literature: instruments, teachers, sonatas, editions, recordings, playing with others, auditions |
+| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: 330 works in all, ranked by importance, every one given its historical context and analysed for form, melody and harmony, with studies and excerpts · The pianist's literature: instruments, teachers, sonatas, editions, recordings, playing with others, auditions |
 | Music Theory | I: diatonic harmony · II: chromatic harmony · III: counterpoint · IV: form and analysis · V: post-tonal theory · Jazz theory · Partimento and galant schemata · Analysis practicum: six whole piano pieces |
 | Musicianship | Orchestration · Applied musicianship (acoustics, keyboard skills, conducting, performance practice, composition, research, practice, teaching, technology, career) · Musical terms in Italian, German and French, with diction · Aesthetics and criticism |
 

@@ -36,6 +36,8 @@ L Symphony No. 3 (*Eroica*), mvts 1–2 | 1803–04 | scale and drama of the dev
 L Symphony No. 5 | 1808 | motivic unity; dark-to-light trajectory
 L Symphony No. 9, finale | 1824 | choral finale, Ode to Joy
 L String Quartet Op. 131 | 1826 | seven linked movements
+L Violin Concerto | 1806 | five taps on the timpani
+L Piano Concerto No. 5 “Emperor” | 1809 | the cadenza comes first
 
 ? The Heiligenstadt Testament (1802) concerns Beethoven’s…
 - marriage
@@ -133,6 +135,9 @@ L Beethoven, *Piano Sonata* Op. 53, "Waldstein" | 1804 | second theme in E, not 
 L Beethoven, *Symphony No. 5* | 1808 | the join to the finale; the scherzo's return
 L Beethoven, *Piano Concerto No. 4*, second movement | 1806 | a dialogue of opposites
 L Beethoven, *Fidelio*, Prisoners' Chorus | 1814 | light growing in the orchestra
+L Beethoven, String Quartet Op. 59 No. 1 “Razumovsky” | 1806 | a cello begins; the scale has changed
+L Beethoven, Piano Sonata Op. 31 No. 2 “Tempest” | 1802 | recitative in a sonata
+L Beethoven, *Egmont*: overture | 1810 | tragedy, then a victory symphony
 
 ? Why is the C♯ in the seventh bar of the *Eroica*'s theme important?
 + It is an unexplained foreign note whose consequences unfold through the movement
@@ -240,6 +245,9 @@ L Beethoven, *Diabelli Variations* (theme, 1, 22, 31–33) | 1823 | parody and t
 L Beethoven, *Symphony No. 9*, finale | 1824 | rejection of earlier movements, then the tune
 L Beethoven, *String Quartet* Op. 132, third movement | 1825 | alternation of chorale and dance
 L Beethoven, *Grosse Fuge* | 1825 | leaping subject, dotted countersubject
+L Beethoven, *An die ferne Geliebte* | 1816 | songs without a break
+L Beethoven, Piano Sonata Op. 106 “Hammerklavier” | 1818 | the longest, with a fierce fugue
+L Beethoven, String Quartet Op. 130: Cavatina | 1826 | a phrase marked “choked”
 
 ? In the Ninth's finale, what do the cellos and basses do first?
 + Answer themes of the earlier movements in wordless recitative
@@ -307,6 +315,8 @@ L Chopin, Nocturne in E♭ major, Op. 9 No. 2; Mazurka Op. 7 No. 1 | 1830–32 |
 L Berlioz, *Symphonie fantastique*, mvts 4–5 | 1830 | idée fixe, Dies irae, orchestral colour
 L Liszt, *Les préludes* | c. 1854 | symphonic poem, thematic transformation
 L Mendelssohn, Violin Concerto in E minor | 1844 | linked movements, early cadenza
+L Glinka, *Ruslan and Lyudmila*: overture | 1842 | a whole-tone scale near the end
+L Field, Nocturne No. 1 in E♭ | pub. 1812 | the type that Chopin took up
 
 ? A song in which every verse has the same music is…
 - through-composed
@@ -410,6 +420,9 @@ L Schubert, *Winterreise*, "Gute Nacht", "Der Lindenbaum", "Der Leiermann" | 182
 L Schubert, *Symphony No. 8*, first movement | 1822 | a cello melody that breaks off in silence
 L Schubert, *String Quintet in C*, first and second movements | 1828 | the two-cello theme; time suspended
 L Schubert, *Piano Sonata in B♭*, D. 960 | 1828 | the low trill
+L Schubert, String Quartet in G, D. 887 | 1826 | major and minor in one breath
+L Schubert, Impromptus, D. 899 | 1827 | songs for the piano
+L Schubert, Piano Trio in E♭, D. 929: Andante | 1827 | a march with a Swedish melody
 
 ? What does the piano do when Gretchen remembers Faust's kiss?
 + It stops its spinning figure
@@ -501,6 +514,9 @@ L Felix Mendelssohn, *Violin Concerto in E minor*, first movement | 1844 | where
 L Felix Mendelssohn, *Elijah*, "Baal, we cry to thee" | 1846 | silence after the unanswered prayer
 L Fanny Hensel, *Das Jahr*, "March" and "September" | 1841 | chorale; a flowing inner-voice melody
 L Fanny Hensel, *Piano Trio in D minor*, first movement | 1847 | surging accompaniment beneath a broad theme
+L Felix Mendelssohn, Symphony No. 3 “Scottish” | 1842 | begun among ruins in Edinburgh
+L Felix Mendelssohn, String Quartet in F minor, Op. 80 | 1847 | written after Fanny’s death
+L Fanny Hensel, String Quartet in E♭ | 1834 | free with form
 
 ? Where does the cadenza come in Mendelssohn's Violin Concerto?
 + Before the recapitulation
@@ -596,6 +612,9 @@ L Robert Schumann, *Piano Quintet in E♭* | 1842 | the first theme returns as a
 L Clara Schumann, *Piano Trio in G minor*, first and third movements | 1846 | lyrical, closely worked counterpoint
 L Clara Schumann, *Liebst du um Schönheit* | 1841 | the postponed final cadence
 L Robert Schumann, *Piano Concerto in A minor* | 1845 | C–H–A–A in many guises
+L Robert Schumann, *Frauenliebe und -leben* | 1840 | the opening returns in the piano alone
+L Robert Schumann, Symphony No. 4 | 1841, rev. 1851 | movements joined by shared themes
+L Clara Schumann, Piano Concerto in A minor, slow movement | 1835 | a duet with cello
 
 ? Who are Florestan and Eusebius?
 + Contrasting imaginary aspects of Schumann's personality
@@ -699,6 +718,9 @@ L Liszt, *Transcendental Étude No. 4*, "Mazeppa" | 1851 | orchestral piano
 L Liszt, *Sonata in B minor* | 1853 | five motives in the first page and their later lives
 L Liszt, *Nuages gris* | 1881 | an ending without resolution
 L Farrenc, *Symphony No. 3 in G minor*, first movement | 1847 | Classical energy in Paris
+L Chopin, Polonaise-Fantaisie, Op. 61 | 1846 | a dance dissolving into thought
+L Liszt, *Années de pèlerinage*: “Vallée d’Obermann” | pub. 1855 | one theme transformed
+L Alkan, *Le festin d’Ésope* | 1857 | variations at the limit of the hands
 
 ? In Chopin's idea of rubato…
 + the melody is free while the accompaniment keeps time
@@ -799,6 +821,9 @@ L Berlioz, *Roméo et Juliette*, "Scène d'amour" | 1839 | a dialogue without wo
 L Berlioz, *Requiem*, "Tuba mirum" | 1837 | brass groups in space
 L Paganini, *Caprice No. 24* | c. 1817 | list the techniques used in each variation
 L Berlioz, *Harold en Italie*, second movement | 1834 | pilgrims pass by
+L Berlioz, *Le carnaval romain* overture | 1844 | a cor anglais melody, then speed
+L Berlioz, *La damnation de Faust*: “Ride to the Abyss” | 1846 | horses galloping to hell
+L Paganini, Violin Concerto No. 2: “La campanella” | 1826 | a bell answers the violin
 
 ? What is the *idée fixe*?
 + A theme for the beloved that returns transformed in every movement
@@ -871,6 +896,8 @@ L Wagner, *Tristan und Isolde*: Prelude and Liebestod | 1865 | Tristan chord, en
 L Wagner, *Die Walküre*: “Ride of the Valkyries” | 1870 | leitmotif, orchestral power
 L Bizet, *Carmen*: Habanera | 1875 | exoticism, Spanish dance rhythm
 L Puccini, *La bohème*: “Che gelida manina” | 1896 | lyrical verismo
+L Weber, *Der Freischütz*: Wolf’s Glen | 1821 | speech, ghosts and tremolo
+L Massenet, *Werther*: “Pourquoi me réveiller” | 1892 | a poet’s last spring
 
 ? A recurring theme linked to a character or idea in Wagner is a…
 + leitmotif
@@ -974,6 +1001,9 @@ L Donizetti, *Lucia di Lammermoor*, mad scene | 1835 | remembered themes; glass 
 L Verdi, *Rigoletto*, quartet | 1851 | four characters, four kinds of melody
 L Verdi, *La traviata*, Act I finale | 1853 | cantabile, tempo di mezzo, cabaletta
 L Verdi, *Otello*, Act I duet and the closing scene | 1887 | the "kiss" theme
+L Donizetti, *L’elisir d’amore*: “Una furtiva lagrima” | 1832 | a bassoon introduces the tear
+L Verdi, *Simon Boccanegra*: Council Chamber scene | 1881 | public and private drama at once
+L Verdi, *Il trovatore*: “Miserere” | 1853 | tower, monks and soprano together
 
 ? In a double aria, what is the role of the tempo di mezzo?
 + It introduces an event that changes the mood
@@ -1076,6 +1106,9 @@ L Bizet, *Carmen*, final scene | 1875 | offstage bullfight chorus against the mu
 L Leoncavallo, *Pagliacci*, "Vesti la giubba" | 1892 | a clown who must be funny
 L Puccini, *La bohème*, end of Act I and of Act IV | 1896 | love music returning as memory
 L Puccini, *Tosca*, "Vissi d'arte" | 1900 | descending parallel chords
+L Gounod, *Faust*: final trio | 1859 | the tune climbs a step each time
+L Tchaikovsky, *The Queen of Spades* | 1890 | gambling, ghosts and Mozartian dances
+L Johann Strauss II, *Die Fledermaus* | 1874 | Viennese operetta at its peak
 
 ? What did grand opera add to private stories?
 + Large historical conflicts with chorus and spectacle
@@ -1177,6 +1210,9 @@ L Wagner, *Die Walküre*, Act III, Wotan's Farewell | 1856 | several motives wov
 L Wagner, *Tristan und Isolde*, Prelude and Liebestod | 1859 | count the unresolved dominants, then the arrival
 L Wagner, *Götterdämmerung*, Siegfried's Funeral March | 1874 | a biography told in motives
 L Wagner, *Parsifal*, Prelude | 1882 | unmeasured-sounding melody and blended colour
+L Wagner, *Der fliegende Holländer*: Senta’s Ballad | 1843 | the seed of the opera
+L Wagner, *Siegfried*: Forest Murmurs | 1876 | a bird begins to make sense
+L Wagner, *Die Meistersinger*: Quintet | 1868 | time stops for five voices
 
 ? How does Wagner link the Ring and Valhalla?
 + One motive is gradually transformed into the other
@@ -1251,6 +1287,8 @@ L Mussorgsky, *Boris Godunov*: Coronation Scene | 1874 | bells, modal harmony
 L Dvořák, Symphony No. 9, mvt 2 | 1893 | pentatonic melody, cor anglais
 L Tchaikovsky, Symphony No. 6, finale | 1893 | slow, despairing ending
 L Fauré, *Requiem*: “Pie Jesu” | 1887–90 | serene restraint
+L Franck, Violin Sonata | 1886 | a canon for a finale
+L Chausson, *Poème* | 1896 | one long, dark arch for violin
 
 ? Eduard Hanslick defended…
 - program music
@@ -1348,6 +1386,9 @@ L Brahms, *Symphony No. 4*, first movement and finale | 1885 | chains of thirds;
 L Brahms, *Intermezzo in A*, Op. 118 No. 2 | 1893 | the theme inverted in an inner voice
 L Brahms, *Clarinet Quintet* | 1891 | the opening returning at the very end
 L Bruckner, *Symphony No. 7*, Adagio | 1883 | Wagner tubas and a slow climb to the climax
+L Brahms, Violin Sonata No. 1 in G | 1879 | a rain song returns in the finale
+L Brahms, *Schicksalslied* | 1871 | bliss above, falling mankind below
+L Bruckner, Symphony No. 5 | 1876 | a finale of double fugue and chorale
 
 ? Developing variation means…
 + each idea grows by altering features of the previous one
@@ -1447,6 +1488,9 @@ L Dvořák, *Symphony No. 9*, second movement | 1893 | pentatonic melody, startl
 L Grieg, *Lyric Pieces*, "Bell Ringing", Op. 54 No. 6 | 1891 | stacked open fifths
 L Sibelius, *Symphony No. 5*, finale | 1919 | the "swan" theme in the horns
 L Beach, *"Gaelic" Symphony*, second movement | 1896 | a lilting tune, then a quick central section
+L Borodin, *Prince Igor*: Polovtsian Dances | 1890 | melodies from the steppe, as Petersburg imagined it
+L Balakirev, *Islamey* | 1869 | the hardest piano piece of its day
+L Dvořák, *Slavonic Dances*, Op. 46 | 1878 | the set that made his name
 
 ? What makes the harmony of Boris Godunov's coronation so striking?
 + Two dominant sevenths a tritone apart alternate without resolving
@@ -1544,6 +1588,9 @@ L Strauss, *Salome*, final scene | 1905 | tonality at breaking point
 L Wolf, *Das verlassene Mägdlein* | 1888 | one rhythm throughout, augmented triads
 L Fauré, *Requiem*, "In paradisum" | 1890 | light without drama
 L Smyth, *The Wreckers*, Overture | 1906 | an English opera composer with force
+L Mahler, Symphony No. 6 | 1904 | hammer blows in the finale
+L Wolf, *Italienisches Liederbuch* | 1890–96 | lovers’ quarrels in miniature
+L Zemlinsky, *Lyric Symphony* | 1923 | seven songs after Tagore
 
 ? What does "progressive tonality" describe?
 + Ending in a different key from the opening
@@ -1644,6 +1691,9 @@ L Bądarzewska, *The Maiden's Prayer* | 1851 | parlour virtuosity within reach
 L Fisk Jubilee Singers, *Swing Low, Sweet Chariot* (1909 recording) | arr. 1870s | blend, slow tempo, unaccompanied
 L Foster, *Hard Times Come Again No More* | 1854 | a parlour song of sympathy
 L Sousa, *The Washington Post* | 1889 | band music as mass entertainment
+L Gottschalk, *The Banjo* | 1855 | a virtuoso imitates a folk instrument
+L Chaminade, *Scarf Dance* | 1888 | a piece found on countless home pianos
+L Jenny Lind’s repertoire: Bellini, “Ah! non credea mirarti” | 1831 | an aria for a touring star
 
 ? What happened to concert programmes between 1800 and 1870?
 + Music by dead composers came to dominate

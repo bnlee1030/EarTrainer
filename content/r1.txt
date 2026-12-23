@@ -35,6 +35,14 @@ The first seven or eight are the core, in order of importance to the player and 
 | 13 | Ravel, *Gaspard de la nuit* | a summit of virtuosity and of Impressionist colour |
 | 14 | Rachmaninoff, Concerto No. 2 | probably the most loved of all Romantic concertos |
 | 15 | Prokofiev, Sonata No. 7 | the strongest piano music to come out of the Second World War |
+| 16 | Schumann, *Kreisleriana* | his own favourite among his piano works, and a map of the Romantic mind |
+| 17 | Brahms, *Handel Variations* | the great variation set between Beethoven and the 20th century |
+| 18 | Mozart, Sonata in A minor, K. 310 | the first of his tragic minor-key sonatas |
+| 19 | Beethoven, Sonata Op. 111 | the last sonata, and a farewell to the form |
+| 20 | Liszt, *Transcendental Études* | the outer limit of Romantic technique |
+| 21 | Schoenberg, Three Piano Pieces, Op. 11 | the first piano works to leave the key behind |
+| 22 | Bartók, Piano Sonata | the piano treated as percussion |
+| 23 | Messiaen, *Vingt regards sur l’Enfant-Jésus* | one of the great piano cycles of the 20th century |
 
 ## Context and analysis
 
@@ -149,6 +157,62 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: nervous, drumming repeated notes against a lost, wandering second theme. The *Andante* has an almost sentimental tune in the middle of the texture.
 - **Harmony**: the first movement has no key signature and is close to atonality. The *Andante* is in E major, a **tritone** away. The finale hammers B♭ in 7/8, grouped 2+3+2, over a stubborn bass figure.
 
+### 16. Schumann: *Kreisleriana*, Op. 16
+
+- **Context**: Written in the spring of 1838, in days according to Schumann, while Clara Wieck’s father was trying to keep the couple apart. The title comes from E. T. A. Hoffmann’s mad conductor Kreisler. It is dedicated to Chopin, who is said to have admired only the cover. Biography: [[c-schumann-robert|Robert Schumann]].
+- **Form**: eight pieces that alternate between wild and inward. Most have contrasting middle sections, and the last fades away instead of closing.
+- **Melody**: tunes hide inside the figuration, often off the beat. The slow second piece has the longest and most tender song.
+- **Harmony**: almost everything turns between G minor and B♭ major. The bass often arrives early or late, so that harmony and melody do not quite meet.
+
+### 17. Brahms: *Variations and Fugue on a Theme by Handel*, Op. 24
+
+- **Context**: Composed in 1861 for Clara Schumann, who gave the first public performance in Hamburg that December. Brahms was twenty-eight and wanted to show how old forms could live. Even Wagner praised it. Biography: [[c-brahms|Brahms]].
+- **Form**: a short Handel air of two repeated halves, twenty-five variations that keep its plan, and a large fugue.
+- **Melody**: Brahms varies the bass and the structure more than the tune. Among the variations are a canon, a siciliana, a music box and a Hungarian lament.
+- **Harmony**: B♭ major with excursions to the minor. The final variations gather speed towards the fugue, whose subject comes from the first notes of the air.
+
+### 18. Mozart: Sonata in A minor, K. 310
+
+- **Context**: Written in Paris in 1778, the summer in which Mozart’s mother died there. It is tempting to hear that loss in the music, but no letter confirms it. Biography: [[c-mozart|Mozart]].
+- **Form**: a sonata-form *Allegro maestoso*, a broad *Andante cantabile con espressione* in F, and a restless *Presto* rondo.
+- **Melody**: a dotted march figure drives the opening. The slow movement sings like an aria until its middle section breaks into repeated triplets and hard dissonance.
+- **Harmony**: a D♯ grates against the repeated A-minor chords in the first bar. The *Presto* offers a short episode in A major, a calm that does not last.
+
+### 19. Beethoven: Sonata in C minor, Op. 111
+
+- **Context**: Finished in 1822, the last of the thirty-two. When asked why there was no third movement, Beethoven is said to have answered that he had no time. Thomas Mann built a famous chapter of *Doctor Faustus* around it. Biography: [[c-beethoven|Beethoven]].
+- **Form**: two movements only. A stormy sonata form with a slow introduction is followed by an *Arietta* with variations.
+- **Melody**: the first movement grows from a harsh three-note figure. The *Arietta* is as plain as a hymn; its variations divide the beat into ever smaller parts until one sounds almost like jazz, and then trills float above it.
+- **Harmony**: the introduction opens with diminished sevenths that avoid C minor. The second movement stays in C major, except for a mysterious passage through E♭.
+
+### 20. Liszt: *Études d’exécution transcendante*
+
+- **Context**: The set went through three versions, in 1826, 1837 and 1851. The last is the one played today and is dedicated to Czerny, Liszt’s teacher. Schumann called the second version “storm and dread studies” for ten or twelve players in the world. Biography: [[c-liszt|Liszt]].
+- **Form**: twelve pieces, ten of them with titles, in a falling circle of fifths by pairs of major and relative minor.
+- **Melody**: No. 4, “Mazeppa”, keeps one theme against ever faster figures. No. 9, “Ricordanza”, is a decorated love song, and No. 11, “Harmonies du soir”, a slow bell-like hymn.
+- **Harmony**: bold third relations and long diminished-seventh bridges. No. 12, “Chasse-neige”, buries its tune in tremolo until it seems to vanish.
+
+### 21. Schoenberg: *Three Piano Pieces*, Op. 11
+
+- **Context**: Written in 1909, among the first pieces without a key. Busoni admired the second so much that he made his own “concert version”, to Schoenberg’s discomfort. Biography: [[c-schoenberg|Schoenberg]].
+- **Form**: No. 1 keeps the shadow of a ternary form with returning themes. No. 2 circles over a slow rocking bass. No. 3 abandons repetition and leaps from idea to idea.
+- **Melody**: the first three notes, B–G♯–G, spread through No. 1 as melody and chord.
+- **Harmony**: three-note cells take the place of chords in a key. In No. 1 some keys are held down silently, so that their strings ring with harmonics.
+
+### 22. Bartók: Piano Sonata
+
+- **Context**: Written in 1926, a year in which Bartók needed new works for his own concerts and also produced *Out of Doors* and the First Piano Concerto. Biography: [[c-bartok|Bartók]].
+- **Form**: three movements: a hammering sonata form, a bleak slow movement, and a rondo whose theme is varied like a village song.
+- **Melody**: short, narrow tunes that circle a few notes. The finale’s theme sounds like a folk song but is his own.
+- **Harmony**: centred on E, with clusters and added seconds in place of soft triads. Changing bar lengths throw the accents out of step.
+
+### 23. Messiaen: *Vingt regards sur l’Enfant-Jésus*
+
+- **Context**: Written in occupied Paris in 1944 for **Yvonne Loriod**, who gave the premiere in 1945 and later married the composer. Each “gaze” looks at the infant Jesus, from the Father’s to that of silence. Biography: [[c-messiaen|Messiaen]].
+- **Form**: twenty pieces, about two hours, joined by returning themes: a theme of God, one of the star and the cross, and a theme of chords.
+- **Melody**: birdsong, plainchant and broad hymn-like lines. No. 10, “Regard de l’Esprit de joie”, is a wild dance.
+- **Harmony**: the theme of God rests in F♯ major, warmed by notes of Messiaen’s own **modes of limited transposition**. Rhythms are lengthened or shortened by adding tiny values.
+
 ## A graded path
 
 - **Beginning**: *Notebook for Anna Magdalena Bach*, Bartók *For Children*, Schumann *Album for the Young*, Kabalevsky.
@@ -175,6 +239,14 @@ L Beethoven, Sonata Op. 109 | 1820 | variations as farewell
 L Chopin, Ballade No. 4 | 1842 | counterpoint in a story
 L Albéniz, *Iberia* | 1905–08 | the piano as guitar and dance
 L Ligeti, “Automne à Varsovie” | 1985 | layered tempos
+L Mozart, Sonata in A minor, K. 310 | 1778 | drama in an iron rhythm
+L Schumann, *Kreisleriana* | 1838 | eight sudden changes of mood
+L Brahms, *Variations on a Theme by Handel* | 1861 | a Baroque air, twenty-five variations and a fugue
+L Scriabin, Sonata No. 5 | 1907 | bursts out and leaps away
+L Bartók, Piano Sonata | 1926 | the piano as a drum
+L Messiaen, *Vingt regards*: “Regard de l’Esprit de joie” | 1944 | wild dance and plainchant
+L Gubaidulina, *Chaconne* | 1962 | a grand opening and steady growth
+L Rzewski, *Winnsboro Cotton Mill Blues* | 1979 | forearms become machines
 
 T double escapement :: Érard’s mechanism allowing a key to repeat before it has fully risen
 
@@ -244,6 +316,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Mendelssohn, Six Sonatas | began the revival of serious organ music |
 | 13 | Duruflé, *Prélude et fugue sur le nom d’Alain* | a perfect modern memorial |
 | 14 | Falla, Harpsichord Concerto | brought the harpsichord into modern music |
+| 15 | Vierne, Organ Symphony No. 1 | the French symphonic organ at full power |
+| 16 | Poulenc, *Concert champêtre* | the harpsichord brought back to the concert hall |
 
 ## Context and analysis
 
@@ -346,6 +420,20 @@ C3q | G3h Eb3q | F3h G3q | Ab3h F3q | G3h D3q | Eb3h Bn2q | C3h F2q | G2h. | C2h
 - **Melody**: the first uses a Renaissance song, “De los álamos vengo, madre”. The *Lento* is a solemn procession, like plainchant with bells. The finale dances in alternating 3/4 and 6/8.
 - **Harmony**: bright, dry chords with clashing added notes; canon and polytonality in the *Lento*; D major at the end.
 
+### 15. Vierne: Organ Symphony No. 1 in D minor, Op. 14
+
+- **Context**: Written in 1898–99, just before **Louis Vierne** won the post at Notre-Dame in Paris, which he held until he died at the console in 1937. He was nearly blind from birth.
+- **Form**: six movements, including a fugue, a pastorale and a scherzo-like *Allegro vivace*. The finale is often played alone.
+- **Melody**: in the finale a broad theme strides in the pedals beneath a carillon of broken chords in the hands.
+- **Harmony**: chromatic, in the line of Franck. The work moves from a dark D minor to a blazing D major.
+
+### 16. Poulenc: *Concert champêtre*
+
+- **Context**: Written in 1927–28 for **Wanda Landowska**, who had revived the harpsichord. Poulenc thought of the countryside around Saint-Leu, near Paris, where she lived; the bugle calls recall a nearby barracks.
+- **Form**: three movements: a slow introduction and *Allegro*, a siciliana marked *Andante*, and a *Presto* finale.
+- **Melody**: short tunes in the manner of Couperin and Scarlatti, interrupted by jokes and fanfares.
+- **Harmony**: Baroque progressions with added notes and sudden side-steps. The large orchestra is used in small groups to keep the soloist audible.
+
 ### Also: Bach: Toccata and Fugue in D minor, BWV 565
 - **Context**: The work survives in a copy by Johannes Ringk and not in Bach’s hand, which is one source of the doubts about it. Its popularity is modern: Mendelssohn played it, Tausig and Busoni arranged it, and Stokowski’s version in Disney’s *Fantasia* (1940) made it known everywhere. Biography: [[c-bach|Bach]].
 - **Form**: free toccata, fugue, free close, the three-part plan of the northern school. (Some scholars doubt that the work is Bach’s, or that it was first written for organ.)
@@ -366,6 +454,10 @@ L Franck, Chorale No. 3 in A minor | 1890 | his last works
 L Messiaen, *La Nativité du Seigneur* | 1935 | “Dieu parmi nous”
 L Couperin, “Les baricades mistérieuses” | 1717 | sound held in the hand
 L Ligeti, *Continuum* | 1968 | speed becomes stillness
+L Sweelinck, *Fantasia chromatica* | early 17th c. | a falling half-step subject
+L Bach, *Chromatic Fantasia and Fugue* | c. 1720 | the harpsichord speaks in recitative
+L Vierne, Symphony No. 1: Finale | 1899 | French cathedral brilliance
+L Poulenc, *Concert champêtre* | 1928 | written for Wanda Landowska
 
 T organ stop :: a set of pipes controlled together, labelled by pitch such as 8′ or 4′
 T registration :: the choice and combination of stops
@@ -432,6 +524,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 13 | Vivaldi, *The Four Seasons* | the most famous Baroque concertos, and early programme music |
 | 14 | Shostakovich, Concerto No. 1 | a symphony-like concerto that had to be hidden |
 | 15 | Ravel, *Tzigane* | a modern showpiece in the Paganini and Liszt tradition |
+| 16 | Bartók, Solo Violin Sonata | the greatest solo violin work since Bach |
+| 17 | Prokofiev, Violin Concerto No. 1 | lyrical dreaming in place of heroic display |
 
 ## Context and analysis
 
@@ -540,6 +634,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: invented folk-like phrases in the manner of a café violinist: slides, harmonics, left-hand pizzicato, the whole first page on the G string.
 - **Harmony**: the “Hungarian” scale with two augmented seconds, spiced with bitonal clashes. It ends in a whirling D major.
 
+### 16. Bartók: Sonata for Solo Violin
+
+- **Context**: Commissioned by **Yehudi Menuhin**, who played the premiere in New York in November 1944. Bartók was already ill; it is among his last finished works. Biography: [[c-bartok|Bartók]].
+- **Form**: four movements: *Tempo di ciaccona*, *Fuga*, *Melodia* and *Presto*. The titles look back to Bach’s solo sonatas and to the Chaconne.
+- **Melody**: the fugue subject is a stuttering cell of a few neighbouring notes. The *Melodia* is a long, lonely song that later returns muted.
+- **Harmony**: centred on G. The original finale uses **quarter tones**; Menuhin’s first edition gave a version without them.
+
+### 17. Prokofiev: Violin Concerto No. 1 in D, Op. 19
+
+- **Context**: Composed in 1917 and first heard in Paris in 1923, where it seemed too gentle for fashionable ears. **Joseph Szigeti** then carried it through Europe. Biography: [[c-prokofiev|Prokofiev]].
+- **Form**: the usual order is reversed: slow and lyrical, then a fast scherzo, then moderate.
+- **Melody**: the opening theme is marked “dreaming”. The scherzo bites with plucked notes, slides and harsh bowing near the bridge.
+- **Harmony**: D major with quick turns to distant chords. At the end the first theme returns in high trills over flute and harp.
+
 ## A graded path
 
 - **First years**: Suzuki books or a similar method, folk tunes, Rieding and Seitz student concertos.
@@ -563,6 +671,9 @@ L Beethoven, “Kreutzer” Sonata | 1803 | partners and rivals
 L Paganini, Caprice No. 24 | by 1817 | variations as a catalogue of technique
 L Sibelius, Violin Concerto | 1905 | the opening over muted strings
 L Ysaÿe, Sonata No. 2 | 1923 | Bach haunted by the *Dies irae*
+L Corelli, *La Follia* | 1700 | bowing tricks over a repeating bass
+L Szymanowski, *Mythes*: “La fontaine d’Aréthuse” | 1915 | shimmering harmonics
+L Bartók, Solo Violin Sonata | 1944 | Bach’s forms in new language
 
 T Tourte bow :: the concave modern bow perfected around 1785
 T scordatura :: tuning strings to notes other than the usual ones
@@ -631,6 +742,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 11 | Stamitz, Concerto in D | the Classical concerto asked for at auditions |
 | 12 | Britten, *Lachrymae* | variations that travel back to their source |
 | 13 | Ligeti, Sonata for Solo Viola | the great solo work of the late 20th century |
+| 14 | Hindemith, Sonata Op. 11 No. 4 | a warm entry into the modern viola repertoire |
+| 15 | Schnittke, Viola Concerto | the most dramatic viola concerto of the late 20th century |
 
 ## Context and analysis
 
@@ -722,6 +835,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: *Hora lungă*, the most notable, is based on a Romanian song style and is played wholly on the **C string**. *Loop* repeats one pattern of double stops in ever shorter values, with a swing feeling.
 - **Harmony**: *Hora lungă* uses natural harmonics of F, tuned slightly lower than on the piano. *Facsar* grinds in double stops. The chaconne repeats a falling chromatic line.
 
+### 14. Hindemith: Sonata for Viola and Piano, Op. 11 No. 4
+
+- **Context**: Written in 1919, soon after Hindemith’s army service, when he was turning from violin to viola. He later became the leading violist of his generation. Biography: [[c-hindemith|Hindemith]].
+- **Form**: three linked movements: a Fantasy, a theme with variations, and a finale that carries the variations further.
+- **Melody**: the Fantasy opens with a broad, rhapsodic song. The theme of the variations is simple, “like a folk song”.
+- **Harmony**: late Romantic, close to Brahms and Debussy, with sharper edges towards the end.
+
+### 15. Schnittke: Viola Concerto
+
+- **Context**: Finished in 1985 for **Yuri Bashmet**, whose surname supplies some of the notes. Within weeks Schnittke suffered a severe stroke, and he later felt that the music had foreseen it.
+- **Form**: slow, fast, slow. The violins are left out of the orchestra, so that the soloist is the highest string voice.
+- **Melody**: a sweet cadence in old style keeps returning and keeps being destroyed. The middle movement races through waltz and march.
+- **Harmony**: tonal quotations beside clusters. The long final *Largo* sinks into silence with a slow, funereal tread.
+
 ## A graded path
 
 Many begin on the violin. Start with transposed violin studies (Wohlfahrt, Kayser), Telemann’s concerto and easy sonatas by Marcello. Continue with Bach Suites 1–3, the “J. C. Bach” concerto in C minor (in truth by Henri Casadesus) and Bruch’s *Romanze*. Advanced students take Stamitz or Hoffmeister, Brahms, Clarke, Hindemith and Walton. **Studies**: Kreutzer in transcription, Campagnoli Caprices, Fuchs.
@@ -740,6 +867,9 @@ L Brahms, Sonata in F minor, Op. 120 No. 1 | 1894 | autumn colours
 L Clarke, Viola Sonata | 1919 | a pentatonic call
 L Walton, Viola Concerto | 1929 | bittersweet sixths
 L Shostakovich, Viola Sonata | 1975 | his last work, with the “Moonlight” remembered
+L Hindemith, Sonata Op. 25 No. 1 for solo viola | 1922 | “beauty of tone is of minor importance”
+L Bloch, *Suite* for viola and piano | 1919 | an imagined East
+L Takemitsu, *A String around Autumn* | 1989 | a landscape with viola
 
 T alto clef :: the clef placing middle C on the middle line, the viola’s normal clef
 
@@ -804,6 +934,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 11 | Saint-Saëns, Concerto No. 1 | compact, brilliant, and a favourite first concerto |
 | 12 | Tchaikovsky, *Variations on a Rococo Theme* | elegance and virtuosity without bombast |
 | 13 | Debussy, Sonata | a new, brief and ironic idea of the sonata |
+| 14 | Prokofiev, *Symphony-Concerto* | the hardest and largest of Soviet cello works |
+| 15 | Britten, Cello Suite No. 1 | the solo suite renewed for Rostropovich |
 
 ## Context and analysis
 
@@ -901,6 +1033,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: a proud flourish in the manner of the French Baroque, then a lament. The *Sérénade* imitates guitar and mandolin with pizzicato and sudden sighs. The finale breaks into a light, Spanish-tinged dance.
 - **Harmony**: D minor coloured by modes, with whole-tone and chromatic shadows in the *Sérénade*. Chords move in parallel, and the piano must not fight the cello.
 
+### 14. Prokofiev: *Symphony-Concerto* in E minor, Op. 125
+
+- **Context**: A thorough rewriting of an earlier concerto that had failed in 1938. The young **Mstislav Rostropovich** helped with the solo part and played the first version in 1952. Biography: [[c-prokofiev|Prokofiev]].
+- **Form**: three movements, the huge central one a sonata form with a cadenza. The finale is a theme with variations.
+- **Melody**: long, bittersweet songs in the high register against grotesque marches. A tune in the finale mocks a popular song by a Party-approved composer.
+- **Harmony**: E minor with sudden side-steps. The close climbs to the very top of the instrument.
+
+### 15. Britten: Cello Suite No. 1, Op. 72
+
+- **Context**: Written in 1964, the first of three suites for Rostropovich, whom Britten had met in 1960 through Shostakovich. Biography: [[c-britten|Britten]].
+- **Form**: a *Canto* returns between pairs of character pieces: a fugue, a lament, a serenade played entirely plucked, a march, a drone and a perpetual motion.
+- **Melody**: the *Canto* moves in rich double stops. The Lament is a single falling line.
+- **Harmony**: centred on G, with major and minor thirds in conflict. In the finale the *Canto* breaks in on the running notes.
+
 ## A graded path
 
 - **First years**: Suzuki or similar, Dotzauer’s first studies, simple Baroque movements.
@@ -919,6 +1065,9 @@ L Beethoven, Sonata in A, Op. 69 | 1808 | the cello begins alone
 L Dvořák, Cello Concerto | 1895 | the return of a song
 L Elgar, Cello Concerto | 1919 | Jacqueline du Pré made it popular
 L Kodály, Solo Sonata | 1915 | altered tuning and folk drama
+L Boccherini, Cello Concerto in B♭ | 18th c. | high singing thumb position
+L Barber, Cello Sonata | 1932 | late Romantic, by a student
+L Lutosławski, Cello Concerto | 1970 | one player against the crowd
 
 T thumb position :: using the thumb as a movable stop on the string for high cello passages
 
@@ -983,6 +1132,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 11 | Saint-Saëns, “L’Éléphant” | the bass’s best-known joke |
 | 12 | Ellington and Jimmy Blanton, “Jack the Bear” | made the bass a solo voice in jazz |
 | 13 | Bill Evans Trio with Scott LaFaro, “Gloria’s Step” | freed the bass from walking |
+| 14 | Prokofiev, Quintet, Op. 39 | chamber music in which the bass is an equal |
+| 15 | Edgar Meyer, Concerto No. 1 | the bass meets American fiddle music |
 
 ## Context and analysis
 
@@ -1078,6 +1229,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: short, rising phrases for the piano. The bass answers, comments and plays high counter-melodies instead of keeping steady time.
 - **Harmony**: chords move by colour rather than by standard progressions, with major sevenths and half-diminished chords. The beat is implied by three equal players.
 
+### 14. Prokofiev: Quintet in G minor, Op. 39
+
+- **Context**: Written in Paris in 1924 for a small travelling ballet, *Trapeze*, with music for oboe, clarinet, violin, viola and double bass. Biography: [[c-prokofiev|Prokofiev]].
+- **Form**: six short movements, the first a theme with two variations.
+- **Melody**: angular tunes with a circus flavour. The bass has its own solo and drives the rhythm throughout.
+- **Harmony**: among his most dissonant pages. One movement is written in bars of ten eighths, divided so unevenly that the dancers found it hard to count.
+
+### 15. Edgar Meyer: Double Bass Concerto No. 1 in D
+
+- **Context**: Written in 1993 by a player equally at home in bluegrass, jazz and classical music, and first played by the composer himself.
+- **Form**: three movements, fast, slow and fast, with much of the solo part high on the strings.
+- **Melody**: blues inflections and fiddle figures. The slow movement gives the bass a long, simple song above plucked strings.
+- **Harmony**: modal and mostly gentle, with riffs in place of Classical development. Syncopation carries the outer movements.
+
 ## Jazz lineage
 
 Here the bass rose to partner and soloist.
@@ -1103,6 +1268,9 @@ L Schubert, “Trout” Quintet | 1819 | freeing the cello to sing
 L Bottesini, Concerto No. 2 in B minor | mid-19th century | opera on low strings
 L Ellington and Blanton, “Jack the Bear” | 1940 | bass as front-line voice
 L Bill Evans Trio, *Sunday at the Village Vanguard* | 1961 | three equals
+L Vanhal, Double Bass Concerto | 18th c. | Viennese tuning and bright arpeggios
+L Prokofiev, *Lieutenant Kijé*: Romance | 1934 | a famous orchestral solo
+L Edgar Meyer, Double Bass Concerto No. 1 | 1993 | bluegrass meets concerto
 
 T walking bass :: a line in steady quarter notes that outlines the chords and connects them by step
 T Simandl method :: the standard position system for classical double bass
@@ -1169,6 +1337,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 11 | Ponce, *Variations and Fugue on “La Folía”* | the largest work written for Segovia |
 | 12 | Walton, *Five Bagatelles* | the best-known English work after Britten’s |
 | 13 | Brouwer, *El Decamerón negro* | a favourite of the late 20th century |
+| 14 | Bach, Chaconne arranged for guitar | the transcription that made the guitar’s case |
+| 15 | Takemitsu, *All in Twilight* | colour and silence on six strings |
 
 ## Context and analysis
 
@@ -1262,6 +1432,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: short, rhythmic cells are repeated and gradually changed, like minimalism with Afro-Cuban roots. The second piece uses real dynamic echoes and accelerating patterns. The third has a tender refrain.
 - **Harmony**: modal and tonal, based on open-string resonance, with clusters used as colour.
 
+### 14. Bach: Chaconne from Partita No. 2, arranged for guitar
+
+- **Context**: **Andrés Segovia** played his arrangement in Paris in 1935, and it became a landmark for the instrument. Later players return to Bach’s violin text and add less. Biography: [[c-bach|Bach]].
+- **Form**: some sixty variations on a four-bar pattern, in three parts: minor, major, minor.
+- **Melody**: a dance rhythm with weight on the second beat. Running notes imply several voices, which a guitar can let ring.
+- **Harmony**: D minor, a key that suits the guitar well because of its open strings. The turn to D major is the emotional centre.
+
+### 15. Takemitsu: *All in Twilight*
+
+- **Context**: Written in 1987 for **Julian Bream**. The title comes from a picture by Paul Klee. Biography: [[c-takemitsu|Takemitsu]].
+- **Form**: four short pieces without titles. Phrases breathe, stop and begin again, so silence is part of the form.
+- **Melody**: brief gestures, sometimes in natural harmonics. The last piece has the clearest tune.
+- **Harmony**: extended chords in the line of Debussy and of jazz, chosen for resonance. Changes of tone colour, near the bridge or over the soundhole, matter as much as changes of chord.
+
 ## Beyond the concert hall
 
 - **Flamenco**: Ramón Montoya, Sabicas, Paco de Lucía.
@@ -1285,6 +1469,9 @@ L Barrios, *La Catedral* | 1921 | bells and crowds
 L Rodrigo, *Concierto de Aranjuez* | 1939 | the Adagio with cor anglais
 L Britten, *Nocturnal after John Dowland* | 1963 | variations before the theme
 L Paco de Lucía, “Entre dos aguas” | 1973 | flamenco meets rumba
+L Giuliani, *Grande ouverture*, Op. 61 | pub. 1814 | an opera overture on six strings
+L Villa-Lobos, Twelve Études | 1929 | new hand shapes
+L Takemitsu, *Folios* | 1974 | ends with a Bach chorale
 
 T tablature :: notation showing string and fret instead of pitch
 T vihuela :: the Spanish guitar-shaped instrument of the 16th century, tuned like a lute
@@ -1360,6 +1547,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Spohr, *Fantasie* | the early Romantic solo work on every syllabus |
 | 13 | Salzedo, *Chanson dans la nuit* | opened the modern palette of effects |
 | 14 | Berio, *Sequenza II* | destroyed the cliché of the angelic harp |
+| 15 | Salzedo, *Variations sur un thème dans le style ancien* | a dictionary of harp technique |
+| 16 | Tailleferre, Harp Sonata | clear, dancing French Neoclassicism |
 
 ## Context and analysis
 
@@ -1457,6 +1646,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: gestures rather than tunes: slaps, plucked harmonics, knocks on the wood, buzzing strings and pedal noise, all in quick succession.
 - **Harmony**: the seven **pedals** move constantly, so that the set of pitches is always being altered under the hands. Polyphony arises from contrasts of attack.
 
+### 15. Salzedo: *Variations sur un thème dans le style ancien*, Op. 30
+
+- **Context**: Published in 1913 by the harpist who did more than anyone to enlarge the instrument’s vocabulary. It was a favourite display piece for himself and his pupils.
+- **Form**: a theme in Baroque manner with variations, a cadenza and a brilliant finale.
+- **Melody**: the theme keeps its outline while the figures around it change: scales, octaves, trills, broken chords.
+- **Harmony**: firmly tonal. The chromatic moments are planned around the seven pedals, since each change of accidental needs a foot.
+
+### 16. Tailleferre: Sonata for Harp
+
+- **Context**: Written in 1953 for **Nicanor Zabaleta** by Germaine Tailleferre, the only woman in the group known as Les Six.
+- **Form**: three short movements: *Allegretto*, *Lento* and *Perpetuum mobile*.
+- **Melody**: light, regular phrases. The slow movement has the sway of a habanera.
+- **Harmony**: tonal with friendly added notes and quick shifts of key, kept within easy reach of the pedals.
+
 ## A graded path
 
 Start on a **lever harp** with folk tunes and Bochsa’s first studies; go on to Nadermann sonatinas, Grandjany’s easier pieces and the Handel concerto; then Fauré, Debussy, Hindemith and Ginastera. **Studies**: Bochsa, Larivière, Salzedo’s *Conditioning Exercises*.
@@ -1471,6 +1674,9 @@ L Ravel, *Introduction and Allegro* | 1905 | commissioned by Érard
 L Debussy, *Danses sacrée et profane* | 1904 | written for Pleyel’s rival chromatic harp
 L Ginastera, Harp Concerto | 1956 | percussive and rhythmic
 L Dorothy Ashby, *Afro-Harping* | 1968 | the harp in soul jazz
+L Fauré, *Une châtelaine en sa tour…* | 1918 | a quiet late lyric
+L Caplet, *Conte fantastique* | 1923 | Poe’s Red Death at midnight
+L Tournier, *Vers la source dans le bois* | 1921 | water through trees
 
 T double-action harp :: a harp whose pedals can raise each string by two successive half steps
 
@@ -1539,6 +1745,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Chaminade, *Concertino* | the brilliant French audition piece |
 | 13 | Dutilleux, *Sonatine* | a modern classic its composer did not value |
 | 14 | Messiaen, *Le merle noir* | the first of his works wholly based on birdsong |
+| 15 | Vivaldi, Concerto “La notte” | night, ghosts and sleep in a few minutes |
+| 16 | Boulez, *Sonatine* | the fierce beginning of post-war flute music |
 
 ## Context and analysis
 
@@ -1637,6 +1845,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: the song of the blackbird with its quick turns, repeated notes, and trills. The duet moves in long, tender lines between flute and piano.
 - **Harmony**: the coda gives the pianist all **twelve notes** in constantly rotating order with the pedal held, a cloud of sound over which the flute sings.
 
+### 15. Vivaldi: Concerto in G minor, “La notte”, Op. 10 No. 2
+
+- **Context**: Printed in Amsterdam around 1729 in a set of six, among the first concertos ever published for the transverse flute. Several, this one included, rework earlier chamber concertos. Biography: [[c-vivaldi|Vivaldi]].
+- **Form**: six short movements in place of the usual three, with titles for two of them: *Fantasmi* (“ghosts”) and *Il sonno* (“sleep”).
+- **Melody**: long trills hang in the dark at the opening. The ghosts rush by in scales, and in *Il sonno* the melody almost stops.
+- **Harmony**: G minor. *Il sonno* drifts through muted, held dissonances without a clear goal, close to the sleep scene in “Autumn”.
+
+### 16. Boulez: *Sonatine* for Flute and Piano
+
+- **Context**: Written in 1946, when Boulez was twenty-one, for Jean-Pierre Rampal, who did not take to it. The premiere came in 1947 in Brussels. Biography: [[c-boulez|Boulez]].
+- **Form**: one movement with the outline of four, like Schoenberg’s First Chamber Symphony.
+- **Melody**: wide leaps, trills and flutter-tongue. A row supplies the notes, but the gestures are what you hear.
+- **Harmony**: twelve-tone, dense and quick to change. Flute and piano often seem to fight for the same space.
+
 ## A graded path
 
 - **Beginning**: a tutor such as Trevor Wye’s, folk tunes, easy Baroque movements.
@@ -1659,6 +1881,9 @@ L Mozart, Concerto in G, K. 313 | 1778 | from a man who claimed he could not bea
 L Debussy, *Syrinx* | 1913 | monologue
 L Prokofiev, Sonata in D | 1943 | also adapted for violin
 L Varèse, *Density 21.5* | 1936 | registers as space
+L Telemann, Twelve Fantasias | 18th c. | two voices from one line
+L Takemitsu, *Voice* | 1971 | the player speaks into the flute
+L Jolivet, *Chant de Linos* | 1944 | a Greek lament, once a competition piece
 
 T Boehm system :: the key mechanism and bore for the flute developed by Theobald Boehm
 
@@ -1727,6 +1952,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Britten, *Phantasy* Quartet | a brilliant early work in one arch |
 | 13 | Saint-Saëns, Sonata | the French Classical sonata at its clearest |
 | 14 | Hindemith, Sonata | short, lean and widely played |
+| 15 | Goossens, Oboe Concerto | written for the player who changed the instrument’s sound |
+| 16 | Ravel, *Le tombeau de Couperin* | the orchestral oboe’s hardest test |
 
 ## Context and analysis
 
@@ -1824,6 +2051,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: the first theme is a cheeky march-like tune whose accents do not agree with the bar lines. The slow part is one of his most expressive melodies.
 - **Harmony**: free of ordinary keys, but with clear centres, following the theory he had published in 1937. Counterpoint generates the chords, and phrases close on clear fifths and triads.
 
+### 15. Goossens: Oboe Concerto, Op. 45
+
+- **Context**: Written in 1927 by **Eugene Goossens** for his brother **Léon**, whose warm, vibrating tone made the oboe a solo instrument again in Britain.
+- **Form**: a single movement of about twelve minutes in several linked sections, with a cadenza.
+- **Melody**: pastoral lines that bend and curl, with sudden dance episodes.
+- **Harmony**: Impressionist colour with some bitonal edges. The orchestra stays transparent, so the soloist never has to force.
+
+### 16. Ravel: *Le tombeau de Couperin* (orchestral version)
+
+- **Context**: Composed for piano between 1914 and 1917, each movement in memory of a friend killed in the war. Ravel orchestrated four of the six in 1919 and gave the oboe the lead. Biography: [[c-ravel|Ravel]].
+- **Form**: *Prélude*, *Forlane*, *Menuet* and *Rigaudon*, after the French Baroque suite.
+- **Melody**: the *Prélude* runs in triplets for the oboe with hardly a place to breathe. The *Menuet* offers its calmest solo.
+- **Harmony**: modal, with soft sevenths and ninths. Old dance rhythms keep the sorrow at a distance.
+
 ### Also: Marcello: Oboe Concerto in D minor
 - **Context**: Published in Amsterdam about 1716–17. Alessandro Marcello was a Venetian nobleman who composed as an amateur and often signed himself “Eterio Stinfalico”. Bach arranged the concerto for keyboard in Weimar (BWV 974). It was long credited to his brother Benedetto or to Vivaldi.
 - **The whole work**: Three movements. The *Andante e spiccato* opens with bare unison strings and has short, elegant solo entries. The *Adagio* follows. The *Presto* is a quick binary dance in 3/8 with driving sequences. All three are in D minor, which is unusual.
@@ -1855,6 +2096,9 @@ L Mozart, Oboe Quartet | 1781 | two metres at once in the finale
 L Britten, *Six Metamorphoses after Ovid* | 1951 | Pan, Narcissus and others
 L Strauss, Oboe Concerto | 1945 | a first phrase that hardly allows a breath
 L Poulenc, Oboe Sonata | 1962 | in memory of Prokofiev
+L Albinoni, Concerto in D minor, Op. 9 No. 2 | 1722 | a famous Adagio
+L Ravel, *Le tombeau de Couperin*: Prélude | 1919 | a running orchestral solo
+L Dorati, *Cinq pièces* | 1980 | humour for unaccompanied oboe
 
 T cor anglais :: the alto oboe, sounding a fifth below its written pitch
 
@@ -1928,6 +2172,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 13 | Bartók, *Contrasts* | folk music and jazz virtuosity for three equals |
 | 14 | Berg, *Four Pieces* | Expressionism in miniature |
 | 15 | Bernstein, Sonata | a lively American favourite |
+| 16 | Weber, *Grand Duo concertant* | two virtuosos in friendly combat |
+| 17 | Boulez, *Dialogue de l’ombre double* | the soloist against a recorded shadow |
 
 ## Context and analysis
 
@@ -2030,6 +2276,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: the first is lyrical and linear, in debt to Hindemith. The second dances in 5/8, with jazz accents that point towards *West Side Story*.
 - **Harmony**: tonal but contrapuntal, with open fourths and fifths. The end is a flash of syncopation.
 
+### 16. Weber: *Grand Duo concertant* in E♭, Op. 48
+
+- **Context**: Written in 1815–16. The pianist’s part was made for Weber himself; the clarinet part grew out of his friendship with **Heinrich Baermann**. Biography: [[c-weber|Weber]].
+- **Form**: a sonata in all but name: *Allegro con fuoco*, *Andante con moto* and *Rondo*.
+- **Melody**: operatic themes with sudden runs. The *Andante* in C minor sings like a tragic scene.
+- **Harmony**: bright E♭ major, with dramatic diminished sevenths in the development. Neither player accompanies for long.
+
+### 17. Boulez: *Dialogue de l’ombre double*
+
+- **Context**: Written in 1985 for the sixtieth birthday of Luciano Berio and played by **Alain Damiens**. The title comes from a scene in Paul Claudel’s *Le soulier de satin*. Biography: [[c-boulez|Boulez]].
+- **Form**: live “strophes” alternate with recorded “transitions” that move around the audience through loudspeakers.
+- **Melody**: each strophe has one kind of figure: trills, leaps, flowing lines.
+- **Harmony**: a single line implies harmony through repeated pitches. A piano’s strings, resonating off stage, add a halo.
+
 ## A graded path
 
 - **Beginning**: a tutor, Lefèvre’s sonatas, folk songs; cross the **break** early and calmly.
@@ -2048,6 +2308,9 @@ L Brahms, Clarinet Quintet | 1891 | sorrow recalled
 L Stravinsky, *Three Pieces* | 1918 | the last with jazz accents
 L Copland, Clarinet Concerto | 1948 | a cadenza as bridge to jazz
 L Messiaen, “Abîme des oiseaux” | 1941 | sound from nothing
+L Spohr, Clarinet Concerto No. 1 in C minor | 1808 | written for Hermstedt’s improved instrument
+L Bartók, *Contrasts* | 1938 | with violin and piano
+L Boulez, *Dialogue de l’ombre double* | 1985 | a player and a recorded shadow
 
 T chalumeau register :: the lowest register of the clarinet, named after its ancestor
 T overblowing at the twelfth :: the clarinet’s jump of an octave plus a fifth to its second register
@@ -2111,6 +2374,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 10 | Poulenc, Trio for Oboe, Bassoon and Piano | the liveliest French chamber work with bassoon |
 | 11 | Villa-Lobos, *Ciranda das sete notas* | Brazilian play on seven notes |
 | 12 | Dutilleux, *Sarabande et Cortège* | the standard modern French recital piece |
+| 13 | Tansman, *Suite* | a favourite competition piece in French style |
+| 14 | Jolivet, Concerto | the most athletic of bassoon concertos |
 
 ## Context and analysis
 
@@ -2195,6 +2460,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: a long, winding line in the sombre low and middle registers; then a sly, staccato procession.
 - **Harmony**: modal, close to Ravel. Parallel chords in the piano accompany the dance, and the harmony brightens as the procession approaches.
 
+### 13. Tansman: *Suite* for Bassoon and Piano
+
+- **Context**: Written in 1960 by the Polish-born Parisian Alexandre Tansman, and heard at auditions and competitions ever since.
+- **Form**: an *Introduction et Allegro*, a *Sarabande* and a *Scherzo*, all short.
+- **Melody**: a declaiming opening, a sorrowful slow dance high on the instrument, and a leaping, joking close.
+- **Harmony**: Neoclassical, with bitter-sweet added notes that recall Stravinsky and Ravel.
+
+### 14. Jolivet: Concerto for Bassoon, String Orchestra, Harp and Piano
+
+- **Context**: Written in 1954 by **André Jolivet**, who had studied with Varèse and was looking for a ritual force in music.
+- **Form**: two large parts, each pairing slow with fast: *Recitativo* and *Allegro gioviale*, *Largo cantabile* and *Fugato*.
+- **Melody**: the recitative is free and speech-like. The *Allegro* swings with the accents of jazz.
+- **Harmony**: astringent and modal. The harp and piano sharpen the rhythm and never cover the solo.
+
 ## In the orchestra
 
 Bassoonists learn that they are chiefly **chamber players in a crowd**: they bind cellos and winds, double melodies an octave below, and provide the light staccato bass.
@@ -2217,6 +2496,9 @@ L Weber, Bassoon Concerto | 1811 | a stage character
 L Saint-Saëns, Bassoon Sonata | 1921 | one of his last three works
 L Stravinsky, *The Rite of Spring* | 1913 | the opening
 L Gubaidulina, Concerto for Bassoon and Low Strings | 1975 | one person against the dark
+L Hummel, Bassoon Concerto in F | c. 1805 | elegance over a wide range
+L Tchaikovsky, Symphony No. 6: opening | 1893 | the lowest register in the dark
+L Jolivet, Bassoon Concerto | 1954 | jazz and virtuosity
 
 T Heckel system :: the German bassoon design in general use today
 T contrabassoon :: the lowest bassoon, sounding an octave below its notation
@@ -2286,6 +2568,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Milhaud, *Scaramouche* | the most popular French work with piano |
 | 13 | Villa-Lobos, *Fantasia* | a Brazilian concerto in miniature |
 | 14 | Desenclos, *Prélude, cadence et finale* | the great French test piece after the war |
+| 15 | Berio, *Sequenza IXb* | one player, one line, endless variation |
+| 16 | Charlie Parker, “Parker’s Mood” | the blues in the language of bebop |
 
 ## Context and analysis
 
@@ -2391,6 +2675,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: a long, sensuous line grows from quiet to passionate. The cadenza lets the player range over the instrument, and the finale is energetic and rhythmic.
 - **Harmony**: rich **ninth, eleventh and thirteenth** chords in the line of Ravel and Duruflé, not far from the jazz of the time.
 
+### 15. Berio: *Sequenza IXb* for Alto Saxophone
+
+- **Context**: Made in 1981 from the clarinet *Sequenza* of the year before. The series explores one instrument at a time. Biography: [[c-berio|Berio]].
+- **Form**: a continuous melody that keeps circling back over the same notes and slowly fills in the gaps.
+- **Melody**: two groups of pitches, one fixed in register and one free to move. Memory of the fixed notes gives the piece its shape.
+- **Harmony**: heard only through the line. Multiphonics and trills thicken single notes near the climax.
+
+### 16. Charlie Parker: “Parker’s Mood” (1948)
+
+- **Context**: Recorded in New York in September 1948 with John Lewis, Curly Russell and Max Roach. Singers later set words to the solo. Biography: [[c-parker|Parker]].
+- **Form**: a short call as introduction, slow twelve-bar blues choruses including a piano solo, and the call again.
+- **Melody**: cries and bent notes from the oldest blues beside rapid double-time runs.
+- **Harmony**: a B♭ blues enriched with passing ii–V progressions. The solo touches each new chord without losing its vocal quality.
+
 ## The jazz lineage
 
 This is where the instrument found its identity.
@@ -2420,6 +2718,9 @@ L Debussy, *Rapsodie* | from 1901 | a reluctant commission
 L Coleman Hawkins, “Body and Soul” | 1939 | two choruses, hardly the tune
 L Sonny Rollins, “St. Thomas” | 1956 | three notes developed
 L Denisov, Sonata | 1970 | serialism and jazz
+L John Coltrane, “Giant Steps” | 1959 | chords in three key centres
+L Charlie Parker, “Ko-Ko” | 1945 | bebop at full speed
+L Glass, Concerto for Saxophone Quartet | 1995 | with or without orchestra
 
 T conical bore :: a tube that widens steadily, letting the saxophone overblow at the octave
 
@@ -2487,6 +2788,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Hindemith, Sonata in F | the main modern sonata |
 | 13 | Poulenc, *Élégie* | grief for a lost friend |
 | 14 | Messiaen, “Appel interstellaire” | the most played modern solo for horn |
+| 15 | Mozart, Concerto No. 2 in E♭, K. 417 | the first of the finished concertos for Leutgeb |
+| 16 | Glière, Horn Concerto | the big Romantic concerto the horn had lacked |
 
 ## Context and analysis
 
@@ -2583,6 +2886,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: cries, birdsong and a tender melody. Flutter-tongue, half-valve glissandi, stopped notes and strange oscillating sounds call into space, and no answer comes.
 - **Harmony**: the horn is alone. Tritones and wide intervals define the space, and silence is part of the harmony.
 
+### 15. Mozart: Horn Concerto No. 2 in E♭, K. 417
+
+- **Context**: Dated May 1783, with a note that Mozart “took pity on Leutgeb, ass, ox and fool”. **Joseph Leutgeb** was an old family friend and a master of the hand horn. Biography: [[c-mozart|Mozart]].
+- **Form**: a sonata-form *Allegro*, an *Andante* and a hunting rondo in 6/8.
+- **Melody**: singing phrases that use the hand horn’s strong notes. The finale has the horn calls, with jokes about late entries.
+- **Harmony**: simple and bright. Stopped notes colour the moments when the music leaves the natural harmonics.
+
+### 16. Glière: Horn Concerto in B♭, Op. 91
+
+- **Context**: Written in 1951 for **Valery Polekh** of the Bolshoi orchestra, who gave the premiere and wrote the cadenza that is most often played.
+- **Form**: three movements in traditional shapes: sonata form, a lyrical *Andante* and a festive finale.
+- **Melody**: broad Russian tunes. Glière took Tchaikovsky’s Violin Concerto as a model.
+- **Harmony**: fully Romantic, as if the century had not changed. That suited the Soviet demand for music that everyone could follow.
+
 ## In the orchestra
 
 Four players form the normal section: traditionally first and third play high, second and fourth low. Excerpts: Beethoven *Eroica* (trio) and Seventh; Brahms First, Second and Third; Tchaikovsky Fifth (second movement); Strauss *Till Eulenspiegel* and *Ein Heldenleben*; Mahler; Shostakovich Fifth (low tutti); Ravel *Pavane*; Wagner’s Siegfried call.
@@ -2597,6 +2914,9 @@ L Schumann, *Konzertstück* | 1849 | four soloists with new valves
 L Britten, *Serenade* | 1943 | a prologue on natural harmonics
 L Strauss, Concerto No. 1 | 1883 | from the son of a horn player
 L Ligeti, *Hamburg Concerto* | 1998–2003 | pure and impure harmonics
+L Beethoven, Sonata in F, Op. 17 | 1800 | for the virtuoso Punto
+L Dukas, *Villanelle* | 1906 | a test of natural and valved horn
+L Messiaen, “Appel interstellaire” | 1974 | calls into empty space
 
 T hand-stopping :: altering pitch and tone by moving the hand in the horn’s bell
 T crook :: an interchangeable length of tube that alters the key of a natural brass instrument
@@ -2666,6 +2986,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Copland, *Quiet City* | loneliness in a few notes |
 | 13 | Kennan, Sonata | the American recital standard |
 | 14 | Dizzy Gillespie, “A Night in Tunisia” | Afro-Cuban rhythm meets bebop |
+| 15 | Stravinsky, *L’histoire du soldat* | small-band writing that every orchestral player must know |
+| 16 | Maxwell Davies, Trumpet Concerto | the late 20th-century trumpet as a voice |
 
 ## Context and analysis
 
@@ -2763,6 +3085,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: the bass ostinato comes first, then a twisting theme that climbs through the chord and hangs on dissonances. The bridge swings.
 - **Harmony**: D minor. The main chord change moves from E♭⁷ to D minor, a **tritone substitute** for A⁷.
 
+### 15. Stravinsky: *L’histoire du soldat* (cornet part)
+
+- **Context**: Written in Switzerland in 1918, when money and players were scarce, for seven instruments, narrator and actors. A soldier sells his violin to the devil. Biography: [[c-stravinsky|Stravinsky]].
+- **Form**: a chain of short numbers: marches, a tango, a waltz, a ragtime, two chorales and the devil’s triumph.
+- **Melody**: clipped fragments. The cornet leads the marches with repeated notes and sudden leaps.
+- **Harmony**: tonal pieces set slightly askew. The meter changes almost every bar while the bass often walks on regardless.
+
+### 16. Maxwell Davies: Trumpet Concerto
+
+- **Context**: Written in 1988 for **John Wallace** and the Philharmonia. The composer had once planned an opera on St Francis, and the trumpet speaks for the saint, who preached to the birds.
+- **Form**: three movements played without a real break, the central one a slow meditation.
+- **Melody**: plainchant lies beneath the solo line. High, quick figures suggest the replies of birds.
+- **Harmony**: dense and modal, built from the chant. The soloist often stands out against still, dark chords.
+
 ## The jazz lineage
 
 [[c-armstrong|Louis Armstrong]] – Bix Beiderbecke – Roy Eldridge – **Dizzy Gillespie** – **Clifford Brown** – [[c-davis|Miles Davis]] – Lee Morgan – Freddie Hubbard – Woody Shaw. Listen in order and you hear how range, harmony and personality grow. Add mariachi, Cuban *son* (Arsenio Rodríguez’s bands) and Balkan brass.
@@ -2781,6 +3117,9 @@ L Hummel, Trumpet Concerto | 1803 | a march and a glittering rondo
 L Mahler, Symphony No. 5 | 1902 | a summons alone
 L Clifford Brown, “Joy Spring” | 1954 | warmth and logic
 L Arutiunian, Concerto | 1950 | Armenian melody
+L Torelli, Sinfonias for trumpet and strings | c. 1690s | Bologna’s bright style
+L Musorgsky–Ravel, *Pictures*: “Samuel Goldenberg and Schmuÿle” | 1922 | muted repeated notes
+L Maxwell Davies, Trumpet Concerto | 1988 | a voice from St Francis and the birds
 
 T clarino :: the art of playing in the high register of the natural trumpet
 T Arban method :: the standard trumpet and cornet method, published in 1864
@@ -2855,6 +3194,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 10 | Grøndahl, Concerto | the Nordic Romantic concerto |
 | 11 | Guilmant, *Morceau symphonique* | a gracious French competition piece |
 | 12 | Penderecki, *Capriccio* | the first solo tuba piece on most modern programmes |
+| 13 | Bernstein, *Elegy for Mippy II* | a solo miniature with a foot tapping |
+| 14 | Lebedev, Concerto No. 1 | the first concerto for many young tubists |
 
 ## Context and analysis
 
@@ -2947,6 +3288,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: grotesque leaps between extremes, quick repeated notes, and a deadpan **humour** that keeps changing its mind.
 - **Harmony**: chromatic, without a fixed key. Half steps and tritones dominate, and register replaces harmony as the main contrast.
 
+### 13. Bernstein: *Elegy for Mippy II*
+
+- **Context**: Written in 1948 as one of a group of brass pieces and named after a dog that belonged to the composer’s brother Burton. Biography: [[c-bernstein|Bernstein]].
+- **Form**: a single page for trombone alone. The player taps four steady beats to the bar with the foot.
+- **Melody**: a lazy blues line whose accents fall against the tapping.
+- **Harmony**: only implied: blue thirds and sevenths. The humour lies in its serious face.
+
+### 14. Lebedev: Concerto No. 1 in A minor
+
+- **Context**: Published in 1947 by **Alexei Lebedev**, a tubist and teacher in Moscow, and used by tuba and bass trombone students all over the world.
+- **Form**: one movement with a slow middle section and a return of the opening.
+- **Melody**: broad Russian phrases that train breath and tone, followed by quicker passage-work.
+- **Harmony**: plain late-Romantic minor. The piano part supports the soloist and never hides mistakes.
+
 ## A graded path
 
 Trombone: tutor and carols; Rochut from early on; *Morceau symphonique*; Hindemith; David, asked for at nearly all auditions; Tomasi. Tuba: Bernstein (*Waltz for Mippy III*), Capuzzi (arranged), Gregson, Hindemith, Vaughan Williams. Brass quintet, from Ewald to modern commissions, is the best school of all.
@@ -2957,6 +3312,9 @@ L David, *Concertino* | 1837 | the audition standard
 L Berio, *Sequenza V* | 1966 | a clown asks “why?”
 L Vaughan Williams, Tuba Concerto | 1954 | a Romanza for tuba
 L J. J. Johnson, “Blue Trombone” | 1957 | bebop with a slide
+L Ravel, *Boléro*: trombone solo | 1928 | high, sliding and exposed
+L Berlioz, *Symphonie fantastique*: “Dream of a Witches’ Sabbath” | 1830 | the *Dies irae* in the bass brass
+L Plog, *Three Miniatures* for tuba | 1991 | short and rhythmic
 
 T sackbut :: the Renaissance and Baroque trombone
 T ophicleide :: a keyed bass brass instrument of the 19th century, replaced by the tuba
@@ -3029,6 +3387,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 12 | Feldman, *The King of Denmark* | virtuosity at the edge of silence |
 | 13 | Creston, Concertino for Marimba | the first concerto for marimba |
 | 14 | Milhaud, Percussion Concerto | an early concerto for one player and many instruments |
+| 15 | Reich, *Nagoya Marimbas* | a compact duo and a gateway to pattern music |
+| 16 | MacMillan, *Veni, Veni, Emmanuel* | the percussion concerto that reached a wide public |
 
 ## Context and analysis
 
@@ -3128,6 +3488,20 @@ C5e D5e E5e F#5e G5e A5e Bb5e C6e
 - **Melody**: the soloist moves among timpani, drums, cymbals, woodblock and other instruments. Tunes remain in the orchestra.
 - **Harmony**: **polytonality**: layers in different keys grind against each other. The end is soft.
 
+### 15. Reich: *Nagoya Marimbas*
+
+- **Context**: Written in 1994 for a new hall at the Nagoya College of Music in Japan. Biography: [[c-reich|Reich]].
+- **Form**: about five minutes, a chain of repeating patterns, each heard no more than a few times.
+- **Melody**: two players share one pattern a beat or more apart, so that a third melody appears between them.
+- **Harmony**: modal and bright. The patterns are longer and change faster than in the phase pieces of the 1960s.
+
+### 16. MacMillan: *Veni, Veni, Emmanuel*
+
+- **Context**: Written in 1992 for **Evelyn Glennie** and first played at the BBC Proms. It has been performed hundreds of times.
+- **Form**: one span in linked sections, based on the Advent chant and moving in idea from Advent to Easter.
+- **Melody**: the chant is broken into small cells, then sung whole by the orchestra in a slow centre led by marimba.
+- **Harmony**: modal chords from the chant beside pulsing “heartbeat” figures. At the end the orchestra lays down its instruments for small bells, and tubular bells ring out.
+
 ## Drum set
 
 Baby Dodds – Chick Webb – Gene Krupa – **Jo Jones** – **Kenny Clarke**, who moved the time to the ride cymbal – **Max Roach** – Art Blakey – Elvin Jones – Tony Williams. In funk: Clyde Stubblefield and Zigaboo Modeliste; in rock: Ringo Starr, John Bonham. Cindy Blackman Santana and Terri Lyne Carrington are leading players of today.
@@ -3148,6 +3522,9 @@ L Reich, *Drumming* | 1971 | from skins to wood to metal
 L Xenakis, *Psappha* | 1975 | the player chooses the instruments
 L Abe, *Dream of the Cherry Blossoms* | 1984 | a rolling marimba
 L Max Roach, *Drums Unlimited* | 1966 | drums as melody
+L Cage, *Third Construction* | 1941 | tin cans, a conch and strict proportions
+L Tan Dun, *Water Concerto* | 1998 | bowls of water as soloists
+L Lang, *The Anvil Chorus* | 1991 | one player as a blacksmith’s shop
 
 T rudiments :: the standard sticking patterns of snare drumming, such as the paradiddle and flam
 
@@ -3218,6 +3595,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 14 | Bizet, *Carmen* | probably the most popular opera of all |
 | 15 | Monteverdi, *Lamento d’Arianna* | the model of all operatic laments |
 | 16 | Barber, *Knoxville: Summer of 1915* | the American orchestral song |
+| 17 | Mahler, *Lieder eines fahrenden Gesellen* | the start of the orchestral song cycle |
+| 18 | Britten, *Peter Grimes* | English words set with a new precision |
 
 ## Context and analysis
 
@@ -3347,6 +3726,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: simple, conversational lines swing like a porch chair. A noisy streetcar bursts in, and later comes a prayer for the family.
 - **Harmony**: warm, tonal harmony with **pentatonic** tunes and gentle dissonance; the restless question “who am I?” is left open.
 
+### 17. Mahler: *Lieder eines fahrenden Gesellen*
+
+- **Context**: Written in the mid-1880s after an unhappy love for the singer Johanna Richter, to Mahler’s own words in folk style. Biography: [[c-mahler|Mahler]].
+- **Form**: four songs that tell a story: the beloved’s wedding, a walk in the fields, a knife in the breast, and rest beneath a linden tree.
+- **Melody**: folk-like and sudden in its changes. The second song became the main theme of the First Symphony.
+- **Harmony**: each song ends in a different key from the one in which it began. The wanderer never comes home.
+
+### 18. Britten: *Peter Grimes*
+
+- **Context**: First staged in London in June 1945, a month after the war in Europe ended. A fisherman is suspected by his village after the deaths of his apprentices. **Peter Pears** created the title role. Biography: [[c-britten|Britten]].
+- **Form**: a prologue and three acts joined by orchestral interludes that paint the sea.
+- **Melody**: Grimes’s monologue “Now the Great Bear and Pleiades” sits mostly on one note. The chorus shouts, gossips and hunts.
+- **Harmony**: tonal, with keys in conflict. In the prologue Grimes and the lawyer sing in different keys; the lonely Grimes and Ellen begin their duet the same way and end in unison.
+
 ### Also: Schubert: “Gretchen am Spinnrade”
 - **Context**: Written on 19 October 1814, when Schubert was seventeen and about to work as an assistant in his father’s school. The words are from **Goethe’s** *Faust*. In 1816 friends sent Goethe a volume of Schubert’s settings, and it was returned without comment. The song is often called the birth of the Romantic Lied. Biography: [[c-schubert|Schubert]].
 - **Form**: a refrain, “My peace is gone”, returns between freely developing verses, each driving to a higher climax than the last.
@@ -3379,6 +3772,9 @@ L Schubert, “Der Hirt auf dem Felsen” | 1828 | soprano, clarinet and piano
 L Verdi, “Ella giammai m’amò” | 1867 | the bass as tragic hero
 L Berg, *Seven Early Songs* | 1905–08 | between two worlds
 L Barber, *Hermit Songs* | 1953 | first performed by Leontyne Price
+L Dowland, “In darkness let me dwell” | 1610 | the song breaks off in the dark
+L Mahler, “Ich bin der Welt abhanden gekommen” | 1901 | withdrawal from the world
+L Britten, *Winter Words* | 1953 | Hardy’s poems on time and trains
 
 T tessitura :: the part of the range in which a voice or piece mostly lies
 T Fach :: the German system of classifying operatic voices and roles
@@ -3442,6 +3838,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 13 | Fauré, Requiem | consolation instead of terror |
 | 14 | Rachmaninoff, *All-Night Vigil* | the peak of Russian Orthodox choral music |
 | 15 | Britten, *War Requiem* | the 20th century’s great protest in choral form |
+| 16 | Mozart, *Ave verum corpus* | perfection within reach of every choir |
+| 17 | Pärt, *Berliner Messe* | the bell-like style in a liturgy that choirs can sing |
 
 ## Context and analysis
 
@@ -3548,6 +3946,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: broken chant-like phrases, fanfares, and a boys’ line that seems not of this world. In the last poem two dead enemies meet.
 - **Harmony**: the **tritone** C–F♯, tolled by bells from the first page, rules the work. Three times the choir turns it softly to an F-major chord, without real peace.
 
+### 16. Mozart: *Ave verum corpus*, K. 618
+
+- **Context**: Written in Baden in June 1791 for the choirmaster Anton Stoll, six months before Mozart’s death. Biography: [[c-mozart|Mozart]].
+- **Form**: forty-six bars for choir, strings and organ, in short phrases with small instrumental links.
+- **Melody**: simple, mostly stepwise, with a chromatic turn almost at once. Near the end the voices separate into gentle imitation.
+- **Harmony**: D major, moving through A and a surprising F major at the mention of the wounded side, before a calm return.
+
+### 17. Pärt: *Berliner Messe*
+
+- **Context**: Written in 1990 for a church congress in Berlin, for voices and organ, and later arranged with strings. Biography: [[c-part|Pärt]].
+- **Form**: the parts of the Mass with two Alleluia verses and the sequence *Veni Sancte Spiritus*.
+- **Melody**: moves by step around a central note. Word lengths decide the rhythm.
+- **Harmony**: **tintinnabuli**: one voice walks the scale while another sounds only notes of the tonic triad. The *Credo* turns the music of the earlier *Summa* from minor to major.
+
 ## Living traditions
 
 - **African American**: concert spirituals from the Fisk Jubilee Singers to William Dawson, Moses Hogan; **gospel** choirs from Thomas Dorsey onward; Undine Smith Moore, Rosephanye Powell.
@@ -3576,6 +3988,10 @@ L Rachmaninoff, *All-Night Vigil* | 1915 | basses to low B♭
 L Poulenc, *Figure humaine* | 1943 | secret music of the Resistance, ending on “Liberté”
 L Moses Hogan, “Elijah Rock” | 1994 | layered rhythm
 L Caroline Shaw, *Partita for 8 Voices* | 2012 | speech, breath and throat singing
+L Byrd, *Ave verum corpus* | 1605 | a clash on one word
+L Schoenberg, *Friede auf Erden* | 1907 | the edge of tonality for eight voices
+L Ligeti, *Lux aeterna* | 1966 | sixteen voices without a beat
+L Whitacre, *Sleep* | 2000 | glowing clusters
 
 T a cappella :: singing without instrumental accompaniment
 T staggered breathing :: breathing at different moments so that the section’s sound never breaks
@@ -3646,6 +4062,8 @@ The first seven or eight are the core, in order of importance to the player and 
 | 13 | Milhaud, *Suite française* | written for school bands, played by everyone |
 | 14 | Schoenberg, *Theme and Variations* | the modernist’s gift to the band |
 | 15 | Persichetti, Symphony No. 6 | the American band symphony |
+| 16 | Gounod, *Petite symphonie* | charm and craft for nine winds |
+| 17 | Ticheli, *Blue Shades* | jazz seen from the concert band |
 
 ## Context and analysis
 
@@ -3750,6 +4168,20 @@ The numbers match the ranking above. Tap a title to open it.
 - **Melody**: a horn call of a few notes and a rhythmic figure in the percussion supply nearly everything. **Percussion** has a melodic role. The slow movement is based on a hymn from his own collection.
 - **Harmony**: tonal but free, with chords of mixed thirds and fourths. The finale gathers earlier themes and ends in a chord that contains all twelve notes.
 
+### 16. Gounod: *Petite symphonie* in B♭
+
+- **Context**: Written in 1885 for the wind society of the flautist **Paul Taffanel**, for flute and pairs of oboes, clarinets, horns and bassoons.
+- **Form**: four movements in Classical order, with a slow introduction and a scherzo in hunting style.
+- **Melody**: the *Andante cantabile* is an operatic aria for Taffanel’s flute.
+- **Harmony**: clear and warm, with light counterpoint. Gounod looks back to Mozart’s serenades without copying them.
+
+### 17. Ticheli: *Blue Shades*
+
+- **Context**: Written in 1996 by **Frank Ticheli** for a group of American bands. It alludes to swing without quoting a single tune.
+- **Form**: one movement: fast, a dark slow centre, and fast again, with a break for a train-like build-up.
+- **Melody**: a three-note “blue” cell grows into riffs. The clarinet has a long solo in the spirit of Benny Goodman.
+- **Harmony**: blue thirds and sevenths inside extended chords. The swing is written into the rhythm, so the players keep the eighths mostly even.
+
 ## Three to know well
 
 **Holst’s First Suite in E♭** (1909) opens with a chaconne whose theme of a few notes runs through the whole work and is also turned upside down. **Grainger’s *Lincolnshire Posy*** (1937) sets six folk songs as he had recorded them from singers, with all their free rhythm; he called it a “bunch of musical wildflowers”. **Husa’s *Music for Prague 1968*** answers the Soviet invasion of his homeland with a Hussite hymn, bells and Morse-like signals.
@@ -3768,6 +4200,9 @@ L Grainger, *Lincolnshire Posy* | 1937 | “Rufford Park Poachers” in free can
 L Sousa, “The Stars and Stripes Forever” | 1896 | the piccolo’s descant
 L Husa, *Music for Prague 1968* | 1968 | protest in sound
 L Schwantner, *…and the mountains rising nowhere* | 1977 | amplified piano and glass
+L Gounod, *Petite symphonie* | 1885 | a flute and eight friends
+L Strauss, *Suite in B♭*, Op. 4 | 1884 | thirteen winds by a young man
+L Maslanka, *A Child’s Garden of Dreams* | 1981 | dreams described by Jung
 
 T wind ensemble :: a group of winds and percussion with one player to a part
 T chaconne :: a set of continuous variations on a repeated bass or harmonic pattern
