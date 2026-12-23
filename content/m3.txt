@@ -1,0 +1,479 @@
+# m3-tempo
+
+## Words before notes
+
+A tempo word is the composer's first instruction, and it is about **character** as much as speed. *Allegro* means "cheerful" in Italian, and *andante* comes from "walking". Italian became the common language of scores because Italians led European music when such markings spread in the seventeenth century.
+
+This course is a vocabulary course. Its key terms become **review cards**, so read a chapter, mark it as read, and let [[ex:histreview|Course Review]] bring the words back until you know them.
+
+## From slow to fast
+
+| Term | Literally | In practice |
+| Grave | heavy, serious | very slow, solemn |
+| Largo | broad | slow and wide |
+| Adagio | at ease | slow, expressive |
+| Andante | walking | moving, not slow |
+| Moderato | moderate | middle speed |
+| Allegretto | a little cheerful | lighter and less quick than allegro |
+| Allegro | cheerful | quick |
+| Vivace | lively | quick, bright |
+| Presto | quick, ready | very fast |
+
+The numbers printed on metronomes for these words are rough guides. Meanings have moved: in Mozart's day *andante* was not a slow tempo, and *andantino* could mean either a little faster or a little slower than *andante*.
+
+## Changing the tempo
+
+- *accelerando*, *stringendo*: getting faster, the second with a sense of pressing.
+- *ritardando*, *rallentando*: slowing gradually.
+- *ritenuto*: held back **at once**.
+- *a tempo*: back to the main speed. *Tempo primo*: back to the first tempo.
+- *più mosso*, *meno mosso*: more movement, less movement.
+- *rubato*: "robbed" time, given and taken for expression.
+- *l'istesso tempo*: the beat keeps its speed though the meter changes.
+
+## Small words that change everything
+
+*assai* very · *molto* much · *poco* a little · *poco a poco* little by little · *più* more · *meno* less · *non troppo* not too much · *ma* but · *quasi* almost · *sempre* always · *subito* suddenly · *senza* without
+
+So *Allegro ma non troppo* is "quick, but not too much", and *poco a poco più mosso* is "little by little more movement".
+
+> When a word is new, look up its everyday meaning in Italian first. The musical meaning nearly always makes sense afterwards.
+
+T grave :: very slow and solemn
+T largo :: slow and broad
+T adagio :: slow, at ease
+T andante :: at a walking pace
+T allegretto :: moderately quick, lighter than allegro
+T vivace :: lively and quick
+T stringendo :: pressing forward, getting faster
+T rallentando :: gradually slowing down
+T ritenuto :: held back at once
+T l'istesso tempo :: the beat stays the same although the meter changes
+T assai :: very
+T senza :: without
+T subito :: suddenly
+T non troppo :: not too much
+
+? What does *allegro* mean in everyday Italian?
++ Cheerful
+- Fast
+- Loud
+- Short
+? How does *ritenuto* differ from *ritardando*?
++ It holds back at once, not gradually
+- It means faster
+- It affects only the left hand
+- It lasts to the end of the piece
+? *Allegro ma non troppo* means…
++ quick, but not too much
+- quick and always louder
+- not at all quick
+- quick, then slow
+? In Mozart's time *andante* was…
++ a moving tempo, not a slow one
+- the slowest tempo
+- a dance step
+- a dynamic marking
+
+% Take three pieces you play and translate every word printed in them, small words included. Did any translation change how you want to play?
+
+# m3-expression
+
+## Loudness
+
+The piano takes its name from *piano e forte*, "soft and loud". Dynamics are relative: a *forte* in a Haydn sonata and one in a Rachmaninoff concerto are different events.
+
+*pp – p – mp – mf – f – ff* run from very soft to very loud. *Crescendo* (growing) and *diminuendo* or *decrescendo* (lessening) link them. *Sforzando* (*sf*, *sfz*) is a sudden accent; *fp* is loud, then immediately soft. In Beethoven a crescendo often leads to a *subito piano*. Do not get softer early.
+
+## Touch and connection
+
+| Term | Meaning |
+| legato | joined |
+| staccato | detached |
+| tenuto | held to full length, often with a little weight |
+| portato (dots under a slur) | gently separated |
+| marcato | marked, each note stressed |
+| leggiero | light |
+| sostenuto | sustained; sometimes also a little slower |
+
+## Character words
+
+*cantabile* singing · *dolce* sweet, gentle · *espressivo* with expression · *con brio* with energy · *con fuoco* with fire · *con moto* with movement · *giocoso* playful · *grazioso* graceful · *maestoso* majestic · *mesto* sad · *morendo* dying away · *calando* sinking, softer and usually slower · *scherzando* joking · *semplice* simple · *sotto voce* in an undertone · *teneramente* tenderly · *tranquillo* calm · *agitato* restless
+
+Some look alike. *Mesto* is sad and *maestoso* is majestic. *Dolce* is sweet and *dolente* is grieving.
+
+## For pianists
+
+- *una corda*: soft pedal down; *tre corde*: release it.
+- *con sordino*, *senza sordino*: with or without mute. In Beethoven's early sonatas *senza sordino* means **without dampers**, that is, with the sustaining pedal. The "Moonlight" is the famous case.
+- *mano destra* (m.d.) right hand; *mano sinistra* (m.s.) left hand.
+- *8va*, *15ma*: one or two octaves higher.
+- *arpeggiando*: spread the chord.
+- *Ped.* and *✻*: pedal down and up.
+
+> Before you learn a piece, read only its words from start to finish. They often tell the story by themselves.
+
+T cantabile :: in a singing style
+T dolce :: sweet, gentle
+T leggiero :: light
+T maestoso :: majestic
+T mesto :: sad
+T dolente :: grieving
+T sotto voce :: in an undertone
+T calando :: sinking, softer and usually slower
+T morendo :: dying away
+T tenuto :: held for its full length, often with slight weight
+T una corda :: with the soft pedal
+T tre corde :: release the soft pedal
+T con brio :: with energy
+T teneramente :: tenderly
+T mano sinistra :: left hand
+
+? *Senza sordino* in the "Moonlight" Sonata means…
++ with the dampers raised by the pedal
+- with the soft pedal
+- without any pedal
+- without repeats
+? Which word means "sad"?
++ mesto
+- maestoso
+- marcato
+- moderato
+? *Fp* asks for…
++ loud, then at once soft
+- very loud
+- soft, then gradually loud
+- medium loudness
+? What does *tre corde* tell a pianist to do?
++ Release the soft pedal
+- Play three notes
+- Press the middle pedal
+- Repeat three times
+
+% Choose eight character words from this chapter. For each, name a passage you know that could carry it, and say what in the music fits the word.
+
+# m3-abbreviations
+
+## Reading a score's shorthand
+
+Orchestral and chamber scores are full of abbreviations. Here are the ones that you will meet when you study or play from a score.
+
+## Finding your way
+
+- *D.C.* (*da capo*): from the beginning. *D.S.* (*dal segno*): from the sign.
+- *al fine*: to the word "end". *al coda*: go to the closing section.
+- *tacet*: silent for the movement. *G.P.*: general pause, everyone rests.
+- *attacca*: go on without a break.
+- *ossia*: "or else", an alternative version.
+- *V.S.* (*volti subito*): turn the page quickly.
+
+## Who plays?
+
+| Mark | Meaning |
+| a 2 | both players on one line play the same |
+| div. | the section divides |
+| unis. | together again |
+| solo, tutti | one player; everybody |
+| 1., 2. | first or second player only |
+
+## String terms
+
+*arco* with the bow · *pizz.* plucked · *col legno* with the wood of the bow · *sul ponticello* near the bridge, glassy · *sul tasto* over the fingerboard, soft · *con sordino* muted · *détaché* separate bows · *spiccato* bouncing bow · *sul G* on the G string
+
+## Wind and percussion terms
+
+*con sord.* muted · *gestopft* (+) hand-stopped horn · *flutter-tongue* a rolled R on the note · *bells up* raise the instrument · *l.v.* let it ring
+
+## Instrument names in scores
+
+| English | Italian | German | French |
+| flute | flauto | Flöte | flûte |
+| clarinet | clarinetto | Klarinette | clarinette |
+| bassoon | fagotto | Fagott | basson |
+| horn | corno | Horn | cor |
+| trumpet | tromba | Trompete | trompette |
+| trombone | trombone | Posaune | trombone |
+| timpani | timpani | Pauken | timbales |
+| viola | viola | Bratsche | alto |
+| cello | violoncello | Violoncello | violoncelle |
+
+Three traps: *tromba* is a trumpet and not a trombone; the French *alto* is a viola; and in German **B** means B♭ while **H** means B♮. So *Klarinette in B* is a B♭ clarinet.
+
+> When you open an unfamiliar score, translate the instrument column on the first page before you look at a single note.
+
+! Read chords in a score > reading
+
+T da capo :: from the beginning
+T dal segno :: from the sign
+T attacca :: go on to the next movement without a break
+T ossia :: an alternative version of a passage
+T tacet :: silent for the whole movement
+T col legno :: with the wood of the bow
+T sul ponticello :: bowed near the bridge, giving a glassy sound
+T sul tasto :: bowed over the fingerboard, giving a soft sound
+T divisi :: a section divides into parts
+T a due :: both players on a shared staff play the same line
+T Pauken :: timpani, in German
+T Posaune :: trombone, in German
+T Bratsche :: viola, in German
+
+? In a German score, *Klarinette in B* is a…
++ clarinet in B♭
+- clarinet in B♮
+- bass clarinet
+- basset horn
+? What is a *tromba*?
++ A trumpet
+- A trombone
+- A tuba
+- A drum
+? *Sul ponticello* asks a string player to…
++ bow near the bridge
+- pluck the string
+- use a mute
+- play on one string
+? *Attacca* at the end of a movement means…
++ go straight on
+- repeat from the start
+- wait for applause
+- play the last chord louder
+
+% Take the first page of any orchestral score on IMSLP. Translate the instrument list and every direction, and note each transposing instrument with its transposition.
+
+# m3-german
+
+## German in scores
+
+From Beethoven's later years on, German-speaking composers often wrote in their own language, wanting finer shades than the usual Italian. Schumann, Wagner, Mahler and Schoenberg do so constantly. You need perhaps sixty words.
+
+## Tempo and motion
+
+| German | Meaning |
+| langsam | slow |
+| mäßig | moderate |
+| bewegt | moving, with motion |
+| lebhaft | lively |
+| rasch, schnell | quick, fast |
+| ruhig | calm |
+| schleppend, *nicht schleppen* | dragging, do not drag |
+| eilend, *nicht eilen* | hurrying, do not hurry |
+| zurückhalten | hold back |
+| breit | broad |
+
+## Character
+
+*ausdrucksvoll* expressive · *innig* heartfelt, inward · *zart* tender, delicate · *leise* soft · *kräftig* strong · *feierlich* solemn · *munter* cheerful · *traurig* sad · *schwer* heavy · *leicht* light · *gesangvoll* songlike · *stark* loud, strong
+
+*Innig* is Schumann's special word. No English word quite covers it: sincere, close, private.
+
+## Small words
+
+*sehr* very · *nicht zu* not too · *etwas* somewhat · *immer* always · *mit* with · *ohne* without · *und* and · *noch* still, even · *wie* like, as · *ein wenig* a little · *so … wie möglich* as … as possible · *im Tempo* in tempo · *allmählich* gradually · *Dämpfer* mute · *Hauptstimme* main voice
+
+Put them together. *Sehr innig und nicht zu rasch* is "very heartfelt and not too quick". *Etwas zurückhaltend* is "holding back somewhat". *Wie aus der Ferne*, in Schumann's *Davidsbündlertänze*, is "as if from the distance".
+
+## A famous joke
+
+The first movement of Schumann's Sonata in G minor, Op. 22, is marked *So rasch wie möglich*, "as fast as possible". Later come *Schneller*, "faster", and *Noch schneller*, "faster still".
+
+## Capital letters and keys
+
+German nouns are capitalised. **Dur** is major and **Moll** is minor, so *h-Moll* is B minor and *Es-Dur* is E♭ major. The endings *-is* and *-es* mean sharp and flat: *Fis* is F♯, *As* is A♭.
+
+> Learn the words of one Schumann cycle at a time. *Kinderszenen* and *Waldszenen* have titles worth translating too.
+
+T langsam :: slow, in German
+T mäßig :: moderate, in German
+T lebhaft :: lively, in German
+T rasch :: quick, in German
+T ruhig :: calm, in German
+T innig :: heartfelt, inward
+T zart :: tender, delicate, in German
+T ausdrucksvoll :: expressive, in German
+T kräftig :: strong, in German
+T immer :: always, in German
+T nicht schleppen :: do not drag
+T allmählich :: gradually, in German
+T Dur :: major, in German key names
+T Moll :: minor, in German key names
+T Hauptstimme :: the main voice
+
+? *H-Moll* is…
++ B minor
+- B♭ minor
+- A minor
+- B major
+? What does *immer langsam* ask for?
++ Always slow
+- Never slow
+- Slower and slower
+- Slow at first
+? Which word would Schumann use for something heartfelt and inward?
++ innig
+- kräftig
+- lebhaft
+- munter
+? *Nicht schleppen* warns you not to…
++ drag
+- hurry
+- use the pedal
+- play loudly
+
+% Translate every German marking in one movement or short cycle by Schumann, Mahler or Brahms. Which word has no good English equivalent? Explain it in your own terms.
+
+# m3-french
+
+## French in scores
+
+French markings appear in Couperin and Rameau, and return in force with Debussy, Ravel, Fauré, Poulenc and Messiaen. Debussy's instructions can be as precise as they are poetic.
+
+## Tempo and motion
+
+| French | Meaning |
+| lent | slow |
+| modéré | moderate |
+| animé | lively |
+| vif, vite | quick, fast |
+| mouvement (*Mouvt*) | tempo |
+| au mouvement | back in tempo |
+| cédez | give way, slow a little |
+| retenu | held back |
+| serrez, en serrant | press on |
+| plus, moins | more, less |
+
+A tiny word matters here: *cédez* yields a little and *retenu* holds back more plainly. Debussy often writes a line of dashes after such a word to show how long it lasts.
+
+## Character
+
+*doux* soft, gentle · *très* very · *expressif* expressive · *léger* light · *en dehors* brought out · *lointain* distant · *calme* calm · *sans rigueur* without strictness · *souple* flexible · *éclatant* brilliant · *murmuré* murmured · *sourd* muffled · *laissez vibrer* let it ring · *à peine* hardly · *peu à peu* little by little · *sans* without · *toujours* always
+
+**En dehors** is the most useful for pianists: it marks the voice that should stand out from the texture.
+
+## Reading Debussy
+
+In "La cathédrale engloutie" he asks for *Profondément calme*, "deeply calm", and later writes *Peu à peu sortant de la brume*, "little by little emerging from the mist". That sentence tells you about the pedal, the dynamics and the speed of the crescendo all at once.
+
+## French Baroque words
+
+*Inégal* describes the custom of playing written equal eighths unevenly in French Baroque music. *Agréments* are ornaments. *Tendrement* and *gracieusement* are typical of Couperin, who published a table explaining his signs.
+
+## Names of notes
+
+French, Italian and Spanish use fixed syllables for note names: *do* (or *ut*) is C, whatever the key. So *ut mineur* is C minor and *si bémol majeur* is B♭ major. *Dièse* is sharp and *bémol* is flat.
+
+> Say French markings aloud. Final consonants are mostly silent: *lent* sounds like "lahn", with the vowel through the nose.
+
+T lent :: slow, in French
+T vif :: quick, lively, in French
+T cédez :: give way, slow a little
+T serrez :: press on, get faster
+T retenu :: held back, in French
+T doux :: soft, gentle
+T en dehors :: brought out from the texture
+T lointain :: distant
+T laissez vibrer :: let it ring
+T peu à peu :: little by little
+T léger :: light, in French
+T dièse :: sharp, in French
+T bémol :: flat, in French
+T notes inégales :: the French Baroque custom of playing equal notes unevenly
+
+? What does *en dehors* tell a pianist?
++ Bring this voice out
+- Play outside the beat
+- Release the pedal
+- Leave out the repeat
+? *Cédez* asks you to…
++ slow a little
+- stop
+- accelerate
+- play louder
+? *Ut mineur* is…
++ C minor
+- G minor
+- A minor
+- C major
+? *Au mouvement* means…
++ back in tempo
+- with sudden movement
+- without tempo
+- at a walking pace
+
+% Copy out every word in one Debussy prelude and translate it. Mark which words concern tempo, which touch, and which the imagination.
+
+# m3-diction
+
+## Why a pianist needs diction
+
+You will accompany singers, and sooner or later you will coach them. You cannot breathe with a singer whose words you do not follow. Singers train in Italian, German, French and English, and note sounds with the **International Phonetic Alphabet** (IPA), in which one symbol stands for one sound.
+
+## The first vowels
+
+| IPA | Sound | Example |
+| [i] | ee | Italian *mi* |
+| [e] | a pure "ay", no glide | Italian *che* |
+| [ɛ] | e as in "bed" | Italian *bella* |
+| [a] | a, open and bright | Italian *cara* |
+| [ɔ] | o as in "or", open | Italian *morte* |
+| [o] | a pure "oh", no glide | Italian *sole* |
+| [u] | oo | Italian *tu* |
+| [y] | [i] with the lips rounded | German *für*, French *tu* |
+| [ø] | [e] with the lips rounded | German *schön*, French *peu* |
+| [ə] | weak "uh" | the last vowel of German *Liebe* |
+
+English speakers tend to glide on [e] and [o], as in "day" and "go". Italian vowels stay still.
+
+## Italian
+
+- *c* and *g* are soft before *e* and *i*: *cielo* begins like "ch". Before *a*, *o* and *u* they are hard. *ch* is always [k].
+- *gli* is close to "lyee"; *gn* is "ny".
+- **Double consonants are held.** *Fato* (fate) and *fatto* (done) are different words.
+
+## German
+
+- *w* sounds like [v] and *v* like [f]. *z* is [ts].
+- *ch* is soft after *e* and *i* (*ich*) and rough after *a*, *o* and *u* (*Nacht*).
+- *ie* is [i]; *ei* sounds like "eye". So *Liebe* and *Leid* differ.
+- *st* and *sp* at the start of a word are "sht" and "shp".
+- Final *b*, *d* and *g* harden to [p], [t] and [k].
+
+## French
+
+- Many final consonants are silent, but may sound before a vowel. This link is called **liaison**.
+- Nasal vowels: *an*, *on*, *in*, *un*.
+- The final *-e*, silent in speech, is usually **sung** when it has a note.
+
+## What the pianist does with this
+
+The **vowel** falls on the beat, and consonants come before it. A singer beginning with *Str-* or *Schm-* needs time ahead of your chord. Place your chord with the vowel. This one habit makes an accompanist sound experienced.
+
+> Speak a song text in rhythm while you play the piano part. You will find out where the singer needs time.
+
+T IPA :: an alphabet with one symbol for each speech sound
+T liaison :: in French, sounding a usually silent final consonant before a vowel
+T nasal vowel :: a vowel with air passing through the nose, as in French *an*
+T schwa :: the weak vowel [ə]
+T double consonant :: in Italian, a consonant held longer, which can change the word
+
+? With what part of the syllable should the pianist's chord coincide?
++ The vowel
+- The first consonant
+- The breath
+- The last consonant
+? How is German *w* pronounced?
++ Like English v
+- Like English w
+- Like f
+- It is silent
+? What does a doubled consonant do in Italian?
++ It is held longer and may change the meaning
+- It is silent
+- It doubles the vowel
+- It marks a question
+? The sound [y] is made by saying…
++ "ee" with rounded lips
+- "oo" with spread lips
+- "ah" through the nose
+- "uh" very quickly
+
+% Choose a song by Schubert or Fauré. Write a word-for-word translation and mark every place where consonants need time before the beat.

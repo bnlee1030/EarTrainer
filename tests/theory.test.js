@@ -9,6 +9,12 @@ import { LEVELS } from '../js/levels.js';
 import { THEMES } from '../js/themes.js';
 import { parseExample } from '../js/lesson.js';
 import { METERS } from '../js/rhythm.js';
+import { STYLES, EXCERPTS } from '../js/styles.js';
+import { readExcerpt } from '../js/exercises/style.js';
+import { make, judge, stepFor, figures, parallels, PROGRESSIONS } from '../js/exercises/keyharmony.js';
+import { CLEFS, INSTRUMENTS, GEN as READ, nameOf, midiOf } from '../js/exercises/reading.js';
+import { above } from '../js/exercises/written.js';
+import { decode } from '../js/midi.js';
 
 test('inversions that cannot be told apart by ear are recognised', () => {
   const all = Object.keys(CHORDS);
@@ -67,4 +73,60 @@ test('themes parse and fill their bars', () => {
     const full = METERS[o.meter].beats * 12;
     ms.forEach((m, i) => { const t = m.reduce((a, e) => a + e.ticks, 0); assert.ok(t === full || (t < full && (i === 0 || i === ms.length - 1)), `${who}, ${work}, bar ${i + 1}: ${t} of ${full}`); });
   }
+});
+
+test('the staves of every style excerpt agree and fill their bars', () => {
+  for (const id of Object.keys(STYLES)) assert.ok(EXCERPTS.filter((e) => e[0] === id).length >= 3, id);
+  EXCERPTS.forEach((e, k) => {
+    const x = readExcerpt(e), sum = (ms) => ms.map((m) => m.reduce((a, v) => a + v.ticks, 0)), up = sum(x.measures), at = `${e[0]} ${k}`;
+    if (x.lower) assert.deepEqual(sum(x.lower), up, at);
+    if (x.o.meter) up.forEach((t, i) => assert.ok(t === METERS[x.o.meter].beats * 12 || ((i === 0 || i === up.length - 1) && t < METERS[x.o.meter].beats * 12), `${at} bar ${i + 1}: ${t}`));
+  });
+});
+
+test('keyboard harmony: every question can be answered, and mistakes are named', () => {
+  for (const { [1]: patch } of LEVELS.keyharmony) for (let i = 0; i < 200; i++) {
+    const q = make({ mode: 'mixed', keys: 'easy', ...patch });
+    for (const st of q.steps) {
+      const chord = [36 + st.bass, ...st.need.map((p) => 60 + p), ...(st.top != null ? [72 + st.top] : [])];
+      assert.equal(judge(st, chord), null, `${q.prompt}: ${st.label}`);
+      assert.ok(judge(st, [36 + ((st.bass + 1) % 12), ...chord.slice(1)]));
+    }
+  }
+  const c = makeKey('C');
+  assert.match(judge(stepFor(c, 'V6'), [43, 59, 62]), /bass should be B/);
+  assert.match(judge(stepFor(c, 'I'), [48, 55, 60]), /missing/);
+  assert.equal(judge(stepFor(c, 'V7'), [43, 53, 59]), null, 'the fifth of a seventh chord is optional');
+  assert.deepEqual(stepFor(makeKey('C', 'minor'), '♭II6').names, ['D♭', 'F', 'A♭']);
+});
+
+test('figured-bass figures', () => {
+  const fig = (k, m, id) => figures(makeKey(k, m), id).join('/');
+  for (const [k, m, id, want] of [['C', 'major', 'I', ''], ['C', 'major', 'I6', '6'], ['C', 'major', 'V65', '6/5'], ['A', 'minor', 'V', '♯'], ['C', 'minor', 'V7', '7/♮'], ['A', 'minor', 'V42', '♯4/2'], ['C', 'minor', '♭II6', '♭6']]) assert.equal(fig(k, m, id), want, `${k} ${m} ${id}`);
+  for (const bank of Object.values(PROGRESSIONS)) for (const [m, list] of Object.entries(bank)) for (const id of list.join(' ').split(' ')) assert.ok(figures(makeKey('G', m), id).length <= 2, id);
+});
+
+test('parallel fifths and octaves are found, and good voice leading is not blamed', () => {
+  assert.deepEqual(parallels([[48, 55, 64], [50, 57, 65]]).map((p) => p.kind), ['fifths']);
+  assert.deepEqual(parallels([[48, 60, 64, 67], [53, 60, 65, 69]]), []);
+  assert.deepEqual(parallels([[48, 60, 64, 67], [48, 60, 64, 67]]), []);
+});
+
+test('clefs, transpositions and scores', () => {
+  // middle C sits on the middle line of the alto clef and the fourth line of the tenor clef
+  assert.equal(CLEFS.alto.lines[0] + 4, 28); assert.equal(CLEFS.tenor.lines[0] + 6, 28);
+  const sounds = (name) => { const [, st, se] = INSTRUMENTS.find((x) => x[0] === name), n = above({ letter: 0, oct: 5, acc: 0 }, st, se); return [nameOf(n), midiOf(n)]; };
+  assert.deepEqual(sounds('Clarinet in B♭'), ['B♭', 70]); assert.deepEqual(sounds('Horn in F'), ['F', 65]);
+  assert.deepEqual(sounds('Alto saxophone (E♭)'), ['E♭', 63]); assert.deepEqual(sounds('Clarinet in E♭'), ['E♭', 75]); assert.deepEqual(sounds('Tenor saxophone (B♭)'), ['B♭', 58]);
+  for (const [task, score] of [['clefs'], ['transpose'], ['score', 'quartet'], ['score', 'winds']]) for (let i = 0; i < 300; i++) {
+    const g = READ[task]({ clefs: Object.keys(CLEFS), score, adaptive: false }), v = g.choices.map((c) => c.value);
+    assert.ok(v.includes(g.right) && new Set(v).size === v.length && v.length >= 4, `${g.prompt}: ${v}`);
+  }
+});
+
+test('MIDI messages', () => {
+  assert.deepEqual(decode([0x90, 60, 80]), { on: true, midi: 60 });
+  assert.deepEqual(decode([0x93, 60, 0]), { on: false, midi: 60 });
+  assert.deepEqual(decode([0x80, 60, 64]), { on: false, midi: 60 });
+  assert.equal(decode([0xb0, 64, 127]), null);
 });

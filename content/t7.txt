@@ -1,0 +1,347 @@
+# t7-partimento
+
+## Learning harmony with the hands
+
+An eighteenth-century music student in Naples did not begin with Roman numerals. He sat at a harpsichord with a **partimento**: a bass line, often without figures, from which he improvised a complete piece. The four conservatories of Naples had begun as orphanages, and they trained boys for a trade. Through daily practice with a teacher, patterns went into the fingers until invention became quick.
+
+The method worked. Its teachers included Francesco Durante and Fedele Fenaroli, and its pupils included Pergolesi, Paisiello and Cimarosa. Fenaroli's rules (1775) stayed in use for a century. Verdi learned from Vincenzo Lavigna, who had been Fenaroli's pupil.
+
+## Two ways of knowing
+
+| | Roman numerals | Partimento |
+| Starts from | the root of the chord | the bass note and its place in the scale |
+| Question | what is this chord called? | what can go above this bass? |
+| Learned by | labelling | playing |
+| Good for | explaining | improvising, composing, accompanying |
+
+You need both. Roman numerals tell you what happened; bass patterns tell your hands what to do next.
+
+## The stages of the training
+
+1. **Cadences**: simple, compound and double, in all keys.
+2. The **Rule of the Octave**: a standard chord for each step of the scale ([[t7-octave|next chapter]]).
+3. **Bass motions**: sequences by step, third, fourth and fifth, with suspensions.
+4. **Partimenti** with figures, then without.
+5. Imitation and partimento fugue.
+
+## The first cadence
+
+@ key=C meter=4/4 tempo=69
+[E4G4C5]h [F4A4C5]h | [E4G4C5]h [D4G4B4]h | [E4G4C5]w // C3h F3h | G3h G2h | C3w
+^ A compound cadence: the dominant is delayed by a ⁶₄.
+
+Play it in three positions, with C, then E, then G on top. Then in every key. Neapolitan students drilled the three positions from the start, because each gives a different melody over the same bass.
+
+> Play one cadence a day in three positions and four keys. Look away from the page as soon as you can.
+
+! Play cadences and have them checked > keyharmony
+
+T partimento :: a bass line from which a player improvises a whole piece at the keyboard
+T compound cadence :: a cadence whose dominant is delayed by a ⁶₄ or ⁵₄ over the same bass
+T position :: the choice of chord tone placed at the top of the right hand
+T Fenaroli :: Neapolitan teacher whose rules for partimento were used for a century
+
+? What does a partimento give the player?
++ A bass line to be completed in improvisation
+- A melody with chord symbols
+- Four written voices to memorise
+- A list of keys to visit
+? Where did the partimento tradition flourish?
++ The conservatories of Naples
+- The court of Versailles
+- The Leipzig Gewandhaus
+- The Paris Opéra
+? Partimento thinking begins from…
++ the bass and its place in the scale
+- the root of each chord
+- the melody's highest note
+- a twelve-tone row
+? What does "three positions" of a cadence mean?
++ Three different chord tones placed on top
+- Three different tempos
+- Three different basses
+- Three different keys
+
+% Improvise a cadence in all three positions in C, F and G. Write down the melody that each one gives and say which sounds most final, and why.
+
+# t7-octave
+
+## A chord for every step
+
+The **Rule of the Octave** answers a practical question: if the bass is a scale, which chords go above it? Musicians across Europe learned nearly the same answer in the early eighteenth century. François Campion published it under this name in 1716. With it you can harmonise almost any stepwise bass at sight.
+
+## Going up
+
+@ key=C meter=4/4 tempo=66
+[E4G4C5]q:1 [F4G4B4]q:2 [G4C5]q:3 [A4C5D5]q:4 | [G4B4D5]q:5 [A4C5F5]q:6 [G4D5F5]q:7 [G4C5E5]q:8 // C3q D3q E3q F3q | G3q A3q B3q C4q
+^ The ascending rule. The numbers are scale steps of the bass.
+
+## Coming down
+
+@ key=C meter=4/4 tempo=66
+[G4C5E5]q:8 [G4B4D5]q:7 [F#4C5D5]q:6 [G4B4D5]q:5 | [G4B4D5]q:4 [G4C5]q:3 [F4G4B4]q:2 [E4G4C5]q:1 // C4q B3q A3q G3q | F3q E3q D3q C3q
+^ The descending rule. Step 6 has a raised sixth above it, which pushes down to 5.
+
+## The figures
+
+| Bass step | Going up | Coming down |
+| 8 | ⁵₃ | ⁵₃ |
+| 7 | ⁶₅ | ⁶ |
+| 6 | ⁶ | ♯6 with 4 and 3 |
+| 5 | ⁵₃ | ⁵₃ |
+| 4 | ⁶₅ | ⁶₄₂ |
+| 3 | ⁶ | ⁶ |
+| 2 | ⁶₄₃ | ⁶₄₃ |
+| 1 | ⁵₃ | ⁵₃ |
+
+## Why it works
+
+Only two steps are **stable**: 1 and 5 take a ⁵₃. All the others take some form of sixth chord, which wants to move. The dissonance always points to the next stable step. That is why step 4 differs by direction: rising to 5, it carries a ⁶₅; falling to 3, it carries the ⁴₂ of the dominant.
+
+Notice step 6 coming down. The F♯ makes 5 sound like a goal for a moment. This is an applied dominant ([[t2-applied|Applied Chords]]), learned as a hand shape long before the name.
+
+## How to practise
+
+1. Left hand alone, saying the step numbers.
+2. Both hands, up and down, in C, G and F.
+3. In minor: use the raised 6 and 7 going up, the natural ones coming down.
+4. Stop anywhere and turn back.
+5. Take the bass of a slow movement you play and find the stretches that follow the rule.
+
+> When the bass turns from 4 back to 3, change the chord on 4 at once. Doing this without thinking is the whole skill.
+
+T Rule of the Octave :: a standard harmonisation for a bass that moves through the scale
+T stable step :: a bass degree (1 or 5) that carries a ⁵₃ chord
+T Campion :: French musician who published the Rule of the Octave under that name in 1716
+
+? Which bass steps carry root-position triads in the Rule of the Octave?
++ 1 and 5
+- 2 and 6
+- 3 and 7
+- 4 and 7
+? Bass step 4 on its way down to 3 carries…
++ the ⁶₄₂ of the dominant
+- a root-position triad
+- a Neapolitan sixth
+- an empty octave
+? What does the raised sixth above step 6, coming down, do?
++ Leads strongly to step 5
+- Confirms the tonic
+- Changes the key for good
+- Avoids a cadence
+? The Rule is mainly a tool for…
++ harmonising a stepwise bass at sight
+- naming the form of a movement
+- tuning a harpsichord
+- writing fugue subjects
+
+% Write a stepwise bass of eight notes that changes direction twice. Harmonise it by the Rule, play it in two keys, and then add passing notes to the top voice.
+
+# t7-sequences
+
+## Moving the bass by pattern
+
+When the bass does not move by step it usually moves by a repeated pattern. Neapolitan teachers called these **moti del basso**, bass motions. Each has its own standard chords and suspensions.
+
+## Down by step: 7–6
+
+@ key=C meter=4/4 tempo=76
+[A4E5]h [A4D5]h | [G4D5]h [G4C5]h | [F4C5]h [F4B4]h | [E4C5]w // F3w | E3w | D3w | C3w
+^ A falling bass with sevenths resolving to sixths: tension on the beat, release after it.
+
+Corelli built whole slow movements from chains like this. In your own playing, hear the seventh as a held note that the bass makes dissonant.
+
+## Up by step: 5–6
+
+A rising bass risks parallel fifths. Moving each fifth to a sixth before the bass steps up avoids them.
+
+@ key=C meter=4/4 tempo=76
+G4q A4q A4q B4q | B4q C5q C5q D5q | C5w // C3h D3h | E3h F3h | [C3E3G3]w
+^ The 5–6 pattern: every fifth becomes a sixth before the bass climbs.
+
+## By fifths
+
+Down a fifth, up a fourth is the strongest motion of all ([[t1-sequence|Harmonic Sequences]]). With sevenths on each chord, two upper voices take turns falling by step. You know it from Vivaldi, Handel and "Autumn Leaves".
+
+## By thirds: the Romanesca
+
+Down a fourth, up a step. This is the bass of Pachelbel's Canon, and behind it lies an older pattern called the **Romanesca** ([[t7-schemata|next chapter]]).
+
+## Choosing a figuration
+
+The skeleton is only the start. Turn it into music in this order:
+
+1. Play the bare chords in rhythm.
+2. Pick **one** right-hand figure: broken chord, turn, scale of a sixth.
+3. Keep it for the whole sequence. The ear forgives a plain idea carried through; it does not forgive a new idea in every bar.
+4. Break the pattern just before the cadence.
+
+> Three copies of a pattern are usually enough. On the third, prepare your exit.
+
+! Hear and name progressions > progressions
+
+T moti del basso :: standard bass patterns, each with its customary chords and suspensions
+T 7–6 chain :: a series of sevenths resolving to sixths over a bass falling by step
+T 5–6 pattern :: fifths moving to sixths over a rising bass, which avoids parallel fifths
+T figuration :: the surface pattern that decorates a chordal skeleton
+
+? Why does the 5–6 pattern exist?
++ To avoid parallel fifths over a rising bass
+- To modulate to the dominant
+- To end a phrase
+- To create a pedal point
+? A 7–6 chain goes with a bass that…
++ falls by step
+- stays on one note
+- rises by fifths
+- leaps by octaves
+? How often should a sequence pattern normally be repeated?
++ About three times
+- Only once
+- At least eight times
+- Until the page is full
+? Good advice for the right hand in a sequence is to…
++ keep one figure throughout
+- change figure every bar
+- double the bass
+- stay silent
+
+% Take the 7–6 chain in C. Make two versions with different figurations, one for a slow movement and one for an allegro. Notate four bars of each.
+
+# t7-schemata
+
+## A shared vocabulary
+
+Composers of the **galant** period (about 1720–1780) worked with stock phrases, much as a storyteller works with "once upon a time". The scholar Robert Gjerdingen named and described them in *Music in the Galant Style* (2007). A **schema** pairs a melody pattern with a bass pattern. Listeners knew them, enjoyed them, and noticed when one was twisted.
+
+In the table, melody steps are on the left, bass steps on the right.
+
+| Schema | Melody | Bass | Use |
+| Romanesca | 1–5–1–1 or free | 1–7–6–3 | opening |
+| Do-Re-Mi | 1–2–3 | 1–7–1 | opening |
+| Meyer | 1–7 … 4–3 | 1–2 … 7–1 | opening, main theme |
+| Prinner | 6–5–4–3 | 4–3–2–1 | answer to an opening |
+| Fonte | 4–3, then a step lower 4–3 | 7–1, 7–1 | after the double bar |
+| Monte | the same, a step *higher* | 7–1, 7–1 | building up |
+| Ponte | over a held 5 | 5–5–5 | waiting for the return |
+| Quiescenza | ♭7–6–♮7–1 | 1–1–1–1 | after a cadence |
+
+## Opening and answer
+
+@ key=C meter=4/4 tempo=84
+C5h B4h | F5h E5h | A5q G5q F5q E5q | D5h C5h // [C4E4]h D4h | B3h C4h | F3q E3q D3q C3q | [G2F3]h [C3E3]h
+^ A Meyer (1–7, 4–3) answered by a Prinner (6–5–4–3 over 4–3–2–1).
+
+Play only the two outer lines first. That skeleton lies beneath thousands of themes.
+
+## Three words from Riepel
+
+The theorist Joseph Riepel (1750s) named what may follow the double bar of a minuet, using Italian words with a picture in each: **Fonte**, a well you climb down into (minor ii, then I); **Monte**, a mountain you climb (IV, then V); **Ponte**, a bridge (standing on V).
+
+@ key=C meter=4/4 tempo=88
+G5h F5h | F5h E5h | D5h C5h | B4h C5h // C#4h D4h | B3h C4h | [F3A3]h [F3A3]h | [G3F4]h [C3E4]h
+^ A Fonte: D minor, then the same a step lower in C major, then a cadence.
+
+## Mozart plays with them
+
+The opening of the Sonata in C, K. 545, is close to these patterns: calm tonic and dominant, an answer that falls through 6–5–4–3, then scales. Knowing the schemata does not make it ordinary. It shows where he does more than was expected ([[t8-mozart|the full analysis]]).
+
+> Learn the Prinner first. It is the commonest answer in the style, and you will begin to hear it everywhere.
+
+T galant style :: the light, elegant, conventional manner of about 1720–1780
+T schema :: a stock pairing of melody and bass that composers and listeners shared
+T Prinner :: an answering phrase with 6–5–4–3 in the melody over 4–3–2–1 in the bass
+T Meyer :: an opening schema with 1–7 answered by 4–3 in the melody
+T Fonte :: a two-stage falling sequence, minor ii then I, common after a double bar
+T Monte :: a two-stage rising sequence, IV then V
+T Ponte :: a passage standing on the dominant before a return
+
+? The Prinner's melody descends through…
++ 6–5–4–3
+- 8–7–6–5
+- 5–4–3–2
+- 3–2–1–7
+? Which schema is a falling two-stage sequence?
++ Fonte
+- Monte
+- Ponte
+- Do-Re-Mi
+? Who gave the names Fonte, Monte and Ponte?
++ Joseph Riepel
+- Robert Gjerdingen
+- Heinrich Schenker
+- Jean-Philippe Rameau
+? Where does a Quiescenza usually come?
++ After a cadence, over a tonic pedal
+- At the start of a development
+- Before the first theme
+- In place of a half cadence
+
+% Open a Mozart, Haydn, J. C. Bach or Cimarosa keyboard sonata. Mark every Meyer, Prinner, Fonte, Monte and Ponte that you find in one movement. Which appears most?
+
+# t7-improvise
+
+## From patterns to a minuet
+
+You now have enough to improvise a small piece as an eighteenth-century student would. Do not aim for originality. Aim for *continuity*: a piece that keeps going, in time, to a clear end.
+
+## The plan
+
+| Bars | Task | Material |
+| 1–4 | opening | Do-Re-Mi or Meyer |
+| 5–8 | answer and cadence in the dominant | Prinner in the new key |
+| 9–12 | after the double bar | Fonte |
+| 13–16 | return and close | opening again, cadence at home |
+
+## The skeleton
+
+@ key=G meter=3/4 tempo=108
+G4h. | A4h. | B4h. | D5h A4q | E5h D5q | C5q B4h | B4q A4q G4q | A4h. // G3h. | F#3h. | G3h. | [G3B3]h [F#3C4]q | [C3G3]h [B2G3]q | [A2A3]q [G2G3]h | [D3G3]h E3q | D3h.
+^ Bars 1–8 in bare outline: a Do-Re-Mi, a Prinner in G, and a pause on the dominant.
+
+## Three passes
+
+1. **Outline**: bass and melody only, in strict time.
+2. **Figures**: turn each long melody note into a small group. Use a chord tone, a neighbour, or a run to the next note.
+3. **Manners**: add an upbeat, a few appoggiaturas and rests. Let the left hand drop out for a beat before a cadence.
+
+@ key=G meter=3/4 tempo=108
+D5q G4e A4e B4e G4e | C5q A4q rq | D5e C5e B4q G4q | A4h. // G3h. | F#3h. | G3h. | [D3F#3C4]h.
+^ The same opening with figures: the outline G–A–B is still there, inside.
+
+## When it breaks down
+
+- **You stop to think.** Make the plan shorter: four bars, repeated.
+- **It sounds like exercises.** Use fewer notes and more rests.
+- **You lose the key.** Say the bass steps aloud while you play.
+- **Every phrase sounds the same.** Change the register, not the harmony.
+
+Bach, Mozart and Beethoven were all famous improvisers, and Czerny wrote a whole method for it in 1829. The skill faded from classical training only later. It is coming back, partly because of the research behind this course.
+
+> Record one minuet a day for two weeks without correcting it. Listen on the last day to the first.
+
+T continuity :: keeping time and direction without stopping, the first aim of improvisation
+T outline :: the bare melody and bass beneath a decorated surface
+
+? What matters most in early improvisation?
++ Keeping going in time
+- Original harmony
+- Fast scales
+- Playing in many keys at once
+? In the plan above, what comes just after the double bar?
++ A Fonte
+- A fugue
+- The final cadence
+- A cadenza
+? How should you decorate the outline?
++ Keep its notes and add figures around them
+- Replace it entirely
+- Move it into the bass
+- Play it twice as slowly
+? Who published a method for improvising at the piano in 1829?
++ Carl Czerny
+- Fedele Fenaroli
+- Franz Liszt
+- Clara Schumann
+
+% Improvise a sixteen-bar minuet from the plan and record it. Then notate your best eight bars, and mark the schema under each phrase.

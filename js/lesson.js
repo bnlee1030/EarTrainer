@@ -4,7 +4,7 @@
 //   C4q  F#4e  Bb3h.  r q (rest)  x e (unpitched, for rhythm)  [C4E4G4]h (chord)  C4et (triplet eighth)
 //   two staves: "upper bars // lower bars"
 //   append ":syllable" for a lyric under the note and "^text" for text above it, e.g.  C4q:do  [G3B3D4]h^V
-import { h, clear } from './ui.js';
+import { h, clear, toast } from './ui.js';
 import { makeKey, keySigAccFor, LETTERS, LETTER_PC } from './theory.js';
 import { playNote, playChord, wood, click, now, stopAll } from './audio.js';
 import { scoreEl } from './engrave.js';
@@ -102,6 +102,9 @@ export function markup(text) {
 const plain = (t) => String(t).replace(/\*/g, '');
 const searchLinks = (work) => { const q = encodeURIComponent(plain(work)); return [['Spotify', `https://open.spotify.com/search/${q}`], ['YouTube', `https://www.youtube.com/results?search_query=${q}`]].map(([l, u]) => h('a', { class: 'xref', href: u, target: '_blank', rel: 'noopener' }, l)); };
 
+/** An answer to a written assignment, with the marking scale of the chapter on criticism, to send to a teacher or friend. */
+export const readerText = (prompt, answer) => `Task: ${plain(prompt)}\n\n${answer.trim()}\n\nPlease mark each point from 0 to 4 and add a comment:\n1. Claim: is there one, and could someone disagree?\n2. Evidence: do bars, sources or sounds support it?\n3. Accuracy: dates, keys, terms, names\n4. Structure: does each paragraph have a job?\n5. Style: plain and precise`;
+
 /** chapter: id of the course chapter, if any; its self-check answers then feed the spaced-repetition schedule. */
 export function renderLesson(host, blocks, { chapter = null } = {}) {
   let qn = 0;
@@ -150,7 +153,11 @@ export function renderLesson(host, blocks, { chapter = null } = {}) {
         const box = h('textarea', { rows: 5, 'aria-label': 'Your answer', placeholder: 'Write here; it is saved on this device and included in your backup.', oninput: () => { saveNote(id, box.value); show(); } });
         const show = () => { const n = box.value.trim().split(/\s+/).filter(Boolean).length; count.textContent = n ? `${n} words` : ''; };
         box.value = getNote(id); show();
-        root.append(h('div', { class: 'essay' }, h('p', { html: markup(prompt) }), box, count));
+        const share = h('button', { class: 'chip', onclick: async () => {
+          if (!box.value.trim()) { toast('Write your answer first.'); return; }
+          try { await navigator.clipboard.writeText(readerText(prompt, box.value)); toast('Copied. Paste it into a message to your reader.'); } catch { toast('The browser did not allow copying.'); }
+        } }, 'Copy for a reader');
+        root.append(h('div', { class: 'essay' }, h('p', { html: markup(prompt) }), box, h('div', { class: 'row-between' }, count, share)));
       });
     } else if (b.quiz) {
       const box = h('section', { class: 'lesson-quiz' }, h('div', { class: 'quiz-h' }, 'Check your understanding'));

@@ -14,9 +14,13 @@ const ACC_W = { '-2': 1.65, '-1': 0.9, '0': 0.67, '1': 1.0, '2': 1.0 };
 const TS_W = [1.88, 1.336, 1.784, 1.684, 1.7, 1.7, 1.736, 1.7, 1.744, 1.736];
 const SHARP_POS = [38, 35, 39, 36, 33, 37, 34];
 const FLAT_POS = [34, 37, 33, 36, 32, 35, 31];
+const SIG_SHIFT = { bass: -14, alto: -7, tenor: -7 };
+const TENOR_SHARPS = [31, 35, 32, 36, 33, 37, 34]; // before the shift: the tenor clef starts its sharps low, to stay on the staff
 const CLEF = {
   treble: { top: 38, glyph: G.gClef, line: 32, w: 2.7, lines: 5 },
   bass: { top: 26, glyph: G.fClef, line: 24, w: 2.75, lines: 5 },
+  alto: { top: 32, glyph: '\uE05C', line: 28, w: 2.8, lines: 5 },
+  tenor: { top: 30, glyph: '\uE05C', line: 28, w: 2.8, lines: 5 },
   perc: { top: 34, glyph: null, line: 34, w: 0, lines: 1 },
 };
 const T = { staff: 0.13, stem: 0.12, ledger: 0.16, ledgerExt: 0.4, beam: 0.5, beamGap: 0.25, thin: 0.16, thick: 0.5 };
@@ -46,10 +50,10 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 /**
  * opts: {
- *   width, sp, clef: 'treble'|'bass'|'perc', key, time: [n, d], compound,
+ *   width, sp, clef: 'treble'|'bass'|'alto'|'tenor'|'perc', key, time: [n, d], compound,
  *   measures: [[{ticks, rest, step, showAcc, tuplet, color, lyric, lyric2, placeholder}]],
  *   barlines (default true), highlight (global event index), endBar: 'final'|'single'|'none',
- *   partner: measures of another staff that sounds at the same time (see engraveGrand),
+ *   partner: another staff that sounds at the same time, or a list of them (see engraveGrand, engraveOpen),
  *   tempo: { text, bpm, dotted }, measureNumbers (default true), title
  * }
  */
@@ -61,6 +65,11 @@ export function engrave(opts) {
 export function engraveGrand(upper, lower) {
   const a = layOut({ ...upper, partner: lower }), b = layOut({ ...lower, partner: upper, tempo: null, measureNumbers: false });
   return stack(upper, [a, b]);
+}
+
+/** Any number of staves that sound together (an open score), each an option object as for engrave(). */
+export function engraveOpen(staves) {
+  return stack(staves[0], staves.map((s, i) => layOut({ ...s, partner: staves.filter((x) => x !== s), ...(i ? { tempo: null, measureNumbers: false } : {}) })));
 }
 
 /** Lay out one staff: a list of systems, each with its SVG and vertical extent. */
@@ -84,19 +93,22 @@ function layOut(opts) {
   const measures = flatten(opts.measures);
 
   // ---- header widths
+  const partners = opts.partner ? [opts.partner].flat() : [];
   const ks = opts.key ? keySignature(opts.key) : { count: 0 };
-  const keyW = ks.count ? ks.count * (ks.type === 'sharp' ? 1.05 : 0.95) + 0.6 : 0;
+  const sigW = (k) => (k.count ? k.count * (k.type === 'sharp' ? 1.05 : 0.95) + 0.6 : 0);
+  // transposing instruments carry other signatures: leave room for the widest, so that the notes stay aligned
+  const keyW = Math.max(sigW(ks), ...partners.map((p) => (p.key ? sigW(keySignature(p.key)) : 0)));
   const timeDigits = opts.time ? [String(opts.time[0]), String(opts.time[1])] : null;
   const timeW = timeDigits ? Math.max(...timeDigits.map((d) => [...d].reduce((a, c) => a + TS_W[+c], 0))) + 0.9 : 0;
-  const clefW = opts.partner ? Math.max(CLEF[opts.clef || 'treble'].w, CLEF[opts.partner.clef || 'treble'].w) : clef.w;
+  const clefW = Math.max(clef.w, ...partners.map((p) => CLEF[p.clef || 'treble'].w));
   const headerW = (first) => 0.7 + (clef.glyph ? clefW + 0.9 : 0.3) + keyW + (first ? timeW : 0) + 0.9;
 
   const evW = (e) => leadW(e) + spacing(e.ticks) + (e.nv.dots ? 0.7 * e.nv.dots : 0) + (e.steps && hasSecond(e) ? 1.2 : 0);
   // with a second staff, both are spaced on one grid of the moments at which either has a note
   const extraW = (e) => (e.nv.dots ? 0.7 * e.nv.dots : 0) + (e.steps && hasSecond(e) ? 1.2 : 0);
-  const partner = opts.partner ? flatten(opts.partner.measures) : null;
+  const partner = partners.length ? partners.map((p) => flatten(p.measures)) : null;
   const slotsOf = (m, mi) => {
-    const both = [...m, ...(partner[mi] || [])];
+    const both = [...m, ...partner.flatMap((p) => p[mi] || [])];
     const end = Math.max(...both.map((e) => e.start + e.ticks));
     const at = [...new Set(both.map((e) => e.start))].sort((a, b) => a - b);
     return at.map((t, i) => { const here = both.filter((e) => e.start === t); return { t, ticks: (at[i + 1] ?? end) - t, lead: Math.max(...here.map(leadW)), extra: Math.max(...here.map(extraW)) }; });
@@ -138,11 +150,12 @@ function layOut(opts) {
     if (clef.glyph) { glyph(clef.glyph, x, yOf(clef.line)); x += (clefW + 0.9) * sp; track(yOf(clef.line) - 4.4 * sp); track(yOf(clef.line) + 2.7 * sp); } else x += 0.3 * sp;
     if (!sys.first && opts.measureNumbers !== false && barlines) g.push(`<text x="${fmt(0.3 * sp)}" y="${fmt(-2.2 * sp)}" class="mno" font-size="${fmt(1.3 * sp)}">${measureNo}</text>`);
     if (ks.count) {
-      const pos = ks.type === 'sharp' ? SHARP_POS : FLAT_POS;
-      const off = opts.clef === 'bass' ? -14 : 0;
+      const pos = ks.type === 'sharp' ? (opts.clef === 'tenor' ? TENOR_SHARPS : SHARP_POS) : FLAT_POS;
+      const off = SIG_SHIFT[opts.clef] || 0;
       for (let i = 0; i < ks.count; i++) { glyph(G.acc[ks.type === 'sharp' ? 1 : -1], x, yOf(pos[i] + off)); x += (ks.type === 'sharp' ? 1.05 : 0.95) * sp; }
       x += 0.6 * sp;
     }
+    x += (keyW - sigW(ks)) * sp;
     if (sys.first && timeDigits) {
       const tw = timeW - 0.9;
       const [num, den] = timeDigits;
@@ -480,7 +493,7 @@ export function scoreEl(opts) {
   const d = document.createElement('div');
   d.className = 'score-wrap';
   const width = pageWidth();
-  d.innerHTML = opts.lower ? engraveGrand({ width, ...opts }, { width, ...opts, ...opts.lower }) : engrave({ width, ...opts });
+  d.innerHTML = opts.staves ? engraveOpen(opts.staves.map((s) => ({ width, ...opts, ...s }))) : opts.lower ? engraveGrand({ width, ...opts }, { width, ...opts, ...opts.lower }) : engrave({ width, ...opts });
   if (opts.onTap) d.addEventListener('click', (ev) => { const r = ev.target.closest('[data-gi]'); if (r) opts.onTap(Number(r.dataset.gi)); });
   return d;
 }

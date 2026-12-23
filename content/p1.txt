@@ -1,0 +1,466 @@
+# p1-instrument
+
+## Five pianos
+
+"The piano" is a family of very different instruments. What suits one can sound wrong on another, so it helps to know which one a composer had under the fingers.
+
+| Instrument | Composers | Character |
+| Harpsichord, clavichord | Bach, Scarlatti, Couperin | plucked, with fixed loudness; or very soft and touch-sensitive |
+| Viennese piano (Stein, Walter), about 5 octaves | Haydn, Mozart, early Beethoven | light action, quick decay, clear bass |
+| English piano (Broadwood) | Clementi, later Beethoven | heavier, louder, longer sound |
+| Paris pianos (Érard, Pleyel) | Liszt (Érard), Chopin (Pleyel) | fast repetition; or a silvery, intimate tone |
+| Modern concert grand, from the 1870s and 1880s | late Romantics onward | iron frame, crossed strings, 88 keys, great power |
+
+## What changes for you
+
+**The bass.** On a Viennese piano a low chord is transparent. On a modern grand the same close chord growls. Lighten the left hand in Haydn and early Beethoven.
+
+**The decay.** Old sounds died sooner. Long pedal marks, such as those in Beethoven's "Tempest" recitatives, blurred less. On a modern instrument try a half-pedal, or change part of the way through.
+
+**The accents.** With quick decay, *sforzando* speaks sharply and disappears. Do not make every *sf* huge.
+
+**The top.** Mozart's piano ended at F above the treble staff's ledger lines, five octaves up from the lowest F. When a phrase in a recapitulation bends down for no musical reason, he may have run out of keys. Whether to "correct" it is a real question.
+
+## Touch and tone
+
+Physically, once the hammer leaves your control only its *speed* can matter, plus the noises of finger, key and action. So what is "beautiful tone"? Mostly balance between voices, timing, the exact length of notes, and pedal. That is good news: all of these can be practised.
+
+## The pedals
+
+- **Right (damper)**: raises all dampers, so that other strings vibrate in sympathy. Usually changed just *after* the new bass note ("syncopated pedal").
+- **Left (una corda)**: shifts the action so that the hammers meet fewer strings, or a softer part of the felt. It changes colour as well as loudness.
+- **Middle (sostenuto)**: on most grands, holds only the notes already down.
+
+> Play eight bars of Mozart with no pedal at all. Then add only as much as you miss.
+
+T Viennese action :: the light, shallow piano mechanism of Mozart's time
+T syncopated pedal :: changing the pedal just after the new harmony is played
+T half-pedal :: raising the dampers only partly, so that the sound thins without stopping
+T sostenuto pedal :: the middle pedal, which holds only the notes already down
+T sympathetic vibration :: strings sounding because related strings are sounding
+
+? With which maker is Chopin especially associated?
++ Pleyel
+- Broadwood
+- Walter
+- Steinway
+? Why do Beethoven's long pedal marks blur more today?
++ Modern pianos sustain much longer
+- Modern halls are smaller
+- Modern pedals are heavier
+- Modern strings are thinner
+? What does the una corda pedal do on a grand?
++ Shifts the action, softening and changing the colour
+- Raises every damper
+- Holds only the bass notes
+- Lowers the pitch
+? When is the pedal usually changed in legato playing?
++ Just after the new bass note
+- Exactly with the bar line in every case
+- Well before the new harmony
+- Only at the end of phrases
+
+% Take one page of Haydn or early Beethoven. List three changes you would make on a modern grand because of what you know about the older instrument.
+
+# p1-schools
+
+## Your teacher's teacher
+
+Pianists like to trace their lineage. It is partly vanity, but ideas about hands, arms and sound really were handed down. Know the main lines, so that you can recognise what you have been taught and question it.
+
+## The line from Beethoven
+
+Beethoven taught **Carl Czerny**. Czerny taught **Liszt** and **Theodor Leschetizky**. Between them, Liszt and Leschetizky taught a large share of the next two generations. Leschetizky's pupils included Paderewski and Artur Schnabel. He denied having a method. His assistants wrote several.
+
+## Other sources
+
+| Tradition | Names | Emphasis |
+| Clementi and London | Clementi, Cramer, Field | even fingers, legato |
+| Paris | Kalkbrenner, Marmontel, Long | clarity, light finger articulation |
+| Chopin | pupils such as Mikuli | supple wrist, singing line, natural hand shape |
+| Russia | the Rubinstein brothers, Neuhaus, Igumnov | deep, singing tone, arm weight |
+| Weight and body | Deppe, Breithaupt, Matthay | relaxation, use of the arm |
+
+**Heinrich Neuhaus** taught Richter and Gilels in Moscow. His book *The Art of Piano Playing* (1958) is still one of the best to own. He begins with the *image* of the music and only then speaks of fingers.
+
+## Chopin against the machine
+
+Finger drills with a still hand ruled the early 19th century. Some players even used mechanical devices to hold the wrist. Schumann is thought to have damaged a finger partly through such a gadget, though the cause is still discussed. Chopin went the other way. He started pupils on **E, F♯, G♯, A♯, B**, because long fingers fall naturally on black keys. He accepted that each finger has its own strength and used this for colour.
+
+## The body
+
+Modern teaching draws on anatomy. Some principles are widely shared:
+
+- The arm carries the hand to where the fingers can work.
+- Tension held *between* notes tires you, not the notes themselves.
+- Pain is a signal to stop. Numbness or lasting pain needs a doctor who knows musicians.
+
+Named approaches, such as Taubman's, differ on details. Judge them by results in your own playing and by how your hands feel afterwards.
+
+> Play a scale in B major, right hand. It is easier for the hand than C major, just as Chopin said.
+
+T Leschetizky :: pupil of Czerny and teacher of Paderewski and Schnabel
+T Neuhaus :: Moscow teacher of Richter and Gilels, author of *The Art of Piano Playing*
+T arm weight :: using the released weight of the arm to produce tone
+T Czerny :: pupil of Beethoven, teacher of Liszt, author of countless studies
+
+? Who taught both Liszt and Leschetizky?
++ Czerny
+- Clementi
+- Chopin
+- Kalkbrenner
+? Which notes did Chopin use to place a beginner's hand?
++ E, F♯, G♯, A♯, B
+- C, D, E, F, G
+- G, A, B, C, D
+- All five black keys
+? Who taught Richter and Gilels?
++ Heinrich Neuhaus
+- Theodor Leschetizky
+- Tobias Matthay
+- Marguerite Long
+? What does Neuhaus put first?
++ The musical image
+- Finger strength
+- Speed
+- The correct chair
+
+% Draw your own teaching line as far back as you can. Then write one page on an idea you received from it that you now accept, and one that you doubt.
+
+# p1-sonatas
+
+## The Old and New Testaments
+
+Hans von Bülow called *The Well-Tempered Clavier* the pianist's Old Testament and Beethoven's sonatas the New. You will spend years with both. Here is a map of the sonata literature.
+
+## Haydn and Mozart
+
+**Haydn** wrote more than fifty keyboard sonatas. Many are full of jokes, silences and wrong turns. Start with one in E minor (Hob. XVI:34) and end with the grand E♭ sonata of 1794 (XVI:52).
+
+**Mozart** left eighteen. Think opera: several characters speak in a single page. The A minor, K. 310, and the C minor, K. 457, are his only two in minor keys.
+
+## Beethoven's thirty-two
+
+| Group | Opus numbers | What to notice |
+| Early | 2 to 22 | four movements on the scale of a symphony; bold slow movements |
+| Experiments | 26 to 31 | "like a fantasy"; new orders of movements |
+| Middle | 53 to 81a | the "Waldstein" and "Appassionata": register, pedal and drive |
+| Late | 90 to 111 | fugue, variation, song, extreme registers |
+
+A sensible path is Op. 49, then Op. 14 or 79, Op. 2 No. 1 or Op. 10 No. 1, Op. 13, Op. 31 No. 2, and later Op. 109 or 110. The opus number is misleading for Op. 49: those two easy sonatas are early works.
+
+The last three, **Op. 109, 110 and 111**, were written close together between 1820 and 1822. Each finds a different answer to the question of how to end: variations, a fugue rising out of a lament, and a set of variations that dissolves into trills.
+
+## After Beethoven
+
+- **Schubert**: long spans, sudden silences, distant keys reached by a single note.
+- **Chopin**: B♭ minor and B minor, both in four movements.
+- **Schumann**, **Brahms**: Brahms wrote three before he was twenty-one, and never another.
+- **Liszt**: one, in a single continuous movement.
+- **Scriabin**: ten, from late Romantic style to the edge of tonality.
+- **Prokofiev**: nine complete. Also Ives, Berg (one movement, Op. 1), Barber, Boulez.
+
+## How to live with the cycle
+
+Sight-read one Beethoven sonata each week, well under tempo, all movements. In eight months you will have read all thirty-two. You will not have *learned* them, but you will know where everything is.
+
+> In a fast Classical movement, find the slowest-moving voice, often the bass, and practise that alone.
+
+T The New Testament (Bülow) :: Hans von Bülow's name for Beethoven's piano sonatas
+T Hoboken number :: a work's number in the Haydn catalogue; the keyboard sonatas are group XVI
+T Op. 111 :: Beethoven's last piano sonata, in two movements
+
+? How many numbered piano sonatas did Beethoven write?
++ Thirty-two
+- Eighteen
+- Forty-one
+- Nine
+? What is misleading about Op. 49?
++ The sonatas are early despite the opus number
+- They are not by Beethoven
+- They are for violin
+- They are his hardest
+? Mozart's two sonatas in minor keys are in…
++ A minor and C minor
+- G minor and D minor
+- E minor and B minor
+- F minor and C♯ minor
+? Who called Beethoven's sonatas the New Testament?
++ Hans von Bülow
+- Franz Liszt
+- Artur Schnabel
+- Clara Schumann
+
+% Read through one early and one late Beethoven sonata. Compare the last movements: length, form, and the way each one ends.
+
+# p1-editions
+
+## The same piece, five texts
+
+Buy three editions of a Chopin nocturne and you may find different notes. An edition is an argument about evidence. Choosing one is part of your interpretation.
+
+## Kinds of edition
+
+| Kind | What it offers | Beware |
+| Facsimile | a photograph of the manuscript | hard to read; may not be the final version |
+| Urtext | the best text from the sources, with little added | the editor still had to choose |
+| Critical edition | the same with a full report of differences | expensive; the report may be separate |
+| Performer's edition | fingering and advice from a master | additions may look like the composer's |
+| Old public-domain edition | free | often altered without notice |
+
+## Names to know
+
+- **Henle**, **Bärenreiter** and **Wiener Urtext** are widely used Urtext publishers.
+- **Chopin**: the Polish *National Edition*, edited by Jan Ekier, is the one that the Chopin Competition recommends. The older *Paderewski* edition mixes sources.
+- **Bach**: Bach wrote almost no slurs, dynamics or fingerings in his keyboard works. If you see many, they are an editor's. Czerny's edition is a record of the 1830s, not of 1722.
+- **Beethoven**: Schnabel's edition is fascinating as *Schnabel*. Set it beside an Urtext.
+- **Debussy**: Durand's *Œuvres complètes* corrects the first prints.
+
+## Why sources disagree
+
+Chopin sold the same piece to publishers in France, Germany and England at once, sent each a slightly different copy, and went on changing details in his pupils' scores. There may be no single "final" version. Two readings can both be his.
+
+## A working method
+
+1. Learn from an Urtext.
+2. Read the preface and the notes on your movement. They are usually short.
+3. Look at the source on IMSLP or a library website for any doubtful spot.
+4. Consult one performer's edition for fingering.
+5. Write *your* fingering in, and date it.
+
+## Fingering
+
+A fingering is a choice about sound. Repeating a finger on successive notes gives weight and separation. Sliding from a black key binds. Do not fight a printed fingering for more than ten minutes: your hand is not the editor's.
+
+> Free scans are a gift, but check the date and the editor's name before you trust a slur.
+
+T Urtext :: an edition that aims to give the composer's text without additions
+T critical report :: the editor's list of sources, differences and decisions
+T facsimile :: a photographic copy of a manuscript or first print
+T Ekier edition :: the Polish National Edition of Chopin
+
+? Who chose most of the slurs in a heavily marked old Bach edition?
++ An editor
+- Bach
+- Bach's sons
+- The engraver
+? Why do Chopin's sources often disagree?
++ He sent different copies to publishers and kept revising
+- He could not write music well
+- The manuscripts were forged
+- Only one source survives
+? What is true of an Urtext edition?
++ The editor still had to make choices
+- It contains no fingering by law
+- It is always a photograph
+- It is free of all error
+? What is a performer's edition best used for?
++ Advice and fingering from an experienced player
+- Establishing the original text
+- Dating the composition
+- Avoiding practice
+
+% Compare one page of a piece you play in an Urtext and in an old edition from IMSLP. List every difference. Which ones would a listener hear?
+
+# p1-listening
+
+## Learning from recordings
+
+For most of history a pianist heard great playing only in person. You can hear Rachmaninoff play his own concertos this evening. This is a new kind of evidence, and it needs a method.
+
+## What old recordings show
+
+Pianists born before about 1880 often did things that a modern teacher would stop:
+
+- **dislocation**: the left hand comes slightly before the right;
+- spreading of chords that are not marked to be spread;
+- a flexible melody over a steadier bass;
+- wide changes of tempo between sections.
+
+These were not mistakes. They were a shared language, and they faded in the 20th century as recordings, competitions and respect for the text made playing more uniform.
+
+## A listening plan
+
+| Pianist | Start with | Listen for |
+| Sergei Rachmaninoff | his own concertos; Schumann *Carnaval* | rhythm like steel, voicing in layers |
+| Alfred Cortot | Chopin Preludes | freedom, poetry, wrong notes that hardly matter |
+| Artur Schnabel | Beethoven sonatas (1930s) | long lines and risk |
+| Wanda Landowska | Bach on the harpsichord | the revival of an instrument |
+| Dinu Lipatti | Bach–Hess, Chopin waltzes | purity |
+| Sviatoslav Richter | Schubert, Prokofiev | scale and concentration |
+| Glenn Gould | *Goldberg Variations*, 1955 and 1981 | the same player, two opposite answers |
+| Martha Argerich | Prokofiev, Ravel, Chopin | impulse with total control |
+| Maria João Pires | Mozart, Schubert | simplicity |
+| Art Tatum | "Tea for Two" | harmony and command that amazed classical pianists |
+
+## How to compare
+
+Choose a passage of under a minute and three recordings. For each, note: tempo at the start and at the end; the voice that leads; where time is taken; the longest pedal; the loudest moment. Then close the notes and say in one sentence what each player thinks the passage *is*.
+
+## Copying
+
+Imitating a recording exactly for a week is excellent training, as it was for painters. Performing the copy is not. A good rule: listen widely *before* you learn a piece and again after you have your own version, but not in between.
+
+> Tap the beat along with an old recording. Where your hand and the player part company, something is being said.
+
+T dislocation :: playing the left hand slightly before the right, common before about 1930
+T voicing :: the balance between notes sounding together
+T rubato (old type) :: a free melody over a steady accompaniment
+
+? What is dislocation?
++ The left hand sounding just before the right
+- A wrong note
+- A sudden change of key
+- Playing from memory
+? Why did playing become more uniform during the 20th century?
++ Recordings, competitions and respect for the text
+- Pianos became smaller
+- Rubato was forbidden
+- Fewer people studied piano
+? What makes Gould's two *Goldberg* recordings useful to compare?
++ One player gives two very different answers
+- They are played on the harpsichord
+- They use different notes
+- Both are by his pupils
+? When is it best not to listen to recordings of a piece?
++ While you are forming your own version
+- Before you choose it
+- After you have performed it
+- When studying its history
+
+% Compare three recordings of the same page. Fill in a table with the five points above, then write one sentence for each player on what they believe the passage to be.
+
+# p1-together
+
+## The other half of the profession
+
+Most working pianists spend more time with other musicians than alone. Conservatories know it, and make pianists accompany and play chamber music. Orchestral players can go a week without being heard alone; you will be asked to sight-read with a singer tomorrow.
+
+## The repertoire
+
+| Field | Know first |
+| Song | Schubert's cycles; Schumann *Dichterliebe*; Fauré, Wolf, Debussy |
+| Violin | sonatas by Mozart, Beethoven, Brahms, Franck |
+| Cello | Beethoven's five sonatas, Brahms's two, Rachmaninoff |
+| Trio | Haydn, Beethoven "Archduke", Schubert, Mendelssohn, Ravel |
+| Quintet | Schumann, Brahms, Dvořák, Shostakovich |
+| Four hands and two pianos | Mozart K. 448, Schubert's F minor *Fantasie*, Ravel, Lutosławski |
+
+Mozart and Beethoven called their violin sonatas works "for piano and violin", in that order. You are not the background.
+
+## Skills to train
+
+1. **Read three staves**: your own two and the partner's. ([[ex:reading|Clef & Score Reading]] helps with viola and cello.)
+2. **Breathe** with singers and wind players.
+3. **Keep going.** Leave out notes, never beats. The bass and the rhythm come first.
+4. **Balance.** With a cello, thin out the middle register. The lid may stay open if you listen.
+5. **Lead and follow.** Decide at every join who gives the signal.
+6. **Transpose** a song down a tone at sight, one day. Start with hymns.
+
+## Playing concertos
+
+First learn the *orchestra's* part from a reduction. Know who has the tune when you have only passagework. In a Mozart concerto you may be accompanying a bassoon.
+
+## Rehearsal manners
+
+Come with your part learned and theirs studied. Mark bar numbers. Say "Could we try…" and not "You are late." Play first, talk second.
+
+> Record a duo rehearsal and listen only to the other player. That is what you should have been hearing.
+
+! Practise reading open score > reading
+
+T collaborative piano :: the profession of accompanying and playing chamber music
+T orchestral reduction :: an orchestra's part arranged for piano
+T four hands :: two players at one keyboard
+
+? When sight-reading with a partner, what may you leave out?
++ Notes, but never beats
+- Beats, but never notes
+- The bass line
+- The rests
+? How did Mozart describe his violin sonatas?
++ For piano and violin
+- For violin alone
+- For violin with optional piano
+- For two violins
+? What should you learn first in a concerto, besides your own part?
++ The orchestra's part
+- The conductor's biography
+- The cadenza of another pianist
+- The violin fingerings
+? Whose *Dichterliebe* belongs to the core song repertoire?
++ Schumann's
+- Franck's
+- Haydn's
+- Lutosławski's
+
+% Find a partner, or a play-along recording. Prepare one slow sonata movement. Write down every place where you must follow, lead, or give way, and why.
+
+# p1-programme
+
+## What auditions ask for
+
+Requirements differ, so read each school's page every year. Still, most undergraduate piano auditions ask for something close to this:
+
+1. a **Bach** prelude and fugue, or another substantial Baroque work;
+2. a complete **Classical sonata** by Haydn, Mozart, Beethoven or Schubert, or its first movement;
+3. a major **Romantic** work;
+4. a piece from the **20th or 21st century**;
+5. one or two virtuoso **études**, usually with one by Chopin.
+
+Memory is usually expected. There may be sight-reading, scales, an ear test and a theory paper as well. Many schools want a recorded pre-screening round months before.
+
+## Choosing well
+
+- Choose pieces that you can play *very well*, not ones you can barely play. Panels hear the difference in ten seconds.
+- Have performed each piece at least three times before the day.
+- Contrast character, not only period. Four stormy pieces make one impression.
+- Include one work that you love and that few others will bring.
+
+## A two-year plan
+
+| Months | Work |
+| 1–6 | technique and reading; short pieces in four styles; learn how you memorise |
+| 7–12 | choose and learn the sonata, the Bach and a first étude |
+| 13–18 | Romantic work, modern piece, second étude; first performances |
+| 19–22 | mock auditions monthly; recordings; pre-screening |
+| 23–24 | polish, rest, perform |
+
+Beginning later or as an adult? The same order works, only slower. No one at your concert will ask how old you were when you learned it.
+
+## What the panel listens for
+
+Sound, rhythm, understanding of style, and whether you hear what you are doing. They will stop you early because of time, not displeasure. They are also asking whether they would like to teach you.
+
+## Knowing the work around the piece
+
+You may be asked about it. For each piece be ready to name: the composer's dates, one fact about its origin, the key, the form, the most important moment, and the edition you used. This app gives you a place to begin. Your own [[t8-method|analysis]] will impress more.
+
+> Play the programme in order, in your concert shoes, for one listener, once a week in the last two months.
+
+T pre-screening :: a recorded round that decides who is invited to a live audition
+T mock audition :: a practice performance under audition conditions
+T contrasting programme :: a choice of works that differ in style and character
+
+? Which is the wiser choice for an audition?
++ An easier piece played very well
+- The hardest piece you can finish
+- A piece learned last week
+- Four works in the same mood
+? What does an early stop by the panel usually mean?
++ They are keeping to time
+- You have failed
+- You chose the wrong piece
+- They want an encore
+? Which item is typical of undergraduate piano auditions?
++ One or two études
+- A fugue of your own
+- A film score
+- A concerto with orchestra
+? How often should you have performed a piece before an audition?
++ Several times
+- Never, to keep it fresh
+- Only for your teacher
+- Only on the day before
+
+% Build an audition programme for yourself two years from now. For each work give the reason, the edition, the main difficulty and the date of its first performance.

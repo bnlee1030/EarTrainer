@@ -204,6 +204,8 @@ svg.engraving .ph.cur { stroke: var(--ink); stroke-dasharray: none; stroke-width
 .bkey.tonic { background: #444; }
 .wkey.down, .wkey.hit { background: #d9d4c2; }
 .bkey.down, .bkey.hit { background: #555; }
+.wkey.sel { background: #b5d3bf; }
+.bkey.sel { background: #3f8a5c; }
 
 /* singing */
 .big-target { text-align: center; font-size: 66px; font-weight: 700; line-height: 1.1; font-style: italic; }

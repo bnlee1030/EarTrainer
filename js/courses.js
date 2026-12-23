@@ -263,6 +263,15 @@ export const COURSES = [
     ['r-choir', 'Choir', 'the oldest ensemble', ''],
     ['r-wind', 'Wind Band', 'from parade to concert hall', ''],
   ] },
+  { id: 'p1', group: 'Genres & Repertoire', title: 'The Pianist’s Literature', sub: 'instruments, traditions, editions and programmes', chapters: [
+    ['p1-instrument', 'The Instrument You Play', 'five kinds of piano, tone and pedals', ''],
+    ['p1-schools', 'Teachers & Traditions', 'from Czerny to Neuhaus, and the body', ''],
+    ['p1-sonatas', 'The Sonata Literature', 'a map from Haydn to Prokofiev', ''],
+    ['p1-editions', 'Editions & Fingering', 'choosing a text you can trust', ''],
+    ['p1-listening', 'Pianists on Record', 'how to learn from recordings', ''],
+    ['p1-together', 'Playing with Others', 'song, chamber music and concertos', ''],
+    ['p1-programme', 'Auditions & Programmes', 'what schools ask for, and a two-year plan', ''],
+  ] },
   { id: 't1', group: 'Music Theory', title: 'Theory I: Diatonic Harmony', sub: 'four-part writing and voice leading', chapters: [
     ['t1-satb', 'Four-Part Writing', 'ranges, spacing, doubling and motion', ''],
     ['t1-root', 'Connecting Root-Position Triads', 'common tones, contrary motion and forbidden parallels', ''],
@@ -318,6 +327,22 @@ export const COURSES = [
     ['jazz-swing', 'Swing & Rhythm', 'swing eighths, accents and comping', ''],
     ['jazz-improv', 'Improvisation Basics', 'arpeggios, target notes, enclosures and bebop scales', ''],
   ] },
+  { id: 't7', group: 'Music Theory', title: 'Partimento & Galant Schemata', sub: 'eighteenth-century patterns for the keyboard', chapters: [
+    ['t7-partimento', 'The Partimento Tradition', 'how Naples taught composition', ''],
+    ['t7-octave', 'The Rule of the Octave', 'a chord for every step of the bass', ''],
+    ['t7-sequences', 'Bass Motions & Suspensions', '7–6, 5–6, fifths and thirds', ''],
+    ['t7-schemata', 'Galant Schemata', 'Romanesca, Meyer, Prinner, Fonte, Monte, Ponte', ''],
+    ['t7-improvise', 'Improvising a Minuet', 'from outline to music', ''],
+  ] },
+  { id: 't8', group: 'Music Theory', title: 'Analysis Practicum', sub: 'six whole pieces for piano', chapters: [
+    ['t8-method', 'A Method for Whole Pieces', 'from cadences to a decision', ''],
+    ['t8-bach', 'Bach: Prelude in C', 'harmony, bass and two pedals', ''],
+    ['t8-mozart', 'Mozart: Sonata K. 545', 'sonata form with a broken rule', ''],
+    ['t8-chopin', 'Chopin: Two Preludes', 'chromatic lines and fading blocks', ''],
+    ['t8-brahms', 'Brahms: Intermezzo Op. 118 No. 2', 'one motive, inversion and canon', ''],
+    ['t8-debussy', 'Debussy: “La fille aux cheveux de lin”', 'colour in place of function', ''],
+    ['t8-schoenberg', 'Schoenberg: Op. 19 No. 6', 'nine bars without a key', ''],
+  ] },
   { id: 'm1', group: 'Musicianship', title: 'Orchestration', sub: 'instruments, ranges and scoring', chapters: [
     ['m1-strings', 'Strings', 'tuning, bowing, harmonics and divisi', ''],
     ['m1-winds', 'Woodwinds', 'registers, transposition and blend', ''],
@@ -336,6 +361,21 @@ export const COURSES = [
     ['m2-teaching', 'Teaching Music', 'method, sequence and feedback', ''],
     ['m2-technology', 'Recording & Music Technology', 'microphones, digital audio, MIDI and mixing', ''],
     ['m2-career', 'The Working Musician', 'rights, royalties, contracts and portfolio careers', ''],
+  ] },
+  { id: 'm3', group: 'Musicianship', title: 'Musical Terms & Languages', sub: 'Italian, German and French for musicians', chapters: [
+    ['m3-tempo', 'Tempo & Motion', 'Italian words for speed', ''],
+    ['m3-expression', 'Dynamics, Touch & Character', 'how to play it, in Italian', ''],
+    ['m3-abbreviations', 'Score Abbreviations & Instruments', 'finding your way in a score', ''],
+    ['m3-german', 'German Terms', 'Schumann, Mahler and key names', ''],
+    ['m3-french', 'French Terms', 'Couperin to Debussy', ''],
+    ['m3-diction', 'Diction for Pianists', 'IPA, vowels and where the beat falls', ''],
+  ] },
+  { id: 'm4', group: 'Musicianship', title: 'Aesthetics & Criticism', sub: 'what music means, and how to argue about it', chapters: [
+    ['m4-meaning', 'Does Music Mean Anything?', 'expression, form and expectation', ''],
+    ['m4-work', 'What Is a Musical Work?', 'texts, performances and faithfulness', ''],
+    ['m4-canon', 'The Canon', 'who chose the great works', ''],
+    ['m4-politics', 'Music & Politics', 'Adorno, Wagner and Shostakovich', ''],
+    ['m4-criticism', 'Writing Criticism', 'describe, interpret, judge', ''],
   ] },
 ];
 
@@ -459,14 +499,14 @@ export const relatedTo = (id) => (RELATED[id] ? RELATED[id].split(' ') : Object.
 
 // The degree: eight terms. skills: [exercise id, how many levels], or ['progressive', units].
 export const TERMS = [
-  { name: 'Year One · Autumn', courses: ['h1', 't1'], half: 'first', skills: [['progressive', 4], ['degrees', 3], ['intervals', 2], ['rhythmtap', 2], ['rhythmdict', 1], ['written', 2]] },
-  { name: 'Year One · Spring', courses: ['h1', 't1'], half: 'second', skills: [['progressive', 7], ['degrees', 4], ['intervals', 4], ['chords', 2], ['progressions', 2], ['dictation', 1], ['written', 4]] },
-  { name: 'Year Two · Autumn', courses: ['h2', 't2'], half: 'first', skills: [['progressive', 9], ['harmony', 3], ['dictation', 3], ['chords', 4], ['rhythmdict', 4], ['errors', 1]] },
-  { name: 'Year Two · Spring', courses: ['h2', 't2'], half: 'second', skills: [['progressive', 10], ['harmony', 5], ['progressions', 5], ['form', 2], ['intervals', 5], ['written', 5]] },
-  { name: 'Year Three · Autumn', courses: ['h3', 't3', 't6'], half: 'all', skills: [['progressive', 11], ['counterpoint', 3], ['jazz', 3], ['degrees', 6], ['rhythmdict', 6]] },
-  { name: 'Year Three · Spring', courses: ['h4', 't4'], half: 'all', skills: [['progressive', 12], ['harmony', 7], ['dictation', 4], ['scales', 3], ['errors', 3]] },
-  { name: 'Year Four · Autumn', courses: ['h5', 't5', 'm1'], half: 'all', skills: [['progressive', 13], ['written', 7], ['jazz', 4], ['voicing', 4]] },
-  { name: 'Year Four · Spring', courses: ['h6', 'm2'], half: 'all', skills: [['intervals', 6], ['chords', 6], ['degrees', 7], ['dictation', 5], ['scales', 4]] },
+  { name: 'Year One · Autumn', courses: ['h1', 't1', 'm3'], half: 'first', skills: [['reading', 1], ['keyharmony', 1], ['progressive', 4], ['degrees', 3], ['intervals', 2], ['rhythmtap', 2], ['rhythmdict', 1], ['written', 2]] },
+  { name: 'Year One · Spring', courses: ['h1', 't1', 'm3'], half: 'second', skills: [['reading', 2], ['keyharmony', 2], ['progressive', 7], ['degrees', 4], ['intervals', 4], ['chords', 2], ['progressions', 2], ['dictation', 1], ['written', 4]] },
+  { name: 'Year Two · Autumn', courses: ['h2', 't2', 't7'], half: 'first', skills: [['reading', 3], ['keyharmony', 3], ['style', 1], ['progressive', 9], ['harmony', 3], ['dictation', 3], ['chords', 4], ['rhythmdict', 4], ['errors', 1]] },
+  { name: 'Year Two · Spring', courses: ['h2', 't2', 't7'], half: 'second', skills: [['reading', 4], ['keyharmony', 4], ['style', 2], ['progressive', 10], ['harmony', 5], ['progressions', 5], ['form', 2], ['intervals', 5], ['written', 5]] },
+  { name: 'Year Three · Autumn', courses: ['h3', 't3', 't6'], half: 'all', skills: [['reading', 5], ['keyharmony', 5], ['style', 3], ['progressive', 11], ['counterpoint', 3], ['jazz', 3], ['degrees', 6], ['rhythmdict', 6]] },
+  { name: 'Year Three · Spring', courses: ['h4', 't4', 'p1'], half: 'all', skills: [['reading', 6], ['keyharmony', 6], ['style', 4], ['progressive', 12], ['harmony', 7], ['dictation', 4], ['scales', 3], ['errors', 3]] },
+  { name: 'Year Four · Autumn', courses: ['h5', 't5', 't8', 'm1'], half: 'all', skills: [['reading', 7], ['keyharmony', 7], ['style', 5], ['progressive', 13], ['written', 7], ['jazz', 4], ['voicing', 4]] },
+  { name: 'Year Four · Spring', courses: ['h6', 'm2', 'm4'], half: 'all', skills: [['keyharmony', 8], ['intervals', 6], ['chords', 6], ['degrees', 7], ['dictation', 5], ['scales', 4]] },
 ];
 /** Chapters of a course that belong to a term (year-long courses are split in two). */
 export function termChapters(courseId, half) {

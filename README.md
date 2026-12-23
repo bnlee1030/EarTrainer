@@ -46,21 +46,24 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 
 **Know the Theme** plays the openings of public-domain works and asks for the piece or the composer.
 
-**Written Theory** drills key signatures, interval and chord spelling, Roman numerals, chromatic chords, set theory and twelve-tone rows. **Species Counterpoint** lets you write a line against a cantus firmus and checks it against the traditional rules.
+**Written Theory** drills key signatures, interval and chord spelling, Roman numerals, chromatic chords, set theory and twelve-tone rows. **Clef & Score Reading** covers alto and tenor clef, transposing instruments, chords in open score, and lines to play as you read them. **Keyboard Harmony** asks for numerals, cadences, figured bass, harmonised melodies and ii–V–I, and checks each chord and any parallel fifths or octaves. Both take a MIDI piano (in Chrome, Edge or Firefox; Safari, and so every browser on an iPhone or iPad, has no MIDI) or the on-screen keys. **Name the Style** plays short excerpts, composed for the app in twelve styles from plainchant to minimalism, and asks which style each is in.
+
+**Species Counterpoint** lets you write a line against a cantus firmus and checks it against the traditional rules.
 
 ## Courses
 
-Twenty-three courses, 289 chapters and about 228,000 words of reading, with 400 engraved examples you can play. Every chapter ends with a self-check and an assignment. The Music History chapters also have a foldable "Good to know" section of optional extras, which are never tested.
+Twenty-eight courses, 319 chapters and about 243,000 words of reading, with 417 engraved examples you can play. Every chapter ends with a self-check and an assignment. The Music History chapters also have a foldable "Good to know" section of optional extras, which are never tested.
 
 | Group | Courses |
 |---|---|
 | Music History | I: antiquity to 1600 · II: 1600 to 1800 · III: the nineteenth century · IV: 1890 to the present · American music and jazz · Musics of the world |
 | Composers | 109 biographies in seven sets: medieval & Renaissance · Baroque · Classical · Romantic · 1890 to 1945 · since 1945 · jazz, stage & screen |
-| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: 284 works in all, ranked by importance, every one given its historical context and analysed for form, melody and harmony, with studies and excerpts |
-| Music Theory | I: diatonic harmony · II: chromatic harmony · III: counterpoint · IV: form and analysis · V: post-tonal theory · Jazz theory |
-| Musicianship | Orchestration · Applied musicianship (acoustics, keyboard skills, conducting, performance practice, composition, research, practice, teaching, technology, career) |
+| Genres & Repertoire | Histories of fourteen genres, symphony to character piece · Repertoire for twenty instruments and ensembles: 284 works in all, ranked by importance, every one given its historical context and analysed for form, melody and harmony, with studies and excerpts · The pianist's literature: instruments, teachers, sonatas, editions, recordings, playing with others, auditions |
+| Music Theory | I: diatonic harmony · II: chromatic harmony · III: counterpoint · IV: form and analysis · V: post-tonal theory · Jazz theory · Partimento and galant schemata · Analysis practicum: six whole piano pieces |
+| Musicianship | Orchestration · Applied musicianship (acoustics, keyboard skills, conducting, performance practice, composition, research, practice, teaching, technology, career) · Musical terms in Italian, German and French, with diction · Aesthetics and criticism |
 
-- **Composers** stand in order of importance within each period (a judgement, following common surveys). One page lists all of them, by importance, by birth or A to Z, with a search box. Each has a life, style, key works, listening list, questions and an assignment, and links to and from the history chapters. The composer, genre and repertoire courses are electives, outside the four-year plan.
+- **Composers** stand in order of importance within each period (a judgement, following common surveys). One page lists all of them, by importance, by birth or A to Z, with a search box. Each has a life, style, key works, listening list, questions and an assignment, and links to and from the history chapters. Apart from the pianist's literature, the composer, genre and repertoire courses are electives, outside the four-year plan.
+- **Written assignments** have a *Copy for a reader* button: it copies the task, your answer and a five-point marking scale, to paste into a message to a teacher or friend.
 - **Course Review** turns the questions and glossary terms of the chapters you've read into cards on a spaced schedule: a miss comes back in ten minutes, a success after 1, 3, 7, 16, 35 and then 90 days.
 - **Examinations**: 40 questions drawn from the whole course. 70% passes, and your best result goes on a transcript.
 - **Course of Study** lays everything out as a four-year plan, term by term, with the reading, the exams and the ear-training level to reach.
@@ -123,7 +126,9 @@ js/melody.js      tonal melody generator
 js/rhythm.js      rhythm cells, generator, notation renderer, playback
 js/staff.js       SVG staff notation
 js/pitch.js       YIN pitch detection from the microphone
-js/engrave.js     music engraving, one or two staves
+js/engrave.js     music engraving, one staff to a full open score, four clefs
+js/midi.js, piano-input.js   MIDI keyboard and on-screen keys
+js/styles.js      excerpts for Name the Style
 js/exercises/*    one module per exercise
 js/levels.js      difficulty levels
 js/courses.js     course catalogue and the four-year plan

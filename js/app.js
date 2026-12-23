@@ -32,9 +32,14 @@ import histreview from './exercises/histreview.js';
 import written from './exercises/written.js';
 import counterpoint from './exercises/counterpoint.js';
 import themes from './exercises/themes.js';
+import style from './exercises/style.js';
+import reading from './exercises/reading.js';
+import keyharmony from './exercises/keyharmony.js';
 import { CHAPTERS, COURSES, courseById } from './courses.js';
 import { catalogue, composersPage, coursePage, chapterPage, examPage, degreePage } from './course-pages.js';
 import { LEVELS, levelOf } from './levels.js';
+import { STYLES } from './styles.js';
+import { CLEFS } from './exercises/reading.js';
 import { todayCard, todayBar } from './today.js';
 
 // Order = numbering in the table of contents.
@@ -48,7 +53,8 @@ const PARTS = [
   ['Pitch & Intonation', [notenames, pitchdiff, intonation]],
   ['Jazz', [jazz]],
   ['Written Theory', [written, counterpoint]],
-  ['Courses', [histreview, themes]],
+  ['Score & Keyboard', [reading, keyharmony]],
+  ['Courses', [histreview, themes, style]],
 ];
 const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
@@ -170,6 +176,9 @@ function itemLabel(exId, key) {
   if (exId === 'intonation') return `Degree ${DEGREE_NUM[Number(b)]}`;
   if (exId === 'voicing' || exId === 'form') return b ? `${{ top: 'Top note', bass: 'Bass note', t: 'Tension', meter: 'Meter', form: 'Form', mode: 'Mode' }[a] || a}: ${b}` : key;
   if (exId === 'jazz') return { q: 'Chord', c: 'Cadence', t: 'Turnaround', s: 'Feel' }[a] + ': ' + b;
+  if (exId === 'style') return STYLES[key]?.[0] || key;
+  if (exId === 'reading') return { clef: `${CLEFS[b]?.name} clef`, play: `Playing in ${CLEFS[b]?.name.toLowerCase()} clef`, inst: b, score: `In score: ${b}` }[a] || key;
+  if (exId === 'keyharmony') return { num: 'Chord ', mel: 'Under a melody: ', fig: 'Figures ', lead: 'Lead sheet: ' }[a] + (a === 'num' || a === 'mel' ? chordLabel(b + (key.split(':')[2] || '')) : b);
   if (exId === 'histreview') return CHAPTERS[a]?.title || key;
   if (exId === 'written') return b != null ? `${{ keys: 'Signature', interval: 'Interval', chord: 'Chord', roman: 'Numeral', chromatic: 'Chromatic', set: 'Set classes', row: 'Row form' }[a]}: ${b}` : key;
   if (exId === 'errors') return key === 'pitch' ? 'Pitch mistakes' : 'Pitch & rhythm mistakes';

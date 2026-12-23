@@ -1,0 +1,465 @@
+# t8-method
+
+## Analysis is a way of deciding how to play
+
+Earlier courses gave you the tools. Here you use all of them on six whole pieces that a pianist can put on the stand. Have the score open and play every bar number that is mentioned. Scores of all six are free on IMSLP.
+
+## One method for any piece
+
+1. **Play or listen twice** without a pencil. Write one sentence on the character.
+2. **Mark the cadences.** They give you the sections. Everything else hangs on them.
+3. **Label keys**, then the chords at important points only.
+4. **Name the ideas**: a, b, a′. Look for one idea turning into another.
+5. **Find the moment that matters**: the climax, the surprise, the strangest chord.
+6. **Ask how the piece prepares it.**
+7. **Decide one thing** about your performance because of what you found.
+
+Step 7 is the one that students leave out. Without it an analysis is only a list.
+
+## Four lenses
+
+- **Form**: what returns, and how is it changed? ([[t4-small|Small forms]])
+- **Harmony**: where is the tension, and how long is it held? ([[t2-mixture|Modal mixture]])
+- **Line**: what is the melody, or the bass, heading for? ([[t4-schenker|Schenkerian analysis]])
+- **Time**: are the phrases regular? Where do they stretch? ([[t4-phrase|Phrases]])
+
+No piece needs all four in equal measure. A Bach prelude asks for harmony and line. A Brahms intermezzo asks for time and motive. Part of your skill is choosing.
+
+## Describe, then claim
+
+"There is a diminished seventh in bar 22" is a description. "From bar 22 the bass closes in on the dominant from both sides, so I begin the crescendo there" is a claim. A claim could be wrong, and that is why it is worth making.
+
+> Write bar numbers into your score in pencil before you begin. You will save an hour.
+
+T formal function :: what a passage does in a piece: begin, continue, close, link
+T reduction :: a simplified version that keeps the main line, bass and harmony
+T claim :: an arguable statement supported by evidence in the score
+
+? What should you mark first when analysing form?
++ The cadences
+- The fingerings
+- Every passing note
+- The dynamics
+? Which step connects analysis with playing?
++ Making one decision about performance
+- Counting the bars
+- Naming the publisher
+- Copying the score
+? What separates a claim from a description?
++ It can be argued about
+- It is always longer
+- It contains bar numbers
+- It avoids technical words
+? The four lenses are…
++ chosen to suit the piece
+- applied equally to every piece
+- used in a fixed order
+- only for Classical music
+
+% Choose a piece you are playing now. Carry out steps 1 to 5 on one page. Then write the single decision that step 7 asks for.
+
+# t8-bach
+
+## Bach: Prelude in C, *Well-Tempered Clavier* I
+
+Thirty-five bars, one broken-chord figure, no melody. All the interest lies in harmony and in the bass. That makes it the ideal first analysis.
+
+## Reduce it
+
+@ key=C meter=4/4 tempo=69
+[G4C5E5]w | [A4D5F5]w | [G4D5F5]w | [G4C5E5]w // [C4E4]w | [C4D4]w | [B3D4]w | [C4E4]w
+^ Bars 1–4 as block chords. The figure hides a five-voice chorale.
+
+Play the whole prelude this way, one chord to a bar.
+
+## The map
+
+| Bars | Harmony | What it does |
+| 1–4 | I, ii⁴₂, V⁶₅, I | states the key |
+| 5–11 | towards V | first journey, closes in G major |
+| 12–19 | diminished sevenths lead back | closes in C, an octave below the start |
+| 20–23 | C⁷, F, then two diminished sounds | darkens the approach |
+| 24–31 | dominant pedal | eight bars of waiting |
+| 32–35 | tonic pedal | C⁷ and F above it, then rest |
+
+## Two things to notice
+
+**The bass falls.** From middle C it goes down an octave by bar 19, mostly by step, and then on to the low G at bar 24. The top voice drifts down as well. The piece is one long descent, and the pedal is where it lands.
+
+**Bar 23 is the crisis.** The bass passes from F (21) to F♯ (22) to A♭ (23), circling the G before it arrives in bar 24. In the 19th century an extra bar was printed between 22 and 23, because an editor found that step too harsh. Gounod's *Ave Maria* still has it. Bach's version is better: the shock is the point.
+
+## A decision
+
+If the pedal is the goal, bars 1–23 must not peak early. Try keeping the first page level and let the bass tones in 20–24 lead. Then use the eight bars of dominant to *gather*, not to push. The tonic arrives over a C⁷, still asking a question; only the last bar is at rest.
+
+> Play the bass notes alone, legato, from beginning to end. Then play the piece and keep hearing that line.
+
+! Name chords from their numerals at the piano > keyharmony
+
+T dominant pedal :: a held or repeated fifth degree in the bass while harmonies change above
+T tonic pedal :: a held keynote in the bass, usual near an ending
+T block-chord reduction :: a broken-chord piece played as plain chords
+
+? How long is the prelude's dominant pedal?
++ Eight bars
+- Two bars
+- One bar
+- Twenty bars
+? What is the main direction of the bass?
++ A long descent
+- A steady rise
+- Repeated leaps upward
+- It never moves
+? Why was an extra bar once added after bar 22?
++ An editor thought the bass progression too harsh
+- Bach added it in old age
+- To make room for a page turn
+- To change the key
+? Which key does the first journey reach in bar 11?
++ G major
+- A minor
+- F major
+- D minor
+
+% Write out bars 20–24 as block chords. Name each chord, and explain in a paragraph how each one leads to the G in the bass.
+
+# t8-mozart
+
+## Mozart: Sonata in C, K. 545, first movement
+
+Mozart entered it in his catalogue in 1788 as "for beginners". It was printed only after his death. It is clear enough to serve as a model of sonata form, and it breaks the best-known rule of that form.
+
+## The opening
+
+@ key=C meter=4/4 tempo=126
+C5h E5q G5q | B4q. C5s D5s C5h | A5h G5q C6q | G5h F5q E5q // C4e G4e E4e G4e C4e G4e E4e G4e | D4e G4e F4e G4e C4e G4e E4e G4e | C4e A4e F4e A4e C4e G4e E4e G4e | B3e G4e D4e G4e C4e G4e E4e G4e
+^ Bars 1–4, with the trill left out. A two-bar statement and a two-bar answer.
+
+The answer falls 6–5–4–3 in the melody: a relative of the Prinner ([[t7-schemata|Galant Schemata]]).
+
+## The map
+
+| Bars | Section | Key |
+| 1–4 | first theme | C |
+| 5–12 | scales in sequence, then a half cadence | C, ending on its dominant |
+| 13 | one bar of accompaniment alone | |
+| 14–26 | second theme, sequence, trill and cadence | G |
+| 26–28 | closing figure | G |
+| 29–41 | development, on the closing figure | G minor, D minor, A minor |
+| 42–58 | first theme returns | **F** |
+| 59–73 | second theme and closing | C |
+
+## The broken rule
+
+The recapitulation begins in **F major**, not C. This is a *subdominant recapitulation*. Why do it? The transition in the exposition moves up a fifth, from C to G. Starting in F, nearly the same music moves up a fifth, from F to C, and arrives at home. Schubert liked this plan too.
+
+Some writers call it a labour-saving trick. Yet Mozart does not simply copy: he lengthens the scale passage. You could also say that the real homecoming is delayed to bar 59, when the *second* theme arrives in C. Both readings can be defended.
+
+## A decision
+
+If bar 42 is a false homecoming, do not play it as an arrival. Let it be a pleasant surprise, a little lighter, and save the warmth for bar 59. If you think the theme matters more than the key, do the opposite. Decide which, and make it audible.
+
+> The scales in bars 5–8 are a melody. Find the first note of each bar and shape those four notes before you play the runs.
+
+T subdominant recapitulation :: a return of the main theme in IV, not in I
+T transition :: the passage that leads from the first theme to the second key
+T half cadence :: a phrase ending on the dominant
+
+? In which key does the first theme return?
++ F major
+- C major
+- G major
+- A minor
+? How does Mozart describe the sonata in his catalogue?
++ For beginners
+- For virtuosos
+- For two players
+- For the organ
+? What is the development mainly based on?
++ The closing figure of the exposition
+- The first theme
+- A new melody
+- The left hand of bar 13
+? What practical effect does the return in IV have?
++ The old transition now leads home to C
+- The second theme can be omitted
+- The movement ends in F
+- The development becomes longer
+
+% Compare bars 5–12 with 46–58. List what is the same and what is new. Which reading, trick or drama, does the evidence support?
+
+# t8-chopin
+
+## Two Preludes from Op. 28
+
+Chopin's Preludes are the shortest great pieces a pianist can analyse. These two show opposite ways to build intensity.
+
+## No. 4 in E minor
+
+@ key=E mode=minor meter=4/4 tempo=50
+B4h. C5q | B4h. C5q | B4h. C5q | B4h. Bb4q // [G3B3E4]e [G3B3E4]e [G3B3E4]e [G3B3E4]e [G3B3E4]e [G3B3E4]e [G3B3E4]e [G3B3E4]e | [F#3B3E4]e [F#3B3E4]e [F#3B3E4]e [F#3B3E4]e [F#3A3E4]e [F#3A3E4]e [F#3A3E4]e [F#3A3E4]e | [F3A3E4]e [F3A3E4]e [F3A3E4]e [F3A3E4]e [F3A3D#4]e [F3A3D#4]e [F3A3D#4]e [F3A3D#4]e | [E3A3D4]e [E3A3D4]e [E3A3D4]e [E3A3D4]e [E3G#3D4]e [E3G#3D4]e [E3G#3D4]e [E3G#3D4]e
+^ The opening, simplified. The melody hardly moves; the chords sink by half-steps, one voice at a time.
+
+Do not try to give every chord a numeral. Most are *passing*: three voices slide down at different moments, and the ear follows lines and not roots. What matters is the frame:
+
+- **Bars 1–12**: from the tonic (with G in the bass) down to the dominant.
+- **Bars 13–25**: the same start, but the descent is quicker, and at bars 16–17 the melody breaks out in the only loud moment.
+- **Bar 23**: a held chord with B♭ in the bass. It looks like a C⁷ but works as an augmented sixth: the B♭ is really an A♯ that rises to B, while the C falls to B. After a pause come three soft chords.
+
+The first true root-position tonic is the **last chord**.
+
+## No. 20 in C minor
+
+Thirteen bars of block chords, *Largo*.
+
+| Bars | Dynamic | Bass |
+| 1–4 | *ff* | strong roots, a cadence in every bar |
+| 5–8 | *p* | falls by half-steps from C, the old lament |
+| 9–12 | *pp* | the same again |
+| 13 | | one last chord |
+
+Bar 1 stays in C minor and bar 2 moves to A♭ major with the same rhythm. All the variety comes from harmony and loudness. Busoni and Rachmaninoff both wrote variations on it.
+
+## Compare them
+
+No. 4 delays its tonic to the end. No. 20 has cadences everywhere and gets its effect by *withdrawing* sound. One starts soft and breaks open; the other starts at full power and fades.
+
+## A decision
+
+In No. 4, voice the left hand so that the **moving** note in each chord is just audible. In No. 20, decide whether bars 9–12 are an echo or a memory. The tempo and the pedal will differ.
+
+> Practise the left hand of No. 4 as three separate singers. Play one voice and hum another.
+
+! Hear chromatic chords in context > harmony
+
+T passing chord :: a chord formed by moving voices, without a function of its own
+T lament bass :: a line descending from the tonic to the dominant, often by half-steps
+T chromatic descent :: movement downward by half-steps
+
+? In Prelude No. 4, the left-hand chords are best understood as…
++ voices sliding down by half-steps
+- a chain of perfect cadences
+- a drone on the tonic
+- a canon with the melody
+? Where does the first root-position tonic of No. 4 come?
++ At the very end
+- In bar 1
+- In bar 12
+- In bar 16
+? The order of loudness in No. 20 is…
++ *ff*, *p*, *pp*
+- *pp*, *p*, *ff*
+- *p*, *ff*, *p*
+- *mf* throughout
+? What does the bass do in bars 5–8 of No. 20?
++ Falls by half-steps
+- Repeats one note
+- Leaps in tenths
+- Rises through a major scale
+
+% Write a voice-leading sketch of bars 1–12 of No. 4: for each bar, mark which of the three left-hand notes moves. What pattern do you find?
+
+# t8-brahms
+
+## Brahms: Intermezzo in A, Op. 118 No. 2
+
+Published in 1893 in a set dedicated to Clara Schumann, and marked *Andante teneramente*, "tenderly". It is a ternary piece in which one small motive does almost everything.
+
+## The motive
+
+@ key=A meter=3/4 tempo=66
+C#5e B4e | D5h C#5e B4e | A5h G#5e F#5e // rq | [A3E4F#4]h rq | [A3E4C#5]h rq
+^ The opening melody over simplified harmony: C♯–B–D, then C♯–B–A with a wider leap.
+
+Two falling notes, then a leap up. The second leap is a seventh, much larger than the first. The whole piece grows from this gesture of reaching.
+
+## The map
+
+| Bars | Section | Key | Character |
+| 1–48 | A | A major | tender, reaching upward |
+| 49–76 | B | F♯ minor, with a passage in F♯ major | inward; triplets against eighths |
+| 77–116 | A′ | A major | return, slightly changed |
+
+## What to look for
+
+**Inversion.** Late in the A section the opening shape returns upside down: a rise, and then a fall. Brahms does not announce it. Most listeners feel it as an answer without knowing why.
+
+**Canon.** In the B section the tune in the top voice is followed by an inner voice. In the F♯-major passage the texture thickens to quiet chords like a hymn, and the two voices still imitate each other.
+
+**Phrase rhythm.** The melody begins on the *third* beat. Is that an upbeat, or a strong beat out of place? For several bars the harmony lets you hear it either way. Schoenberg admired this kind of writing and called the constant reworking of small cells **developing variation**.
+
+**Cadences withheld.** Full closes on A major are rare. Time after time the bass moves on just as the melody seems to settle.
+
+## A decision
+
+Choose where the *largest* reach of the A section lies, and let the earlier ones be smaller. Many pianists give everything to the first leap. If you do, there is nothing left to grow.
+
+> In the B section, play the inner canon voice alone, then louder than the soprano, then equal, then beneath it. Only then choose.
+
+T developing variation :: Schoenberg's term for the continuous reshaping of small motives
+T ternary form :: a three-part plan, A–B–A′
+T metric ambiguity :: a rhythm that can be heard in more than one meter or grouping
+T motivic inversion :: turning a motive upside down
+
+? What is the overall form?
++ Ternary
+- Sonata form
+- Theme and variations
+- Fugue
+? The B section begins in…
++ F♯ minor
+- E major
+- C major
+- A minor
+? Who coined the term "developing variation"?
++ Schoenberg
+- Clara Schumann
+- Schenker
+- Joachim
+? What technique joins the two voices of the B section?
++ Canon
+- Hocket
+- Ostinato
+- Pizzicato
+
+% Find every appearance of the opening motive in bars 1–48, upright or inverted. List them with bar numbers, and say which one you will make the climax.
+
+# t8-debussy
+
+## Debussy: "La fille aux cheveux de lin"
+
+The eighth of the first book of *Préludes* (1910). The title, "The Girl with the Flaxen Hair", comes from a poem by Leconte de Lisle, and Debussy printed it at the *end* of the piece. Thirty-nine bars, *very calm and gently expressive*.
+
+## The opening
+
+@ key=G♭ meter=3/4 tempo=66
+Db5q. Bb4s Gb4s Eb4e Gb4s Bb4s | Db5q. Bb4s Gb4s Eb4e Gb4s Bb4s
+^ An unaccompanied line that outlines E♭–G♭–B♭–D♭.
+
+Which key is this? The signature says G♭ major, but the four notes make an E♭-minor seventh chord. No chord helps. The answer comes in bars 2–3 with a **plagal cadence**, C♭ to G♭: soft and churchlike, with no leading tone.
+
+## What replaces dominant and tonic?
+
+| Usual tool | What Debussy uses here |
+| dominant–tonic cadences | plagal cadences, held chords |
+| functional progressions | triads and sevenths moving in **parallel** |
+| major scale with leading tone | **pentatonic** shapes |
+| development | the tune returns with new colours beneath it |
+
+Yet the piece is not vague. It has a home key, a middle that brightens and grows to one real climax, and a return. Strong dominants do appear. Because they are few, they count.
+
+## A map to test
+
+1. Bars 1–11: the theme, its plagal close, and a second idea.
+2. The middle: rising motion, a warmer harmony around E♭ major, the climax.
+3. A quiet passage of parallel chords.
+4. The theme returns an octave higher, *very soft*, and dissolves upward.
+
+I have left out most bar numbers here on purpose. Find the joins yourself and be ready to defend them. Two good analysts may differ by a bar.
+
+## A decision
+
+The opening has no bar line you can hear. Do you play it in time or freely? Debussy disliked sentimental rubato. Try it once in strict tempo with a completely even sound. The freedom may already be written in.
+
+> Change the pedal by ear and not by bar. In the parallel chords, a half-change often keeps the bass and clears the blur.
+
+! Recognise modes and pentatonic scales > scales
+
+T plagal cadence :: a close from IV to I, without a leading tone
+T parallel chords :: chords that move in the same direction and shape, used for colour
+T pentatonic :: built on a five-note scale without half-steps
+
+? Which cadence first makes the key clear?
++ A plagal cadence
+- A perfect authentic cadence
+- A Phrygian cadence
+- A deceptive cadence
+? What is special about the first line?
++ It is unaccompanied and outlines a seventh chord
+- It is a twelve-tone row
+- It is played by the left hand in octaves
+- It quotes Wagner
+? Where did Debussy print the title?
++ At the end of the piece
+- Above the first bar
+- On a separate page
+- Nowhere
+? What happens to triads in this style?
++ They often move in parallel as colour
+- They always resolve by fifth
+- They are avoided
+- They appear only in the bass
+
+% Make your own map of all thirty-nine bars with the joins and the keys. Mark each true dominant–tonic progression. What does Debussy save them for?
+
+# t8-schoenberg
+
+## Schoenberg: Little Piano Piece, Op. 19 No. 6
+
+Nine bars, almost all very soft. Schoenberg wrote it in June 1911, a few weeks after the death of Gustav Mahler. It is often heard as a memory of the funeral bells. There is no key, no theme in the usual sense, and no repeated section. How does one analyse that?
+
+## Two chords
+
+@ meter=4/4 tempo=50 endBar=none
+[A4F#5B5]w | [A4F#5B5]w // rq [G3C4F4]h. | [G3C4F4]w
+^ The two sonorities that open the piece and return at the end.
+
+Everything is measured against these six notes.
+
+- Right hand: A, F♯, B. Prime form **(025)**.
+- Left hand: G, C, F. Two stacked fourths, prime form **(027)**.
+
+All six are different and lie within the fifth from F to C, yet spread wide they sound calm. Revise [[t5-sets|Pitch-Class Sets]] if the labels are new.
+
+## What changes?
+
+With so little happening, each event is large. Make a table of your own:
+
+| Look for | Because |
+| when the two chords sound together, and when apart | this is the "harmony" of the piece |
+| the first new pitch | it is an event like a modulation |
+| the only wide melody | it is the climax, though quiet |
+| the lowest note | it is saved for the end |
+| silences | they mark the form |
+
+The two chords come back at the close. Beneath them is a low, falling pair of notes marked "like a breath". So there is a return after all: the piece has the shape of A–B–A in nine bars.
+
+## The larger lesson
+
+Without a key, composers still need beginnings, contrasts and endings. Here register, touch, loudness and memory do the work that harmony used to do. The questions from the first chapter still apply: what returns, where is the tension, what is prepared?
+
+## A decision
+
+The held chords fade as you listen. When do you play the next one: on the beat, or when the sound has almost gone? Schoenberg wrote exact rhythms. Count them once strictly, then decide what the resonance of your piano allows.
+
+> Practise the two chords until all three notes in each hand sound at exactly the same moment, *ppp*. It is harder than an étude.
+
+! Drill prime forms > written
+
+T sonority :: a chord considered as a sound, without a tonal function
+T (027) :: the prime form of two stacked perfect fourths or fifths
+T register :: how high or low a sound lies; a source of form in atonal music
+T resonance :: the sound that remains while a note decays
+
+? With what event is the piece usually associated?
++ The death of Mahler
+- The outbreak of war
+- Schoenberg's wedding
+- The première of *Wozzeck*
+? The left-hand chord G–C–F is built from…
++ perfect fourths
+- major thirds
+- half-steps
+- tritones
+? What creates the sense of return at the end?
++ The two opening chords come back
+- A perfect cadence
+- A repeat sign
+- The first theme in a new key
+? In music without a key, form can come from…
++ register, touch, loudness and silence
+- the circle of fifths
+- cadential six-four chords
+- figured bass
+
+% List every event of the nine bars in order: pitch, register, dynamic, length. Then argue in 200 words whether the piece has a climax.

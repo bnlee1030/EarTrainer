@@ -1,0 +1,320 @@
+# m4-meaning
+
+## The old question
+
+Does music *mean* anything? It can make a room full of people weep, yet it cannot say "the train leaves at nine". Aesthetics is the branch of philosophy that asks such questions. You have already met many of the thinkers in the history courses. Here you put their answers side by side.
+
+## Five answers
+
+| View | Claim | Spokesperson |
+| Imitation | music copies feelings or nature | Plato, Aristotle, many in the Baroque |
+| Expression | music carries emotion from the composer to the listener | many Romantics; Tolstoy |
+| Formalism | musical beauty lies in the notes and their relations | Eduard Hanslick |
+| Symbol | music has the *shape* of feeling without naming one | Susanne Langer |
+| Expectation | emotion comes from patterns that are fulfilled or delayed | Leonard B. Meyer |
+
+## Hanslick's challenge
+
+In *On the Musically Beautiful* (1854) the Viennese critic Eduard Hanslick argued that feelings cannot be the content of music. A feeling such as hope needs a thought: hope *of what*? Music has no thoughts of that kind. What it has is "tonally moving forms". Music may well stir feelings, he agreed, but that is an effect and not its beauty.
+
+Gluck's aria "Che farò senza Euridice" was his test case. It laments a dead wife in C major. The same melody, he said, could serve just as well for words of joy.
+
+## Two modern replies
+
+The philosopher Peter Kivy suggested that we hear sadness *in* music as we see it in the face of a St Bernard dog. The dog need not be sad. Slow, drooping, quiet music resembles the way sad people move and speak. Others answer that this is too cool, because we are not just observers: music moves *us*.
+
+Meyer's *Emotion and Meaning in Music* (1956) joins form and feeling. We follow a style's patterns and expect what comes next. A deceptive cadence is felt because an expectation was real.
+
+## Why it matters at the piano
+
+If you believe in expression you will ask what a phrase says. If you are a formalist you will ask where it goes. Try both on the same eight bars. The results are often closer than the theories.
+
+> Next time you say that a passage is "sad", point to the notes that make it so.
+
+T formalism :: the view that music's value lies in its forms and not in feelings it depicts
+T expression theory :: the view that music conveys the emotion of its maker
+T Hanslick :: critic who defined the content of music as "tonally moving forms"
+T Langer :: philosopher who said that music has the shape of feeling without naming one
+T Meyer (Leonard B.) :: theorist who explained musical emotion through expectation
+
+? What is the content of music, according to Hanslick?
++ Tonally moving forms
+- The composer's biography
+- Definite emotions
+- Stories
+? How does Meyer explain musical emotion?
++ Expectations are met, delayed or denied
+- Loud sounds frighten us
+- We think of the composer
+- Major keys are happy by nature
+? What is Kivy's St Bernard example meant to show?
++ Something can look sad without being sad
+- Animals enjoy music
+- Sad music is bad for us
+- Only words can express sadness
+? Why did Hanslick discuss Gluck's aria?
++ Its melody might suit joyful words equally well
+- It has no melody
+- It was unpopular
+- It is in a minor key
+
+% Choose a piece that moves you. Explain its effect twice in 200 words each time: first as an expressionist, then as Hanslick would. Which account leaves out more?
+
+# m4-work
+
+## Where is the *Moonlight* Sonata?
+
+Not in the manuscript: if that burned, the sonata would survive. Not in one performance either. So what kind of thing is it? This is called the **ontology** of music, and it has practical consequences.
+
+## A recent idea
+
+The philosopher Lydia Goehr argued in *The Imaginary Museum of Musical Works* (1992) that the **work-concept** came to rule musical life only around 1800. Before then, music was mostly made for an occasion and then replaced. Bach reused his own cantatas freely. Handel borrowed from others. Singers were expected to add notes.
+
+After 1800 the composition became a finished object by a genius, to be performed faithfully and in silence. The score turned into a text, the performer into a servant, and the concert hall into a museum. Critics have found earlier signs of the idea, and the date is debated. Yet the change was real.
+
+## What does being faithful mean?
+
+| Faithful to… | Then you should |
+| the notes | add nothing |
+| the composer's intentions | study letters, treatises and habits |
+| the sound of the time | use old instruments and pitch |
+| the effect on listeners | perhaps change things, since listeners have changed |
+
+These can conflict. Mozart *expected* a soloist to decorate slow movements and invent cadenzas. To play only what is printed is then unfaithful to his practice.
+
+Richard Taruskin argued in the 1980s and 1990s that "authentic" performance was really a *modern* style: quick, light and clean, in the taste of Stravinsky's century. He did not mean this as an insult. He thought it was alive because it was of its own time. See [[m2-performance|Historical Performance Practice]].
+
+## Other traditions
+
+Much of the world's music has no "work" in this sense. A raga is not a piece, and a jazz standard is a starting point. "So What" is best known by one recording. In much popular music the *recording* is the work, and a cover version is a new one.
+
+> Ask of anything you play: which details here are the piece, and which are one good way of doing it?
+
+T work-concept :: the idea of a composition as a fixed, finished object to be performed faithfully
+T ontology of music :: the study of what kind of thing a musical work is
+T Goehr :: philosopher who argued that the work-concept became dominant around 1800
+T authenticity :: faithfulness to a composer, text or period; a much disputed goal
+T Taruskin :: scholar who called "authentic" performance a modern style
+
+? When, according to Goehr, did the work-concept come to dominate?
++ Around 1800
+- Around 1500
+- Around 1650
+- After 1950
+? What did Taruskin say about "authentic" performance?
++ It reflects modern taste
+- It is impossible to enjoy
+- It began in the Renaissance
+- It uses too much vibrato
+? Why might adding ornaments be faithful to Mozart?
++ He expected performers to do so
+- The scores are lost
+- He disliked his own melodies
+- Audiences demanded it by law
+? In much popular music, what plays the role of the "work"?
++ The recording
+- The printed score
+- The concert programme
+- The contract
+
+% Is a performance of a Mozart concerto with a newly improvised cadenza more or less faithful than one with Mozart's own? Argue one side in 300 words, then answer the best objection.
+
+# m4-canon
+
+## Who decided?
+
+Open any concert season and the same thirty or so names return. This core of admired works is called the **canon**. It feels natural, as if quality had simply risen to the top. In fact it was *built*, mostly in the nineteenth century, by publishers, critics, conductors, conservatories and concert societies.
+
+## How a canon forms
+
+1. **Institutions need repeatable works.** A standing orchestra repeats what it knows.
+2. **Editions**: the *Bach-Gesellschaft* began a complete Bach in 1851, and other complete editions followed.
+3. **Teaching**: what is examined is taught, and what is taught is examined.
+4. **Nation-building**: German writers presented their composers as the main line of music history.
+5. **Recording**: companies record what sells, and what is recorded sells.
+
+## Who was left out?
+
+Talent alone does not explain absence. Women were often kept out of composition classes, publishing and conducting. When Clara Schumann wrote in 1839, "a woman must not wish to compose", she was repeating what she had been told. Composers of colour met closed doors: Florence Price wrote to the conductor Serge Koussevitzky in 1943, naming her two "handicaps", sex and race. He never programmed her.
+
+In 1991 Susan McClary's *Feminine Endings* and in 1993 Marcia Citron's *Gender and the Musical Canon* made these questions central to the field.
+
+## Three positions
+
+- **Defend**: the canon holds works that have rewarded attention for generations. A shared repertoire lets us compare and go deep.
+- **Expand**: keep it, and add what was unjustly ignored.
+- **Question**: ask whether a single ranked list is a good idea at all.
+
+The third position has a point against the second. If you add names but keep the old tests of greatness (large, long, written, original), some music will always look small. The first has a point against the third: we have limited hours, and must choose somehow.
+
+This app has a canon too. Its composers are listed "in order of importance", which is a judgement you are free to dispute.
+
+> For each programme you build, ask who chose these pieces before you did.
+
+T canon :: the core of works treated as essential and lasting
+T Bach-Gesellschaft :: society that began publishing Bach's complete works in 1851
+T McClary :: author of *Feminine Endings*, a founding text of feminist musicology
+T Citron :: author of *Gender and the Musical Canon*
+T repertoire :: the music that is actually performed, not always the same as the canon
+
+? When was the classical canon mostly built?
++ In the nineteenth century
+- In the Middle Ages
+- In the 1950s
+- During Bach's lifetime
+? What does it mean to say that a canon is "built"?
++ Institutions and people chose and maintained it
+- It was written by one author
+- It is a kind of building
+- It is based on a round
+? What is a weakness of only adding names to the list?
++ The old tests of greatness stay in place
+- There are no other composers
+- Audiences forbid it
+- It makes concerts longer
+? What did Florence Price name as her "handicaps"?
++ Her sex and her race
+- Her age and health
+- Her training and her city
+- Her style and her publisher
+
+% Look at the season of an orchestra or a piano competition's repertoire list. Count composers by period, nationality and gender. What explains the pattern? Propose one change and defend it.
+
+# m4-politics
+
+## Can notes be political?
+
+Music has been banned, funded, censored, used in war and sung on marches. States plainly believe that it matters. The harder question is whether politics is *in* the music or only around it.
+
+## Three cases
+
+**Shostakovich, Symphony No. 5** (1937). Written after *Pravda* had attacked him. The loud D-major ending was praised as Soviet triumph. Others hear it as forced rejoicing. The notes are the same, and even the tempo is disputed: a misprint or a doubt about the metronome mark makes the ending twice as fast in some performances. See [[h4-soviet|the chapter on Soviet music]].
+
+**Wagner.** His essay "Jewishness in Music" (1850) is openly antisemitic, and the Nazi state used his operas for display. Must one hear that in *Tristan*? In Israel his music has rarely been played in public, out of respect for survivors. Some conductors, Daniel Barenboim among them, have argued that the music can be separated from the man.
+
+**"Strange Fruit"** (1939). Here the words are plain, and the music makes them impossible to ignore.
+
+## Adorno's view
+
+Theodor W. Adorno believed that music carries society within its *form*. A piece that follows formulas trains listeners to conform. Difficult music, which refuses easy comfort, tells the truth about a damaged world. So he praised Schoenberg and distrusted both Stravinsky and jazz.
+
+His writing on jazz is widely criticised: he knew little of it and heard only commercial dance bands. But his central question survives. *What habits does this music teach?*
+
+## The other side
+
+Sociologists such as Pierre Bourdieu looked at listeners and not at notes. In *Distinction* (1979) he showed that taste follows class and education. Liking *The Well-Tempered Clavier* was, among other things, a badge.
+
+## Keep the levels apart
+
+When you argue about music and politics, say which you mean:
+
+1. the composer's opinions;
+2. the circumstances of the piece;
+3. its words or title;
+4. its musical form;
+5. its later uses.
+
+Most quarrels come from mixing them.
+
+> Distrust any reading that would be the same whatever the notes were.
+
+T Adorno :: philosopher who heard society in the form of music and defended Schoenberg
+T Bourdieu :: sociologist who linked taste to class and education
+T reception :: how a work has been heard and used since it was written
+T autonomy :: the idea that art follows its own laws, independent of society
+
+? Why is the finale of Shostakovich's Fifth disputed?
++ It can be heard as triumph or as forced rejoicing
+- It was written by someone else
+- The score is lost
+- It has a sung text
+? What did Adorno look for in music?
++ Signs of society in its form
+- The composer's income
+- Pleasant melodies
+- National folk songs
+? What did Bourdieu study?
++ How taste relates to social class
+- How pianos are tuned
+- How operas were censored
+- How composers were trained
+? What is the "reception" of a work?
++ How it has been heard and used over time
+- The party after the première
+- The composer's intention
+- Its orchestration
+
+% Choose a work with a political reputation. Sort the evidence into the five levels above. On which level is the case strongest, and on which is it weakest?
+
+# m4-criticism
+
+## Saying what you hear
+
+A critic does in public what every musician does in lessons and rehearsals: describe, interpret, judge. You will need it to write reviews, to teach, and above all to practise. Self-criticism that says only "bad" is useless.
+
+## Three layers
+
+| Layer | Question | Example |
+| Description | what happened? | "The tempo rose through the development." |
+| Interpretation | what did it do? | "It made the return sound like relief." |
+| Evaluation | was it worth it? | "Convincing, though the second theme lost its calm." |
+
+Weak reviews jump to the third. Strong ones earn it.
+
+## A short tradition
+
+Robert Schumann founded the *Neue Zeitschrift für Musik* in 1834 and introduced Chopin with "Hats off, gentlemen, a genius!" (in an earlier journal, in 1831). Berlioz, Debussy and Virgil Thomson all wrote criticism. George Bernard Shaw reviewed London concerts in the 1880s and 1890s with a wit that is still funny. The composer's eye is sharp, and rarely neutral.
+
+## Words that work
+
+- Replace **beautiful** with what was beautiful: the tone, the timing, the balance.
+- Replace **emotional** with what you heard: a late entry, a swell, a silence.
+- Use **verbs**: the line *sagged*, *leaned*, *broke off*.
+- Compare: with another passage, player or night.
+- Quote bar numbers in class and moments in public writing ("just before the return").
+
+## Fairness
+
+Judge the performance that was attempted. A slow *Moonlight* is not a failed fast one. Say what you disliked and give the reader enough to disagree with you. Never review a person's body, age or clothes.
+
+## Marking your own work
+
+Use this scale for any essay in the app. Give 0 to 4 for each, and ask a reader to do the same without seeing your marks.
+
+1. **Claim**: is there one, and could someone disagree?
+2. **Evidence**: are there bars, sources or sounds to support it?
+3. **Accuracy**: dates, keys, terms, spelling of names.
+4. **Structure**: does each paragraph have a job?
+5. **Style**: plain, precise, no padding.
+
+Under each written assignment there is a **Copy for a reader** button. It copies the task, your answer and this scale, ready to paste into an email to a teacher or a musical friend. The gap between your marks and theirs is the most useful number you will get.
+
+> Record yourself, wait a day, and write a fair hundred-word review of the player.
+
+T description :: the layer of criticism that says what happened
+T interpretation :: the layer of criticism that says what an event did or meant
+T evaluation :: the layer of criticism that judges worth
+T *Neue Zeitschrift für Musik* :: journal founded by Schumann and others in 1834
+
+? In what order should a review build its case?
++ Description, interpretation, evaluation
+- Evaluation, then description
+- Interpretation only
+- Biography, then evaluation
+? Which sentence is description?
++ "The left hand grew louder in the coda."
+- "It was a great evening."
+- "He should practise more."
+- "The coda felt like a farewell."
+? Who greeted Chopin with "Hats off, gentlemen, a genius!"?
++ Robert Schumann
+- Hector Berlioz
+- Eduard Hanslick
+- George Bernard Shaw
+? What makes self-criticism useful?
++ It names what happened and what it did
+- It is as harsh as possible
+- It avoids details
+- It compares you with professionals
+
+% Write a 300-word review of a recording made before 1950. Describe before you judge. Mark it on the five-point scale, then ask someone else to mark it.

@@ -144,6 +144,10 @@ Read a lead sheet: left-hand roots, right-hand thirds and sevenths. Learn ii–V
 
 ! Hear progressions in the keys you practise > progressions
 
+! Play them on your piano and have them checked > keyharmony
+
+! Read alto, tenor and open score > reading
+
 T keyboard style :: a texture with three notes in the right hand and one in the left
 T alto clef :: a C clef on the middle line
 T tenor clef :: a C clef on the fourth line
