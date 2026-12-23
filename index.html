@@ -20,12 +20,13 @@
 <body>
   <div class="page">
     <header class="page-head">
-      <button id="back" class="link-btn" hidden>‹ Contents</button>
+      <button id="back" class="link-btn" hidden></button>
       <span class="spacer"></span>
       <button id="lessonBtn" class="link-btn" hidden>Lesson</button>
       <button id="gear" class="link-btn" hidden>Settings</button>
       <span id="pageno" class="pageno"></span>
     </header>
+    <nav id="crumbs" class="crumbs" aria-label="You are here" hidden></nav>
     <main id="app"></main>
     <footer class="page-foot">
       <span class="ed">Edition Ear Trainer</span>
@@ -36,6 +37,7 @@
   <nav class="tabbar">
     <a href="#/" data-tab="home">Contents</a>
     <a href="#/learn" data-tab="learn">Lessons</a>
+    <a href="#/glossary" data-tab="glossary">Glossary</a>
     <a href="#/tools" data-tab="tools">Tools</a>
     <a href="#/stats" data-tab="stats">Progress</a>
     <a href="#/settings" data-tab="settings">Settings</a>

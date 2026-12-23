@@ -13,7 +13,7 @@ An all-in-one ear training web app, styled like a printed music edition. The not
 | Sight singing | **Progressive Sight Singing** | A 13-unit course after Carol Krueger's *Progressive Sight Singing*. See below. |
 | Sight singing | **Vocal Drills** | Sing scale degrees, intervals, matched pitches or melodies, plus **chord roots or the bass line** while a progression plays. All graded through the microphone. |
 | Dictation | **Melodic Dictation** | Pitches only, or **pitch and rhythm**: pick note values from a palette, and bars fill with barlines and rests. Graded separately for pitch and rhythm. |
-| Dictation | **Rhythmic Dictation** | A count-in, then a rhythm you rebuild beat by beat. Simple and compound meters, up to syncopation and triplets. |
+| Dictation | **Rhythmic Dictation** | A count-in, then a rhythm on the piano that you rebuild beat by beat. Simple and compound meters, up to syncopation and triplets. |
 | Dictation | **Error Detection** | Follow the engraved score while it's played with mistakes, and tap the notes that were wrong in pitch or in rhythm. |
 | Playing by ear | **Play by Ear** | 40 public-domain tunes, phrase by phrase. Find each phrase on the keyboard; it checks every note instantly and offers hints. The title can stay hidden until you finish (name that tune). |
 | Playing by ear | **Transposition** | Hear a tune or a generated melody in one key, then play it back in another key, starting on the note given. |
@@ -76,6 +76,8 @@ It covers the academic and aural core of a degree. It can't replace lessons on y
 - **Levels** in most exercises. You pass a level with 17 of your last 20 right.
 - Adaptive practice: items you miss come up more often, and the Progress page lists what you mix up with what.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.
+- A **Glossary** tab: over 1,200 terms, A to Z, with search and a subject filter. It gathers the basic terms of the lessons, every interval, chord and scale in the app, and the key terms of all the courses, each linked to the page that explains it.
+- A back button that stays in view and names the page you came from, returns you to where you were on it, and a path at the top of each page to the course or tab above it.
 - A **Tools** tab with every ear-training exercise by skill, direct links to parts of the larger ones (such as cadences or the bass line in Harmonic Dictation), and a piano, tonic drone, metronome and tuner.
 - Settings: sampled grand piano (Salamander, included in the app), a synth piano, electric piano, organ, strings and sine. Also A4 tuning, sharps or flats, numbers or solfège, voice range, and a light or dark theme.
 - One sound-delay setting for every timed exercise, measured with the timing check on the Tools page.

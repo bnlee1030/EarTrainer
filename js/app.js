@@ -41,6 +41,8 @@ import { LEVELS, levelOf } from './levels.js';
 import { STYLES } from './styles.js';
 import { CLEFS } from './exercises/reading.js';
 import { todayCard, todayBar } from './today.js';
+import { glossaryPage } from './glossary.js';
+import { norm, arrive, leave, previous, goBack, lastOf, restoreScroll } from './nav.js';
 
 // Order = numbering in the table of contents.
 const PARTS = [
@@ -98,10 +100,10 @@ const app = document.getElementById('app');
 const backBtn = document.getElementById('back');
 const gearBtn = document.getElementById('gear');
 const lessonBtn = document.getElementById('lessonBtn');
+const crumbs = document.getElementById('crumbs');
 const pageno = document.getElementById('pageno');
 const plate = document.getElementById('plate');
 let cleanup = null;
-let cameFrom = 'home'; // the page that ‹ leads back to from an exercise
 
 function setNav(active) {
   document.querySelectorAll('.tabbar a').forEach((a) => a.classList.toggle('on', a.dataset.tab === active));
@@ -138,6 +140,7 @@ function renderHome() {
   if (backupStatus().due) app.append(h('p', { class: 'lesson-nudge' }, `Your progress lives only on this device, and was last backed up ${backupStatus().days} days ago. `, h('a', { href: '#/settings' }, 'Save a backup')));
   app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — a four-year degree plan ›')));
   app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn' }, `Courses — ${COURSES.length} courses, ${Object.keys(CHAPTERS).length} chapters ›`)));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/glossary' }, 'Glossary — every term, A to Z ›')));
   app.append(h('div', { class: 'contents-h' }, 'Contents'));
   let n = 0;
   for (const [part, list] of PARTS) {
@@ -163,10 +166,9 @@ function renderHome() {
 
 function renderExercise(id, level) {
   const ex = byId[id];
-  if (!ex) { location.hash = '#/'; return; }
+  if (!ex) { redirect('#/'); return; }
   const idx = EXERCISES.indexOf(ex);
   pageno.textContent = String(idx + 1);
-  backBtn.hidden = false;
   gearBtn.hidden = false;
   if (LESSONS[id]) { lessonBtn.hidden = false; lessonBtn.onclick = () => { location.hash = '#/learn/' + id; }; }
   let s = getExSettings(ex.id, ex.defaults);
@@ -301,11 +303,10 @@ function renderSettings() {
 }
 
 function renderLessonPage(id) {
-  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); backBtn.hidden = false; app.append(catalogue('Music History'), catalogue('Composers'), h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'All composers on one page ›')), catalogue('Genres & Repertoire')); return; }
-  if (id === 'composers') { backBtn.hidden = false; composersPage(app, titleBlock); return; }
-  if (id === 'curriculum') { backBtn.hidden = false; degreePage(app, titleBlock, byId); return; }
+  if (id === 'history') { app.append(titleBlock('', 'Music History', 'four semesters, with jazz, popular and world music')); app.append(catalogue('Music History'), catalogue('Composers'), h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'All composers on one page ›')), catalogue('Genres & Repertoire')); return; }
+  if (id === 'composers') { composersPage(app, titleBlock); return; }
+  if (id === 'curriculum') { degreePage(app, titleBlock, byId); return; }
   if (CHAPTERS[id]) {
-    backBtn.hidden = false;
     const token = routeToken;
     const bar = todayBar('read', id, byId);
     cleanup = bar.stop;
@@ -316,10 +317,9 @@ function renderLessonPage(id) {
   }
   const ex = byId[id];
   const lesson = LESSONS[id];
-  if (!ex || !lesson) { location.hash = '#/learn'; return; }
+  if (!ex || !lesson) { redirect('#/learn'); return; }
   const idx = EXERCISES.indexOf(ex);
   pageno.textContent = String(idx + 1);
-  backBtn.hidden = false;
   app.append(titleBlock(`${ROMAN[idx]}.`, ex.title, `Lesson — ${lesson.subtitle}`, h('a', { href: '#/ex/' + id }, 'Go to the exercise ›')));
   app.append(renderLesson(h('div', { class: 'lesson' }), lesson.blocks));
   const nav = h('div', { class: 'lesson-nav' });
@@ -334,6 +334,7 @@ function renderLessonIndex() {
   app.append(titleBlock('', 'Courses & Lessons', 'reading for the whole degree, with examples to hear'));
   app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/curriculum' }, 'Course of Study — four years, term by term ›')));
   app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/learn/composers' }, 'Composers — lives and works, by period ›')));
+  app.append(h('p', { class: 'toc-lesson center-link' }, h('a', { href: '#/glossary' }, 'Glossary — every term, A to Z ›')));
   app.append(h('div', { class: 'contents-h' }, 'Courses'), catalogue());
   app.append(h('div', { class: 'contents-h', style: { marginTop: '34px' } }, 'Lessons for the studies'));
   let n = 0;
@@ -391,29 +392,66 @@ function applyTheme() {
 darkQuery.addEventListener('change', applyTheme);
 applyTheme();
 
+const TABS = { '': 'Contents', learn: 'Lessons', glossary: 'Glossary', tools: 'Tools', stats: 'Progress', settings: 'Settings' };
+const LEARN_PAGES = { history: 'Music History', composers: 'Composers', curriculum: 'Course of Study' };
+/** What a page is called on the back button and in the path at the top. */
+function pageName(path) {
+  const [page, arg] = path.split('/');
+  if (page === 'ex') return byId[arg]?.title || 'Contents';
+  if (page === 'course') return courseById[arg]?.title || 'Contents';
+  if (page === 'exam') return courseById[arg] ? 'Examination' : 'Contents';
+  if (page === 'learn' && arg) return LEARN_PAGES[arg] || CHAPTERS[arg]?.title || (byId[arg] ? `Lesson: ${byId[arg].title}` : 'Lessons');
+  return TABS[page] || 'Contents';
+}
+/** The pages above this one, outermost first. */
+function parentsOf(path) {
+  const [page, arg] = path.split('/');
+  if (page === 'ex') return [lastOf(['', 'tools']) || ''];
+  if (page === 'exam') return ['learn', 'course/' + arg];
+  if (page === 'course') return ['learn'];
+  if (page === 'learn' && arg) return CHAPTERS[arg] ? ['learn', 'course/' + CHAPTERS[arg].course.id] : ['learn'];
+  return [];
+}
+
 let routeToken = 0;
 function route() {
-  routeToken++;
+  leave();
+  const token = ++routeToken, alive = () => token === routeToken;
   if (cleanup) { cleanup(); cleanup = null; }
+  document.querySelectorAll('.modal-wrap .icon-btn').forEach((b) => b.click());
   clear(app);
-  backBtn.hidden = true; gearBtn.hidden = true; lessonBtn.hidden = true;
+  gearBtn.hidden = true; lessonBtn.hidden = true; pageno.textContent = '';
   plate.textContent = `E.T. ${String(totalAnswers()).padStart(4, '0')}`;
-  window.scrollTo(0, 0);
-  const hash = location.hash.replace(/^#\/?/, '');
-  const [page, arg, arg2] = hash.split('/');
-  if (page !== 'ex' && page !== 'learn') cameFrom = page === 'tools' ? 'tools' : 'home';
-  backBtn.textContent = page === 'ex' && cameFrom === 'tools' ? '‹ Tools' : '‹ Contents';
-  if (page === 'ex') { setNav(cameFrom); renderExercise(arg, arg2); }
-  else if (page === 'course' && courseById[arg]) { setNav('learn'); backBtn.hidden = false; coursePage(app, arg, titleBlock); }
-  else if (page === 'exam' && courseById[arg]) { setNav('learn'); backBtn.hidden = false; const token = routeToken; examPage(app, arg, titleBlock, () => token === routeToken); }
+  const path = norm(location.hash), y = arrive(path);
+  const [page, arg, arg2] = path.split('/');
+  const parents = parentsOf(path), prev = previous() ?? parents.at(-1);
+  backBtn.hidden = prev == null;
+  if (prev != null) { backBtn.textContent = '‹ ' + pageName(prev); backBtn.setAttribute('aria-label', 'Back to ' + pageName(prev)); }
+  crumbs.hidden = !parents.length;
+  clear(crumbs).append(...parents.flatMap((p) => [h('a', { href: '#/' + p }, pageName(p)), ' › ']), h('span', { 'aria-current': 'page' }, pageName(path)));
+  document.title = path ? `${pageName(path)} · Ear Trainer` : 'Ear Trainer';
+  if (page === 'ex') { setNav(parents[0] || 'home'); renderExercise(arg, arg2); }
+  else if (page === 'course' && courseById[arg]) { setNav('learn'); coursePage(app, arg, titleBlock); }
+  else if (page === 'exam' && courseById[arg]) { setNav('learn'); examPage(app, arg, titleBlock, alive); }
   else if (page === 'learn') { setNav('learn'); if (arg) renderLessonPage(arg); else renderLessonIndex(); }
+  else if (page === 'glossary') { setNav('glossary'); glossaryPage(app, titleBlock, alive); }
   else if (page === 'stats') { setNav('stats'); renderStats(); }
   else if (page === 'settings') { setNav('settings'); renderSettings(); }
   else if (page === 'tools') { setNav('tools'); renderTools(); }
   else { setNav('home'); renderHome(); }
+  if (alive()) restoreScroll(y, alive);
 }
+/** Show another page in place of this one, for an address that leads nowhere. */
+function redirect(hash) { history.replaceState(history.state, '', hash); route(); }
 
-backBtn.onclick = () => { location.hash = location.hash.startsWith('#/ex/') && cameFrom === 'tools' ? '#/tools' : '#/'; };
+backBtn.onclick = () => { if (!goBack()) location.hash = '#/' + (parentsOf(norm(location.hash)).at(-1) ?? ''); };
+// A link to the page you are on (such as the tab already open) goes to its top.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest?.('a[href^="#"]');
+  if (a && !e.ctrlKey && !e.metaKey && !e.shiftKey && norm(a.getAttribute('href')) === norm(location.hash)) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+});
+history.scrollRestoration = 'manual';
+window.addEventListener('pagehide', leave);
 window.addEventListener('hashchange', route);
 // Ask the browser not to evict saved progress.
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});

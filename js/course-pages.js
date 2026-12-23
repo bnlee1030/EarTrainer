@@ -93,7 +93,7 @@ export async function chapterPage(app, id, titleBlock, alive) {
   const related = relatedTo(id);
   if (related.length) app.append(h('p', { class: 'related' }, h('i', {}, c.course.group === 'Composers' ? 'Background in the history courses: ' : 'Composers in depth: '), related.flatMap((x, i) => [i ? ' · ' : '', h('a', { href: '#/learn/' + x }, CHAPTERS[x].title)])));
   app.append(h('div', { class: 'controls center' }, done, h('a', { class: 'btn', href: '#/ex/histreview' }, 'Review cards')),
-    h('div', { class: 'lesson-nav' }, prev ? h('a', { href: '#/learn/' + prev[0] }, `‹ ${ROMAN[c.index - 1]}. ${prev[1]}`) : h('span'), next ? h('a', { href: '#/learn/' + next[0] }, `${ROMAN[c.index + 1]}. ${next[1]} ›`) : h('a', { href: '#/exam/' + c.course.id }, 'Take the exam ›')));
+    h('div', { class: 'lesson-nav' }, prev ? h('a', { href: '#/learn/' + prev[0] }, `‹ ${ROMAN[c.index - 1]}. ${prev[1]}`) : h('span'), h('a', { class: 'up', href: '#/course/' + c.course.id }, 'All chapters'), next ? h('a', { href: '#/learn/' + next[0] }, `${ROMAN[c.index + 1]}. ${next[1]} ›`) : h('a', { href: '#/exam/' + c.course.id }, 'Take the exam ›')));
 }
 
 export const EXAM_LENGTH = 40;

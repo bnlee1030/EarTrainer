@@ -6,7 +6,7 @@
 //   append ":syllable" for a lyric under the note and "^text" for text above it, e.g.  C4q:do  [G3B3D4]h^V
 import { h, clear, toast } from './ui.js';
 import { makeKey, keySigAccFor, LETTERS, LETTER_PC } from './theory.js';
-import { playNote, playChord, wood, click, now, stopAll } from './audio.js';
+import { playNote, playChord, rhythmNote, rhythmBeat, preloadRhythm, click, now, stopAll } from './audio.js';
 import { scoreEl } from './engrave.js';
 import { srsAnswer, getNote, saveNote } from './storage.js';
 import { shuffle } from './theory.js';
@@ -61,9 +61,10 @@ export function parseExample(src, { key = null, meter = null } = {}) {
 /** Play parsed measures. opts: bpm, arpeggiate, countIn (meter), swing (long–short eighths), bass (pitch per chord). */
 export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = null, swing = false, bass = null, lower = null } = {}) {
   stopAll();
+  const unpitched = measures.flat().some((e) => e.unpitched);
   const tick = 60 / bpm / 12;
   let t0 = now();
-  if (countIn) { const b = METERS[countIn].beats; for (let i = 0; i < b; i++) click(t0 + i * tick * 12, i === 0, 0.5); t0 += b * 12 * tick; }
+  if (countIn) { const b = METERS[countIn].beats; for (let i = 0; i < b; i++) (unpitched ? rhythmBeat : click)(t0 + i * tick * 12, i === 0, 0.5); t0 += b * 12 * tick; }
   // swing: within each beat, the off-beat eighth moves from 1/2 to 2/3 of the beat
   const at = (tk) => { if (!swing) return t0 + tk * tick; const beat = Math.floor(tk / 12), pos = tk - beat * 12; const sp = pos <= 6 ? pos * (8 / 6) : 8 + (pos - 6) * (4 / 6); return t0 + (beat * 12 + sp) * tick; };
   const bassMidis = bass ? bass.map((b2) => parsePitch(b2).midi) : null;
@@ -75,7 +76,7 @@ export function playExample(measures, { bpm = 80, arpeggiate = false, countIn = 
       else playChord(e.midis, t, d * 0.95, 0.62);
       if (bassMidis && bassMidis[ci] != null) playNote(bassMidis[ci], t, d * 0.95, 0.75);
       ci++;
-    } else if (e.unpitched) wood(t, Math.min(0.2, d * 0.8));
+    } else if (e.unpitched) rhythmNote(t, d);
     else if (e.midi != null) playNote(e.midi, t, d * 0.9, 0.8);
     tk += e.ticks;
   });
@@ -141,6 +142,7 @@ export function renderLesson(host, blocks, { chapter = null } = {}) {
           h('button', { class: 'btn play-btn', onclick: () => playExample(measures, { bpm: mu.tempo || 80, arpeggiate: mu.arpeggiate, countIn: mu.countIn ? mu.meter : null, swing: mu.swing, bass: mu.bass, lower }) }, '▸ Listen'),
           mu.caption ? h('span', { html: ' ' + markup(mu.caption) }) : null));
       root.append(fig);
+      if (measures.flat().some((e) => e.unpitched)) preloadRhythm();
     } else if (b.terms) {
       root.append(h('h2', { class: 'lesson-h' }, 'Key terms'), h('dl', { class: 'terms' }, b.terms.map(([t, d]) => [h('dt', { html: markup(t) }), h('dd', { html: markup(d) })])));
     } else if (b.listen) {

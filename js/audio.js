@@ -45,13 +45,23 @@ let sampleErrors = 0;
 
 function loadSample(def) {
   if (samples.has(def.midi) || samplesFailed) return;
-  const entry = { buf: null };
+  const entry = { buf: null, onset: 0, ready: null };
   samples.set(def.midi, entry);
-  fetch(SAMPLE_BASE + def.file)
+  entry.ready = fetch(SAMPLE_BASE + def.file)
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
     .then((ab) => new Promise((res, rej) => ac().decodeAudioData(ab, res, rej)))
-    .then((buf) => { entry.buf = buf; })
+    .then((buf) => { entry.onset = onsetOf(buf); entry.buf = buf; })
     .catch(() => { samples.delete(def.midi); if (++sampleErrors >= 4) samplesFailed = true; });
+}
+
+/** Seconds of near-silence before the hammer strikes: 10 to 15 ms in these samples, enough to matter when taps are timed. */
+function onsetOf(buf) {
+  const d = buf.getChannelData(0), n = Math.min(d.length, Math.floor(buf.sampleRate * 0.1));
+  let peak = 0;
+  for (let i = 0; i < n; i++) peak = Math.max(peak, Math.abs(d[i]));
+  let i = 0;
+  while (i < n && Math.abs(d[i]) < peak * 0.1) i++;
+  return Math.max(0, i / buf.sampleRate - 0.002);
 }
 
 export function preloadPiano(lo = 28, hi = 100) {
@@ -87,7 +97,7 @@ function track(nodes, endTime, out) {
   return v;
 }
 
-function playSampled(midi, t, dur, vel) {
+function playSampled(midi, t, dur, vel, { release = 0.35, exact = false } = {}) {
   const def = nearestSample(midi);
   const entry = samples.get(def.midi);
   if (!entry || !entry.buf) { loadSample(def); return false; }
@@ -97,11 +107,11 @@ function playSampled(midi, t, dur, vel) {
   const g = ctx.createGain();
   const level = 0.9 * vel;
   g.gain.setValueAtTime(level, t);
-  const rel = 0.35;
+  const rel = release;
   g.gain.setValueAtTime(level, t + dur);
   g.gain.setTargetAtTime(0, t + dur, rel / 3);
   src.connect(g).connect(master);
-  src.start(t);
+  src.start(t, exact ? entry.onset : 0);
   const end = t + dur + rel * 2;
   src.stop(end);
   track([src], end, g);
@@ -252,24 +262,29 @@ export function click(t, accent = false, vol = 0.5) {
   track([o], t + 0.07, g);
 }
 
-/** Woodblock-like tone for rhythms. */
-export function wood(t, dur = 0.12, pitch = 72) {
+// ---------- Rhythms, on the piano ----------
+const RHYTHM_NOTE = 72, BEAT_LOW = 48, BEAT_HIGH = 55;
+
+/** One sampled (or, until the sample has loaded, synthesised) piano note that starts exactly at t and stops cleanly, so that rests are heard. */
+function pianoTap(midi, t, dur, vel) {
   ac();
-  const f = freqOf(pitch);
-  const o = ctx.createOscillator(); o.type = 'triangle';
-  o.frequency.setValueAtTime(f * 1.5, t);
-  o.frequency.exponentialRampToValueAtTime(f, t + 0.02);
-  const g = ctx.createGain();
-  g.gain.setValueAtTime(0, t);
-  g.gain.linearRampToValueAtTime(0.7, t + 0.002);
-  g.gain.setTargetAtTime(0.25, t + 0.003, 0.03);
-  g.gain.setValueAtTime(0.25, t + Math.max(0.02, dur));
-  g.gain.setTargetAtTime(0, t + Math.max(0.02, dur), 0.02);
-  o.connect(g).connect(master);
-  const end = t + Math.max(0.05, dur) + 0.15;
-  o.start(t); o.stop(end);
-  track([o], end, g);
+  if (!playSampled(midi, t, dur, vel, { release: 0.12, exact: true })) synthPiano(midi, t, dur, Math.min(1, vel * 0.6));
+}
+
+/** A note of a rhythm, held for its written length. */
+export function rhythmNote(t, dur) {
+  pianoTap(RHYTHM_NOTE, t, Math.max(0.05, dur * 0.88), 1.6);
   mark(t + dur);
+}
+
+/** The beat under a rhythm: a low piano note, lowest on the first beat of the bar. Like click(), it does not gate the microphone. */
+export function rhythmBeat(t, accent = false, vol = 0.5) { pianoTap(accent ? BEAT_LOW : BEAT_HIGH, t, 0.12, vol * (accent ? 1.2 : 1)); }
+
+/** Load the samples rhythms need, whatever instrument is chosen. Resolves when they are ready, or after `wait` ms. */
+export async function preloadRhythm(wait = 2000) {
+  const defs = [RHYTHM_NOTE, BEAT_LOW, BEAT_HIGH].map(nearestSample);
+  defs.forEach(loadSample);
+  await Promise.race([Promise.all(defs.map((d) => samples.get(d.midi)?.ready)), new Promise((r) => setTimeout(r, wait))]);
 }
 
 export function stopAll() {

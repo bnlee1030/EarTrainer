@@ -1,6 +1,6 @@
 // Rhythm reading / echo: tap rhythms in time and get timing feedback.
 import { h, clear, scoreBar, timers } from '../ui.js';
-import { stopAll, ac, now, outputDelay } from '../audio.js';
+import { stopAll, ac, now, outputDelay, preloadRhythm } from '../audio.js';
 import { record } from '../storage.js';
 import { METERS, generateRhythm, playRhythm, events, rhythmEvents } from '../rhythm.js';
 import { scoreEl } from '../engrave.js';
@@ -25,6 +25,7 @@ const ex = {
   ],
   mount(root, s, opts = {}) {
     const T = timers();
+    preloadRhythm();
     const score = scoreBar();
     const m = METERS[s.meter];
     let target, taps = [], expected = [], phase = 'idle', window0 = null, audio0 = 0, perf0 = 0;

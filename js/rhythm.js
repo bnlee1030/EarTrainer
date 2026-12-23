@@ -1,5 +1,5 @@
 // Rhythm cells, generation, SVG rendering and playback. 12 ticks = one beat.
-import { click, wood, now } from './audio.js';
+import { rhythmBeat, rhythmNote, now } from './audio.js';
 import { takadimi } from './syllables.js';
 
 export const METERS = {
@@ -89,18 +89,18 @@ export function rhythmEvents(measures, meter, colors, lyrics = false) {
 
 // ---------- playback ----------
 /** Schedule count-in + rhythm. Returns {start (audio time of downbeat), end, beatSec}. */
-export function playRhythm(measures, meter, bpm, { countIn = true, metronome = true, at = now(), pitch = 76, sound = true } = {}) {
+export function playRhythm(measures, meter, bpm, { countIn = true, metronome = true, at = now(), sound = true } = {}) {
   const m = METERS[meter];
   const beat = 60 / bpm;
   const tick = beat / 12;
   let t0 = at;
   if (countIn) {
-    for (let b = 0; b < m.beats; b++) click(at + b * beat, b === 0, 0.55);
+    for (let b = 0; b < m.beats; b++) rhythmBeat(at + b * beat, b === 0, 0.55);
     t0 = at + m.beats * beat;
   }
   const total = measures.length * m.beats;
-  if (metronome) for (let b = 0; b < total; b++) click(t0 + b * beat, b % m.beats === 0, 0.3);
-  if (sound) for (const e of events(measures)) if (!e.rest) wood(t0 + e.start * tick, Math.min(0.25, e.dur * tick * 0.8), pitch);
+  if (metronome) for (let b = 0; b < total; b++) rhythmBeat(t0 + b * beat, b % m.beats === 0, 0.3);
+  if (sound) for (const e of events(measures)) if (!e.rest) rhythmNote(t0 + e.start * tick, e.dur * tick);
   return { start: t0, end: t0 + total * beat, beatSec: beat, tickSec: tick };
 }
 
