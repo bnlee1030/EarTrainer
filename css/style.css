@@ -411,3 +411,10 @@ details.work > summary::-webkit-details-marker { display: none; }
 details.work > summary::before { content: '▸'; flex: none; }
 details.work[open] > summary::before { content: '▾'; }
 details.work > summary .lesson-h3 { margin: 0; }
+details.extras { border-top: 1px solid var(--faint); border-bottom: 1px solid var(--faint); margin: 24px 0; }
+details.extras > summary { cursor: pointer; list-style: none; text-align: center; padding: .55rem 0; min-height: 44px; box-sizing: border-box; }
+details.extras > summary::-webkit-details-marker { display: none; }
+details.extras > summary .lesson-h { margin: 0; }
+details.extras > summary .lesson-h::before { content: '▸ '; }
+details.extras[open] > summary .lesson-h::before { content: '▾ '; }
+details.extras > summary small { color: var(--ink-2); }

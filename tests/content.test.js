@@ -26,6 +26,14 @@ test('every chapter has substance, a self-check and an assignment', () => {
     assert.ok(b.some((x) => x.essays), `${id}: no assignment`);
   }
 });
+test('every music history chapter ends its reading with one "Good to know" section', () => {
+  for (const c of COURSES.filter((c) => c.group === 'Music History')) for (const [id] of c.chapters) {
+    const b = chapters[id], x = b.filter((k) => k.extras);
+    assert.equal(x.length, 1, id); assert.ok(x[0].extras.length >= 3, id);
+    const bare = b.filter((k) => !k.extras), terms = termsOf(b);
+    assert.deepEqual(cardsOf(id, b, terms), cardsOf(id, bare, terms), `${id}: extras must not become review cards`);
+  }
+});
 test('questions have four different answers, one of them right', () => {
   for (const [id, b] of Object.entries(chapters)) for (const q of b.filter((x) => x.quiz).flatMap((x) => x.quiz)) {
     assert.equal(new Set(q.o).size, 4, `${id}: ${q.q}`); assert.ok(q.o[q.a], `${id}: ${q.q}`);

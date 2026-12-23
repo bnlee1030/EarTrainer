@@ -107,7 +107,7 @@ export function renderLesson(host, blocks, { chapter = null } = {}) {
   let qn = 0;
   let root = host; // numbered h3 sections (the repertoire analyses) fold, so their blocks go into a <details>
   for (const b of blocks) {
-    if (b.h || b.h3 || b.terms || b.listen || b.essays || b.quiz) root = host;
+    if (b.h || b.h3 || b.extras || b.terms || b.listen || b.essays || b.quiz) root = host;
     if (b.h3 && /^(\d+\. |Also: )/.test(b.h3)) {
       root = h('details', { class: 'work' }, h('summary', {}, h('h3', { class: 'lesson-h3', html: markup(b.h3) })));
       host.append(root);
@@ -115,6 +115,7 @@ export function renderLesson(host, blocks, { chapter = null } = {}) {
     else if (b.h3) root.append(h('h3', { class: 'lesson-h3', html: markup(b.h3) }));
     else if (b.p) root.append(h('p', { class: 'lesson-p', html: markup(b.p) }));
     else if (b.list) root.append(h(b.ordered ? 'ol' : 'ul', { class: 'lesson-list' }, b.list.map((li) => h('li', { html: markup(li) }))));
+    else if (b.extras) root.append(h('details', { class: 'extras', open: true }, h('summary', {}, h('h2', { class: 'lesson-h' }, 'Good to know'), h('small', {}, 'optional: not in the self-check, review cards or exams')), h('ul', { class: 'lesson-list' }, b.extras.map((x) => h('li', { html: markup(x) })))));
     else if (b.tip) root.append(h('aside', { class: 'lesson-tip' }, h('span', { class: 'tip-label' }, b.label || 'Practice tip'), h('span', { html: ' ' + markup(b.tip) })));
     else if (b.table) {
       root.append(h('div', { class: 'table-wrap' }, h('table', { class: 'lesson-table' },

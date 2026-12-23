@@ -47,6 +47,12 @@ xq. xq. xq | rq xq xq rq
 | Arab maqam | an oud taqsim (e.g. Munir Bashir) | microtonal intervals, free rhythm
 | Japan | shakuhachi honkyoku, e.g. *Tsuru no sugomori* | breath, silence, timbral nuance
 
+* **A mixtape for aliens.** The golden records on the two Voyager probes, launched in 1977, hold about ninety minutes of music from around the world. They include Javanese gamelan, a Navajo chant, an Indian raga, Bach and Chuck Berry.
+* **The first field recordings** were made in 1890 in Maine, when Jesse Walter Fewkes recorded Passamaquoddy singers on wax cylinders.
+* **A life of listening.** Frances Densmore recorded more than two thousand Native American songs from the early 1900s onward. Communities now use the cylinders to relearn their own repertories.
+* **Never out of print.** Moses Asch founded Folkways Records in 1948 and kept every title available, however few copies it sold. The Smithsonian continues the policy.
+* **Instruments have numbers.** The Hornbostel–Sachs system works like a library catalogue, with a longer number for each finer distinction.
+
 ? A raga is best described as…
 - a rhythmic cycle
 + a melodic framework with characteristic phrases and moods
@@ -142,6 +148,12 @@ Think through a case. In 1992 the group Deep Forest had a hit with a sampled lul
 ## Tradition and change
 
 "Traditional" does not mean unchanged. Every tradition in this course has absorbed instruments, scales and audiences within living memory. **Diaspora** communities may preserve older practices than the homeland or fuse them anew; **UNESCO** lists intangible heritage, helping and sometimes freezing it. Beware two easy stories: that globalisation makes everything the same, and that there were once pure musics.
+
+* **"Humanly organised sound"** was John Blacking's definition of music. After living with the Venda in South Africa, where everyone was assumed to be musical, he asked why his own society thought that so few people were.
+* **Songs that map the land.** In many Aboriginal Australian traditions songs trace the journeys of ancestral beings, and the right to sing them is inherited together with responsibility for the country they describe.
+* **Birds, weeping and song.** Steven Feld showed that the Kaluli of Papua New Guinea hear their songs in terms of birds and waterfalls. Proceeds from his rainforest recordings went back to the community.
+* **Can song styles be measured?** Alan Lomax's *Cantometrics* project of the 1960s rated thousands of recordings and tried to link singing styles with types of society. Its data is used again today, with caution.
+* **Is anything universal?** A large study published in 2019 found song in every society it examined, and similar links between form and use, as in lullabies and dance songs. What these links mean is still argued.
 
 T ethnomusicology :: the study of music as and in culture
 T participant observation :: research by taking part in what one studies
@@ -253,6 +265,13 @@ Knowledge passes from **guru** (or *ustad*) to disciple through imitation over m
 
 **Ravi Shankar**, who taught George Harrison and performed at Woodstock, introduced millions to the sitar. He was distressed when audiences took a sacred art for a soundtrack to drugs.
 
+* **The harmonium was once banned.** All India Radio kept it off the air from 1940 to 1971, because a European keyboard with fixed notes cannot slide between them.
+* **How to sort ragas.** V. N. Bhatkhande grouped Hindustani ragas under ten parent scales, *thaats*, in the early 20th century. The Karnatak system arranges seventy-two *melakartas* by a mathematical scheme.
+* **A very old handbook.** The *Natya Shastra*, a treatise on theatre about two thousand years old, already discusses scales, rhythm and twenty-two small divisions of the octave called *shrutis*.
+* **Why a sitar shimmers.** Sympathetic strings under the frets vibrate without being touched, and a broad, slightly curved bridge gives the strings their buzz.
+* **Applause for tuning.** At the Concert for Bangladesh in 1971 the audience clapped as the players finished tuning. Ravi Shankar replied that if they liked the tuning so much, he hoped they would enjoy the playing more.
+* **Music at independence.** Bismillah Khan, a Muslim master of the *shehnai* (an oboe) who played daily near Hindu temples in Varanasi, performed in Delhi when India became independent in 1947.
+
 T raga :: a melodic framework of notes, phrases, ornaments and mood
 T tala :: a cycle of beats that organises rhythm
 T sam :: the first beat of the tala, where parts converge
@@ -353,6 +372,13 @@ D5h C5q Bb4q A4h G4q Eb4q D4h
 ^ A descent in the *in* scale.
 
 After 1868 schools taught Western music; the Suzuki method came back the other way. ***Enka*** ballads, city pop and anime soundtracks are recent layers.
+
+* **Equal temperament in China.** In 1584 Prince Zhu Zaiyu published an accurate calculation of twelve equal semitones, around the time that Europeans were attempting the same.
+* **A king who invented notation.** Sejong of Korea, under whom the alphabet *hangul* was created, is credited with *jeongganbo* in the 15th century, a grid of squares that shows how long each note lasts.
+* **One song, two countries.** *Arirang*, known in countless versions, has been listed by UNESCO for both South and North Korea.
+* **A mouth organ that needs warming.** *Shō* players hold the instrument over a small heater between pieces, because moisture from the breath would spoil the reeds.
+* **Blind storytellers.** From the Middle Ages *biwa hōshi*, blind players dressed as monks, chanted *The Tale of the Heike* to the lute.
+* **Karaoke** was pioneered in Kobe around 1971 by the musician Daisuke Inoue, who never patented his machine.
 
 T qin :: the seven-stringed zither of Chinese scholars
 T jingju :: Peking opera
@@ -464,6 +490,13 @@ In Vietnam *ca trù* chamber song and the monochord *đàn bầu*, whose pitch i
 
 Debussy heard Javanese musicians in 1889. The Canadian composer **Colin McPhee** lived in Bali in the 1930s and transcribed its music; **Benjamin Britten** used it in *The Prince of the Pagodas*, **Lou Harrison** built gamelans in California, and Reich studied Balinese music in the 1970s. More than a hundred sets are played in the United States today. It is one of the easiest world traditions to join: most ensembles welcome beginners, and the first lesson already produces music.
 
+* **Offerings to a gong.** In Java musicians may give flowers and incense to the great gong, where the spirit of the gamelan is thought to live.
+* **Why kebyar exploded.** After the Dutch conquest of Bali in the early 1900s royal courts lost their power, and many villages took over court instruments or melted them down to make new ones in the modern style.
+* **An organ of bamboo.** The *khaen*, a mouth organ of Laos and north-eastern Thailand, plays drones and melody together with free reeds, the principle later used in the harmonica and accordion.
+* **One note each.** Players of the *angklung*, a shaken bamboo rattle from West Java, usually have a single pitch, so a melody needs a whole group.
+* **A king who played jazz.** Bhumibol of Thailand was a saxophonist and composer who sat in with American jazz musicians, Benny Goodman among them.
+* **McPhee's Balinese orchestra piece,** *Tabuh-Tabuhan* (1936), recreates gamelan patterns with a Western orchestra, decades before minimalism.
+
 T gamelan :: an Indonesian ensemble chiefly of bronze gongs and metallophones
 T slendro :: a tuning with five nearly equal steps
 T pelog :: a tuning with seven unequal steps
@@ -571,6 +604,13 @@ The Egyptian **Umm Kulthum** (c. 1898/1904–1975), daughter of a village imam, 
 - **Central Asia**: *shashmaqam* of Bukhara, Uyghur *muqam*, and, further north, **Tuvan throat singing** (*khöömei*), in which one person produces a drone and a whistling melody of overtones.
 - **Ottoman Janissary** bands gave European orchestras cymbals, bass drum and triangle.
 
+* **East and West met in Cairo.** At the Congress of Arab Music in 1932 musicians and scholars debated tuning, instruments and notation. Bartók and Hindemith attended, and the recordings made there are treasured.
+* **A star of the 9th century.** Ziryab left Baghdad for Córdoba, where he is credited with adding a fifth string to the 'ud, founding a school, and setting fashions in dress and dining. Much of it may be legend.
+* **Cymbals with a pedigree.** The Zildjian company traces its origin to an Armenian metalworker in Istanbul in the early 17th century. The name means "cymbal maker".
+* **The apricot-wood oboe.** The Armenian *duduk*, with its large reed and warm tone, is played in pairs, one player holding the drone. Film composers use it often.
+* **Umm Kulthum the patriot.** After Egypt's defeat in 1967 she toured at home and abroad and gave the proceeds to the state.
+* **A Turkish pedal.** Around 1800 some Viennese pianos had a stop that worked a drum and bells, to imitate Janissary music.
+
 T maqam :: a mode defined by notes, phrases, path and character
 T jins (pl. ajnas) :: a cell of three to five notes from which maqamat are built
 T iqa' :: a rhythmic cycle of low (*dum*) and high (*tak*) strokes
@@ -671,6 +711,13 @@ The ***mbira dzavadzimu*** of Zimbabwe has more than twenty metal keys on a wood
 Congolese rumba shows how circular influence is: Cuban records, themselves of largely Kongo origin, came back to Kinshasa in the 1930s and were recognised as family.
 
 **Christian choral composition** and art music also flourish. **Fela Sowande**, **Akin Euba** and **J. H. Kwabena Nketia**, who coined much of the vocabulary with which we speak of these things, crossed between traditions.
+
+* **From sacred instrument to toy.** Hugh Tracey, who founded the International Library of African Music in South Africa in 1954, designed the *kalimba* for sale abroad. Maurice White of Earth, Wind & Fire made it famous.
+* **Drums that speak.** The Yoruba *dùndún*, an hourglass drum squeezed under the arm, follows the tones of speech closely enough to recite proverbs and praise names.
+* **Fishing line on the kora.** Its strings were once made of antelope hide. Most players now use nylon.
+* **The price of *Zombie*.** In 1977 soldiers attacked Fela Kuti's home and burned it down. His mother, the activist Funmilayo Ransome-Kuti, was thrown from a window and later died of her injuries.
+* **Ethiopian jazz.** Mulatu Astatke combined Ethiopian five-note modes with jazz and Latin music from the 1960s. A series of reissues called *Éthiopiques* brought it a worldwide audience.
+* **A concert before a fight.** In 1974 a three-day festival in Kinshasa brought James Brown, B. B. King, Celia Cruz and Miriam Makeba together before the boxing match between Ali and Foreman.
 
 T timeline :: a repeating asymmetric bell or stick pattern that orients an ensemble
 T cross-rhythm :: a rhythm that conflicts with the main beats, such as three against two
@@ -784,6 +831,13 @@ re xe re xe re xe re xe
 ^ The offbeat "skank" of guitar or keyboard in reggae. Say the beats silently.
 
 **Trinidad**: ***calypso***, witty topical song (**Mighty Sparrow**, **Calypso Rose**), and the **steelpan**, invented around 1940 from oil drums after skin drums and bamboo bands were banned: probably the most important new acoustic instrument of the century. **Haiti**: *vodou* drumming, *kompa*. **Dominican Republic**: *merengue*, *bachata*.
+
+* **Buena Vista was plan B.** In 1996 two guitarists from Mali were due in Havana for a joint recording but did not arrive. The producers gathered veteran Cuban musicians instead.
+* **The girl who was hardly paid.** Astrud Gilberto, who had never recorded professionally, sang the English verses of "The Girl from Ipanema" and received only a small session fee for a worldwide hit.
+* **A rock hit from a wedding dance.** Ritchie Valens, a Mexican American teenager, turned the *son jarocho* "La Bamba" into rock and roll in 1958, singing in Spanish.
+* **A dictator's dance.** Rafael Trujillo promoted *merengue* as the national music of the Dominican Republic, and had songs written in his own praise.
+* **Cumbia travels best.** This dance of Colombia's Caribbean coast, with African, Indigenous and Spanish roots, has local versions from Mexico to Argentina.
+* **Marley joined two rivals' hands.** At the One Love Peace Concert in Kingston in 1978 he brought the leaders of Jamaica's warring parties together on stage.
 
 T clave :: a five-stroke pattern that organises Afro-Cuban music
 T montuno :: the open call-and-response section of a son

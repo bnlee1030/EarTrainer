@@ -30,6 +30,11 @@ The first operas were Florentine court entertainments: Jacopo **Peri**’s *Euri
 - **Heinrich Schütz** (1585–1672), who studied with Gabrieli and met Monteverdi, brought Italian styles to Lutheran Germany.
 - **Girolamo Frescobaldi** (1583–1643) wrote toccatas and ricercars of great expressive freedom for organ and harpsichord.
 
+* **Mozart and the secret *Miserere*.** Gregorio Allegri's setting for the papal choir was closely guarded. At fourteen Mozart is said to have written it down from memory. The famous high C heard today entered through later copying and editing, not from Allegri.
+* **The first German opera is lost.** Schütz's *Dafne* (1627) used a German version of Rinuccini's libretto. Only the words survive.
+* **Monteverdi became a priest,** in 1632, after losing his wife and a son. He also dabbled in alchemy.
+* **A face for Barbara Strozzi.** A portrait of a woman with a viola da gamba, by the unrelated painter Bernardo Strozzi, is widely believed to show her.
+
 L Caccini, *Amarilli, mia bella* | 1602 | monody
 L Monteverdi, *L’Orfeo*: “Possente spirto”; “Tu se’ morta” | 1607 | virtuoso aria; expressive recitative
 L Monteverdi, *L’incoronazione di Poppea*: “Pur ti miro” | 1643 | love duet over a ground bass
@@ -112,6 +117,12 @@ rq A5q F#5q F#5q
 ^ The disputed soprano notes over a G in the bass (score pitch may vary by edition): a ninth and then a seventh, both reached without preparation.
 
 Monteverdi replied in 1605, and his brother Giulio Cesare enlarged on the reply in 1607. There are two practices. In the ***prima pratica*** of Ockeghem, Josquin and Palestrina, harmony is mistress of the words. In the ***seconda pratica***, begun by Rore, the words are mistress of the harmony. The dissonances break rules on behalf of the text ("cruel"). Note that he does not reject the old way: both are valid, for different ends. For the first time composers chose between styles knowingly.
+
+* **The first opera by a woman to survive.** Francesca Caccini, Giulio's daughter, was a leading singer and composer at the Medici court. Her *La liberazione di Ruggiero* was staged in 1625.
+* **Galilei tested the legend of Pythagoras.** By hanging weights on strings he found that the tension must be four times as great, not twice, to raise the pitch an octave. His son Galileo grew up around these experiments.
+* **Peri was the first Orpheus.** He sang the part himself in *Euridice*. His abundant hair earned him the nickname *Zazzerino*.
+* **The myth was given a happy ending.** Because *Euridice* was for a royal wedding, Orpheus brings his wife back safely, with no condition about looking behind him.
+* **The largest theorbos** were about two metres long. The extra bass strings ran beyond the fingerboard and were played open.
 
 T Florentine Camerata :: the circle around Count Bardi that debated how Greek music moved its hearers
 T monody :: accompanied solo song of the early 17th century
@@ -200,6 +211,12 @@ G3h. | F#3h. | E3h. | D3h.
 ## After Monteverdi
 
 **Francesco Cavalli** (1602–1676), his pupil, wrote some thirty operas for Venice. *Giasone* (1649) was among the most performed operas of the century. In it, recitative and **aria** begin to separate: speech for action, song for feeling. **Antonio Cesti** carried opera to Innsbruck and Vienna. Two new kinds of star emerged. **Anna Renzi**, the first Ottavia, was celebrated in print as an actress of extraordinary truth. And **castrati**, men castrated before puberty to preserve a high voice, dominated heroic roles for the next 150 years, uniting a child's larynx with an adult's lungs. The practice was illegal and widely known, and the singers paid its costs.
+
+* **Two endings for *L'Orfeo*.** In the libretto of 1607 Orpheus flees from angry Bacchantes. In the score printed in 1609 Apollo takes him up to heaven.
+* **A fanfare used twice.** The opening toccata of *L'Orfeo* returns, with voices added, at the start of the *Vespers* of 1610.
+* **A tragedy behind *L'Arianna*.** The eighteen-year-old singer Caterina Martinelli, for whom the title role was meant, died of smallpox before the première. The actress Virginia Andreini learned it in days.
+* **He was robbed on the road.** Travelling to his new post in Venice in 1613, Monteverdi was held up by highwaymen. We know it from his letters, over a hundred of which survive, many of them complaining about his Mantuan pay.
+* **Scenery that changed in seconds.** The Venetian engineer Giacomo Torelli linked all the painted wings to one mechanism, so that a whole set could change at once before the audience.
 
 T ritornello :: a recurring instrumental passage
 T strophic variation :: new melody for each stanza over the same bass
@@ -294,6 +311,12 @@ In old age Schütz wrote a *Christmas Story* with colourful instrumental groups 
 
 German theorists such as **Joachim Burmeister** named musical **figures** after those of classical oratory. A chromatic descent is *passus duriusculus*, a "rather hard step"; a sudden pause, *aposiopesis*. The idea that a composer is an orator, who must invent, arrange and decorate an argument in order to move an audience, lies behind most Baroque music.
 
+* **A coffin that dictated the form.** Prince Heinrich Posthumus of Reuss had Bible verses and hymns inscribed on his coffin. Schütz set those texts in his *Musikalische Exequien* (1636), often called the first German Requiem.
+* **Violins tuned to mysteries.** Heinrich Biber's *Rosary Sonatas* (c. 1676) use a different tuning of the violin for almost every piece, a technique called *scordatura*.
+* **A Mass in fifty-three parts.** The *Missa Salisburgensis*, written for Salzburg Cathedral and now usually attributed to Biber, was long credited to a Roman composer.
+* **The name "oratorio" is a building.** It comes from the prayer hall where Philip Neri's followers met in Rome in the later 16th century.
+* **A picture book of instruments.** Michael Praetorius's *Syntagma musicum* (1614–20) includes scale drawings, which modern makers still use to rebuild lost types.
+
 T cantata (17th c.) :: a multi-section chamber work for solo voice and continuo
 T sacred concerto :: a church work for voices with independent instruments or continuo
 T oratorio :: an unstaged sacred drama with recitative, aria and chorus
@@ -361,6 +384,12 @@ G2h F#2h | F2h E2h | Eb2h D2h
 ## George Frideric Handel
 
 **Handel** (1685–1759), German-born and trained in Italy, made his career in London: Italian operas such as **Giulio Cesare** (1724), then, when opera seria lost its audience, English **oratorios** — sacred dramas for concert performance with grand choruses. **Messiah** (Dublin, 1742) is the most famous; *Water Music* (1717) and *Music for the Royal Fireworks* (1749) are open-air orchestral suites.
+
+* **An encore on the Thames.** At the first performance of the *Water Music* in July 1717 George I liked it so much that he had it played three times, according to a report of the day.
+* **A fire at the *Fireworks*.** In 1749 a crowd reported at 12,000 came to the public rehearsal. On the night itself part of the pavilion burned down.
+* **Must you stand for "Hallelujah"?** The custom is said to come from George II rising to his feet, but no witness from the time records that he was there.
+* **Bach and Handel never met,** though Bach tried twice. Both were operated on by the same travelling eye surgeon, John Taylor, without success.
+* **Farinelli sang a king to sleep.** He retired from the stage to the Spanish court, where he sang to the depressed Philip V night after night for years.
 
 L Lully, *Armide*: overture and “Enfin il est en ma puissance” | 1686 | French overture; French recitative
 L Purcell, *Dido and Aeneas*: “When I am laid in earth” | c. 1689 | aria over a ground bass
@@ -454,6 +483,12 @@ He was already famous as a theorist. The ***Traité de l'harmonie*** (1722) prop
 
 In the 1750s the **Querelle des Bouffons** set supporters of French opera against those of Italian comic opera, whose champion **Rousseau** declared that the French had no music and could not have any. The Italian company's success with Pergolesi's *La serva padrona* pointed to a simpler style.
 
+* **Before opera there was Molière.** Lully and the playwright created *comédies-ballets* together, among them *Le Bourgeois gentilhomme* (1670), until they quarrelled.
+* **An operation in music.** Marin Marais, the great player of the bass viol, published a piece in 1725 describing the removal of a bladder stone, with captions. The film *Tous les matins du monde* (1991) made him famous again.
+* **"Les Sauvages" had a real source.** Rameau had seen visiting Native Americans from the Mississippi region dance in Paris in 1725.
+* **French pitch was low.** Many Paris instruments were tuned about a whole tone below modern pitch, which is why period performances of this music can sound lower than the score.
+* **The oboe is French.** Players and makers at Louis XIV's court, among them members of the Hotteterre family, are credited with developing it from the shawm.
+
 T tragédie en musique :: French serious opera in five acts and a prologue, created by Lully and Quinault
 T divertissement :: a scene of dance and chorus within a French opera
 T French overture :: a slow dotted section followed by a fast imitative one
@@ -538,6 +573,13 @@ These archives also document unequal relations. Some villancicos stage caricatur
 @ meter=6/8 key=F tempo=92
 F4q F4e A4q C5e | Bb4e A4e G4e A4q. | F4q F4e A4q C5e | Bb4q A4q G4q
 ^ The last bar shows the **sesquialtera** of Hispanic dance: 6/8 regrouped as three quarters. (Illustration.)
+
+* **The *Trumpet Voluntary* is not by Purcell.** The wedding favourite is *The Prince of Denmark's March* by his contemporary Jeremiah Clarke.
+* **There was a model for *Dido*.** John Blow's *Venus and Adonis* (c. 1683) is a short, all-sung tragedy. Blow taught Purcell and made way for him as organist at Westminster Abbey.
+* **An epitaph to envy.** Purcell's memorial in the Abbey says that he is "gone to that Blessed Place where only his harmony can be exceeded".
+* **He also wrote drinking songs.** Purcell's *catches*, rounds for male company, are often so bawdy that older editions changed the words.
+* **Britten used his tune.** The theme of *The Young Person's Guide to the Orchestra* is a rondeau from Purcell's music for the play *Abdelazer*.
+* **A great poet wrote villancicos.** Sor Juana Inés de la Cruz, nun and scholar in Mexico City, supplied sets of texts for cathedral feasts.
 
 T masque :: an English court entertainment uniting poetry, music, dance and scenery
 T semi-opera :: a spoken play with substantial musical scenes
@@ -642,6 +684,12 @@ D3q A2q B2q F#2q | G2q D2q G2q A2q
 
 Lutheran composers used many texts for the main music of Sunday: Bible verses, chorales and new poetry. Buxtehude's *Membra Jesu nostri* (1680), a cycle of seven cantatas addressed to the limbs of the crucified Christ, is meditative and tender; in "Ad latus" and "Ad cor" the strings throb in repeated notes. Around 1700 the pastor **Erdmann Neumeister** wrote cantata texts in operatic form, with recitatives and da capo arias. Conservatives grumbled at theatre in church. Bach's cantatas depend on this reform.
 
+* **The job came with a bride.** Whoever succeeded Buxtehude was expected to marry his daughter. Handel and his friend Mattheson came to look in 1703 and went home again.
+* **Pachelbel's Canon was forgotten for centuries.** A recording by Jean-François Paillard, made in 1968, turned it into a hit. Pachelbel had also taught Bach's elder brother, who taught Bach.
+* **Organs needed muscle.** Until the age of electric blowers, assistants had to pump the bellows, so practising meant hiring help. Players practised at home on pedal harpsichords and clavichords.
+* **Missing keys at the bottom.** Many keyboards had a *short octave*: rarely used low notes were left out and the keys retuned. Some stretches in old music are impossible on a modern instrument for this reason.
+* **"The maker of organists"** was Sweelinck's nickname, because so many German players had studied with him.
+
 T praeludium (North German) :: a multi-section organ work alternating free and fugal passages
 T stylus phantasticus :: a free, improvisatory manner of composing
 T chorale prelude :: a short organ setting of one statement of a hymn tune
@@ -711,6 +759,12 @@ C4e D4e E4e F4e D4e E4e C4e G4e | C5q B4q C5h
 ## Temperament and affect
 
 Baroque musicians spoke of the **affections**: a piece or movement typically sustains one emotional state. Tuning moved toward **well-tempered** systems that made all keys usable (hence “Well-Tempered Clavier”), not yet exactly the equal temperament of today.
+
+* **The Brandenburgs had no luck.** There is no evidence that the margrave ever had them performed. After his death the scores were valued at a few groschen each, and they were not published until 1850.
+* **Vivaldi was forgotten too.** He died poor in Vienna in 1741. The recovery of his own collection of manuscripts, now in Turin, began in the 1920s.
+* **Two composers share the letter K.** For Scarlatti it means Ralph Kirkpatrick, for Mozart Köchel. Scarlatti's K. 30 is nicknamed the "Cat's Fugue", supposedly after a cat that walked on the keys.
+* **Telemann outwrote them all.** He produced some 3,000 works, ran his own publishing business, and was godfather to C. P. E. Bach.
+* **Bach had twenty children** by two marriages. Ten lived to adulthood, and four sons became notable composers.
 
 L Corelli, Concerto grosso Op. 6 No. 8 (“Christmas”) | publ. 1714 | concertino vs ripieno
 L Vivaldi, *The Four Seasons*: “Spring”, mvt 1 | publ. 1725 | ritornello form, program
@@ -815,6 +869,12 @@ The "Adagio in G minor by Albinoni" is a composition of the 20th-century scholar
 
 The concerto dramatises relations between an individual and a group. In Vivaldi the relation is mostly cheerful display. Listen for how it changes in Bach, Mozart and Beethoven. The scholar Susan McClary has famously heard the harpsichord cadenza of Bach's Fifth Brandenburg as a servant's revolt, and others have found this fanciful. Either way, the form invites social interpretation.
 
+* **The piano was born here.** Around 1700 Bartolomeo Cristofori, instrument keeper to the Medici, built a harpsichord-like instrument that could play *piano* and *forte*. Three of his pianos survive.
+* **Can anyone hear a Stradivari?** In blind tests in the 2010s professional violinists often preferred new violins and could not reliably tell old from new.
+* **Baroque violins were different.** They had gut strings, a shorter neck, no chin rest and a lighter bow. Most old Italian instruments were rebuilt in the 19th century.
+* **Rousseau fell for the voices.** In his *Confessions* he recalls being enchanted by the hidden singers of a Venetian ospedale, and his surprise on meeting them in person.
+* **Corelli lies in the Pantheon** in Rome, near Raphael.
+
 T trio sonata :: a sonata for two melody lines and continuo, usually played by four people
 T sonata da chiesa :: the church sonata, typically slow–fast–slow–fast
 T sonata da camera :: the chamber sonata, a series of dances
@@ -909,6 +969,12 @@ From 1750 he performed it yearly for the **Foundling Hospital**. Massive choral 
 Handel reused his own music and other composers' extensively. Contemporaries noticed. The usual defence was that he repaid with interest: he seldom borrowed without transforming. Compare this to the Renaissance imitation Mass, and to sampling today.
 
 He lost his sight in the 1750s, and continued to play organ concertos from memory and by improvisation between the acts of his oratorios. Three thousand people attended his burial in Westminster Abbey.
+
+* **A button saved him.** In Hamburg in 1704 Handel fought a duel with his friend Johann Mattheson. The sword is said to have broken on a coat button. They made up.
+* **He managed singers firmly.** When Francesca Cuzzoni refused an aria he is said to have threatened to throw her out of the window.
+* **No hoops, no swords.** For the first *Messiah* in Dublin ladies were asked to leave the hoops out of their skirts, and gentlemen their swords at home, to make room. The proceeds helped to free 142 people from debtors' prison.
+* **Mozart updated *Messiah*.** In 1789 he added flutes, clarinets, trombones and horns for a private performance in Vienna.
+* **Unlikely neighbours.** Handel lived at 25 Brook Street in London. Jimi Hendrix lived next door, at number 23, in 1968–69, and both homes are now a museum.
 
 T opera seria :: 18th-century Italian serious opera
 T da capo aria :: an aria in ABA form with an ornamented return
@@ -1005,6 +1071,12 @@ His teaching pieces, the **Inventions and Sinfonias**, aim, he writes, at a *can
 ## Goldberg Variations
 
 The *Aria with Diverse Variations* (1741) keeps a **bass** and harmonic plan of thirty-two bars, not the melody. The aria has thirty-two bars; the work has thirty-two movements. Every third variation is a **canon**, at the unison, then the second, the third, up to the ninth; between them stand dances, a French overture and virtuoso hand-crossing pieces. The twenty-fifth, a slow chromatic arioso in G minor, is the emotional centre. In place of the expected canon at the tenth, Variation 30 is a **quodlibet**, combining folk songs over the bass; one of the texts says "I have been away from you so long". Then the Aria returns, note for note, and sounds changed.
+
+* **He went to jail for wanting to leave.** In 1717 the duke of Weimar locked Bach up for nearly a month before letting him go to Cöthen.
+* **A contest that did not happen.** The French virtuoso Louis Marchand was due to compete with Bach in Dresden in 1717 but left town early, or so Bach's admirers told it.
+* **The famous Minuet in G is not his.** It was copied into Anna Magdalena Bach's notebook, but the composer was Christian Petzold.
+* **The Cello Suites were rediscovered by a teenager.** Pablo Casals found an edition in a Barcelona shop at thirteen and practised them for years before playing them in public. Until then they were treated mostly as studies.
+* **Music for a sleepless count?** Bach's biographer Forkel says that young Johann Gottlieb Goldberg played the variations to ease a nobleman's insomnia. The edition has no such dedication, and most scholars doubt the story.
 
 T compound melody :: a single line that implies several voices
 T Brandenburg Concertos :: six concertos for varied instruments dedicated in 1721
@@ -1107,6 +1179,12 @@ Bb4h A4h C5h B4h
 
 In his lifetime Bach was famous as an organist and considered old-fashioned as a composer. A critic, **Scheibe**, complained in 1737 that he obscured beauty with excessive art. He was never entirely forgotten: his sons and pupils taught *The Well-Tempered Clavier* to a generation that included Mozart and Beethoven. Public revival came with Mendelssohn's performance of the *St Matthew Passion* in 1829.
 
+* **How big was the choir?** In 1981 Joshua Rifkin argued that Bach usually had one singer to a part, even in the great choruses. The debate has never been settled, and recordings differ enormously.
+* **He signed his scores to God.** Many end with *S.D.G.*, *Soli Deo gloria*, and begin with *J.J.*, *Jesu juva* ("Jesus, help").
+* **A puzzle in his portrait.** In the best-known painting Bach holds a sheet with a riddle canon. He had it made on joining a learned musical society, as its fourteenth member. By a simple letter code, B+A+C+H adds up to 14.
+* **Much was lost.** His manuscripts were divided among the family. The music of a *St Mark Passion* has disappeared, although its text survives.
+* **He was reburied in 1950.** Remains believed to be his now lie in St Thomas's Church, where he worked.
+
 T church cantata :: a multi-movement work linked to the readings of a Sunday or feast
 T chorale cantata :: a cantata based throughout on one hymn
 T Passion :: a musical setting of the Gospel account of Christ's suffering and death
@@ -1184,6 +1262,12 @@ Other movement forms: **minuet and trio** (ABA of binary dances), **rondo** (ABA
 ## Wolfgang Amadeus Mozart
 
 **Mozart** (1756–1791), a child prodigy, left Salzburg for freelance life in Vienna (1781). His **piano concertos** (e.g. No. 20 in D minor, K. 466) made the genre a dialogue of equals; his operas with Lorenzo Da Ponte — **Le nozze di Figaro** (1786), **Don Giovanni** (1787), *Così fan tutte* (1790) — and the Singspiel **Die Zauberflöte** (1791) are the summit of Classical opera, with ensembles that develop character and action. His last symphonies (Nos. 39–41, 1788) and the unfinished Requiem (1791) show his range.
+
+* **"Classical" was a later label.** E. T. A. Hoffmann, writing in 1810, called Haydn, Mozart and Beethoven Romantic composers.
+* **A swordsman led the orchestra.** Joseph Bologne, Chevalier de Saint-Georges, son of a planter and an enslaved woman in Guadeloupe, was a champion fencer, violinist and composer in Paris. He led the first performances of Haydn's "Paris" symphonies.
+* **Marianna Martines** grew up in the same Vienna building as Metastasio and the young Haydn, who gave her lessons. She became a respected composer, singer and hostess, and played duets with Mozart.
+* **An American invention.** Benjamin Franklin devised the glass harmonica in 1761 after hearing tuned wine glasses. Mozart and Beethoven both wrote for it.
+* **Mozart on pianos.** In a letter of 1777 he praises Johann Andreas Stein's instruments because the notes stop when the key is released and never block.
 
 L C. P. E. Bach, Keyboard Sonata in A major, Wq. 55/4 | 1779 | empfindsamer Stil
 L Gluck, *Orfeo ed Euridice*: “Che farò senza Euridice” | 1762 | reform simplicity
@@ -1265,6 +1349,12 @@ The three-movement opera overture (**sinfonia**, fast–slow–fast) moved into 
 ## Gluck's reform
 
 **Christoph Willibald Gluck** (1714–1787) and the poet **Ranieri de' Calzabigi** wished to rescue opera from singers' vanity. In the preface to ***Alceste*** (1767) they state their aims: music should serve poetry; no ritornello should interrupt the action; the overture should prepare the drama; the gap between recitative and aria should narrow; the goal is "a beautiful simplicity". In ***Orfeo ed Euridice*** (Vienna, 1762) Orpheus pleads with the Furies, who shout "No!" in unison; over the course of the scene their cries weaken. When he has lost her a second time he sings "Che farò senza Euridice", in C *major*. Critics have long asked whether so serene a tune can express such grief, and Gluck himself said that the slightest change of tempo would turn it into a puppet dance.
+
+* **Burney's visit to C. P. E. Bach.** The English traveller Charles Burney heard him improvise in 1772 and wrote that he "looked like one inspired", with drops falling from his face.
+* **The flute-playing king.** Frederick the Great composed over a hundred flute sonatas. His teacher, Quantz, wrote one of the best guides to 18th-century performance.
+* **A princess saved Bach's scores.** Frederick's sister Anna Amalia, herself a composer, built a library that preserved many of J. S. Bach's works, the *Brandenburg Concertos* among them.
+* **Boccherini in Spain.** Luigi Boccherini, a virtuoso cellist, wrote over a hundred string quintets with two cellos in and around Madrid. One minuet is known everywhere.
+* **Gluck rewrote *Orfeo*.** For Paris in 1774 he gave the castrato's role to a high tenor and added dances, among them the "Dance of the Blessed Spirits" with its flute solo. Modern performances often mix the versions.
 
 T galant style :: the light, elegant, periodic style of the mid-18th century
 T Alberti bass :: a broken-chord accompaniment pattern
@@ -1363,6 +1453,12 @@ Hearing Handel's oratorios in Westminster Abbey moved him deeply. ***The Creatio
 
 In 1808, a year before his death, he was carried into a performance in his honour. At the great chord he pointed upward and said: "It came from there."
 
+* **Haydn lost his head.** Admirers of phrenology stole his skull soon after the burial in 1809. It rejoined the body only in 1954.
+* **The wrong miracle.** Symphony No. 96 is called the "Miracle" because a chandelier fell without hurting anyone. The accident seems to have happened at No. 102.
+* **From emperor to anthem.** The hymn he wrote for the Austrian emperor in 1797 is now the tune of the German national anthem.
+* **Not everything is his.** The six quartets once known as Op. 3, with the popular "Serenade", are now usually credited to Roman Hoffstetter, a monk who admired him.
+* **A side job in Scotland.** Haydn arranged several hundred Scottish and Welsh songs for British publishers.
+
 T string quartet :: the ensemble of two violins, viola and cello, and the genre written for it
 T monothematic exposition :: a sonata exposition that uses the first theme again in the new key
 T false reprise :: a deceptive return of the main theme before the real recapitulation
@@ -1460,6 +1556,12 @@ C5w | D5w | F5w | E5w
 Eb5e D5e D5q Eb5e D5e D5q Eb5e D5e D5q Bb5q
 ^ The opening of No. 40: a sigh repeated until it becomes agitation.
 
+* **He hardly ever used "Amadeus".** He was baptised Joannes Chrysostomus Wolfgangus Theophilus. He preferred *Amadè*, and used the Latin form mainly as a joke.
+* **Salieri did not poison him.** The rumour became a play by Pushkin and later Peter Shaffer's *Amadeus* (1979). In life the two were rivals but on fair terms, and Salieri later taught Mozart's son.
+* **A musical starling.** In 1784 Mozart bought a bird and wrote down its version of a theme from his G-major Piano Concerto, K. 453, noting "That was beautiful!" He held a funeral when it died.
+* **A clarinet with extra notes.** Stadler played a *basset clarinet* that reached lower than usual. The original solo part of Mozart's Clarinet Concerto is lost, and modern editions reconstruct it.
+* **"Elvira Madigan"** is a film title. The Swedish film of 1967 used the slow movement of K. 467 so memorably that the name stuck to the concerto.
+
 T topic :: a musical reference to a recognised style, such as hunt, march or learned counterpoint
 T double-exposition form :: the first-movement form of the Classical concerto
 T cadenza :: an improvised or written solo passage near the end of a concerto movement
@@ -1555,6 +1657,12 @@ re F5e E5e re G5e F5e re A5e C#5e re E5e D5e
 2. Identify each one's melodic style.
 3. Mark the moment when new information arrives, and check whether the key, tempo or texture changes there.
 4. Ask who agrees with whom at the end, and whether the music agrees with them.
+
+* **Da Ponte died a New Yorker.** After bankruptcy in London he became a grocer, a teacher and the first professor of Italian at Columbia College, and he helped to build an opera house in the city.
+* **Casanova may have lent a hand.** The real seducer was in Prague around the time of *Don Giovanni*, and lines for a scene in Act II survive in his handwriting.
+* **An overture overnight.** Constanze recalled that Mozart wrote the *Don Giovanni* overture just before the first performance, while she told him stories to keep him awake.
+* **The first Susanna was English.** Nancy Storace created the role in *Figaro*. Her friend, the Irish tenor Michael Kelly, left lively memoirs of the rehearsals.
+* **A family high note.** The first Queen of the Night was Josepha Hofer, sister of Mozart's wife.
 
 T Da Ponte :: the librettist of *Figaro*, *Don Giovanni* and *Così fan tutte*
 T dramma giocoso :: an opera mixing serious and comic characters

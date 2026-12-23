@@ -50,7 +50,7 @@ Every study has a lesson: an illustrated reading page with engraved examples you
 
 ## Courses
 
-Twenty-three courses, 289 chapters and about 215,000 words of reading, with 400 engraved examples you can play. Every chapter ends with a self-check and an assignment.
+Twenty-three courses, 289 chapters and about 228,000 words of reading, with 400 engraved examples you can play. Every chapter ends with a self-check and an assignment. The Music History chapters also have a foldable "Good to know" section of optional extras, which are never tested.
 
 | Group | Courses |
 |---|---|

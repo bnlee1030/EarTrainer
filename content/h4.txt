@@ -25,6 +25,12 @@ G4q:1 Bb4q:2 D5q:3 F#5q:4 A5q:5 C6q:6 E5q:7 G#5q:8 B5q:9 C#6q:10 Eb5q:11 F5q:12
 - **Béla Bartók** (1881–1945) collected thousands of folk songs with **Kodály**, absorbing their modes, irregular meters and rhythms into a modernist language: *Music for Strings, Percussion and Celesta* (1936), six string quartets, *Concerto for Orchestra* (1943), the teaching collection *Mikrokosmos*.
 - **Charles Ives** (1874–1954), an insurance executive in Connecticut, anticipated many modernist techniques — polytonality, collage of hymns and marches, tone clusters, spatial effects — in works such as *The Unanswered Question* (1906) and the *Concord Sonata*.
 
+* **You can hear them play, almost.** Debussy, Mahler and Ravel made piano rolls for reproducing pianos such as the Welte-Mignon, which captured timing and some of the dynamics.
+* **Colour from a keyboard.** Alexander Scriabin's *Prometheus* (1910) has a part for a "light keyboard" that floods the hall with changing colours. It is built on a chord later nicknamed the "mystic chord".
+* **The art of noises.** In 1913 the Italian Futurist Luigi Russolo called for an orchestra of roars, hisses and bangs, and built machines to play it.
+* **An instrument you do not touch.** The theremin, invented in Russia around 1920 by Leon Theremin, is played by moving the hands near two antennas. He demonstrated it to Lenin.
+* ***Boléro* began as a ballet** for the dancer Ida Rubinstein. Ravel was puzzled by its success, and liked to say that it contained no music.
+
 L Debussy, *Prélude à l’après-midi d’un faune* | 1894 | flute arabesque, fluid tonality
 L Debussy, *Voiles* (Préludes I) | 1909–10 | whole-tone and pentatonic sections
 L Ravel, *Boléro* | 1928 | one melody, ever-changing orchestration
@@ -121,6 +127,12 @@ The ballet *Jeux* (1913) hardly ever repeats, and fascinated the avant-garde of 
 - The *Piano Concerto in G* and *Violin Sonata* admit jazz.
 
 Two other names. **Lili Boulanger** (1893–1918), the first woman to win the Prix de Rome (1913), wrote psalm settings of dark power before dying at twenty-four; her sister **Nadia** would teach half the composers of the century. **Erik Satie** (1866–1925) had written the static *Gymnopédies* in 1888 and mocked every pretension, including that of being a great composer.
+
+* **A cakewalk that laughs at Wagner.** The middle of "Golliwogg's Cake-Walk" quotes the opening of *Tristan* and follows it with giggles. The title refers to a caricature doll now recognised as racist. The suite is dedicated to his small daughter, Chouchou.
+* **A sea seen from Eastbourne.** Debussy finished correcting *La mer* at an English seaside hotel, and had Hokusai's *Great Wave* adapted for the cover.
+* **The Faun scandalised Paris in 1912,** when Nijinsky danced it for the Ballets Russes with a final gesture that many thought obscene.
+* **The Ravel affair.** Ravel failed to win the Prix de Rome five times. The outcry over his exclusion in 1905 cost the Conservatoire's director his job, and Fauré took over.
+* **A concerto for one hand.** Ravel wrote his *Concerto for the Left Hand* for Paul Wittgenstein, a pianist who had lost his right arm in the war.
 
 T impressionism (music) :: a style of colour, suggestion and blurred outlines, associated with Debussy
 T symbolism :: a literary movement of suggestion that influenced Debussy
@@ -219,6 +231,12 @@ The row is not a theme, and listeners are not expected to track it. Schoenberg c
 
 Dismissed in 1933 as a Jew, he returned formally to Judaism, and settled in Los Angeles, where he taught at UCLA. John Cage was a pupil. ***A Survivor from Warsaw*** (1947), for narrator, men's chorus and orchestra, tells in seven minutes of prisoners being counted for the gas chamber who break into the *Shema Yisrael*. The chorus sings the prayer in unison, on a twelve-tone row. Technique and testimony cannot be separated.
 
+* **He feared the number 13.** He was born on the 13th of September and died on Friday the 13th of July 1951. *Moses und Aron* is spelled with one A, which keeps the title to twelve letters.
+* **Someone else got there too.** Josef Matthias Hauer, another Viennese, had devised his own twelve-tone technique a little earlier, which led to a dispute.
+* **Tennis with Gershwin.** The two were neighbours in Los Angeles and played regularly. Gershwin painted Schoenberg's portrait.
+* **Hollywood was too cheap.** Asked to score *The Good Earth*, he demanded a very large fee and control of the actors' speech. Nothing came of it.
+* **His greatest success looked backward.** The première of the vast late-Romantic *Gurre-Lieder* in Vienna in 1913 brought an ovation. He refused to bow to an audience that had mocked his newer music.
+
 T atonality :: music without a tonal centre
 T emancipation of the dissonance :: the idea that dissonance need not resolve
 T expressionism :: an artistic movement presenting extreme inner experience
@@ -310,6 +328,12 @@ The ***Six Bagatelles* for String Quartet**, Op. 9 (1913), last under four minut
 In the **Symphony, Op. 21** (1928) the first movement is a four-voice double canon in which pitches are frozen in fixed registers, symmetrical about a central A. The second is a theme and variations, each a **palindrome**. Its row is symmetrical too: the second half is the first reversed and transposed. The score looks almost empty. This texture of separated points later gave the word **pointillism**.
 
 He was shot by an American soldier in September 1945 during a curfew, stepping outside to smoke. Within a decade young composers at Darmstadt had chosen him, and not Schoenberg, as their father. He had also, to a degree still painful to his admirers, welcomed Hitler's early victories, though the regime banned his music as degenerate.
+
+* **There was a real Woyzeck.** Johann Christian Woyzeck was beheaded in Leipzig in 1824 for killing his lover, after a long debate about his sanity. The spelling "Wozzeck" comes from a misreading of Büchner's manuscript.
+* **Berg's private number was 23.** He linked it to himself and used it to measure tempos and lengths of sections.
+* **A folk song beside the chorale.** The Violin Concerto also quotes a Carinthian folk tune. It was commissioned by the American violinist Louis Krasner.
+* **Webern conducted workers.** He led the Vienna Workers' Symphony Concerts and a workers' chorus until they were suppressed in 1934.
+* **A philosopher among the pupils.** Theodor W. Adorno, later the most influential writer on this music, studied composition with Berg.
 
 T Second Viennese School :: Schoenberg, Berg and Webern
 T *Wozzeck* :: Berg's atonal opera built on strict instrumental forms
@@ -416,6 +440,12 @@ After Schoenberg's death in 1951, encouraged by his assistant **Robert Craft**, 
 
 Through every change, certain habits stay: cellular melody that turns on itself, irregular accents, block form, dry, exact sonorities. The scholar Richard Taruskin traced them to Russian folk practice, against the composer's own later denials.
 
+* **A polka for elephants.** In 1942 Stravinsky wrote the *Circus Polka* for a ballet of fifty elephants in tutus. George Balanchine arranged the dance.
+* **Dinosaurs danced to *The Rite*.** Disney's *Fantasia* (1940) set it to the story of evolution. Stravinsky later spoke of it with contempt.
+* **The first choreography was rebuilt.** Nijinsky's dances were lost for decades. The Joffrey Ballet staged a reconstruction in 1987.
+* **A lost score turned up in 2015.** The *Funeral Song* that he wrote in memory of Rimsky-Korsakov was found among uncatalogued parts at the St Petersburg Conservatory.
+* **Trouble with an anthem.** In Boston in 1944 police warned him about his unusual harmonisation of "The Star-Spangled Banner". The story that he was arrested is a myth.
+
 T Ballets Russes :: Diaghilev's company, which commissioned Stravinsky, Ravel, Debussy and Falla
 T Petrushka chord :: C-major and F♯-major triads sounded together
 T polytonality (bitonality) :: the simultaneous use of two or more keys
@@ -518,6 +548,12 @@ The six **string quartets** (1909–39) are the most important cycle since Beeth
 
 An anti-fascist who forbade broadcasts of his music in Germany and Italy, Bartók left Hungary in 1940. In New York he was poor and ill with leukaemia. The ***Concerto for Orchestra*** (1943) was commissioned by Koussevitzky in his hospital room. It moves from severity to life-assertion, and its fourth movement interrupts a nostalgic melody with a parody of a theme then on every radio, from Shostakovich's Seventh. He died in September 1945, seventeen bars short of finishing the Third Piano Concerto. Those were completed by his pupil Tibor Serly.
 
+* **He came home in 1988.** Bartók was buried in New York. Forty-three years later his remains were taken back to Budapest for a state funeral.
+* **A trio with the King of Swing.** *Contrasts* (1938) was commissioned by Benny Goodman, for clarinet, violin and piano.
+* **Heard in *The Shining*.** Kubrick used the night music from *Music for Strings, Percussion and Celesta* in his horror film.
+* ***Bluebeard* lost a competition.** It was judged unstageable in 1911 and waited until 1918 for its première. It has only two singing roles.
+* **Whose hand signs?** The "Kodály" signs were developed from those of John Curwen in Victorian England. You can see them used to greet aliens in *Close Encounters of the Third Kind*.
+
 T ethnomusicology :: the study of music in its social and cultural setting
 T acoustic scale :: a major scale with raised fourth and lowered seventh
 T Bulgarian rhythm :: fast asymmetrical meters built of twos and threes
@@ -616,6 +652,13 @@ Around 1920–35 a small network, helped by Ives's money, invented an American a
 [C4C#4D4]h [C#4D4Eb4]h [D4Eb4E4]h [C#4D4Eb4]h
 ^ A slow, close-packed band of notes like that of the Crawford Seeger Quartet's third movement.
 
+* **A patriotic prank.** Ives wrote his *Variations on "America"* for organ as a teenager, with passages in two keys at once.
+* **He heard his Second Symphony on the radio.** Leonard Bernstein gave the first performance in 1951, about half a century after most of it was written. Ives did not attend.
+* **A pioneer in two fields.** His firm, Ives & Myrick, was one of the most successful insurance agencies in the country, and he helped to develop estate planning.
+* **Music for machines.** Conlon Nancarrow, who learned from Cowell's book, punched piano rolls by hand in Mexico City to obtain rhythms no player could manage.
+* **Forty-three notes to the octave.** Harry Partch, once a wandering hobo, invented his own scale and built an orchestra of sculptural instruments to play it.
+* **Crawford was a first.** In 1930 she became the first woman to receive a Guggenheim Fellowship in composition.
+
 T cumulative form :: a form in which the complete theme appears only at the end
 T collage :: the layering of independent musical materials
 T polytempo :: two or more tempos at the same time
@@ -679,6 +722,12 @@ After World War I many composers turned away from late-Romantic excess toward cl
 ## Britten and Messiaen
 
 **Benjamin Britten** (1913–1976) revived English opera with *Peter Grimes* (1945) and wrote the pacifist *War Requiem* (1962). **Olivier Messiaen** (1908–1992), a Catholic mystic and ornithologist, used **modes of limited transposition**, non-retrogradable rhythms and birdsong; he composed the *Quartet for the End of Time* (1941) as a prisoner of war.
+
+* **Janáček notated speech.** The Czech composer Leoš Janáček wrote down the melodies of everyday talk, even his dying daughter's words, and built the vocal lines of operas such as *Jenůfa* from this study. Much of his best music dates from after he was sixty.
+* **Vaughan Williams collected songs by bicycle and on foot.** He took down more than 800 English folk songs and used many in his music and in *The English Hymnal*.
+* **Holst was a schoolteacher.** He taught at a girls' school in London and composed *The Planets* largely at weekends. Pluto had not been discovered. The work is about astrology, not astronomy.
+* **A festival by the sea.** Britten and the tenor Peter Pears, his partner, founded the Aldeburgh Festival in 1948, close to the setting of *Peter Grimes*.
+* **Three nations in one Requiem.** Britten wanted Russian, German and English soloists for the *War Requiem*. The Soviet authorities stopped Galina Vishnevskaya from singing at the première.
 
 L Stravinsky, *Symphony of Psalms*, mvt 1 | 1930 | neoclassical sound, no violins
 L Weill, *The Threepenny Opera*: “Mack the Knife” | 1928 | cabaret style
@@ -763,6 +812,13 @@ From January 1933 Jewish and leftist musicians were dismissed. The **Reichsmusik
 Many could not leave. In the camp and ghetto of **Terezín** (Theresienstadt), prisoners composed and performed: **Viktor Ullmann**'s opera *Der Kaiser von Atlantis*, in which Death goes on strike, works by **Gideon Klein** and **Pavel Haas**, and **Hans Krása**'s children's opera *Brundibár*, given fifty-five times with a cast that had to be replaced constantly as children were deported. The Nazis used it for a propaganda film. Nearly all of the composers were murdered at Auschwitz in October 1944. Ullmann had written: "By no means did we sit weeping on the banks of the waters of Babylon… our endeavour with respect to arts was commensurate with our will to live."
 
 These works are not to be heard only as documents. But we cannot unknow where they were written.
+
+* **Play this 840 times.** Satie's tiny *Vexations* carries a note that seems to ask for that. John Cage organised a team in 1963, and it took over eighteen hours.
+* **Milhaud taught pop and jazz.** In exile in California his students included Dave Brubeck and Burt Bacharach.
+* **"Mack the Knife" was a late addition,** written shortly before the première because the leading man wanted a grander introduction.
+* **Six voices silenced.** The Comedian Harmonists, a hugely popular German vocal group, were forced to break up in 1935 because three members were Jewish or of Jewish descent.
+* **An orchestra in Auschwitz.** Alma Rosé, Mahler's niece, led the women's orchestra there. Playing kept most of its members alive. She died in the camp in 1944.
+* **Hindemith in Ankara.** In the 1930s the Turkish government asked him to help to plan its music education and conservatory.
 
 T Les Six :: a group of French composers named in 1920, including Poulenc, Milhaud and Tailleferre
 T polytonality :: simultaneous use of more than one key
@@ -852,6 +908,13 @@ Soviet years brought *Romeo and Juliet*, *Peter and the Wolf*, the film score *A
 ## Listening under censorship
 
 How do you interpret music made under threat? Three sources of meaning should be compared: *what the authorities said*, *what witnesses report*, and *what the music does*. Beware of deciding too quickly. The need to have two meanings at once is a feature of the style: **irony**, sudden banality, forced endings, quotations that only some will recognise.
+
+* **A cover star in a helmet.** *Time* magazine put Shostakovich on its front page in 1942 as a volunteer fireman during the siege.
+* **He won a bet with "Tea for Two".** In 1927 he orchestrated the song from memory in under an hour for the conductor Nikolai Malko. He was also a devoted football fan and a qualified referee.
+* **Records made of bones.** Banned Western music was copied on used X-ray films, cut into discs. They were called "music on ribs".
+* **The spy who invented an instrument.** Leon Theremin returned from New York in 1938 and was sent to a prison laboratory. There he devised a listening device that hung unnoticed for years in the American ambassador's Moscow home.
+* **A cellist speaks out.** Mstislav Rostropovich sheltered the writer Solzhenitsyn and defended him in an open letter. He and his wife, Galina Vishnevskaya, were later stripped of Soviet citizenship.
+* **Prokofiev wrote *Peter and the Wolf* very quickly,** for a children's theatre in Moscow, in about two weeks in 1936.
 
 T Socialist Realism :: the official Soviet doctrine of accessible, optimistic, national art
 T formalism :: the Soviet accusation of valuing technique above content for the people
@@ -953,6 +1016,13 @@ D3e D3s D3s D3e F3e | D3e D3s D3s Ab3e G3e
 
 Who may speak for whom? Copland uses Shaker and cowboy tunes, Gershwin African American idioms, Chávez reconstructs an "Aztec" music of which no notes survive. Some of these are acts of respect, some of invention, some of taking. The task for a historian is to ask what was known, who profited, who was performed, and who had to wait until 2009.
 
+* **The most famous glissando in America** was a rehearsal joke. The clarinettist Ross Gorman smeared the opening scale of *Rhapsody in Blue*, and Gershwin told him to keep it.
+* **Copland did not have Appalachia in mind.** Martha Graham took the title from a poem by Hart Crane after the music was written, and there "spring" means a source of water. He was amused when people told him how well he had captured the mountains.
+* **Seventy-five thousand listeners.** In 1939 Marian Anderson, refused a Washington hall because she was Black, sang at the Lincoln Memorial instead. Her programme ended with spirituals, one of them arranged by Florence Price.
+* **Music for national mourning.** Barber's *Adagio*, arranged from a string quartet, was made famous by Toscanini in 1938. It was played after the deaths of Presidents Roosevelt and Kennedy.
+* **Still opened another door.** His *Troubled Island*, in 1949, was the first opera by a Black composer staged by a major American company.
+* **Choirs in football stadiums.** Villa-Lobos led mass singing events in Rio with tens of thousands of schoolchildren.
+
 T Harlem Renaissance :: the flowering of African American arts in the 1920s and 30s
 T Juba :: an African American dance accompanied by body percussion
 T Nadia Boulanger :: the French teacher of Copland and many other 20th-century composers
@@ -1030,6 +1100,12 @@ D4e A4e B4e E5e A4e D5e B4e A4e E5e D5e A4e B4e
 - **Spectralism** (Gérard Grisey, Tristan Murail): harmony and form derived from the acoustic spectrum of sounds (*Partiels*, 1975).
 - **New complexity** (Brian Ferneyhough) vs **new simplicity** and neo-Romanticism (George Rochberg, Henryk Górecki’s *Symphony No. 3*, 1976).
 - Contemporary voices: **Kaija Saariaho** (*L’amour de loin*, 2000), **Thomas Adès**, **Unsuk Chin**, **Julia Wolfe** (*Anthracite Fields*), **Caroline Shaw** (*Partita for 8 Voices*, Pulitzer 2013), **Tyshawn Sorey**, crossovers with film, indie rock and electronics.
+
+* **Stockhausen is on the *Sgt. Pepper* cover,** in the back row. Paul McCartney had been listening to his tape pieces.
+* **The first computer to sing** performed "Daisy Bell" at Bell Labs in 1961. HAL sings it in *2001: A Space Odyssey*. The *Illiac Suite* (1957) is an early work composed with a computer.
+* **Bach sold the synthesizer.** Wendy Carlos's *Switched-On Bach* (1968), made one note at a time on a Moog, became a best-selling record.
+* **Old music became new.** From the 1950s on, musicians such as Nikolaus Harnoncourt and Gustav Leonhardt revived old instruments and playing styles. This "historically informed" movement changed how Bach, and later Beethoven, sounded.
+* **Tonal music never stopped.** Britten, Shostakovich and Copland were all writing for large audiences while these experiments took place.
 
 L Boulez, *Le marteau sans maître* | 1955 | serial pointillism, exotic percussion
 L Cage, *Sonatas and Interludes* (prepared piano) | 1946–48 | gamelan-like timbres from the piano
@@ -1122,6 +1198,13 @@ Stockhausen's ***Gesang der Jünglinge*** (1956) unites the two: a boy's singing
 ## After strictness
 
 Serialism in practice was never one thing. **Luigi Nono** joined it to anti-fascist politics: *Il canto sospeso* (1956) sets farewell letters of condemned resistance fighters. **Luciano Berio** explored voice and theatre with **Cathy Berberian**. Jean Barraqué wrote on an epic scale. By about 1960 a paradox was apparent: totally ordered music and music made by chance could sound alike to the listener. That paradox opens the next chapter.
+
+* **The cello had all its strings.** Messiaen liked to say that the cello in the camp had only three. The cellist, Étienne Pasquier, insisted that there were four.
+* **An electronic voice from 1928.** Messiaen loved the *ondes Martenot*, a gliding electronic keyboard. It swoops through his *Turangalîla-Symphonie* (1948).
+* **Aliens from the BBC workshop.** In 1963 Delia Derbyshire realised Ron Grainer's theme for *Doctor Who* from oscillators and spliced tape, one note at a time.
+* **Babbitt loved show tunes.** He once tried to write a musical, and he gave private lessons to the young Stephen Sondheim.
+* **A quartet in the sky.** Stockhausen's *Helicopter String Quartet* (first performed 1995) puts each player in a separate helicopter, linked by video and sound.
+* **Boulez and the police.** In 1967 he joked that the most elegant solution would be to blow up the opera houses. In 2001 Swiss police woke him in his hotel because of an old entry in their files.
 
 T Darmstadt :: the summer courses where the postwar avant-garde met
 T modes of limited transposition :: Messiaen's symmetrical scales that have few distinct transpositions
@@ -1224,6 +1307,12 @@ Art spilled over into life. At Black Mountain College in 1952 Cage staged what i
 
 Objections are easy to formulate. If all sounds are welcome, what remains of skill or responsibility? If chance decides, why does Cage sign the score? His answer was that he wished to imitate nature "in her manner of operation". The effect reached far beyond concert music, into dance, visual art, sound art, ambient music and the sampling of everyday noise. Even listeners who dislike his works hear the world differently after them, and that may have been the composition.
 
+* **He won a quiz on mushrooms.** Cage was an expert collector. In 1959 he took a large prize on Italian television by answering questions about fungi.
+* **A concert that ends in 2640.** His *ORGAN²/ASLSP*, "as slow as possible", has been sounding in a church in Halberstadt in Germany since 2001. Crowds gather when a chord changes.
+* **Twelve radios.** *Imaginary Landscape No. 4* (1951) has twenty-four players turning the tuning and volume knobs. What you hear depends on what is on the air.
+* **Silence in dispute.** In 2002 the songwriter Mike Batt credited a silent track to "Batt/Cage", and the press reported a large settlement. He later said that much of the affair had been a publicity stunt.
+* **Feldman worked in the garment trade.** He was employed in his family's business until his forties, and only then became a full-time professor.
+
 T prepared piano :: a piano with objects placed on or between its strings
 T chance operations :: random procedures used by a composer in making a fixed work
 T indeterminacy :: leaving aspects of a work to be decided in performance
@@ -1314,6 +1403,12 @@ G4e C5e Eb5e D5e C5e B4e | C5q rq [F#4G4Ab4]q | C5e D5e Eb5e F5e G5e Ab5e
 ## How to listen
 
 Use a drawing. Put time on the horizontal axis and register on the vertical. Sketch blocks, wedges, points and lines as they appear; use shading for density. You will find that form emerges with great clarity: *Threnody* and *Atmosphères* are far easier to follow this way than most symphonies.
+
+* **One hundred metronomes.** Ligeti's *Poème symphonique* (1962) winds them up and lets them run down until the last one stops. A planned television broadcast was replaced by a football match.
+* **Draw it and hear it.** Xenakis's UPIC system, from the 1970s, let people, children among them, compose by drawing on a tablet.
+* **From concert hall to horror film.** Kubrick used several Penderecki pieces in *The Shining*. Jonny Greenwood of Radiohead wrote music inspired by the *Threnody* and shared an album with Penderecki in 2012.
+* **Players in masks.** Crumb's *Vox Balaenae* (1971), inspired by whale song, asks three masked musicians to perform under blue light.
+* **Ligeti's lifelong friend György Kurtág** went the opposite way, toward tiny forms. His *Játékok* ("Games") starts from the way children explore a piano.
 
 T sound mass :: a texture perceived as a whole and not as separate lines
 T stochastic music :: Xenakis's music based on probability
@@ -1412,6 +1507,13 @@ In Eastern Europe simplicity had a spiritual and political meaning. **Arvo Pärt
 ## Assessment
 
 Critics heard assembly lines and shopping; admirers heard meditation and dance. What is certain is that minimalism restored a wide public to new music, and closed the gap to popular styles: Brian Eno's ambient records, techno, film music. It also re-taught patience. Do not wait for something to happen. Notice what already is.
+
+* **The Who named a song after him.** "Baba O'Riley" (1971) joins the names of the guru Meher Baba and Terry Riley.
+* **A near-riot at Carnegie Hall.** When Reich's *Four Organs* was played there in 1973 people shouted, and one woman is said to have banged on the stage begging them to stop.
+* **A drone you can visit.** La Monte Young and Marian Zazeela created the *Dream House*, a New York installation of sustained tones and coloured light.
+* **A critic and a dishwasher.** The art critic Robert Hughes was astonished to find Philip Glass installing his machine. Glass explained that he was an artist, but was sometimes a plumber as well.
+* **Trouble for Pärt.** His *Credo* (1968) proclaimed faith in Jesus Christ and was effectively banned by the Soviet authorities. He emigrated in 1980 and returned to Estonia many years later.
+* **Rock came back as a symphony.** Glass based his First and Fourth Symphonies on David Bowie's albums *Low* and *"Heroes"*.
 
 T minimalism :: music of repetition, steady pulse and gradual process
 T phasing :: two identical patterns moving gradually out of step
@@ -1513,6 +1615,12 @@ Orchestras now programme more music by women and composers of colour than a gene
 ^ Triads again, not used as they once were: parallel, still, chosen. (Illustration.)
 
 > Build a list: ten living composers from five countries. Listen to one work each week and write three sentences about it.
+
+* **Playing behind a screen.** From the 1970s many American orchestras began to hold auditions with the player hidden. The share of women rose sharply, though how much the screens contributed is debated.
+* **The Pulitzer refused Ellington.** In 1965 the jury recommended a special citation for him and the board said no. He was sixty-six, and remarked that fate did not want him to be famous too young.
+* **Takemitsu loved the cinema.** He wrote music for about a hundred films, among them Kurosawa's *Ran*, and claimed to watch hundreds a year.
+* **Orchestras as social policy.** *El Sistema*, founded in Venezuela by José Antonio Abreu in 1975, offers free training to children. It has been widely imitated, and also criticised.
+* **Pitch by algorithm.** Auto-Tune (1997) was devised by Andy Hildebrand, who had used similar mathematics to search for oil. Cher's "Believe" turned it into an effect.
 
 T spectralism :: composition based on analysis of the overtone content of sounds
 T new complexity :: a style of extremely intricate notation, associated with Ferneyhough

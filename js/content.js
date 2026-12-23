@@ -5,6 +5,7 @@
 //   text                    a paragraph (inline markup as in lesson.js: **bold**, *italic*, [[id|link]])
 //   - item  /  1. item      lists
 //   > tip                   practice tip
+//   * item                  optional extra ("Good to know"): shown folded apart, never on a review card
 //   | a | b                 table row; the first row is the head
 //   @ key=C meter=4/4 …     music example: options, then the notes on the following line(s)
 //                          two staves: "upper | upper // lower | lower" (lower=treble changes its clef)
@@ -42,6 +43,7 @@ export function parseContent(text) {
     else if (line.startsWith('- ')) (last('list') && !prev.ordered ? prev : add({ list: [] })).list.push(rest);
     else if (/^\d+\. /.test(line)) (last('list') && prev.ordered ? prev : add({ list: [], ordered: true })).list.push(line.replace(/^\d+\. /, ''));
     else if (line.startsWith('> ')) add({ tip: rest });
+    else if (line.startsWith('* ')) (last('extras') ? prev : add({ extras: [] })).extras.push(rest);
     else if (tag === '|') { const cells = line.replace(/^\||\|$/g, '').split('|').map((c) => c.trim()); if (last('table')) prev.table.rows.push(cells); else add({ table: { head: cells, rows: [] } }); }
     else if (tag === '^') { if (last('music')) prev.music.caption = rest; else if (last('table')) prev.caption = rest; else fail('caption without example'); }
     else if (line.startsWith('@')) {
@@ -83,7 +85,7 @@ export const termsOf = (blocks) => blocks.filter((b) => b.terms).flatMap((b) => 
 
 /** Words of prose in a chapter (for reading-time estimates and tests). */
 export function wordCount(blocks) {
-  const t = blocks.map((b) => [b.h, b.h3, b.p, b.tip, b.caption, ...(b.list || []), ...(b.table ? [...b.table.head, ...b.table.rows.flat()] : []), b.music?.caption, ...(b.terms || []).flat(), ...(b.listen || []).flat(), ...(b.essays || []), ...(b.quiz || []).flatMap((q) => [q.q, ...q.o, q.why])].filter(Boolean).join(' ')).join(' ');
+  const t = blocks.map((b) => [b.h, b.h3, b.p, b.tip, b.caption, ...(b.list || []), ...(b.extras || []), ...(b.table ? [...b.table.head, ...b.table.rows.flat()] : []), b.music?.caption, ...(b.terms || []).flat(), ...(b.listen || []).flat(), ...(b.essays || []), ...(b.quiz || []).flatMap((q) => [q.q, ...q.o, q.why])].filter(Boolean).join(' ')).join(' ');
   return t.split(/\s+/).filter(Boolean).length;
 }
 
