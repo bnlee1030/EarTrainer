@@ -60,6 +60,40 @@ const EXERCISES = PARTS.flatMap(([, list]) => list);
 const byId = Object.fromEntries(EXERCISES.map((e) => [e.id, e]));
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII'];
 
+// The Tools page: every ear-training study by skill, with direct links to the parts of the larger ones ([task, label]).
+const TOOL_GROUPS = [
+  ['Dictation', [
+    [dictation, 'melodies: write what you hear'],
+    [harmony, 'chord progressions by ear', [['numerals', 'Roman numerals'], ['bass', 'Bass line'], ['outer', 'Soprano & bass'], ['cadence', 'Cadences'], ['modulation', 'Modulations']]],
+    [rhythmdict, 'rebuild a rhythm beat by beat'],
+    [errors, 'find the wrong notes in a score']]],
+  ['Intervals, Chords & Scales', [
+    [intervals, 'two notes: name the distance'],
+    [chords, 'triads, sevenths and extensions'],
+    [scales, 'major, minor, modes and more'],
+    [voicing, 'what is inside a chord', [['top', 'Top note'], ['bass', 'Bass note'], ['spacing', 'Spacing'], ['tension', 'Tensions']]]]],
+  ['Hearing in a Key', [
+    [degrees, 'which step of the scale is it?'],
+    [progressions, 'name the chords in a key'],
+    [harmonize, 'choose chords for a tune'],
+    [jazz, 'ii–V–I and jazz colours', [['qualities', 'Chord qualities'], ['cadence', 'ii–V–I'], ['turnaround', 'Turnarounds'], ['swing', 'Swing']]]]],
+  ['Singing', [
+    [progressive, 'thirteen units, step by step'],
+    [singing, 'the microphone checks your pitch', [['melody', 'Read a melody'], ['degree', 'Scale degrees'], ['interval', 'Intervals'], ['match', 'Match a pitch'], ['roots', 'Chord roots']]],
+    [intonation, 'sing in tune with a drone']]],
+  ['Playing by Ear', [
+    [earplay, 'find a tune on the keyboard'],
+    [transpose, 'play it back in another key']]],
+  ['Rhythm, Form & Style', [
+    [rhythmtap, 'read or echo a rhythm'],
+    [form, 'what is the shape of the music?', [['meter', 'Meter'], ['phrase', 'Phrase form'], ['mode', 'Mode']]],
+    [themes, 'recognise famous openings'],
+    [style, 'recognise the period']]],
+  ['Pitch', [
+    [notenames, 'absolute pitch'],
+    [pitchdiff, 'which note is higher?']]],
+];
+
 const app = document.getElementById('app');
 const backBtn = document.getElementById('back');
 const gearBtn = document.getElementById('gear');
@@ -67,6 +101,7 @@ const lessonBtn = document.getElementById('lessonBtn');
 const pageno = document.getElementById('pageno');
 const plate = document.getElementById('plate');
 let cleanup = null;
+let cameFrom = 'home'; // the page that ‹ leads back to from an exercise
 
 function setNav(active) {
   document.querySelectorAll('.tabbar a').forEach((a) => a.classList.toggle('on', a.dataset.tab === active));
@@ -137,6 +172,11 @@ function renderExercise(id, level) {
   let s = getExSettings(ex.id, ex.defaults);
   const graded = LEVELS[id];
   if (graded && (graded[level] || !hasExSettings(id))) { s = { ...s, ...graded[graded[level] ? level : 0][1] }; saveExSettings(id, s); }
+  // a link to one part of a study, such as #/ex/harmony/bass: stay at the current level if it fits, else take the next one of that kind
+  if (level && s.task !== level && ex.settings?.find((x) => x.key === 'task')?.options.some(([v]) => v === level)) {
+    const of = (graded || []).map((l, i) => i).filter((i) => graded[i][1].task === level), next = of.find((i) => !levelStatus(id, i).passed) ?? of.at(-1);
+    s = { ...s, ...(next != null ? graded[next][1] : {}), task: level }; saveExSettings(id, s);
+  }
   if (id === 'progressive' && level != null && level !== '') { s = { ...s, unit: Number(level) }; saveExSettings(id, s); }
   const acc = accuracy(ex.id);
   app.append(titleBlock(ROMAN[idx] + '.', ex.title, ex.desc, acc ? `(${acc.n} answered · ${acc.pct}% recently)` : null));
@@ -327,10 +367,20 @@ function levelBar(ex, current, choose) {
 
 function renderTools() {
   pageno.textContent = 'A';
-  app.append(titleBlock('A.', 'Tools', 'piano, drone, metronome and tuner'));
-  const host = h('div');
+  app.append(titleBlock('A.', 'Tools', 'every ear-training exercise, and a piano, drone, metronome and tuner'));
+  const jump = h('p', { class: 'tool-jump' });
+  app.append(jump);
+  for (const [group, list] of TOOL_GROUPS) {
+    let col = 0; // a tile with nothing to stand beside it takes the whole row
+    const wide = list.map(([, , parts], i) => { const w = !!parts || (col === 0 && (!list[i + 1] || !!list[i + 1][2])); col = w ? 0 : 1 - col; return w; });
+    app.append(h('section', { class: 'tool-group' }, h('h3', { class: 'part-h' }, group), h('div', { class: 'tool-grid' }, list.map(([e, hint, parts], i) => h('div', { class: 'tool-tile' + (wide[i] ? ' wide' : '') },
+      h('a', { class: 'tool-link', href: `#/ex/${e.id}` }, h('b', {}, e.title.replace(' (Absolute Pitch)', '')), h('small', {}, hint)),
+      parts ? h('div', { class: 'tool-parts' }, parts.map(([task, label]) => h('a', { href: `#/ex/${e.id}/${task}` }, label))) : null)))));
+  }
+  const host = h('div', { class: 'tool-aids' }, h('h3', { class: 'part-h' }, 'Practice Aids'));
   app.append(host);
   cleanup = mountTools(host);
+  jump.append(...[...host.querySelectorAll('.tool')].map((c) => h('button', { class: 'chip', onclick: () => c.scrollIntoView({ block: 'start' }) }, c.querySelector('h3').textContent)));
 }
 
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -351,7 +401,9 @@ function route() {
   window.scrollTo(0, 0);
   const hash = location.hash.replace(/^#\/?/, '');
   const [page, arg, arg2] = hash.split('/');
-  if (page === 'ex') { setNav('home'); renderExercise(arg, arg2); }
+  if (page !== 'ex' && page !== 'learn') cameFrom = page === 'tools' ? 'tools' : 'home';
+  backBtn.textContent = page === 'ex' && cameFrom === 'tools' ? '‹ Tools' : '‹ Contents';
+  if (page === 'ex') { setNav(cameFrom); renderExercise(arg, arg2); }
   else if (page === 'course' && courseById[arg]) { setNav('learn'); backBtn.hidden = false; coursePage(app, arg, titleBlock); }
   else if (page === 'exam' && courseById[arg]) { setNav('learn'); backBtn.hidden = false; const token = routeToken; examPage(app, arg, titleBlock, () => token === routeToken); }
   else if (page === 'learn') { setNav('learn'); if (arg) renderLessonPage(arg); else renderLessonIndex(); }
@@ -361,7 +413,7 @@ function route() {
   else { setNav('home'); renderHome(); }
 }
 
-backBtn.onclick = () => { location.hash = '#/'; };
+backBtn.onclick = () => { location.hash = location.hash.startsWith('#/ex/') && cameFrom === 'tools' ? '#/tools' : '#/'; };
 window.addEventListener('hashchange', route);
 // Ask the browser not to evict saved progress.
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});

@@ -316,6 +316,17 @@ section.card h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
 .item-bar div { height: 100%; }
 .item-pct { text-align: right; font-variant-numeric: tabular-nums; font-style: italic; }
 .tool .controls { margin-top: 8px; }
+.tool-jump { text-align: center; margin: 0 0 14px; }
+.tool-group, .tool-aids { margin-top: 18px; }
+.tool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tool-tile { border: 1px solid var(--ink); display: flex; flex-direction: column; }
+.tool-tile.wide { grid-column: 1 / -1; }
+.tool-link { flex: 1; display: block; padding: 9px 11px 10px; }
+.tool-link b { display: block; font-size: 17px; line-height: 1.2; }
+.tool-link small { display: block; line-height: 1.3; margin-top: 2px; font-style: italic; font-size: 13px; color: var(--ink-2); }
+.tool-parts { display: flex; flex-wrap: wrap; border-top: 1px solid var(--faint); padding: 0 5px; }
+.tool-parts a { padding: 9px 7px; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.tool-link:hover, .tool-parts a:hover { background: var(--paper-2); }
 
 @media (max-width: 420px) {
   .page { padding-left: 16px; padding-right: 16px; }

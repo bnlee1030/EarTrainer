@@ -76,7 +76,7 @@ It covers the academic and aural core of a degree. It can't replace lessons on y
 - **Levels** in most exercises. You pass a level with 17 of your last 20 right.
 - Adaptive practice: items you miss come up more often, and the Progress page lists what you mix up with what.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.
-- Tools: piano, tonic drone, metronome and tuner.
+- A **Tools** tab with every ear-training exercise by skill, direct links to parts of the larger ones (such as cadences or the bass line in Harmonic Dictation), and a piano, tonic drone, metronome and tuner.
 - Settings: sampled grand piano (Salamander, included in the app), a synth piano, electric piano, organ, strings and sine. Also A4 tuning, sharps or flats, numbers or solfège, voice range, and a light or dark theme.
 - One sound-delay setting for every timed exercise, measured with the timing check on the Tools page.
 - Backup and restore of all your data as a JSON file, with a reminder when it's been a while. Your progress is stored only in your browser.
