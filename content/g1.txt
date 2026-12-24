@@ -489,7 +489,7 @@ T Dies irae :: the medieval sequence on the Day of Judgement, part of the Requie
 
 ## Sacred drama without a stage
 
-An **oratorio** tells a story, usually from the Bible, with soloists, choir and orchestra, but normally without costume or acting. The name comes from the *oratory*, the prayer hall in Rome where Filippo Neri’s followers met in the 16th century. **Carissimi’s** *Jephte* (c. 1650) already has a narrator, characters, and a final chorus of lament that moved all of Europe.
+An **oratorio** tells a story, usually from the Bible, with soloists, choir and orchestra, but normally without costume or acting. The name comes from the *oratory*, the prayer hall in Rome where Filippo Neri’s followers met in the 16th century. **Carissimi’s** *Jephte* (c. 1648) already has a narrator, characters, and a final chorus of lament that moved all of Europe.
 
 ## The Passion
 
@@ -515,7 +515,7 @@ When Italian opera failed in London, [[c-handel|Handel]] created a new genre in 
 
 In the 20th century Honegger’s *King David*, Walton’s jazzy *Belshazzar’s Feast* and Stravinsky’s “opera-oratorio” *Oedipus rex* drew the frame wider. **Michael Tippett’s** *A Child of Our Time* (1941) deals with the persecution of the Jews, and puts African American spirituals where Bach had chorales. Penderecki’s *St Luke Passion* and [[c-part|Pärt’s]] *Passio* went back to the old story in new languages, and Osvaldo Golijov’s *La Pasión según San Marcos* (2000) told it through Latin American music and dance.
 
-L Carissimi, *Jephte* | c. 1650 | “Plorate filii Israel”
+L Carissimi, *Jephte* | c. 1648 | “Plorate filii Israel”
 L Bach, *St John Passion* | 1724 | “Es ist vollbracht”
 L Handel, *Israel in Egypt* | 1739 | the plagues for double choir
 L Haydn, *The Creation* | 1798 | “The heavens are telling”
