@@ -5,6 +5,7 @@ import { playChord, playSeq, now, stopAll } from '../audio.js';
 import { adaptivePick } from '../storage.js';
 import { parseExample } from '../lesson.js';
 import { scoreEl } from '../engrave.js';
+import { above } from '../spell.js';
 
 const ACC_TXT = { '-2': 'bb', '-1': 'b', 0: '', 1: '#', 2: 'x' };
 const ACC_SYM = { '-2': '𝄫', '-1': '♭', 0: '', 1: '♯', 2: '𝄪' };
@@ -12,12 +13,7 @@ const nameOf = (n) => LETTERS[n.letter] + ACC_SYM[n.acc];
 const midiOf = (n) => 12 * (n.oct + 1) + LETTER_PC[n.letter] + n.acc;
 const txt = (n) => LETTERS[n.letter] + ACC_TXT[n.acc] + n.oct;
 
-/** The note `steps` letters and `semis` semitones above n, correctly spelled. */
-export function above(n, steps, semis) {
-  const s = n.letter + steps;
-  const letter = mod(s, 7), oct = n.oct + Math.floor(s / 7);
-  return { letter, oct, acc: midiOf(n) + semis - (12 * (oct + 1) + LETTER_PC[letter]) };
-}
+export { above };
 const okNote = (n) => Math.abs(n.acc) <= 1;
 
 // chord shapes as [letter steps, semitones] above the root

@@ -2,7 +2,7 @@
 // Lays out measures into justified systems the way a printed edition does.
 import { keySignature } from './theory.js';
 
-const G = {
+export const G = {
   black: '', half: '', whole: '',
   gClef: '', fClef: '', percClef: '',
   acc: { '-2': '', '-1': '', '0': '', '1': '', '2': '' },
@@ -16,13 +16,15 @@ const SHARP_POS = [38, 35, 39, 36, 33, 37, 34];
 const FLAT_POS = [34, 37, 33, 36, 32, 35, 31];
 const SIG_SHIFT = { bass: -14, alto: -7, tenor: -7 };
 const TENOR_SHARPS = [31, 35, 32, 36, 33, 37, 34]; // before the shift: the tenor clef starts its sharps low, to stay on the staff
-const CLEF = {
+export const CLEF = {
   treble: { top: 38, glyph: G.gClef, line: 32, w: 2.7, lines: 5 },
   bass: { top: 26, glyph: G.fClef, line: 24, w: 2.75, lines: 5 },
   alto: { top: 32, glyph: '\uE05C', line: 28, w: 2.8, lines: 5 },
   tenor: { top: 30, glyph: '\uE05C', line: 28, w: 2.8, lines: 5 },
   perc: { top: 34, glyph: null, line: 34, w: 0, lines: 1 },
 };
+/** Staff steps of the signs of a key signature, in order. */
+export const sigSteps = (clef, { type, count }) => (type === 'flat' ? FLAT_POS : clef === 'tenor' ? TENOR_SHARPS : SHARP_POS).slice(0, count).map((s) => s + (SIG_SHIFT[clef] || 0));
 const T = { staff: 0.13, stem: 0.12, ledger: 0.16, ledgerExt: 0.4, beam: 0.5, beamGap: 0.25, thin: 0.16, thick: 0.5 };
 
 /** Note value from duration in ticks (12 = one beat). */

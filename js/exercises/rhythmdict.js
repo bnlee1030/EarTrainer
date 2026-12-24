@@ -1,6 +1,6 @@
 // Rhythmic dictation: hear a rhythm, rebuild it from beat cells.
 import { h, clear, scoreBar, timers } from '../ui.js';
-import { stopAll, ac } from '../audio.js';
+import { stopAll, ac, preloadRhythm } from '../audio.js';
 import { record, getSettings } from '../storage.js';
 import { METERS, cellsFor, cellTicks, cellId, generateRhythm, playRhythm, events, rhythmEvents } from '../rhythm.js';
 import { engrave, scoreEl } from '../engrave.js';
@@ -23,7 +23,8 @@ const ex = {
     { key: 'takadimi', label: 'Show Takadimi syllables on the answer', type: 'toggle' },
   ],
   mount(root, s) {
-    const T = timers();
+    const T = timers(), ready = preloadRhythm();
+    let alive = true;
     const score = scoreBar();
     const m = METERS[s.meter];
     const beatsPerBar = m.beats;
@@ -115,9 +116,9 @@ const ex = {
       if (all && getSettings().autoAdvance) T.set(newQuestion, 1600);
     }
 
-    const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); newQuestion(); } }, 'Begin');
+    const start = h('button', { class: 'btn primary big start-btn', onclick: async () => { start.disabled = true; ac(); await ready; if (!alive) return; start.remove(); newQuestion(); } }, 'Begin');
     actions.append(start);
-    return () => { T.clear(); stopAll(); };
+    return () => { alive = false; T.clear(); stopAll(); };
   },
 };
 export default ex;

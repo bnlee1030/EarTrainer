@@ -6,14 +6,14 @@ An all-in-one ear training web app, styled like a printed music edition. The not
 
 | Area | Exercise | What it trains |
 |---|---|---|
-| Functional hearing | **Scale Degrees** | A cadence sets the key, then you name the degree of each note (Functional Ear Trainer style). |
+| Functional hearing | **Scale Degrees** | A cadence sets the key, then you play each note on the keys, or name its degree (after Alain Benbassat's method, as in Functional Ear Trainer). Major, minor or chromatic; after each answer the note walks to the tonic, at a speed you choose or not at all. |
 | Functional hearing | **Chord Progressions** | Roman numerals in a key: diatonic, borrowed and secondary-dominant chords. |
 | Functional hearing | **Harmonic Dictation** | Five modes: numerals *with inversions* (I⁶, V⁶₅, cadential ⁶₄…); notate the bass line; notate soprano *and* bass; identify cadences (authentic, half, plagal, deceptive); identify modulations (to V, IV, the relative minor). |
 | Functional hearing | **Harmonize a Melody** | Choose a chord for each bar (or half-bar) of a real tune. The app marks clashes, plays your harmonization, and compares it with a suggested one. |
 | Sight singing | **Progressive Sight Singing** | A 13-unit course after Carol Krueger's *Progressive Sight Singing*. See below. |
 | Sight singing | **Vocal Drills** | Sing scale degrees, intervals, matched pitches or melodies, plus **chord roots or the bass line** while a progression plays. All graded through the microphone. |
 | Dictation | **Melodic Dictation** | Pitches only, or **pitch and rhythm**: pick note values from a palette, and bars fill with barlines and rests. Graded separately for pitch and rhythm. |
-| Dictation | **Rhythmic Dictation** | A count-in, then a rhythm you rebuild beat by beat. Simple and compound meters, up to syncopation and triplets. |
+| Dictation | **Rhythmic Dictation** | A count-in, then a rhythm on the piano that you rebuild beat by beat. Simple and compound meters, up to syncopation and triplets. |
 | Dictation | **Error Detection** | Follow the engraved score while it's played with mistakes, and tap the notes that were wrong in pitch or in rhythm. |
 | Playing by ear | **Play by Ear** | 40 public-domain tunes, phrase by phrase. Find each phrase on the keyboard; it checks every note instantly and offers hints. The title can stay hidden until you finish (name that tune). |
 | Playing by ear | **Transposition** | Hear a tune or a generated melody in one key, then play it back in another key, starting on the note given. |
@@ -23,6 +23,7 @@ An all-in-one ear training web app, styled like a printed music edition. The not
 | Rhythm, form & style | **Form & Meter** | Generated pieces with accompaniment: name the meter, the phrase form (AABA, AABB, ABAB, ABAC, AAAB), or the mode over a drone. |
 | Pitch & intonation | **Note Names / Pitch Discrimination** | Absolute-pitch training, and higher-or-lower judgements down to a few cents. |
 | Pitch & intonation | **Intonation** | Sing degrees against a drone and get a cents readout against equal temperament or just intonation, plus a table of your sharp and flat tendencies. |
+| Written theory | **Staff & Keyboard Drills** | Fifteen drills. Identify notes, key signatures, intervals, scales and chords on the staff; build each of them on the staff; and on the piano keys, name a key, find a key, and name intervals, scales and chords. |
 
 You can change each exercise's settings with the ⚙ button. Your choices are saved.
 
@@ -76,8 +77,11 @@ It covers the academic and aural core of a degree. It can't replace lessons on y
 - **Levels** in most exercises. You pass a level with 17 of your last 20 right.
 - Adaptive practice: items you miss come up more often, and the Progress page lists what you mix up with what.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.
+- A **Glossary** tab: over 1,200 terms, A to Z, with search and a subject filter. It gathers the basic terms of the lessons, every interval, chord and scale in the app, and the key terms of all the courses, each linked to the page that explains it.
+- A back button that stays in view and names the page you came from, returns you to where you were on it, and a path at the top of each page to the course or tab above it.
 - A **Tools** tab with every ear-training exercise by skill, direct links to parts of the larger ones (such as cadences or the bass line in Harmonic Dictation), and a piano, tonic drone, metronome and tuner.
-- Settings: sampled grand piano (Salamander, included in the app), a synth piano, electric piano, organ, strings and sine. Also A4 tuning, sharps or flats, numbers or solfège, voice range, and a light or dark theme.
+- Six **calculators** on the Tools tab: accidental, interval, scale, chord, analysis (Roman numerals) and twelve-tone matrix.
+- Settings: sampled grand piano, guitar, harp, violin, cello, flute, clarinet, trumpet and saxophone (included in the app), a synth piano, electric piano, organ, strings and sine. Also A4 tuning, sharps or flats, numbers or solfège, voice range, and a light or dark theme.
 - One sound-delay setting for every timed exercise, measured with the timing check on the Tools page.
 - Backup and restore of all your data as a JSON file, with a reminder when it's been a while. Your progress is stored only in your browser.
 - Keyboard shortcuts on desktop: `1–9` to answer, `Space` or `R` to replay, `Enter` for the next question.
@@ -126,6 +130,10 @@ js/melody.js      tonal melody generator
 js/rhythm.js      rhythm cells, generator, notation renderer, playback
 js/staff.js       SVG staff notation
 js/pitch.js       YIN pitch detection from the microphone
+js/instruments.js the sampled instruments and their notes
+js/spell.js       spelled intervals, scales and chords; Roman numerals; twelve-tone matrix
+js/ministaff.js   the small staff of the drills and calculators, which can be tapped
+js/calculators.js the calculators
 js/engrave.js     music engraving, one staff to a full open score, four clefs
 js/midi.js, piano-input.js   MIDI keyboard and on-screen keys
 js/styles.js      excerpts for Name the Style
@@ -135,7 +143,7 @@ js/courses.js     course catalogue and the four-year plan
 js/course-pages.js, today.js   chapters, exams, transcript, daily plan
 js/content.js     parser for the course text (the format is described at the top)
 content/*.txt     the text of each course
-audio/piano/*     piano samples
+audio/*/*         instrument samples (sources in audio/README.txt)
 tests/*           run with `npm test` (Node 22; nothing to install)
 ```
 
@@ -145,4 +153,4 @@ When you add a file, add it to the list in `sw.js` too, and raise `VERSION` ther
 
 ## Credits
 
-Bravura music font (SIL OFL), Old Standard TT (SIL OFL), and piano samples from the Salamander Grand Piano by Alexander Holm (CC BY 3.0).
+Bravura music font (SIL OFL), Old Standard TT (SIL OFL), and piano samples from the Salamander Grand Piano by Alexander Holm (CC BY 3.0). The other instruments are adapted from tonejs-instruments (CC BY 3.0); see `audio/README.txt`.

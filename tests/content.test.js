@@ -9,6 +9,8 @@ import { KEY_NAMES, makeKey } from '../js/theory.js';
 import { METERS } from '../js/rhythm.js';
 import { LESSONS } from '../js/lessons.js';
 import { LEVELS } from '../js/levels.js';
+import { basicTerms, courseTerms, mergeTerms, searchTerms, fold } from '../js/glossary.js';
+import { backIndex } from '../js/nav.js';
 
 const root = new URL('../', import.meta.url), text = (p) => readFileSync(new URL(p, root), 'utf8');
 const raw = Object.fromEntries(COURSES.map((c) => [c.id, text(`content/${c.id}.txt`)]));
@@ -96,4 +98,23 @@ test('every ranked repertoire work has a matching, complete analysis', () => {
     for (const r of ranks) assert.ok(seen.has(r), `${id} rank ${r} is analysed`);
     for (const w of works) for (const part of ['Context', 'Form', 'Melody', 'Harmony']) assert.ok(w.includes(`- **${part}**: `), `${id} ${w.split('\n')[0]} has ${part}`);
   }
+});
+
+test('the glossary holds every course term and every basic term, each leading to a page that exists', () => {
+  const list = [...basicTerms(), ...COURSES.flatMap((c) => courseTerms(c, parsed[c.id]))], entries = mergeTerms(list), keys = new Set(entries.map((e) => e.key));
+  for (const [id, b] of Object.entries(chapters)) for (const t of termsOf(b)) assert.ok(keys.has(fold(t)), `${id}: ${t}`);
+  for (const t of list) {
+    const id = t.href.replace('#/learn/', '');
+    assert.ok(CHAPTERS[id] || LESSONS[id], t.href);
+    assert.ok(t.term && t.def && !/undefined/.test(t.term + t.def), `${t.term}: ${t.def}`);
+  }
+  assert.equal(new Set(entries.map((e) => e.key)).size, entries.length);
+  assert.equal(searchTerms(entries, 'takadimi').named[0].term, 'Takadimi');
+  assert.equal(searchTerms(entries, 'rubato').named[0].key.startsWith('rubato'), true);
+});
+
+test('back skips the levels of one study and finds the page before it', () => {
+  const trail = ['tools', 'ex/harmony', 'ex/harmony/bass', 'ex/harmony/2'].map((path) => ({ path }));
+  assert.equal(backIndex(trail, 3), 0);
+  assert.equal(backIndex(trail, 0), -1);
 });
