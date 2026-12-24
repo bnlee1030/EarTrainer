@@ -455,4 +455,17 @@ details.extras > summary small { color: var(--ink-2); }
 .matrix { border-collapse: collapse; width: 100%; table-layout: fixed; text-align: center; font-size: 15px; } .matrix td { border: 1px solid var(--faint); padding: 5px 0; } .matrix th { font-weight: 400; padding: 0; }
 .matrix button { width: 100%; min-height: 32px; padding: 0; border: 0; background: none; font-style: italic; font-size: 13px; cursor: pointer; } .matrix sub { font-size: 9px; }
 .kbd-box.fit .kbd { min-width: 0; }
-.quiz .choices { scroll-margin: 60px 0 calc(70px + env(safe-area-inset-bottom)); }
+
+/* ---------- fitting an exercise on one screen ---------- */
+.quiz { scroll-margin-top: calc(54px + env(safe-area-inset-top)); }
+.quiz:has(.start-btn) > :not(:has(.start-btn)) { display: none; } /* nothing to replay or read before Begin */
+.quiz .score:empty { display: none; }
+.explains .feedback { min-height: 66px; font-size: 15.5px; line-height: 1.4; } .feedback .why { color: var(--ink-2); } .feedback .chip { font-size: 14px; }
+.level-row { flex-wrap: nowrap; } .lvl { flex: 0 1 36px; min-width: 0; padding: 0; }
+.quick-sum { display: none; }
+.compact .title-block { margin: 0 0 8px; } .compact .title-block .num, .compact .title-block .sub, .compact .title-block .meta, .compact .lesson-nudge { display: none; }
+.compact .title-block h1 { font-size: 20px; margin: 0; letter-spacing: .05em; }
+.compact .levels { margin-bottom: 10px; } .compact .quick { margin-bottom: 10px; }
+.compact .quick-sum { display: flex; justify-content: space-between; gap: 10px; width: 100%; min-height: 34px; padding: 4px 0; border: 0; background: none; font: inherit; font-size: 15px; font-style: italic; text-align: left; color: var(--ink-2); cursor: pointer; }
+.compact .quick:has(.quick-sum):not(.open) .settings-form { display: none; }
+.choices.dock { position: sticky; bottom: calc(46px + env(safe-area-inset-bottom)); z-index: 4; background: var(--paper); padding: 8px 0; }

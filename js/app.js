@@ -193,6 +193,13 @@ function renderExercise(id, level) {
   app.append(titleBlock(ROMAN[idx] + '.', ex.title, ex.desc, acc ? `(${acc.n} answered · ${acc.pct}% recently)` : null));
   if (!acc && LESSONS[id]) app.append(h('p', { class: 'lesson-nudge' }, 'New to this study? ', h('a', { href: '#/learn/' + id }, 'Read the lesson first'), ' — it explains the theory, with examples you can hear.'));
   const host = h('div', { class: 'ex-host' });
+  // once an exercise has been used, its heading shrinks so that the question and the answers fit on one screen
+  app.classList.toggle('compact', !!acc);
+  host.addEventListener('click', (e) => {
+    if (!e.target.closest('.start-btn')) return;
+    app.classList.add('compact');
+    requestAnimationFrame(() => { const q = host.querySelector('.quiz'); if (q && q.getBoundingClientRect().bottom > innerHeight - 56) q.scrollIntoView({ block: 'start' }); });
+  });
   app.append(host);
   const bar = todayBar('ex', id, byId);
   const levelHost = h('div');
@@ -203,16 +210,26 @@ function renderExercise(id, level) {
   if (ex.quick) host.before(quickHost);
   const mount = () => {
     if (unmount) unmount();
-    if (ex.quick) clear(quickHost).append(settingsForm(ex.quick, s, () => { saveExSettings(id, s); mount(); }));
+    if (ex.quick) {
+      clear(quickHost).append(settingsForm(ex.quick, s, () => { saveExSettings(id, s); mount(); }));
+      if (ex.quick.length > 1) quickHost.prepend(quickSummary(ex.quick, s, quickHost));
+    }
     clear(host); clear(levelHost);
     const cur = graded ? levelOf(id, s) : null;
     setActiveLevel(id, cur);
     if (graded) { lb = levelBar(ex, cur, (i) => { s = { ...s, ...graded[i][1] }; saveExSettings(id, s); mount(); }); levelHost.append(lb.el); }
     unmount = ex.mount(host, s);
   };
-  cleanup = () => { if (unmount) unmount(); bar.stop(); offRecord(); setActiveLevel(id, null); };
+  cleanup = () => { if (unmount) unmount(); bar.stop(); offRecord(); setActiveLevel(id, null); app.classList.remove('compact'); };
   gearBtn.onclick = () => openExSettings(ex, s, (ns) => { s = { ...ex.defaults, ...ns }; mount(); toast('Settings saved'); });
   mount();
+}
+
+/** The quick settings in one line, which opens them. */
+function quickSummary(fields, s, box) {
+  const now = fields.map((f) => { const o = f.options.find(([v]) => v === s[f.key]); return o && (f.type === 'select' ? `${f.label.toLowerCase()} ${o[1].toLowerCase()}` : o[1]); }).filter(Boolean).join(' · ');
+  const b = h('button', { class: 'quick-sum', 'aria-expanded': String(box.classList.contains('open')), onclick: () => b.setAttribute('aria-expanded', String(box.classList.toggle('open'))) }, h('span', {}, now), h('u', {}, 'change'));
+  return b;
 }
 
 function itemLabel(exId, key) {
@@ -372,7 +389,7 @@ function levelBar(ex, current, choose) {
     el.append(h('div', { class: 'level-row' }, h('span', { class: 'sc' }, 'Level'), list.map(([name], i) => h('button', { class: 'lvl' + (i === current ? ' on' : '') + (levelStatus(ex.id, i).passed ? ' passed' : ''), title: name, 'aria-label': `Level ${i + 1}: ${name}${levelStatus(ex.id, i).passed ? ', passed' : ''}`, onclick: () => choose(i) }, i + 1))));
     const need = Math.ceil(LEVEL_WINDOW * LEVEL_PASS);
     el.append(h('p', { class: 'caption' }, current == null ? 'Your own settings (answers here don’t count toward a level).'
-      : `${list[current][0]}. ${st.passed ? 'Passed ✓' : st.n < LEVEL_WINDOW ? `${Math.round(st.acc * st.n)} right of ${st.n}; you need ${need} of your last ${LEVEL_WINDOW}` : `${Math.round(st.acc * st.n)} right of your last ${LEVEL_WINDOW}; you need ${need}`}`,
+      : `${list[current][0]}. ${st.passed ? 'Passed ✓' : `${st.n ? `${Math.round(st.acc * st.n)} of ${st.n < LEVEL_WINDOW ? st.n : `the last ${LEVEL_WINDOW}`} right · ` : ''}goal: ${need} of ${LEVEL_WINDOW}`}`,
       st && st.passed && current < list.length - 1 ? [' ', h('a', { class: 'xref', href: `#/ex/${ex.id}/${current + 1}` }, `Go on to level ${current + 2} ›`)] : null));
   };
   draw();

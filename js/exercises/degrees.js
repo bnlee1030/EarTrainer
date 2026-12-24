@@ -1,4 +1,5 @@
 // Functional ear training: cadence establishes key, identify the scale degree of notes.
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { DIATONIC_SEMIS, tonicNear, randInt, mod } from '../theory.js';
 import { playNote, playSeq, now, stopAll } from '../audio.js';
@@ -116,7 +117,8 @@ const ex = {
             { label: 'Tonic', fn: () => { stopAll(); playNote(tonic, now(), 1.2); } },
           ],
           playChoice: (v, i) => { stopAll(); playNote(notes[i].midi - notes[i].semis + v, now(), 0.7); },
-          advance: 500,
+          why: (v, r) => why.degree(v, r, key.mode),
+          advance: 500, resolves: true,
           onDone: () => {
             const step2 = RESOLVE_STEP[s.resolve];
             if (!step2) return 0;

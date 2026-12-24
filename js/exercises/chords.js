@@ -1,3 +1,4 @@
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { CHORDS, randInt, rand } from '../theory.js';
 import { playChord, playSeq, now, stopAll } from '../audio.js';
@@ -75,6 +76,7 @@ const ex = {
           answer: (i) => (i === 0 ? type : 'inv' + inv),
           label: (i) => (i === 0 ? CHORDS[type].name : INV_NAMES[inv]),
           item: (i) => (i === 0 ? type : 'inv' + inv), itemFor: (v) => v,
+          why: (v, r, i) => (i === 0 ? why.chord(v, r) : why.inversion(Number(v.slice(3)), inv)),
           play: () => play(),
           playChoice: (v, i) => (i === 0 ? play(v, inv) : play(type, Number(v.slice(3)))),
         };

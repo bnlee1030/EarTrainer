@@ -1,6 +1,6 @@
 // Harmonize a melody: choose a chord for each bar (or half bar), check the fit, hear the result.
 import { h, clear, scoreBar, timers } from '../ui.js';
-import { makeKey, tonicNear, pick, mod, parseChord, chordLabel, voiceSequence, CHORDS, KEY_NAMES } from '../theory.js';
+import { makeKey, tonicNear, pick, mod, parseChord, chordLabel, voiceSequence, CHORDS, KEY_NAMES, spellInKey } from '../theory.js';
 import { playNote, playChord, now, stopAll, ac } from '../audio.js';
 import { record } from '../storage.js';
 import { scoreEl } from '../engrave.js';
@@ -33,8 +33,7 @@ export function fit(key, id, notes) {
 }
 
 /** A sensible harmonization by dynamic programming (fit + functional motion + cadence). */
-export function suggest(key, segments) {
-  const pool = POOL[key.mode] || POOL.major;
+export function suggest(key, segments, pool = POOL[key.mode] || POOL.major) {
   const tonic = pool[0];
   const n = segments.length;
   const best = segments.map(() => ({}));
@@ -67,9 +66,10 @@ const ex = {
   icon: '',
   category: 'Functional hearing',
   desc: 'Choose the chord under each bar of a tune, hear your harmonization, and compare it with a suggested one.',
-  defaults: { source: 'tunes', perBar: 1, tempo: 80 },
+  defaults: { source: 'tunes', chords: 'all', perBar: 1, tempo: 80 },
   settings: [
     { key: 'source', label: 'Melodies', type: 'seg', options: [['tunes', 'Real tunes'], ['generated', 'Generated']] },
+    { key: 'chords', label: 'Chords to choose from', type: 'seg', options: [['primary', 'I IV V'], ['all', 'All seven']] },
     { key: 'perBar', label: 'Chords per bar', type: 'seg', options: [[1, 'One'], [2, 'Two (4/4 & 6/8)']] },
     { key: 'tempo', label: 'Tempo (beats per minute)', type: 'number', min: 40, max: 140, step: 5 },
   ],
@@ -77,13 +77,14 @@ const ex = {
     const T = timers();
     const score = scoreBar();
     let tune, segs, choice, cur, checked, sugg;
+    const poolNow = () => { const p = POOL[tune.key.mode] || POOL.major; return s.chords === 'primary' ? p.filter((id) => ['I', 'IV', 'V', 'i', 'iv'].includes(id)) : p; };
 
     const promptEl = h('div', { class: 'prompt' });
     const titleEl = h('p', { class: 'caption' });
     const controls = h('div', { class: 'controls' });
     const staffBox = h('div', { class: 'visual' });
     const feedbackEl = h('div', { class: 'feedback' });
-    const choicesEl = h('div', { class: 'choices' });
+    const choicesEl = h('div', { class: 'choices dock' });
     const actions = h('div', { class: 'controls center' });
     root.append(h('div', { class: 'quiz' }, score.el, promptEl, titleEl, controls, staffBox, feedbackEl, choicesEl, actions));
     const btn = (label, fn, cls = '') => h('button', { class: 'btn ' + cls, onclick: fn }, label);
@@ -160,8 +161,8 @@ const ex = {
 
     function renderChoices() {
       clear(choicesEl);
-      const pool = POOL[tune.key.mode] || POOL.major;
-      choicesEl.style.setProperty('--cols', 4);
+      const pool = poolNow();
+      choicesEl.style.setProperty('--cols', pool.length > 4 ? 4 : pool.length);
       pool.forEach((id, i) => choicesEl.append(h('button', { class: 'choice', onclick: () => pickChord(id) }, h('span', { class: 'choice-label' }, chordLabel(id)), h('kbd', {}, i + 1))));
     }
 
@@ -173,7 +174,13 @@ const ex = {
       stopAll(); playChord([v.bass, ...v.upper.map((m) => m - 12)], now(), 0.9, 0.55);
       if (sg.notes[0]) playNote(sg.notes[0].midi, now(), 0.9, 0.8);
       if (cur < segs.length - 1) cur++;
-      draw(); updateActions();
+      draw(); updateActions(); follow();
+    }
+
+    /** Keep the bar being harmonized, or at the end the Check button, in sight between the page head and the chords. */
+    function follow() {
+      const el = choice.every(Boolean) ? actions : staffBox.querySelector('.hl'), r = el?.getBoundingClientRect(), low = innerHeight - 190;
+      if (r && (r.top < 60 || r.bottom > low)) scrollBy({ top: r.top - (60 + low) / 2 + r.height / 2, behavior: 'smooth' });
     }
 
     function play(withChords) {
@@ -203,7 +210,7 @@ const ex = {
 
     function check() {
       checked = true;
-      sugg = suggest(tune.key, segs.map((sg) => sg.notes));
+      sugg = suggest(tune.key, segs.map((sg) => sg.notes), poolNow());
       const verdicts = segs.map((sg, i) => fit(tune.key, choice[i], sg.notes).verdict);
       const good = verdicts.filter((v) => v === 'good').length;
       const clash = verdicts.filter((v) => v === 'clash').length;
@@ -212,11 +219,12 @@ const ex = {
       const ok = clash === 0 && endsHome;
       score.add(ok);
       feedbackEl.className = 'feedback ' + (ok ? 'good' : 'bad');
-      feedbackEl.textContent = `${good} of ${segs.length} chords fit well${clash ? `, ${clash} clash with the melody` : ''}.${endsHome ? '' : ' A tune usually ends on the tonic chord.'} Listen with your chords, then compare.`;
+      const bad = verdicts.indexOf('clash'), strong = bad >= 0 && (segs[bad].notes.find((n) => n.start === 0) || segs[bad].notes[0]);
+      feedbackEl.textContent = `${good} of ${segs.length} chords fit well${clash ? `, ${clash} clash with the melody` : ''}.${strong ? ` The first clash: ${chordLabel(choice[bad])} has no ${spellInKey(tune.key, strong.midi).name.replace(/\d/, '')}, the main melody note there.` : ''}${endsHome ? '' : ' A tune usually ends on the tonic chord.'} Listen with your chords, then compare.`;
       draw(); updateActions();
     }
 
-    const onKey = (e) => { if (document.querySelector('.modal-wrap') || !tune) return; const pool = POOL[tune.key.mode] || POOL.major; if (/^[1-9]$/.test(e.key) && pool[e.key - 1]) pickChord(pool[e.key - 1]); };
+    const onKey = (e) => { if (document.querySelector('.modal-wrap') || !tune) return; const pool = poolNow(); if (/^[1-9]$/.test(e.key) && pool[e.key - 1]) pickChord(pool[e.key - 1]); };
     document.addEventListener('keydown', onKey);
     const start = btn('Begin', () => { start.remove(); ac(); newTune(); }, 'primary big start-btn');
     actions.append(start);

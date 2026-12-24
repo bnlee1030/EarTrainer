@@ -1,3 +1,4 @@
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { NUMERALS, numeralById, voiceProgression, voiceChord, bassFor, CHORDS, pick } from '../theory.js';
 import { playVoicedProgression, playChord, now, stopAll } from '../audio.js';
@@ -66,6 +67,7 @@ const ex = {
           key, parts: ids.length,
           prompt: `${changed ? 'New key: ' : 'Key: '}${key.label}`,
           answer: (i) => ids[i], item: (i) => `${key.mode}:${ids[i]}`, itemFor: (v) => `${key.mode}:${v}`,
+          why: (v, r) => why.numeral(key.mode, v, r),
           start: () => { stopAll(); if (s.cadenceFirst) { const t = playCadence(key); play(t + 0.6); } else play(); },
           play: () => { stopAll(); play(); },
           refs: [{ label: 'Cadence', fn: () => { stopAll(); playCadence(key); } }],

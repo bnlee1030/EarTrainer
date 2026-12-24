@@ -10,6 +10,13 @@ import { currentTerm } from './course-pages.js';
 const PORTION = { progressive: 30, dictation: 16, rhythmdict: 14, rhythmtap: 5, errors: 6, counterpoint: 1, harmony: 10, earplay: 12, harmonize: 8, singing: 12 };
 const portion = (id) => PORTION[id] || 12;
 
+// Everyone starts with these three: notes in a key, distances and rhythm.
+export const FOUNDATIONS = ['degrees', 'intervals', 'rhythmdict'];
+// after them, studies never tried come up in this order; reading and written work wait until the ear has a start
+const ORDER = [...FOUNDATIONS, 'progressive', 'chords', 'progressions', 'rhythmtap', 'dictation', 'scales', 'harmony', 'errors'];
+const place = (id) => (ORDER.indexOf(id) + 1 || 99);
+const started = (id) => LEVELS[id].some((_, k) => passed(id, k));
+
 /** Days since each exercise was last practised (Infinity if never). */
 export function lastPractised(days, today = new Date()) {
   const out = {};
@@ -21,15 +28,17 @@ export function buildPlan() {
   const st = getStats(), term = currentTerm(), ago = lastPractised(st.days), steps = [];
   const due = srsDue(Object.keys(getSrs())).length, anyRead = Object.keys(getProgress().read).length > 0;
   if (due || anyRead) steps.push({ kind: 'ex', id: 'histreview', n: due ? Math.min(20, Math.max(5, due)) : 8, why: due ? `${due} card${due > 1 ? 's' : ''} due for review` : 'new cards from your reading' });
-  const open = term.skills.filter(([id, n]) => Array.from({ length: n }, (_, k) => passed(id, k)).some((x) => !x))
-    .sort((a, b) => (ago[b[0]] ?? 99) - (ago[a[0]] ?? 99));
-  open.slice(0, 2).forEach(([id, n]) => {
+  const base = FOUNDATIONS.filter((id) => !started(id));
+  // what you keep getting wrong comes first
+  const weak = Object.entries(st.ex).map(([id, e]) => [id, e.recent.length, e.recent.reduce((a, b) => a + b, 0) / Math.max(1, e.recent.length)])
+    .filter(([id, n, acc]) => n >= 10 && acc < 0.85 && !base.includes(id) && id !== 'histreview').sort((a, b) => a[2] - b[2])[0];
+  if (weak) steps.push({ kind: 'ex', id: weak[0], n: portion(weak[0]), why: `a weak spot: ${Math.round(weak[2] * 100)}% recently` });
+  const open = term.skills.filter(([id, n]) => id !== weak?.[0] && Array.from({ length: n }, (_, k) => passed(id, k)).some((x) => !x))
+    .sort((a, b) => (ago[b[0]] ?? 99) - (ago[a[0]] ?? 99) || place(a[0]) - place(b[0]));
+  (base.length ? base.map((id) => [id, 1]) : open.slice(0, 2)).forEach(([id, n]) => {
     if (id === 'progressive') { const u = Array.from({ length: n }, (_, k) => k).find((k) => !passed(id, k)); steps.push({ kind: 'ex', id, n: portion(id), why: `unit ${u + 1}: ${UNITS[u].title}`, level: u }); return; }
     const l = nextLevel(id); steps.push({ kind: 'ex', id, n: portion(id), level: l, why: `level ${l + 1}: ${LEVELS[id][l][0]}` });
   });
-  const weak = Object.entries(st.ex).map(([id, e]) => [id, e.recent.length, e.recent.reduce((a, b) => a + b, 0) / Math.max(1, e.recent.length)])
-    .filter(([id, n, acc]) => n >= 10 && acc < 0.85 && !steps.some((s) => s.id === id)).sort((a, b) => a[2] - b[2])[0];
-  if (weak) steps.push({ kind: 'ex', id: weak[0], n: portion(weak[0]), why: `a weak spot: ${Math.round(weak[2] * 100)}% recently` });
   const read = getProgress().read;
   const ch = term.courses.flatMap((c) => termChapters(c, term.half)).filter(([id]) => !read[id]);
   if (ch.length) steps.push({ kind: 'read', id: ch[0][0], n: 1, why: CHAPTERS[ch[0][0]].course.title });

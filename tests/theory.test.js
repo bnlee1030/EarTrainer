@@ -5,6 +5,14 @@ import { existsSync } from 'node:fs';
 import { CHORDS, SCALES, KEY_NAMES, makeKey, parseName } from '../js/theory.js';
 import { above as spellAbove, nameOf as spellName, midiOf as spellMidi, scaleNotes, chordNotes, intervalBetween, SPELLED_INTERVALS, diatonicChords, numeralOf, secondaryOf, matrixOf } from '../js/spell.js';
 import drill, { TASKS, make as makeDrill } from '../js/exercises/drill.js';
+import * as why from '../js/explain.js';
+import notenames from '../js/exercises/notenames.js';
+import pitchdiff from '../js/exercises/pitchdiff.js';
+import earplay, { transpose } from '../js/exercises/earplay.js';
+import harmonize from '../js/exercises/harmonize.js';
+import themesEx from '../js/exercises/themes.js';
+import singing from '../js/exercises/singing.js';
+import intonation from '../js/exercises/intonation.js';
 import { SAMPLED, sampledFor } from '../js/instruments.js';
 import { inversionIssue } from '../js/exercises/chords.js';
 import { primeForm, rowForm, GEN } from '../js/exercises/written.js';
@@ -173,4 +181,36 @@ test('every drill asks answerable questions', () => {
 test('every instrument sample exists, and notes out of reach go to the piano', () => {
   for (const [k, v] of Object.entries(SAMPLED)) { assert.ok(v.notes.every((n, i) => !i || n.midi > v.notes[i - 1].midi), k); for (const n of v.notes) assert.ok(existsSync(new URL(`../audio/${n.id}.mp3`, import.meta.url)), n.id); }
   assert.equal(sampledFor('flute', 45), 'piano'); assert.equal(sampledFor('flute', 72), 'flute');
+});
+
+test('every wrong answer is explained, without naming the right one', () => {
+  const bad = /undefined|NaN|null|Compared with [^,]*, \./, ok = (t, id) => { assert.ok(t.length > 15 && t.length < 230 && !bad.test(t), `${id}: ${t}`); return t; };
+  const pairs = (list, fn) => list.forEach((a) => list.forEach((b) => a !== b && fn(a, b)));
+  for (const mode of ['major', 'minor']) {
+    pairs([...Array(12).keys()], (a, b) => ok(why.degree(a, b, mode), 'degree'));
+    const ids = mode === 'major' ? ['I', 'I6', 'ii6', 'IV', 'I64', 'V', 'V7', 'V65', 'V42', 'vi', 'vii°6', 'V7/V', '♭VI'] : ['i', 'i6', 'ii°6', 'iv', 'i64', 'V', 'V7', 'VI', 'vii°7'];
+    pairs(ids, (a, b) => ok(why.numeral(mode, a, b), 'numeral'));
+  }
+  pairs([...Array(24).keys()].map((x) => x + 1), (a, b) => ok(why.interval(a, b), 'interval'));
+  pairs(Object.keys(CHORDS), (a, b) => ok(why.chord(a, b), `${a}/${b}`)); pairs(Object.keys(SCALES), (a, b) => ok(why.scale(a, b), `${a}/${b}`));
+  assert.equal(why.chord('maj', 'min'), 'Compared with major, the 3rd is a half step lower.');
+  assert.equal(why.scale('natMinor', 'harmMinor'), 'Compared with Natural minor (Aeolian), this scale has 7 and not ♭7.');
+  pairs(['PAC', 'IAC', 'HC', 'PC', 'DC'], (a, b) => ok(why.cadence('Half', a, b), 'cadence')); pairs(['none', 'V', 'IV', 'vi'], (a, b) => ok(why.modulation(a, b), 'modulation'));
+  pairs(['AABA', 'AABB', 'ABAB', 'ABAC', 'AAAB'], (a, b) => ok(why.phrases(a, b), 'form')); assert.match(why.phrases('AABA', 'AABB'), /phrase 4.*repeats phrase 1|phrase 4: in AABA it repeats phrase 2/);
+  pairs(['2/4', '3/4', '4/4', '6/8'], (a, b) => ok(why.meter(a, b), 'meter')); pairs(['♭9', '9', '♯9', '♯11', '♭13', '13'], (a, b) => ok(why.tension(a, b), 'tension'));
+  for (const { id } of TASKS) for (let i = 0; i < 80; i++) {
+    const g = makeDrill({ ...drill.defaults, accidentals: true, task: id });
+    if (g.choices) g.parts.forEach((p, k) => g.choices(k).forEach((c) => c.value !== p && ok(g.explain(c.value, k), id)));
+    else if (g.press != null) [1, 5, 11].forEach((d) => ok(g.explain((g.press + d) % 12, 0), id));
+    else if (g.build.key == null) ok(g.build.hint(g.build.solution.map((n) => ({ ...n, acc: n.acc + 1 }))), id);
+  }
+});
+test('levels only use settings that their exercise has', () => {
+  const all = { drill, notenames, pitchdiff, earplay, transpose, harmonize, themes: themesEx, singing, intonation };
+  for (const [id, ex] of Object.entries(all)) for (const [name, patch] of LEVELS[id]) for (const [k, v] of Object.entries(patch)) {
+    assert.ok(k in ex.defaults, `${id}, ${name}: ${k}`);
+    const f = ex.settings.find((x) => x.key === k), s = { ...ex.defaults, ...patch };
+    if (f && ['seg', 'select', 'multi'].includes(f.type)) { const o = (typeof f.options === 'function' ? f.options(s) : f.options).map((x) => x[0]); [].concat(v).forEach((x) => assert.ok(o.includes(x), `${id}, ${name}: ${k} ${x}`)); }
+    if (f?.type === 'number') assert.ok(v >= f.min && v <= f.max, `${id} ${k}`);
+  }
 });

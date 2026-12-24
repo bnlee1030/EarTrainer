@@ -1,3 +1,4 @@
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { INTERVALS, randInt, pick } from '../theory.js';
 import { playNote, playChord, now, stopAll } from '../audio.js';
@@ -44,7 +45,7 @@ const ex = {
         return {
           parts: 1, prompt: `Identify the ${dirLabel} interval`,
           answer: () => semis, item: () => `${dir}:${semis}`, itemFor: (v) => `${dir}:${v}`,
-          play: () => play(), playChoice: (v) => play(v),
+          play: () => play(), playChoice: (v) => play(v), why: why.interval,
         };
       },
     }, s);

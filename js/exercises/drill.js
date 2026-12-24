@@ -1,4 +1,5 @@
 // Staff & Keyboard Drills: fifteen short drills. Identify what is on the staff, build it yourself, or work on the piano keys.
+import * as why from '../explain.js';
 import { runQuiz, h, clear, ON_WRONG } from '../ui.js';
 import { INTERVALS, CHORDS, SCALES, LETTERS, PC_BOTH, mod, pick, rand, randInt, keySignature } from '../theory.js';
 import { playChord, playSeq, now, stopAll } from '../audio.js';
@@ -8,7 +9,7 @@ import { keyboard } from '../keyboard.js';
 import { pianoInput } from '../piano-input.js';
 import { ministaff } from '../ministaff.js';
 import { inversionIssue } from './chords.js';
-import { above, accText, atStep, stepOf, midiOf, nameOf, pcOf, sameNote, scaleNotes, chordNotes, invert, longInterval, keyWith, ALL_KEYS, SPELLED_INTERVALS } from '../spell.js';
+import { above, accText, atStep, stepOf, midiOf, nameOf, pcOf, sameNote, scaleNotes, chordNotes, invert, intervalBetween, longInterval, keyWith, ALL_KEYS, SPELLED_INTERVALS } from '../spell.js';
 
 export const TASKS = [
   { id: 'noteId', group: 'id', title: 'Notes', hint: 'name a note on the staff', name: 'Note identification' },
@@ -40,6 +41,9 @@ function rootFor(clef, fits) {
   for (let i = 0; i < 400; i++) { const r = atStep(low + rand(7), pick([0, 0, 0, 1, -1])); if (fits(r)) return r; }
   return atStep(low);
 }
+const signs = (n) => (n ? `${Math.abs(n)} ${n < 0 ? 'flat' : 'sharp'}${Math.abs(n) > 1 ? 's' : ''}` : 'no sharps or flats');
+/** The way from one key to another: "2 half steps higher". */
+const away = (from, to) => { const d = mod(to - from + 6, 12) - 6; return `${Math.abs(d)} half step${Math.abs(d) > 1 ? 's' : ''} ${d > 0 ? 'higher' : 'lower'}`; };
 const wantedChord = (r, id) => { const n = chordNotes(r, id); return neat(n) || (id === 'dim7' && legible(n)); };
 
 /**
@@ -56,55 +60,56 @@ export function make(s) {
   switch (t) {
     case 'noteId': case 'noteMake': {
       const c = CLEF[clef], n = atStep(randInt(c.top - 8 - s.ledger * 2 - 1, c.top + s.ledger * 2 + 1), s.accidentals ? pick([-1, 0, 1]) : 0);
-      if (t === 'noteMake') return { prompt: `Put ${nameOf(n)} on the staff`, item: item(`${clef} clef`), sound: [midiOf(n)], text: nameOf(n), build: { clef, given: [], max: 1, accidentals: s.accidentals, solution: [n], ok: ([m]) => sameNote(m, n) } };
+      if (t === 'noteMake') return { prompt: `Put ${nameOf(n)} on the staff`, item: item(`${clef} clef`), sound: [midiOf(n)], text: nameOf(n), build: { clef, given: [], max: 1, accidentals: s.accidentals, solution: [n], ok: ([m]) => sameNote(m, n), hint: ([m]) => (m.letter === n.letter ? `The place is right. That is ${nameOf(m)}: check the accidental.` : `That is ${nameOf(m)}.`) } };
       return { prompt: 'Name this note', item: item(`${clef} clef`), sound: [midiOf(n)], draw: staff([[n]]), parts: s.accidentals ? [LETTERS[n.letter], accText(n.acc) || '♮'] : [LETTERS[n.letter]],
-        choices: (i) => (i ? ['♭', '♮', '♯'] : ['A', 'B', 'C', 'D', 'E', 'F', 'G']).map((x) => ({ value: x, label: x })), text: nameOf(n) };
+        choices: (i) => (i ? ['♭', '♮', '♯'] : ['A', 'B', 'C', 'D', 'E', 'F', 'G']).map((x) => ({ value: x, label: x })), text: nameOf(n),
+        explain: (v, i) => (i ? 'Look at the sign in front of the note: ♭ lowers it, ♯ raises it, and no sign means natural.' : `The ${clef} clef marks the line of ${atStep(c.line).oct === 4 && c.line === 28 ? 'middle C' : LETTERS[atStep(c.line).letter]}. Count lines and spaces from there; this note is not ${v}.`) };
     }
     case 'keyId': case 'keyMake': {
       const mode = s.keyMode === 'both' ? pick(['major', 'minor']) : s.keyMode, count = adaptivePick('drill', ALL_KEYS[mode].map((_, i) => i - 7), (x) => item(keyWith(x, mode).label), s.adaptive), key = keyWith(count, mode), sig = keySignature(key);
       const why = count ? `${sig.count} ${sig.type}${sig.count > 1 ? 's' : ''}` : 'no sharps or flats';
       const sound = [0, 2, 4].map((d) => 60 + mod(key.tonicPc + key.scale[d], 12)).sort((a, b) => a - b);
       if (t === 'keyMake') return { prompt: `Write the key signature of ${key.label}`, item: item(key.label), sound: [sound], text: why, build: { clef, key: count, mode } };
-      return { prompt: `Which ${mode} key has this signature?`, item: item(key.label), sound: [sound], draw: staff([], { sig }), parts: [key.name], choices: () => ALL_KEYS[mode].map((x) => ({ value: x, label: x })), itemFor: (v) => item(`${v} ${mode}`), text: key.label, why };
+      return { prompt: `Which ${mode} key has this signature?`, item: item(key.label), sound: [sound], draw: staff([], { sig }), parts: [key.name], choices: () => ALL_KEYS[mode].map((x) => ({ value: x, label: x })), itemFor: (v) => item(`${v} ${mode}`), explain: (v) => `${v} ${mode} has ${signs(ALL_KEYS[mode].indexOf(v) - 7)}. This signature has ${signs(count)}.`, text: key.label, why };
     }
     case 'intId': case 'intMake': {
       const name = adapt(s.intervals), [, steps, semis] = IV[name];
       const lo = rootFor(clef, (r) => neat([above(r, steps, semis)])), hi = above(lo, steps, semis), sound = [midiOf(lo), midiOf(hi)];
       const why = `${nameOf(lo)} up to ${nameOf(hi)}`;
-      if (t === 'intMake') return { prompt: `Write the note a ${longInterval(name)} above ${nameOf(lo)}`.replace(/ a (?=[ao])/, ' an '), item: item(name), sound, text: nameOf(hi), build: { clef, given: [lo], max: 1, accidentals: true, melodic: true, solution: [hi], ok: ([m]) => sameNote(m, hi) && m.oct === hi.oct } };
-      return { prompt: 'Name the interval', item: item(name), itemFor: item, sound, draw: staff([[lo], [hi]]), parts: [name], choices: () => SPELLED_INTERVALS.filter(([x]) => s.intervals.includes(x)).map(([x]) => ({ value: x, label: x, sub: longInterval(x) })), text: longInterval(name), why };
+      if (t === 'intMake') return { prompt: `Write the note a ${longInterval(name)} above ${nameOf(lo)}`.replace(/ a (?=[ao])/, ' an '), item: item(name), sound, text: nameOf(hi), build: { clef, given: [lo], max: 1, accidentals: true, melodic: true, solution: [hi], ok: ([m]) => sameNote(m, hi) && m.oct === hi.oct, hint: ([m]) => { const got = intervalBetween(lo, m); return stepOf(m) < stepOf(lo) ? 'Write it above the given note.' : stepOf(m) > stepOf(lo) + 7 ? 'That is more than an octave above.' : got ? `That is ${/^[Aa]/.test(longInterval(got)) ? 'an' : 'a'} ${longInterval(got)}.` : 'Count the letters first, then the half steps.'; } } };
+      return { prompt: 'Name the interval', item: item(name), itemFor: item, sound, draw: staff([[lo], [hi]]), parts: [name], choices: () => SPELLED_INTERVALS.filter(([x]) => s.intervals.includes(x)).map(([x]) => ({ value: x, label: x, sub: longInterval(x) })), text: longInterval(name), why, explain: (v) => (v.slice(-1) !== name.slice(-1) ? `Count the letters, both ends included: from ${LETTERS[lo.letter]} up to ${LETTERS[hi.letter]} is ${steps + 1}, not ${v.slice(-1)}.` : `The number is right. A ${longInterval(v)} is ${IV[v][2]} half steps; this is ${semis}.`.replace(/A (?=[ao])/, 'An ')) };
     }
     case 'scaleId': case 'scaleMake': {
       const id = adapt(scaleSet.length ? scaleSet : ['major']), tonic = rootFor(clef, (r) => neat(scaleNotes(r, id))), notes = scaleNotes(tonic, id), sound = notes.map(midiOf), names = notes.slice(0, -1).map(nameOf).join(' ');
-      if (t === 'scaleMake') return { prompt: `Add the accidentals: ${nameOf(tonic)} ${SCALES[id].name}`, item: item(SCALES[id].name), sound, text: names, build: { clef, accidentals: true, melodic: true, fill: true, solution: notes, ok: (ns) => ns.every((n, i) => sameNote(n, notes[i])) } };
-      return { prompt: 'Which scale is this?', item: item(SCALES[id].name), itemFor: (v) => item(SCALES[v].name), sound, draw: staff(notes.map((n) => [n])), parts: [id], choices: () => s.scales.map((k) => ({ value: k, label: SCALES[k].name })), text: SCALES[id].name, why: names };
+      if (t === 'scaleMake') return { prompt: `Add the accidentals: ${nameOf(tonic)} ${SCALES[id].name}`, item: item(SCALES[id].name), sound, text: names, build: { clef, accidentals: true, melodic: true, fill: true, solution: notes, ok: (ns) => ns.every((n, i) => sameNote(n, notes[i])), hint: (ns) => { const bad = ns.map((n, i) => (sameNote(n, notes[i]) ? 0 : i + 1)).filter(Boolean); return `Check note${bad.length > 1 ? 's' : ''} ${bad.join(', ')}, counting from the tonic.`; } } };
+      return { prompt: 'Which scale is this?', item: item(SCALES[id].name), itemFor: (v) => item(SCALES[v].name), sound, draw: staff(notes.map((n) => [n])), explain: (v) => why.scale(v, id), parts: [id], choices: () => s.scales.map((k) => ({ value: k, label: SCALES[k].name })), text: SCALES[id].name, why: names };
     }
     case 'chordId': case 'chordMake': {
       const id = adapt(s.chords), root = rootFor(clef, (r) => wantedChord(r, id)), notes = chordNotes(root, id), names = notes.map(nameOf).join(' '), full = `${nameOf(root)}${CHORDS[id].sym}`;
-      if (t === 'chordMake') return { prompt: `Build ${full} (${CHORDS[id].name.toLowerCase()})`, item: item(CHORDS[id].name), sound: [notes.map(midiOf)], text: names, build: { clef, given: [root], max: notes.length - 1, accidentals: true, solution: notes.slice(1), ok: (ns) => notes.slice(1).every((n) => ns.some((m) => sameNote(m, n))) } };
+      if (t === 'chordMake') return { prompt: `Build ${full} (${CHORDS[id].name.toLowerCase()})`, item: item(CHORDS[id].name), sound: [notes.map(midiOf)], text: names, build: { clef, given: [root], max: notes.length - 1, accidentals: true, solution: notes.slice(1), ok: (ns) => notes.slice(1).every((n) => ns.some((m) => sameNote(m, n))), hint: (ns) => { const bad = ns.filter((m) => !notes.slice(1).some((n) => sameNote(m, n))); return bad.length ? `${bad.map(nameOf).join(' and ')} ${bad.length > 1 ? 'do' : 'does'} not belong. ${id.startsWith('sus') ? 'Replace the 3rd.' : 'Stack the letters in thirds first, then count half steps.'}` : 'One note is there twice.'; } } };
       const inv = s.inversions && notes.length < 5 && inversionIssue(id, s.chords) !== 'twin' ? rand(notes.length) : 0, shown = invert(notes, inv);
-      return { prompt: 'Name the chord type', item: item(CHORDS[id].name), itemFor: (v) => item(CHORDS[v].name), sound: [shown.map(midiOf)], draw: staff([shown]), parts: [id], choices: () => s.chords.map((k) => ({ value: k, label: CHORDS[k].name, sub: 'C' + CHORDS[k].sym })), text: CHORDS[id].name, why: `${full}: ${names}` };
+      return { prompt: 'Name the chord type', item: item(CHORDS[id].name), itemFor: (v) => item(CHORDS[v].name), sound: [shown.map(midiOf)], draw: staff([shown]), explain: (v) => why.chord(v, id), parts: [id], choices: () => s.chords.map((k) => ({ value: k, label: CHORDS[k].name, sub: 'C' + CHORDS[k].sym })), text: CHORDS[id].name, why: `${full}: ${names}` };
     }
     case 'kbNote': {
       const pc = adaptivePick('drill', [...Array(12).keys()], (x) => item(PC_BOTH[x]), s.adaptive), midi = 48 + pc + 12 * rand(2);
-      return { prompt: 'Name the marked key', item: item(PC_BOTH[pc]), itemFor: (v) => item(PC_BOTH[v]), sound: [midi], draw: keys([midi]), parts: [pc], choices: () => PC_BOTH.map((x, i) => ({ value: i, label: x })), text: PC_BOTH[pc] };
+      return { prompt: 'Name the marked key', item: item(PC_BOTH[pc]), itemFor: (v) => item(PC_BOTH[v]), sound: [midi], draw: keys([midi]), explain: (v) => `${PC_BOTH[v]} is not it: the marked key is ${away(v, pc)}. Find the groups of two and three black keys first: C is just left of the two.`, parts: [pc], choices: () => PC_BOTH.map((x, i) => ({ value: i, label: x })), text: PC_BOTH[pc] };
     }
     case 'kbReverse': {
       const pc = adaptivePick('drill', [...Array(12).keys()], (x) => item(PC_BOTH[x]), s.adaptive), names = PC_BOTH[pc].split('/');
-      return { prompt: `Press ${pick(names)}`, item: item(PC_BOTH[pc]), itemFor: (v) => item(PC_BOTH[v]), sound: null, press: pc, parts: [pc], text: PC_BOTH[pc] };
+      return { prompt: `Press ${pick(names)}`, item: item(PC_BOTH[pc]), itemFor: (v) => item(PC_BOTH[v]), sound: null, press: pc, explain: (v) => `That was ${PC_BOTH[v]}. Go ${away(v, pc)}.`, parts: [pc], text: PC_BOTH[pc] };
     }
     case 'kbInt': {
       const all = INTERVALS.slice(1, 13), by = (x) => all.find((i) => i.semis === x).name, semis = adaptivePick('drill', s.semis, (x) => item(by(x)), s.adaptive), lo = randInt(48, 72 - semis);
-      return { prompt: 'Name the interval between the marked keys', item: item(by(semis)), itemFor: (v) => item(by(v)), sound: [lo, lo + semis], draw: keys([lo, lo + semis]), parts: [semis], choices: () => all.filter((i) => s.semis.includes(i.semis)).map((i) => ({ value: i.semis, label: i.short, sub: i.name })), text: by(semis), why: `${semis} half step${semis > 1 ? 's' : ''}` };
+      return { prompt: 'Name the interval between the marked keys', item: item(by(semis)), itemFor: (v) => item(by(v)), sound: [lo, lo + semis], draw: keys([lo, lo + semis]), explain: (v) => `Count every key, black and white, from the lower to the upper: ${semis} half steps. A ${by(v).toLowerCase()} is ${v}.`.replace(/A (?=o)/, 'An '), parts: [semis], choices: () => all.filter((i) => s.semis.includes(i.semis)).map((i) => ({ value: i.semis, label: i.short, sub: i.name })), text: by(semis), why: `${semis} half step${semis > 1 ? 's' : ''}` };
     }
     case 'kbScale': {
       const id = adapt(s.scales), tonic = randInt(48, 60), midis = [...SCALES[id].iv, 12].map((x) => tonic + x);
-      return { prompt: 'Which scale is marked, from its lowest key?', item: item(SCALES[id].name), itemFor: (v) => item(SCALES[v].name), sound: midis, draw: keys(midis), parts: [id], choices: () => s.scales.map((k) => ({ value: k, label: SCALES[k].name })), text: SCALES[id].name };
+      return { prompt: 'Which scale is marked, from its lowest key?', item: item(SCALES[id].name), itemFor: (v) => item(SCALES[v].name), sound: midis, draw: keys(midis), explain: (v) => why.scale(v, id), parts: [id], choices: () => s.scales.map((k) => ({ value: k, label: SCALES[k].name })), text: SCALES[id].name };
     }
     default: {
       const id = adapt(s.chords), iv = CHORDS[id].iv, root = randInt(48, 59), inv = s.inversions && iv.length < 5 && inversionIssue(id, s.chords) !== 'twin' ? rand(iv.length) : 0;
       const midis = iv.map((x, i) => root + x + (i < inv ? 12 : 0));
-      return { prompt: 'Which chord type is marked?', item: item(CHORDS[id].name), itemFor: (v) => item(CHORDS[v].name), sound: [midis], draw: keys(midis), parts: [id], choices: () => s.chords.map((k) => ({ value: k, label: CHORDS[k].name, sub: 'C' + CHORDS[k].sym })), text: CHORDS[id].name, why: `root ${PC_BOTH[root % 12]}` };
+      return { prompt: 'Which chord type is marked?', item: item(CHORDS[id].name), itemFor: (v) => item(CHORDS[v].name), sound: [midis], draw: keys(midis), explain: (v) => why.chord(v, id), parts: [id], choices: () => s.chords.map((k) => ({ value: k, label: CHORDS[k].name, sub: 'C' + CHORDS[k].sym })), text: CHORDS[id].name, why: `root ${PC_BOTH[root % 12]}` };
     }
   }
 }
@@ -115,7 +120,7 @@ function builder(b, answer) {
   let locked = false, count = 0;
   let notes = b.fill ? b.solution.map((n, i) => ({ ...n, acc: i === 0 || i === b.solution.length - 1 ? n.acc : 0, fixed: i === 0 || i === b.solution.length - 1 })) : [], sel = b.fill ? 1 : -1;
   const btn = (label, fn, o = {}) => h('button', { class: 'btn ' + (o.cls || ''), disabled: locked || o.off, 'aria-label': o.aria, onclick: fn }, label);
-  const submit = (ok) => answer(ok ? 'right' : 'wrong');
+  const submit = (ok) => { b.said = ok ? '' : b.key != null ? `That is ${keyWith(count, b.mode).label}, with ${signs(count)}.` : b.hint(notes); answer(ok ? 'right' : 'wrong'); };
 
   function drawKey() {
     const sig = { type: count < 0 ? 'flat' : 'sharp', count: Math.abs(count) };
@@ -203,7 +208,7 @@ const ex = {
         const g = make(s), parts = g.parts || ['right'];
         const sound = () => { stopAll(); if (Array.isArray(g.sound[0])) playChord(g.sound[0], now(), 1.4); else playSeq(g.sound, now(), g.sound.length > 4 ? 0.22 : 0.5); };
         return {
-          g, parts: parts.length, prompt: g.prompt, visual: g.draw ? g.draw() : null, answer: (i) => parts[i], item: () => g.item, itemFor: g.itemFor,
+          g, parts: parts.length, prompt: g.prompt, visual: g.draw ? g.draw() : null, answer: (i) => parts[i], item: () => g.item, itemFor: g.itemFor, why: (v, r, i) => (g.build ? g.build.said : g.explain(v, i)),
           label: (i) => (parts.length > 1 ? parts[i] : g.text), start: () => {}, play: () => {}, noReplay: true, reveal: () => (g.why ? `(${g.why})` : ''), advance: g.build ? 1500 : 900,
           onDone: s.hear && g.sound ? () => { sound(); return Array.isArray(g.sound[0]) ? 900 : g.sound.length * (g.sound.length > 4 ? 220 : 500); } : undefined,
         };

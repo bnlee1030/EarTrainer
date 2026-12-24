@@ -1,6 +1,6 @@
 // Offline support. The app itself is cached on install and refreshed from the network whenever
 // there is one; the piano samples are cached separately, so an update does not download them again.
-const VERSION = 'v22';
+const VERSION = 'v23';
 const APP = 'shell-' + VERSION;
 const SAMPLES = 'samples-1';
 const TIMEOUT = 4000; // on a poor connection, stop waiting and use the cached copy
@@ -9,7 +9,7 @@ const list = (dir, ext, names) => names.split(' ').map((n) => `${dir}/${n}.${ext
 const SHELL = [
   './', 'index.html', 'css/style.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png',
   ...list('fonts', 'woff2', 'Bravura OldStandard-Regular OldStandard-Italic OldStandard-Bold'),
-  ...list('js', 'js', 'app audio calculators content course-pages courses curriculum engrave entry glossary instruments keyboard lesson lessons-functional lessons-jazz lessons-rudiments lessons levels melody midi ministaff nav piano-input pitch rhythm spell staff storage styles syllables themes theory today tunes ui'),
+  ...list('js', 'js', 'app audio calculators content course-pages courses curriculum engrave entry explain glossary instruments keyboard lesson lessons-functional lessons-jazz lessons-rudiments lessons levels melody midi ministaff nav piano-input pitch rhythm spell staff storage styles syllables themes theory today tunes ui'),
   ...list('js/exercises', 'js', 'chords common counterpoint degrees dictation drill earplay errors form harmonize harmony histreview intervals intonation jazz keyharmony notenames pitchdiff progressions progressive reading rhythmdict rhythmtap scales singing style themes tools voicing written'),
   ...list('content', 'txt', 'h1 h2 h3 h4 h5 h6 c1 c2 c3 c4 c5 c6 c7 g1 r1 t1 t2 t3 t4 t5 t6 t7 t8 m1 m2 m3 m4 p1'),
 ];
