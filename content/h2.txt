@@ -1068,7 +1068,7 @@ L Handel, *Theodora* | 1750 | the composer’s own favourite, and a failure
 Transcribing Italian concertos taught Bach, in the words of his first biographer, to *think musically*: to order ideas, relate them and carry them through. North German fantasy now meets Italian tonal planning. In the *Orgelbüchlein* each short chorale prelude takes one motive as an image of the text. In *Durch Adams Fall ist ganz verderbt* ("Through Adam's fall all is corrupted") the pedal drops again and again through diminished sevenths, a fall you can feel in your feet.
 
 @ clef=bass nobar tempo=54
-A3q B2q rq G3q G#2q rq
+A3q B2q rq G3q A2q rq
 ^ The "fall" figure in the pedals: plunging sevenths (illustration based on the Orgelbüchlein's idea).
 
 ## Cöthen: suites and concertos
@@ -1386,7 +1386,7 @@ The three-movement opera overture (**sinfonia**, fast–slow–fast) moved into 
 
 ## Gluck's reform
 
-**Christoph Willibald Gluck** (1714–1787) and the poet **Ranieri de' Calzabigi** wished to rescue opera from singers' vanity. In the preface to ***Alceste*** (1767) they state their aims: music should serve poetry; no ritornello should interrupt the action; the overture should prepare the drama; the gap between recitative and aria should narrow; the goal is "a beautiful simplicity". In ***Orfeo ed Euridice*** (Vienna, 1762) Orpheus pleads with the Furies, who shout "No!" in unison; over the course of the scene their cries weaken. When he has lost her a second time he sings "Che farò senza Euridice", in C *major*. Critics have long asked whether so serene a tune can express such grief, and Gluck himself said that the slightest change of tempo would turn it into a puppet dance.
+**Christoph Willibald Gluck** (1714–1787) and the poet **Ranieri de' Calzabigi** wished to rescue opera from singers' vanity. In the preface to ***Alceste*** (staged 1767, preface printed 1769) they state their aims: music should serve poetry; no ritornello should interrupt the action; the overture should prepare the drama; the gap between recitative and aria should narrow; the goal is "a beautiful simplicity". In ***Orfeo ed Euridice*** (Vienna, 1762) Orpheus pleads with the Furies, who shout "No!" in unison; over the course of the scene their cries weaken. When he has lost her a second time he sings "Che farò senza Euridice", in C *major*. Critics have long asked whether so serene a tune can express such grief, and Gluck himself said that the slightest change of tempo would turn it into a puppet dance.
 
 * **Burney's visit to C. P. E. Bach.** The English traveller Charles Burney heard him improvise in 1772 and wrote that he "looked like one inspired", with drops falling from his face.
 * **The flute-playing king.** Frederick the Great composed over a hundred flute sonatas. His teacher, Quantz, wrote one of the best guides to 18th-century performance.

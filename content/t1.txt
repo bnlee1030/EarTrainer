@@ -123,7 +123,7 @@ The exception is **V–vi**. The leading tone must rise to the tonic, so the sop
 
 @ key=C meter=4/4 tempo=66 endBar=single
 [D4B4]h [C4C5]h // [G2G3]h [A2E3]h
-^ V–vi: B rises to C; the others fall.
+^ V–vi: B rises to C; the other upper voices fall.
 
 ## A complete progression
 
@@ -160,7 +160,7 @@ T doubled third :: exceptional doubling used in V–vi to avoid parallels
 - follow the bass in parallel
 - leap by sixths
 ? In V–vi, the third of vi is doubled because…
-+ the leading tone rises while the other voices fall to avoid parallels
++ the leading tone rises while the other upper voices fall to avoid parallels
 - vi has no root
 - the fifth is dissonant
 - the bass must hold
@@ -632,7 +632,7 @@ In root position, one of the fifths must be diminished (F–B) to remain in the 
 
 @ key=C meter=4/4 tempo=84
 [C5E5]q [B4D5]q [A4C5]q [G4B4]q | [F4A4]q [E4G4]q [C4A4]q [B3G4]q | [C4E4]w // C3q G2q A2q E2q | F2q C2q F2q G2q | C3w
-^ Descending thirds, the "Pachelbel" pattern: outer voices fall by step in the pattern, and the last bar breaks away to cadence.
+^ Descending thirds, the "Pachelbel" pattern: the upper voices fall by step in the pattern, and the last bar breaks away to cadence.
 
 @ key=C meter=2/4 tempo=80 endBar=single
 [E4G4]q [E4A4]q | [F4A4]q [F4B4]q | [G4B4]q [G4C5]q | [A4C5]h // C3q C3q | D3q D3q | E3q E3q | F3h

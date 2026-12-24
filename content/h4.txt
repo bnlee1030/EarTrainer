@@ -23,7 +23,7 @@ G4q:1 Bb4q:2 D5q:3 F#5q:4 A5q:5 C6q:6 E5q:7 G#5q:8 B5q:9 C#6q:10 Eb5q:11 F5q:12
 ## Bartók and Ives
 
 - **Béla Bartók** (1881–1945) collected thousands of folk songs with **Kodály**, absorbing their modes, irregular meters and rhythms into a modernist language: *Music for Strings, Percussion and Celesta* (1936), six string quartets, *Concerto for Orchestra* (1943), the teaching collection *Mikrokosmos*.
-- **Charles Ives** (1874–1954), an insurance executive in Connecticut, anticipated many modernist techniques — polytonality, collage of hymns and marches, tone clusters, spatial effects — in works such as *The Unanswered Question* (1906) and the *Concord Sonata*.
+- **Charles Ives** (1874–1954), an insurance executive in Connecticut, anticipated many modernist techniques — polytonality, collage of hymns and marches, tone clusters, spatial effects — in works such as *The Unanswered Question* (1908) and the *Concord Sonata*.
 
 * **You can hear them play, almost.** Debussy, Mahler and Ravel made piano rolls for reproducing pianos such as the Welte-Mignon, which captured timing and some of the dynamics.
 * **Colour from a keyboard.** Alexander Scriabin's *Prometheus* (1910) has a part for a "light keyboard" that floods the hall with changing colours. It is built on a chord later nicknamed the "mystic chord".
@@ -39,7 +39,7 @@ L Berg, *Wozzeck*, Act III | 1925 (premiere) | expressionist opera
 L Webern, *Symphony* Op. 21 | 1928 | canons, pointillism
 L Stravinsky, *The Rite of Spring*: “Augurs of Spring”, “Sacrificial Dance” | 1913 | irregular accents, ostinato, polychords
 L Bartók, *Music for Strings, Percussion and Celesta* | 1936 | fugal opening, “night music”
-L Ives, *The Unanswered Question* | 1906 | layers in different tempos and keys
+L Ives, *The Unanswered Question* | 1908 | layers in different tempos and keys
 L Scriabin, *Prometheus: The Poem of Fire* | 1910 | one mystic chord, with coloured light
 L Falla, *Nights in the Gardens of Spain* | 1915 | piano and orchestra after dark
 
@@ -109,7 +109,7 @@ The piano prelude ***La cathédrale engloutie*** ("The Sunken Cathedral") evokes
 C5q D5q E5q F#5q G#5q A#5q C6h
 ^ The whole-tone scale.
 
-***La mer*** (1905), three "symphonic sketches", is as close as he comes to a symphony. It divides the strings into as many as sixteen parts and builds from motives of a few notes in layers of different speeds.
+***La mer*** (1905), three "symphonic sketches", is as close as he comes to a symphony. It divides the strings into many parts (one famous passage asks for sixteen cellos, split four ways) and builds from motives of a few notes in layers of different speeds.
 
 ## Opera and late works
 
@@ -468,7 +468,7 @@ T block form :: construction by juxtaposed, unlinked sections
 L Stravinsky, *Petrushka*, first and second tableaux | 1911 | overlapping fairground music; bitonal cry
 L Stravinsky, *The Rite of Spring* (complete) | 1913 | unpredictable accents; stacked ostinatos
 L Stravinsky, *L'histoire du soldat* | 1918 | violin, percussion and ragtime
-L Stravinsky, *Pulcinella Suite* | 1920 | which notes are not 18th-century?
+L Stravinsky, *Pulcinella*, or the suite from it | 1920 | which notes are not 18th-century?
 L Stravinsky, *Symphony of Psalms*, third movement | 1930 | slow ostinato against changing choir
 L Stravinsky, *Agon* | 1957 | canons, castanets and rows
 L Stravinsky, *Les noces* | 1923 | four pianos and a peasant wedding
@@ -637,7 +637,7 @@ C5q | A4h F4q G4q | A4h G4h | F4h D4q F4q | C4h.
 ***The Unanswered Question*** (1908) is his most performed work. Three layers are independent in tempo and place:
 
 1. **Strings**, offstage and very soft, move in slow G-major triads: "the silences of the Druids, who know, see and hear nothing".
-2. A **trumpet** asks "the perennial question of existence", seven times, the same five notes with no key.
+2. A **trumpet** asks "the perennial question of existence", seven times, in nearly the same five notes, with no key.
 3. **Flutes** try to answer, each time more frantic and dissonant, then give up.
 
 The trumpet asks a last time. Only the strings are left.
@@ -831,14 +831,14 @@ Opera could be topical: **Ernst Krenek**'s *Jonny spielt auf* (1927), about a Bl
 
 From January 1933 Jewish and leftist musicians were dismissed. The **Reichsmusikkammer** controlled the profession. In 1938 the Düsseldorf exhibition "***Entartete Musik***" (Degenerate Music) displayed a poster of a Black saxophonist wearing a Star of David: modernism, jazz and Jews were declared one disease. Hundreds of musicians went into exile, and so changed the musical life of the United States, Britain, Turkey and Palestine.
 
-Many could not leave. In the camp and ghetto of **Terezín** (Theresienstadt), prisoners composed and performed: **Viktor Ullmann**'s opera *Der Kaiser von Atlantis*, in which Death goes on strike, works by **Gideon Klein** and **Pavel Haas**, and **Hans Krása**'s children's opera *Brundibár*, given fifty-five times with a cast that had to be replaced constantly as children were deported. The Nazis used it for a propaganda film. Nearly all of the composers were murdered at Auschwitz in October 1944. Ullmann had written: "By no means did we sit weeping on the banks of the waters of Babylon… our endeavour with respect to arts was commensurate with our will to live."
+Many could not leave. In the camp and ghetto of **Terezín** (Theresienstadt), prisoners composed and performed: **Viktor Ullmann**'s opera *Der Kaiser von Atlantis*, in which Death goes on strike, works by **Gideon Klein** and **Pavel Haas**, and **Hans Krása**'s children's opera *Brundibár*, given fifty-five times with a cast that had to be replaced constantly as children were deported. The Nazis used it for a propaganda film. Ullmann, Haas and Krása were murdered at Auschwitz in October 1944; Klein died in January 1945 at Fürstengrube, one of its subcamps. Ullmann had written: "By no means did we sit weeping on the banks of the waters of Babylon… our endeavour with respect to arts was commensurate with our will to live."
 
 These works are not to be heard only as documents. But we cannot unknow where they were written.
 
 * **Play this 840 times.** Satie's tiny *Vexations* carries a note that seems to ask for that. John Cage organised a team in 1963, and it took over eighteen hours.
 * **Milhaud taught pop and jazz.** In exile in California his students included Dave Brubeck and Burt Bacharach.
 * **"Mack the Knife" was a late addition,** written shortly before the première because the leading man wanted a grander introduction.
-* **Six voices silenced.** The Comedian Harmonists, a hugely popular German vocal group, were forced to break up in 1935 because three members were Jewish or of Jewish descent.
+* **A sextet silenced.** The Comedian Harmonists, a hugely popular German vocal group, were forced to break up in 1935 because three members were Jewish or of Jewish descent.
 * **An orchestra in Auschwitz.** Alma Rosé, Mahler's niece, led the women's orchestra there. Playing kept most of its members alive. She died in the camp in 1944.
 * **Hindemith in Ankara.** In the 1930s the Turkish government asked him to help to plan its music education and conservatory.
 
@@ -928,7 +928,7 @@ Soviet years brought *Romeo and Juliet*, *Peter and the Wolf*, the film score *A
 
 ## Others
 
-**Aram Khachaturian**, from Armenia, brought Caucasian colour to ballet and concerto. **Mieczysław Weinberg**, a Polish Jew who escaped to the USSR, left 22 symphonies and the opera *The Passenger*, set partly at Auschwitz. **Galina Ustvolskaya**, once a student of Shostakovich, wrote ferocious music of clusters and hammered single notes, for herself alone. **Sofia Gubaidulina** and **Alfred Schnittke**, working from the 1960s on in unofficial circles, combine religious symbolism, improvisation and **polystylism**, in which many historical styles clash within a piece.
+**Aram Khachaturian**, an Armenian born in Tbilisi, brought Caucasian colour to ballet and concerto. **Mieczysław Weinberg**, a Polish Jew who escaped to the USSR, left 22 symphonies and the opera *The Passenger*, set partly at Auschwitz. **Galina Ustvolskaya**, once a student of Shostakovich, wrote ferocious music of clusters and hammered single notes, for herself alone. **Sofia Gubaidulina** and **Alfred Schnittke**, working from the 1960s on in unofficial circles, combine religious symbolism, improvisation and **polystylism**, in which many historical styles clash within a piece.
 
 ## Listening under censorship
 
@@ -1224,7 +1224,7 @@ Tape recorders made a new kind of composition possible, without performers.
 | Paris (1948), **Pierre Schaeffer**, **Pierre Henry** | **musique concrète**: recorded sounds (trains, voices) cut and transformed |
 | Cologne (1951), Eimert, Stockhausen | **elektronische Musik**: sounds built from electronic generators |
 | Milan (1955), **Berio**, Maderna | both combined; voice experiments |
-| New York (1959), Babbitt, Ussachevsky, **Bülent Arel**, **Pauline Oliveros** and others | RCA synthesizer; tape studio |
+| New York (1959), Babbitt, Ussachevsky, **Bülent Arel**, **Mario Davidovsky** and others | RCA synthesizer; tape studio |
 | BBC, London (1958), **Daphne Oram**, **Delia Derbyshire** | radio and television sound |
 
 Stockhausen's ***Gesang der Jünglinge*** (1956) unites the two: a boy's singing voice from the Book of Daniel is broken into syllables and merged with electronic tones, moving among loudspeakers. Varèse's *Poème électronique* (1958) was played over about 350 loudspeakers in the Philips Pavilion in Brussels, designed by Le Corbusier and **Iannis Xenakis**. Babbitt's *Philomel* (1964) sets a live soprano against her own electronically altered voice, in a story of a violated woman turned into a nightingale.

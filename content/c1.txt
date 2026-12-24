@@ -34,7 +34,7 @@ D4h C4h D4h C4h D4h F4h E4h D4h
 
 Martin Luther said that other composers must do as the notes want, but Josquin is master of the notes, which do as he wants. **Petrucci** opened his first printed book of Masses devoted to a single composer (1502) with him. Theorists such as Glarean used his works as models. He is among the first composers to be treated as an individual genius, and the first whose reputation print carried across Europe.
 
-L *Ave Maria … virgo serena* | c. 1484 | paired imitation, then plain chords for the final prayer
+L *Ave Maria … virgo serena* | c. 1485 | paired imitation, then plain chords for the final prayer
 L *Missa Pange lingua* | c. 1515 | the hymn’s first phrase entering in every voice of the Kyrie
 L *Miserere mei, Deus* | 1503–04 | the refrain that climbs down and up the scale by step
 L *Mille regretz* | early 16th century | (attribution debated) descending lines and bare cadences
@@ -87,7 +87,7 @@ The **Missa Papae Marcelli** carries a legend: that the Council of Trent was abo
 - Voices are spaced for sonority. The full choir is saved for important words.
 
 @ key=C nobar tempo=84
-D4h A4h A4q B4q C5h B4q A4q B4q C5q A4h G4h A4h
+D4h A4h A4q B4q C5h B4q A4q B4q C5q B4h A4h G4h A4h
 ^ A line in the manner of Palestrina: one leap at the start, then steps that balance it (an illustration).
 
 ## Reputation

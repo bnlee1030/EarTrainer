@@ -389,7 +389,7 @@ F5e E5e D5e A4e | A4e F4e Bb4e A4e | A4e G4e E5e D5e | D5e C#5e D5q
 
 ## A case: "Im wunderschönen Monat Mai"
 
-Schumann's song begins and ends on a **dominant seventh of F♯ minor** that is never resolved within the song. The voice sings mostly in A major. Between longing and its fulfilment there is no cadence: the form itself says so.
+Schumann's song opens by sinking onto the **dominant seventh of F♯ minor** and ends on the same chord, which is never resolved within the song. The voice sings mostly in A major. Between longing and its fulfilment there is no cadence: the form itself says so.
 
 ## Popular song
 
@@ -411,7 +411,7 @@ T postlude :: music for the piano after the singer has finished
 - the loss of the piano
 - a modulation to E♭
 ? What is unusual about "Im wunderschönen Monat Mai"?
-+ It begins and ends on an unresolved dominant
++ It ends on an unresolved dominant
 - It has no words
 - It is in five-four time
 - It is a duet

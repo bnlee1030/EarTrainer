@@ -904,7 +904,7 @@ Suppose the tenor's pitches, the **color**, number 28 and its rhythm, the **tale
 
 @ meter=3/4 clef=bass tempo=84
 F3h G3q | A3h rq | G3h Bb3q | A3h rq | C4h Bb3q | A3h rq | G3h A3q | F3h rq
-^ A miniature: an eight-note-and-rest rhythm (bars 1–4) repeats in bars 5–8 while the pitches continue.
+^ A miniature: a rhythm of six notes and two rests (bars 1–4) repeats in bars 5–8 while the pitches continue.
 
 In long motets the last section often repeats the color in halved note values, **diminution**, so the piece accelerates toward its close. The upper voices may share the design, with hockets at the same point of each talea, and these *are* audible: they mark the seams for the listener.
 
@@ -1087,12 +1087,12 @@ L Lorenzo da Firenze, *A poste messe* | 14th c. | a hunt with real canon
 English music, rich in full triadic sonorities and smooth consonant thirds and sixths, impressed continental musicians in the early 15th century; the poet Martin le Franc called it the *contenance angloise* (English guise) and credited **John Dunstable** (c. 1390–1453). English **faburden** and continental **fauxbourdon** — chains of parallel 6/3 chords under a chant melody — spread this sweet sound.
 
 @ nobar tempo=76
-[E4G4C5]q [D4F4B4]q [C4E4A4]q [D4F4B4]q [E4G4C5]q [F4A4D5]q [E4G4C5]h
+[E4G4C5]q [D4F4B4]q [C4E4A4]q [D4F4B4]q [E4G4C5]q [F4A4D5]q [C4G4C5]h
 ^ Illustration: fauxbourdon — parallel first-inversion triads, ending on an open sonority.
 
 ## Burgundy and Guillaume Du Fay
 
-The dukes of Burgundy maintained one of Europe’s finest chapels. **Gilles Binchois** (c. 1400–1460) wrote exquisite chansons in the formes fixes. **Guillaume Du Fay** (1397–1474), the leading composer of his generation, worked in Italy and Cambrai. His isorhythmic motet **Nuper rosarum flores** was written for the consecration of Florence Cathedral’s dome in 1436; its proportions have been linked (debatably) to the building’s.
+The dukes of Burgundy maintained one of Europe’s finest chapels. **Gilles Binchois** (c. 1400–1460) wrote exquisite chansons in the formes fixes. **Guillaume Du Fay** (1397–1474), the leading composer of his generation, worked in Italy and Cambrai. His isorhythmic motet **Nuper rosarum flores** was written for the consecration of Florence Cathedral in 1436; its proportions have been linked (debatably) to the building’s.
 
 ## The cyclic Mass
 
@@ -1372,14 +1372,14 @@ In 1501 **Ottaviano Petrucci** in Venice published the *Harmonice musices odheca
 
 ## The Counter-Reformation
 
-The **Council of Trent** (1545–63) worried that elaborate polyphony obscured the words. Legend says **Giovanni Pierluigi da Palestrina** (c. 1525–1594) saved polyphony with the **Pope Marcellus Mass**, whose clear text-setting showed it could serve devotion — the story is exaggerated, but Palestrina’s balanced, smooth style became the model for later teaching of **species counterpoint** (Fux, *Gradus ad Parnassum*, 1725). **Tomás Luis de Victoria** brought intense Spanish devotion; **Orlande de Lassus** (1532–1594) wrote over 2,000 works in every genre and language.
+The **Council of Trent** (1545–63) worried that elaborate polyphony obscured the words. Legend says **Giovanni Pierluigi da Palestrina** (c. 1525–1594) saved polyphony with the **Pope Marcellus Mass**, whose clear text-setting showed it could serve devotion — the story is exaggerated, but Palestrina’s balanced, smooth style became the model for later teaching of **species counterpoint** (Fux, *Gradus ad Parnassum*, 1725). **Tomás Luis de Victoria** brought intense Spanish devotion; **Orlande de Lassus** (1530/32–1594) wrote over 2,000 works in every genre and language.
 
 * **Forty voices had a rival.** The Florentine composer Alessandro Striggio visited London in 1567 with a forty-part work, and *Spem in alium* may be the English reply. Striggio's own forty-part Mass, long thought lost, was identified in 2005.
 * **Everyone read from one book.** Church singers often stood round a single large choirbook on a stand, with each voice part in its own corner of the open pages.
 * **Luther and the devil's tunes.** He is often quoted as asking why the devil should have all the good tunes. There is no evidence that he said it.
 * **Palestrina nearly became a priest.** After plague killed his wife and two of his sons he took the first steps, then married the widow of a wealthy fur merchant and ran the business successfully. His name is that of his home town.
 
-L Josquin, *Ave Maria … virgo serena* | c. 1485–95 | points of imitation, duets, homophonic close
+L Josquin, *Ave Maria … virgo serena* | c. 1485 | points of imitation, duets, homophonic close
 L Josquin, *Missa Pange lingua* | c. 1515 | paraphrase Mass
 L Luther, *Ein feste Burg* | c. 1529 | chorale
 L Palestrina, *Pope Marcellus Mass* | published 1567 | clear declamation, smooth counterpoint
@@ -1538,14 +1538,14 @@ In 1590 a traveller could have heard, in four countries, four composers of rough
 - full triads, with voices constantly regrouped for colour.
 
 @ meter=4/4 tempo=88
-C4q D4q E4q F4q | G4h. A4q | F4q E4q D4q E4q | C4w
+C4q D4q E4q F4q | G4h. A4q | F4q G4q F4e E4e D4q | C4w
 ^ An illustration of a Palestrina-style line: stepwise, a gentle arch, one small leap at once recovered.
 
 In the *Pope Marcellus Mass* (published 1567) the Gloria and Credo are declaimed by changing groups of the six voices, so that repetition of words is unnecessary, while the Kyrie and Agnus return to imitation. The first Agnus Dei builds from a rising fourth and a falling step that has been heard since the Kyrie.
 
 ## Lassus: expression
 
-**Orlande de Lassus** (1532–1594), born in Mons, was reputedly kidnapped three times as a boy for his voice. He spent four decades at the Bavarian court in Munich. Fluent in Latin, Italian, French and German, he wrote over 2,000 works in every genre, from drinking songs to penitential psalms. Where Palestrina smooths, Lassus dramatises: he matches short motives and sudden textures to individual words.
+**Orlande de Lassus** (1530/32–1594), born in Mons, was reputedly kidnapped three times as a boy for his voice. He spent four decades at the Bavarian court in Munich. Fluent in Latin, Italian, French and German, he wrote over 2,000 works in every genre, from drinking songs to penitential psalms. Where Palestrina smooths, Lassus dramatises: he matches short motives and sudden textures to individual words.
 
 In *Tristis est anima mea* ("My soul is sorrowful") the word *tristis* droops through a semitone; when Jesus says "you will take flight", the voices run away in rapid imitation, one after another, eleven entries for the eleven faithful disciples, according to an attractive reading. The *Prophetiae Sibyllarum* sets pagan prophecies in dizzying chromatic chords. His last work, *Lagrime di San Pietro*, is a cycle of twenty spiritual madrigals and a motet on Peter's remorse, in seven voices, finished weeks before he died.
 
@@ -1560,8 +1560,8 @@ In *Tristis est anima mea* ("My soul is sorrowful") the word *tristis* droops th
 In the 1590s he wrote three Masses, for three, four and five voices, for illegal services in country houses. They were printed without title pages. The settings are concentrated and personal: in the four-voice Mass the final "dona nobis pacem" is a chain of grinding suspensions, a plea for peace by people who could be fined or imprisoned for singing it.
 
 @ meter=4/4 tempo=66
-[G4C5]h [F4C5]q [F4B4]q | [E4B4]q [E4A4]q [D4A4]q [D4G#4]q | [C4A4]w
-^ A chain of suspensions: each upper note is held into a dissonance and resolves down by step.
+[E4C5]h [D4C5]q [D4B4]q | [C4B4]q [C4A4]q [B3A4]q [B3G#4]q | [A3A4]w
+^ A chain of suspensions: each upper note is held into a dissonance and resolves down by step (sevenths to sixths).
 
 ## The imitation Mass
 
@@ -1710,7 +1710,7 @@ The 16th-century **madrigal** is through-composed: each line of a single poetic 
 | 1550s–80s | **Cipriano de Rore**, Lassus, Casulana, Wert | five voices, stronger contrasts, chromatic colour |
 | 1580s–1610s | **Marenzio**, **Gesualdo**, Luzzaschi, **Monteverdi** | vivid word-painting, extreme expression, virtuosity |
 
-**Jacques Arcadelt**'s *Il bianco e dolce cigno* (1538) went through dozens of editions. A swan dies singing; the poet too "dies", but happily, and would be content to die a thousand times a day. The erotic pun (death as sexual climax) was well understood. Arcadelt sets it simply. The word *piangendo*, weeping, touches an unexpected flat chord, and "a thousand deaths a day" multiplies into imitation.
+**Jacques Arcadelt**'s *Il bianco e dolce cigno* (published by 1539) went through dozens of editions. A swan dies singing; the poet too "dies", but happily, and would be content to die a thousand times a day. The erotic pun (death as sexual climax) was well understood. Arcadelt sets it simply. The word *piangendo*, weeping, touches an unexpected flat chord, and "a thousand deaths a day" multiplies into imitation.
 
 @ meter=4/4 key=F tempo=84
 A4h. A4q | A4h G4h | F4h G4q A4q | Bb4h A4h
@@ -1761,7 +1761,7 @@ T lute song :: an English song for solo voice with lute accompaniment
 T Casulana :: the first woman to publish music under her own name
 T part-book :: a book containing the music for one voice only
 
-L Arcadelt, *Il bianco e dolce cigno* | 1538 | a flat chord on "weeping"; imitation for "a thousand deaths"
+L Arcadelt, *Il bianco e dolce cigno* | 1539 | a flat chord on "weeping"; imitation for "a thousand deaths"
 L Rore, *Da le belle contrade d'oriente* | 1566 | narration against broken direct speech
 L Casulana, *Morir non può il mio core* | 1566 | rising lines and sudden chromaticism
 L Marenzio, *Solo e pensoso* | 1599 | the soprano's slow chromatic climb

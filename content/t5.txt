@@ -44,7 +44,7 @@ Modal music avoids the raised leading tone and V–I. Its cadences are ♭VII–
 - **Planing**: a chord moves in parallel (Debussy). *Diatonic* planing keeps to the scale; *exact* planing keeps the chord's quality.
 - **Quartal and quintal** chords stack fourths or fifths (Hindemith, Copland).
 - **Clusters** stack seconds (Cowell, Bartók).
-- **Polychords** superimpose triads: E♭⁷ over F♭ in *The Rite of Spring*, C over F♯ in *Petrushka*. Both notes of the *Petrushka* chord belong to one octatonic collection.
+- **Polychords** superimpose triads: E♭⁷ over F♭ in *The Rite of Spring*, C over F♯ in *Petrushka*. Both triads of the *Petrushka* chord belong to one octatonic collection.
 - **Added-note** chords.
 
 @ key=C nobar tempo=72

@@ -683,7 +683,7 @@ Among the **Ewe** of Ghana and Togo an ensemble for a dance such as *Agbadza* or
 
 @ meter=12/8 tempo=104
 xq xq xe xq xq xq xe
-^ The standard bell pattern: 2+2+1+2+2+2+1. Tap four equal beats with your foot while you clap it, then three groups in two bars.
+^ The standard bell pattern: 2+2+1+2+2+2+1. Tap four equal beats with your foot while you clap it, then three equal ones.
 
 These seven strokes in twelve pulses have the same spacing as the major scale's whole and half steps, a coincidence that delights theorists.
 
@@ -804,7 +804,7 @@ xq. xe rq xq | rq xq xq rq
 - ***Santería*** (Lucumí) worship retains Yoruba songs and sacred *batá* drums.
 
 @ meter=4/4 clef=bass tempo=96
-rq C3q. F3q. | re C3q. F3q. re
+rq. C3q. F3q | rq. C3q. F3q
 ^ The tumbao: the bass arrives before the beat (illustration).
 
 In New York, Puerto Rican and Cuban musicians made **salsa** in the 1960s and 70s: **Celia Cruz**, **Tito Puente**, **Willie Colón**, **Rubén Blades**, whose "Pedro Navaja" tells a street story in the manner of "Mack the Knife". Puerto Rico's own ***bomba*** and ***plena*** remain vital; **reggaetón**, on the Jamaican-derived *dembow* beat, now dominates global charts.
@@ -849,7 +849,7 @@ re xe re xe re xe re xe
 
 **Trinidad**: ***calypso***, witty topical song (**Mighty Sparrow**, **Calypso Rose**), and the **steelpan**, invented around 1940 from oil drums after skin drums and bamboo bands were banned: probably the most important new acoustic instrument of the century. **Haiti**: *vodou* drumming, *kompa*. **Dominican Republic**: *merengue*, *bachata*.
 
-* **Buena Vista was plan B.** In 1996 two guitarists from Mali were due in Havana for a joint recording but did not arrive. The producers gathered veteran Cuban musicians instead.
+* **Buena Vista was plan B.** In 1996 two musicians from Mali were due in Havana for a joint recording but did not arrive. The producers gathered veteran Cuban musicians instead.
 * **The girl who was hardly paid.** Astrud Gilberto, who had never recorded professionally, sang the English verses of "The Girl from Ipanema" and received only a small session fee for a worldwide hit.
 * **A rock hit from a wedding dance.** Ritchie Valens, a Mexican American teenager, turned the *son jarocho* "La Bamba" into rock and roll in 1958, singing in Spanish.
 * **A dictator's dance.** Rafael Trujillo promoted *merengue* as the national music of the Dominican Republic, and had songs written in his own praise.
