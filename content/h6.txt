@@ -683,7 +683,7 @@ Among the **Ewe** of Ghana and Togo an ensemble for a dance such as *Agbadza* or
 
 @ meter=12/8 tempo=104
 xq xq xe xq xq xq xe
-^ The standard bell pattern: 2+2+1+2+2+2+1. Tap four equal beats with your foot while you clap it, then three groups in two bars.
+^ The standard bell pattern: 2+2+1+2+2+2+1. Tap four equal beats with your foot while you clap it, then three equal ones.
 
 These seven strokes in twelve pulses have the same spacing as the major scale's whole and half steps, a coincidence that delights theorists.
 
@@ -804,7 +804,7 @@ xq. xe rq xq | rq xq xq rq
 - ***Santería*** (Lucumí) worship retains Yoruba songs and sacred *batá* drums.
 
 @ meter=4/4 clef=bass tempo=96
-rq C3q. F3q. | re C3q. F3q. re
+rq. C3q. F3q | rq. C3q. F3q
 ^ The tumbao: the bass arrives before the beat (illustration).
 
 In New York, Puerto Rican and Cuban musicians made **salsa** in the 1960s and 70s: **Celia Cruz**, **Tito Puente**, **Willie Colón**, **Rubén Blades**, whose "Pedro Navaja" tells a street story in the manner of "Mack the Knife". Puerto Rico's own ***bomba*** and ***plena*** remain vital; **reggaetón**, on the Jamaican-derived *dembow* beat, now dominates global charts.

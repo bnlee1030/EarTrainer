@@ -1068,7 +1068,7 @@ L Handel, *Theodora* | 1750 | the composer’s own favourite, and a failure
 Transcribing Italian concertos taught Bach, in the words of his first biographer, to *think musically*: to order ideas, relate them and carry them through. North German fantasy now meets Italian tonal planning. In the *Orgelbüchlein* each short chorale prelude takes one motive as an image of the text. In *Durch Adams Fall ist ganz verderbt* ("Through Adam's fall all is corrupted") the pedal drops again and again through diminished sevenths, a fall you can feel in your feet.
 
 @ clef=bass nobar tempo=54
-A3q B2q rq G3q G#2q rq
+A3q B2q rq G3q A2q rq
 ^ The "fall" figure in the pedals: plunging sevenths (illustration based on the Orgelbüchlein's idea).
 
 ## Cöthen: suites and concertos

@@ -904,7 +904,7 @@ Suppose the tenor's pitches, the **color**, number 28 and its rhythm, the **tale
 
 @ meter=3/4 clef=bass tempo=84
 F3h G3q | A3h rq | G3h Bb3q | A3h rq | C4h Bb3q | A3h rq | G3h A3q | F3h rq
-^ A miniature: an eight-note-and-rest rhythm (bars 1–4) repeats in bars 5–8 while the pitches continue.
+^ A miniature: a rhythm of six notes and two rests (bars 1–4) repeats in bars 5–8 while the pitches continue.
 
 In long motets the last section often repeats the color in halved note values, **diminution**, so the piece accelerates toward its close. The upper voices may share the design, with hockets at the same point of each talea, and these *are* audible: they mark the seams for the listener.
 
@@ -1087,7 +1087,7 @@ L Lorenzo da Firenze, *A poste messe* | 14th c. | a hunt with real canon
 English music, rich in full triadic sonorities and smooth consonant thirds and sixths, impressed continental musicians in the early 15th century; the poet Martin le Franc called it the *contenance angloise* (English guise) and credited **John Dunstable** (c. 1390–1453). English **faburden** and continental **fauxbourdon** — chains of parallel 6/3 chords under a chant melody — spread this sweet sound.
 
 @ nobar tempo=76
-[E4G4C5]q [D4F4B4]q [C4E4A4]q [D4F4B4]q [E4G4C5]q [F4A4D5]q [E4G4C5]h
+[E4G4C5]q [D4F4B4]q [C4E4A4]q [D4F4B4]q [E4G4C5]q [F4A4D5]q [C4G4C5]h
 ^ Illustration: fauxbourdon — parallel first-inversion triads, ending on an open sonority.
 
 ## Burgundy and Guillaume Du Fay
@@ -1379,7 +1379,7 @@ The **Council of Trent** (1545–63) worried that elaborate polyphony obscured t
 * **Luther and the devil's tunes.** He is often quoted as asking why the devil should have all the good tunes. There is no evidence that he said it.
 * **Palestrina nearly became a priest.** After plague killed his wife and two of his sons he took the first steps, then married the widow of a wealthy fur merchant and ran the business successfully. His name is that of his home town.
 
-L Josquin, *Ave Maria … virgo serena* | c. 1485–95 | points of imitation, duets, homophonic close
+L Josquin, *Ave Maria … virgo serena* | c. 1485 | points of imitation, duets, homophonic close
 L Josquin, *Missa Pange lingua* | c. 1515 | paraphrase Mass
 L Luther, *Ein feste Burg* | c. 1529 | chorale
 L Palestrina, *Pope Marcellus Mass* | published 1567 | clear declamation, smooth counterpoint
@@ -1538,7 +1538,7 @@ In 1590 a traveller could have heard, in four countries, four composers of rough
 - full triads, with voices constantly regrouped for colour.
 
 @ meter=4/4 tempo=88
-C4q D4q E4q F4q | G4h. A4q | F4q E4q D4q E4q | C4w
+C4q D4q E4q F4q | G4h. A4q | F4q G4q F4e E4e D4q | C4w
 ^ An illustration of a Palestrina-style line: stepwise, a gentle arch, one small leap at once recovered.
 
 In the *Pope Marcellus Mass* (published 1567) the Gloria and Credo are declaimed by changing groups of the six voices, so that repetition of words is unnecessary, while the Kyrie and Agnus return to imitation. The first Agnus Dei builds from a rising fourth and a falling step that has been heard since the Kyrie.
@@ -1560,8 +1560,8 @@ In *Tristis est anima mea* ("My soul is sorrowful") the word *tristis* droops th
 In the 1590s he wrote three Masses, for three, four and five voices, for illegal services in country houses. They were printed without title pages. The settings are concentrated and personal: in the four-voice Mass the final "dona nobis pacem" is a chain of grinding suspensions, a plea for peace by people who could be fined or imprisoned for singing it.
 
 @ meter=4/4 tempo=66
-[G4C5]h [F4C5]q [F4B4]q | [E4B4]q [E4A4]q [D4A4]q [D4G#4]q | [C4A4]w
-^ A chain of suspensions: each upper note is held into a dissonance and resolves down by step.
+[E4C5]h [D4C5]q [D4B4]q | [C4B4]q [C4A4]q [B3A4]q [B3G#4]q | [A3A4]w
+^ A chain of suspensions: each upper note is held into a dissonance and resolves down by step (sevenths to sixths).
 
 ## The imitation Mass
 

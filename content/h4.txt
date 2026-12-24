@@ -109,7 +109,7 @@ The piano prelude ***La cathédrale engloutie*** ("The Sunken Cathedral") evokes
 C5q D5q E5q F#5q G#5q A#5q C6h
 ^ The whole-tone scale.
 
-***La mer*** (1905), three "symphonic sketches", is as close as he comes to a symphony. It divides the strings into as many as sixteen parts and builds from motives of a few notes in layers of different speeds.
+***La mer*** (1905), three "symphonic sketches", is as close as he comes to a symphony. It divides the strings into many parts (one famous passage asks for sixteen cellos, split four ways) and builds from motives of a few notes in layers of different speeds.
 
 ## Opera and late works
 
@@ -468,7 +468,7 @@ T block form :: construction by juxtaposed, unlinked sections
 L Stravinsky, *Petrushka*, first and second tableaux | 1911 | overlapping fairground music; bitonal cry
 L Stravinsky, *The Rite of Spring* (complete) | 1913 | unpredictable accents; stacked ostinatos
 L Stravinsky, *L'histoire du soldat* | 1918 | violin, percussion and ragtime
-L Stravinsky, *Pulcinella Suite* | 1920 | which notes are not 18th-century?
+L Stravinsky, *Pulcinella*, or the suite from it | 1920 | which notes are not 18th-century?
 L Stravinsky, *Symphony of Psalms*, third movement | 1930 | slow ostinato against changing choir
 L Stravinsky, *Agon* | 1957 | canons, castanets and rows
 L Stravinsky, *Les noces* | 1923 | four pianos and a peasant wedding
@@ -928,7 +928,7 @@ Soviet years brought *Romeo and Juliet*, *Peter and the Wolf*, the film score *A
 
 ## Others
 
-**Aram Khachaturian**, from Armenia, brought Caucasian colour to ballet and concerto. **Mieczysław Weinberg**, a Polish Jew who escaped to the USSR, left 22 symphonies and the opera *The Passenger*, set partly at Auschwitz. **Galina Ustvolskaya**, once a student of Shostakovich, wrote ferocious music of clusters and hammered single notes, for herself alone. **Sofia Gubaidulina** and **Alfred Schnittke**, working from the 1960s on in unofficial circles, combine religious symbolism, improvisation and **polystylism**, in which many historical styles clash within a piece.
+**Aram Khachaturian**, an Armenian born in Tbilisi, brought Caucasian colour to ballet and concerto. **Mieczysław Weinberg**, a Polish Jew who escaped to the USSR, left 22 symphonies and the opera *The Passenger*, set partly at Auschwitz. **Galina Ustvolskaya**, once a student of Shostakovich, wrote ferocious music of clusters and hammered single notes, for herself alone. **Sofia Gubaidulina** and **Alfred Schnittke**, working from the 1960s on in unofficial circles, combine religious symbolism, improvisation and **polystylism**, in which many historical styles clash within a piece.
 
 ## Listening under censorship
 

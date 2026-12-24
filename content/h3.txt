@@ -711,7 +711,7 @@ T symphonic poem :: a one-movement orchestral work on an extra-musical subject
 T thematic transformation :: altering the character of a theme while keeping its identity
 T transcription :: a reworking of music for another medium
 
-L Chopin, *Nocturne in D♭*, Op. 27 No. 2 | 1836 | vocal ornament growing on each return
+L Chopin, *Nocturne in D♭*, Op. 27 No. 2 | 1835 | vocal ornament growing on each return
 L Chopin, *Mazurka in A minor*, Op. 17 No. 4 | 1833 | ambiguous opening chords, which also end it
 L Chopin, *Ballade No. 1 in G minor* | 1835 | how the second theme changes
 L Liszt, *Transcendental Étude No. 4*, "Mazeppa" | 1851 | orchestral piano
