@@ -151,8 +151,9 @@ function runEarPlay(root, s, mode, exId) {
     } else {
       kb.flash(midi, 'bad', 500);
       errors++; wrongHere++;
+      const gap = s.octaveFree ? mod(midi - target.midi + 6, 12) - 6 : midi - target.midi, high = gap > 0, near = Math.abs(gap);
       feedbackEl.className = 'feedback bad';
-      feedbackEl.textContent = wrongHere >= 3 ? 'Stuck? Press Hint to hear the next note.' : 'Not that one.';
+      feedbackEl.textContent = wrongHere >= 3 ? 'Stuck? Press Hint to hear the next note.' : `Too ${high ? 'high' : 'low'}: try a ${near === 1 ? 'half step' : near === 2 ? 'whole step or so' : 'few keys'} ${high ? 'lower' : 'higher'}.`;
     }
   }
 

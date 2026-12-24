@@ -1,4 +1,5 @@
 // Jazz harmony by ear: chord qualities in jazz voicings, ii–V types, turnarounds, swing feel.
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { voiceChord, randInt, pick, mod, KEY_NAMES, makeKey } from '../theory.js';
 import { playChord, playNote, click, now, stopAll } from '../audio.js';
@@ -83,17 +84,17 @@ const ex = {
           const q = adaptivePick(ex.id, s.set, (k) => `q:${k}`, s.adaptive);
           const rootPc = randInt(0, 11);
           const play = (qq = q) => { stopAll(); playChanges([[0, qq]], rootPc, 1.2); };
-          return { parts: 1, prompt: 'Which chord quality? (root in the bass, rootless voicing above)', answer: () => q, item: () => `q:${q}`, itemFor: (v) => `q:${v}`, play: () => play(), playChoice: (v) => play(v) };
+          return { parts: 1, prompt: 'Which chord quality? (root in the bass, rootless voicing above)', answer: () => q, item: () => `q:${q}`, itemFor: (v) => `q:${v}`, why: (v, r) => `Compared with ${QUALITIES[v].label}, ${why.chordChange([0, ...QUALITIES[v].up], [0, ...QUALITIES[r].up])}.`, play: () => play(), playChoice: (v) => play(v) };
         }
         if (s.task === 'cadence') {
           const c = adaptivePick(ex.id, s.cadences, (k) => `c:${k}`, s.adaptive);
           const play = (cc = c) => { stopAll(); playChanges(CADENCES[cc].chords, tonicPc); };
-          return { parts: 1, prompt: 'What kind of cadence is this?', answer: () => c, item: () => `c:${c}`, itemFor: (v) => `c:${v}`, play: () => play(), playChoice: (v) => play(v) };
+          return { parts: 1, prompt: 'What kind of cadence is this?', answer: () => c, item: () => `c:${c}`, itemFor: (v) => `c:${v}`, why: (v, r) => why.changes(...[v, r].map((x) => CADENCES[x].sub.split(' – '))), play: () => play(), playChoice: (v) => play(v) };
         }
         if (s.task === 'turnaround') {
           const t = adaptivePick(ex.id, Object.keys(TURNAROUNDS), (k) => `t:${k}`, s.adaptive);
           const play = (tt = t) => { stopAll(); const e = playChanges(TURNAROUNDS[tt].chords, tonicPc, 0.75); playChanges([[0, 'maj7']], tonicPc, 0.75, e); };
-          return { parts: 1, prompt: 'Which turnaround leads back to the tonic?', answer: () => t, item: () => `t:${t}`, itemFor: (v) => `t:${v}`, play: () => play(), playChoice: (v) => play(v) };
+          return { parts: 1, prompt: 'Which turnaround leads back to the tonic?', answer: () => t, item: () => `t:${t}`, itemFor: (v) => `t:${v}`, why: (v, r) => why.changes(...[v, r].map((x) => TURNAROUNDS[x].sub.split(' '))), play: () => play(), playChoice: (v) => play(v) };
         }
         // swing vs straight: a bebop-ish line in eighths over bass and ride clicks
         const swung = Math.random() < 0.5;
@@ -105,7 +106,7 @@ const ex = {
           for (let b = 0; b < 8; b++) { click(t0 + b * beat, b % 4 === 0, 0.25); playNote(36 + mod(tonicPc + [0, 4, 7, 9, 0, 4, 7, 9][b], 12), t0 + b * beat, beat * 0.9, 0.6); }
           line.forEach((m, i) => { const beatN = Math.floor(i / 2), off = i % 2 ? (sw ? 2 / 3 : 1 / 2) : 0; playNote(m, t0 + (beatN + off) * beat, beat * (i % 2 ? (sw ? 1 / 3 : 1 / 2) : (sw ? 2 / 3 : 1 / 2)) * 0.95, i % 2 ? 0.75 : 0.65); });
         };
-        return { parts: 1, prompt: 'Are the eighth notes swung or straight?', answer: () => (swung ? 'swing' : 'straight'), item: () => (swung ? 's:swing' : 's:straight'), play: () => play(), playChoice: (v) => play(v === 'swing') };
+        return { parts: 1, prompt: 'Are the eighth notes swung or straight?', answer: () => (swung ? 'swing' : 'straight'), item: () => (swung ? 's:swing' : 's:straight'), play: () => play(), playChoice: (v) => play(v === 'swing'), why: (v, r) => why.swing(r) };
       },
     }, s);
   },

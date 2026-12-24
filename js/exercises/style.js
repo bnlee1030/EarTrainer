@@ -46,6 +46,7 @@ const ex = {
           play: () => play(x, tempo),
           // hearing the style you named, next to the one that was played, is where the learning happens
           playChoice: (v) => play(readExcerpt(pick(EXCERPTS.filter((y) => y[0] === v)))),
+          playRight: () => play(x, tempo), why: (v) => `${STYLES[v][0]} would have ${STYLES[v][2]}.`,
           onDone: () => {
             if (!s.score) visual.append(staff());
             visual.append(h('p', { class: 'caption center' }, `${name}: ${clues}. `, 'Now the real thing: ', hear.map((w, i) => [i ? ' · ' : '', h('a', { class: 'xref', href: 'https://open.spotify.com/search/' + encodeURIComponent(w), target: '_blank', rel: 'noopener' }, w)])));

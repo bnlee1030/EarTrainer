@@ -1,4 +1,5 @@
 // Absolute pitch: identify the note name with no reference.
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { SOUNDS } from '../instruments.js';
 import { noteName, randInt, rand, pick } from '../theory.js';
@@ -10,7 +11,7 @@ const ex = {
   title: 'Note Names (Absolute Pitch)',
   icon: '🅰️',
   category: 'Pitch',
-  desc: 'Name single notes without a reference — build absolute pitch memory one note at a time.',
+  desc: 'Name single notes without a reference: absolute pitch, one note at a time.',
   defaults: { set: [0, 7], octaves: 2, reference: false, wash: true, onWrong: 'retry', adaptive: true, timbre: 'global' },
   settings: [
     { key: 'set', label: 'Notes', type: 'multi', min: 2, options: () => [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((p) => [p, noteName(p, getSettings().accidentals)]),
@@ -44,6 +45,7 @@ const ex = {
             if (s.reference) { playNote(60, t, 0.8); t += 1.1; }
             play(midi, t);
           },
+          why: (v, r) => why.pitch(noteName(v, getSettings().accidentals), v, r),
           play: () => { stopAll(); play(); },
           playChoice: (v) => { stopAll(); play(midi - pc + v); },
           reveal: () => `(${noteName(midi, getSettings().accidentals, true)})`,

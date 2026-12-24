@@ -73,8 +73,9 @@ It covers the academic and aural core of a degree. It can't replace lessons on y
 
 ## Also included
 
-- **Today's practice**: a short daily plan made from cards due for review, the current term's skills, a weak spot and the next chapter.
-- **Levels** in most exercises. You pass a level with 17 of your last 20 right.
+- **Today's practice**: a short daily plan. It starts everyone with scale degrees, intervals and rhythm, then follows your weak spots, the current term's skills, cards due for review and the next chapter.
+- After a wrong answer you hear your choice and then the right one, with a sentence on what sets them apart.
+- **Levels** in every exercise. You pass a level with 17 of your last 20 right.
 - Adaptive practice: items you miss come up more often, and the Progress page lists what you mix up with what.
 - Progress page: a 14-day activity chart and per-item accuracy, so you can see your weakest degrees, intervals and so on.
 - A **Glossary** tab: over 1,200 terms, A to Z, with search and a subject filter. It gathers the basic terms of the lessons, every interval, chord and scale in the app, and the key terms of all the courses, each linked to the page that explains it.
@@ -139,6 +140,7 @@ js/midi.js, piano-input.js   MIDI keyboard and on-screen keys
 js/styles.js      excerpts for Name the Style
 js/exercises/*    one module per exercise
 js/levels.js      difficulty levels
+js/explain.js     what sets a wrong answer apart from the right one
 js/courses.js     course catalogue and the four-year plan
 js/course-pages.js, today.js   chapters, exams, transcript, daily plan
 js/content.js     parser for the course text (the format is described at the top)

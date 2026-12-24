@@ -2,6 +2,8 @@ import { clearStore } from './browser-stubs.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as st from '../js/storage.js';
+import { buildPlan, FOUNDATIONS } from '../js/today.js';
+import { passed } from '../js/levels.js';
 
 const DAY = 864e5, T0 = Date.UTC(2026, 0, 10);
 const reset = () => { clearStore(); st.importAll({ 'eartrainer.srs': '{}', 'eartrainer.stats': '{"ex":{},"days":{}}' }); st.setActiveLevel(null); };
@@ -49,4 +51,14 @@ test('a damaged or foreign backup is refused and changes nothing', () => {
   assert.equal(JSON.stringify(st.exportAll()), before);
   st.resetStats(); st.importAll(JSON.parse(before));
   assert.equal(st.getStats().ex.intervals.n, 1);
+});
+
+test('the daily plan starts with the foundations, then follows weak spots', () => {
+  const ids = () => buildPlan().steps.filter((s) => s.kind === 'ex').map((s) => s.id);
+  assert.deepEqual(ids(), FOUNDATIONS);
+  const pass = (id) => { st.setActiveLevel(id, 0); for (let i = 0; i < 20; i++) st.record(id, 'x', true); st.setActiveLevel(null); };
+  pass('degrees'); assert.ok(passed('degrees', 0)); assert.deepEqual(ids(), FOUNDATIONS.slice(1));
+  pass('intervals'); pass('rhythmdict'); assert.deepEqual(ids(), ['progressive', 'rhythmtap']);
+  for (let i = 0; i < 12; i++) st.record('scales', 'x', i % 2 === 0);
+  assert.deepEqual(ids(), ['scales', 'progressive', 'rhythmtap']);
 });

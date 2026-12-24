@@ -1,4 +1,5 @@
 // Voicing & texture: which chord member is on top or in the bass, close vs open spacing, and jazz tensions.
+import * as why from '../explain.js';
 import { runQuiz, ON_WRONG } from '../ui.js';
 import { CHORDS, randInt, pick, rand } from '../theory.js';
 import { playChord, playSeq, now, stopAll } from '../audio.js';
@@ -61,7 +62,7 @@ const ex = {
           return {
             parts: 1, prompt: 'Dominant 7th — which tension is on top?', options: TENSIONS.map(([, l]) => ({ value: l, label: l })),
             answer: () => label, item: () => `t:${label}`,
-            play: () => play(shell(semis)), playChoice: (v) => play(shell(TENSIONS.find((x) => x[1] === v)[0])),
+            why: why.tension, play: () => play(shell(semis)), playChoice: (v) => play(shell(TENSIONS.find((x) => x[1] === v)[0])),
           };
         }
         const type = pick(types);
@@ -72,7 +73,7 @@ const ex = {
           return {
             parts: 1, prompt: 'Close position (upper voices within an octave) or open (spread wider)?',
             options: [{ value: 'close', label: 'Close' }, { value: 'open', label: 'Open' }],
-            answer: () => (open ? 'open' : 'close'), item: () => (open ? 'open' : 'close'), play: () => play(notes),
+            answer: () => (open ? 'open' : 'close'), item: () => (open ? 'open' : 'close'), play: () => play(notes), why: (v, r) => why.spacing(r),
           };
         }
         const members = MEMBER.slice(0, n);
@@ -83,7 +84,7 @@ const ex = {
           return {
             parts: 1, prompt: `${CHORDS[type].name} chord — which member is on top?`, options: opts,
             answer: () => topIdx, item: () => `top:${MEMBER[topIdx]}`,
-            play: () => play(notes), playChoice: (v) => play(build(type, rootMidi, { bassIdx: 0, topIdx: v })),
+            why: why.member, playRight: () => play(notes), play: () => play(notes), playChoice: (v) => play(build(type, rootMidi, { bassIdx: 0, topIdx: v })),
           };
         }
         const bassIdx = adaptivePick(ex.id, members.map((_, i) => i), (i) => `bass:${MEMBER[i]}`, s.adaptive);
@@ -91,7 +92,7 @@ const ex = {
         return {
           parts: 1, prompt: `${CHORDS[type].name} chord — which member is in the bass?`, options: opts.map((o) => ({ ...o, sub: ['root position', '1st inversion', '2nd inversion', '3rd inversion'][o.value] })),
           answer: () => bassIdx, item: () => `bass:${MEMBER[bassIdx]}`,
-          play: () => play(notes), playChoice: (v) => play(build(type, rootMidi, { bassIdx: v, topIdx: rand(n) })),
+          why: why.inversion, playRight: () => play(notes), play: () => play(notes), playChoice: (v) => play(build(type, rootMidi, { bassIdx: v, topIdx: rand(n) })),
         };
       },
     }, s);

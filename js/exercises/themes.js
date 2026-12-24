@@ -5,6 +5,7 @@ import { adaptivePick } from '../storage.js';
 import { parseExample, playExample } from '../lesson.js';
 import { scoreEl } from '../engrave.js';
 import { METERS } from '../rhythm.js';
+import { stopAll } from '../audio.js';
 import { THEMES } from '../themes.js';
 
 const uniq = (a) => [...new Set(a)];
@@ -41,7 +42,8 @@ const ex = {
         return {
           parts: 1, prompt: { work: 'Which work is this?', composer: 'Who wrote this?', era: 'Which era is this from?' }[s.ask], visual,
           opts: shuffle([val(t), ...near]).map((v) => ({ value: v, label: v })), answer: () => val(t), item: () => work,
-          play: () => playExample(measures, { bpm: o.tempo || 84 }),
+          play: () => playExample(measures, { bpm: o.tempo || 84 }), playRight: () => playExample(measures, { bpm: o.tempo || 84 }),
+          playChoice: s.ask !== 'work' ? undefined : (v) => { const [, , , o2, n2] = THEMES.find((x) => x[1] === v); stopAll(); playExample(parseExample(n2, { key: o2.key ? makeKey(o2.key) : null, meter: o2.meter }), { bpm: o2.tempo || 84 }); },
           onDone: () => { if (!s.score) visual.append(staff()); return 1200; },
           reveal: () => `${composer}, ${work}`,
         };

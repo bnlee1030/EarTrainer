@@ -1,6 +1,6 @@
 // DOM helpers, settings form, and the generic quiz runner.
 import { record, getSettings, saveExSettings } from './storage.js';
-import { stopAll, blip, ac } from './audio.js';
+import { stopAll, blip, ac, now, playingUntil } from './audio.js';
 
 export function h(tag, attrs = {}, ...kids) {
   const el = document.createElement(tag);
@@ -126,6 +126,8 @@ export function timers() {
  * Generic multiple-choice quiz.
  * def: { id, choices(s,q) -> [{value,label,sub}], makeQuestion(s, session) -> q, cols?,
  *        input?(s, q, part, answer) -> null, or in place of the choice buttons { el, stop?(), done?(ok), mark?(value, ok) } }
+ *      why(given, right, i)?: what to listen for after a wrong answer; playRight(i)?: sound the right answer to a part (else playChoice does);
+ *      resolves?: onDone makes sound, so it waits until a comparison has been heard
  * q:   { parts, answer(i), item(i), play(), refs?:[{label,fn}], playChoice?(v,i), onDone?(ok)->delayMs, prompt?, visual?, reveal?() }
  */
 export function runQuiz(root, def, s) {
@@ -147,7 +149,7 @@ export function runQuiz(root, def, s) {
   const nextBtn = h('button', { class: 'btn primary', onclick: (e) => { if (e.detail) e.currentTarget.blur(); next(); } }, 'Next');
 
   controls.append(replayBtn, refBox, nextBtn);
-  root.append(h('div', { class: 'quiz' }, score.el, promptEl, visualEl, slotsEl, controls, feedbackEl, choicesEl));
+  root.append(h('div', { class: 'quiz explains' }, score.el, promptEl, visualEl, slotsEl, controls, feedbackEl, choicesEl));
 
   function renderSlots() {
     clear(slotsEl);
@@ -201,6 +203,7 @@ export function runQuiz(root, def, s) {
   /** heard: the way of answering has already sounded the note */
   function answer(v, heard = false) {
     if (!q) return;
+    if (!done) T.clear(); // a new try cuts short the comparison
     if (done) { if (q.playChoice && !heard) q.playChoice(v, Math.max(0, q.parts - 1)); return; }
     const correct = q.answer(part);
     const btn = choiceEls.get(v);
@@ -217,19 +220,33 @@ export function runQuiz(root, def, s) {
       if (firstWrong[part] === undefined) firstWrong[part] = v;
       if (btn) { btn.classList.add('bad'); setTimeout(() => btn.classList.remove('bad'), 500); }
       if (getSettings().sounds && !q.playChoice) blip(false);
-      if (q.playChoice && !heard) q.playChoice(v, part);
+      const why = whyOf(v, part), last = part + 1 >= q.parts;
+      compare(v, part, heard, s.onWrong === 'reveal' && last && q.resolves ? () => q.onDone(false) : null);
       if (s.onWrong === 'reveal') {
         save(part);
-        feedbackEl.textContent = `It was ${partLabel(part)}.`;
+        feedbackEl.textContent = `It was ${partLabel(part)}. ${why}`;
         part++;
-        if (part >= q.parts) finish(); else { if (def.perPart) renderChoices(); renderSlots(); }
+        if (part >= q.parts) finish(q.resolves); else { if (def.perPart) renderChoices(); renderSlots(); }
       } else {
-        feedbackEl.textContent = 'Not quite — try again.'; feedbackEl.className = 'feedback bad';
+        feedbackEl.textContent = why ? `Not quite. ${why}` : 'Not quite — try again.'; feedbackEl.className = 'feedback bad';
       }
     }
   }
 
-  function finish() {
+  const whyOf = (v, i) => (q.why && q.why(v, q.answer(i), i)) || '';
+  /** Your answer, then the right one, back to back. `then` runs once both have been heard. */
+  function compare(v, i, heard, then) {
+    if (!q.playChoice && !q.playRight) return;
+    const left = () => Math.max(0, playingUntil() - now()) * 1000;
+    if (q.playChoice && !heard) q.playChoice(v, i);
+    T.set(() => {
+      if (q.playRight) q.playRight(i); else q.playChoice(q.answer(i), i);
+      if (then) T.set(then, left() + 200);
+    }, heard ? 800 : left() + 250);
+  }
+
+  /** waiting: q.onDone has been left to the comparison now playing */
+  function finish(waiting = false) {
     done = true;
     const ok = partOk.every(Boolean);
     score.add(ok);
@@ -238,9 +255,15 @@ export function runQuiz(root, def, s) {
     const ans = Array.from({ length: q.parts }, (_, i) => partLabel(i)).join(' – ');
     feedbackEl.innerHTML = '';
     feedbackEl.className = 'feedback ' + (ok ? 'good' : 'bad');
-    feedbackEl.append(ok ? 'Correct. ' : 'The answer: ', q.parts > 1 || !ok ? h('b', {}, ans) : '', q.reveal ? h('span', { class: 'reveal' }, ' ', q.reveal()) : '');
+    feedbackEl.append(ok ? 'Correct. ' : 'The answer: ', q.parts > 1 || !ok ? h('b', {}, ans + (ok ? '' : '.')) : '', q.reveal ? h('span', { class: 'reveal' }, ' ', q.reveal()) : '');
+    const slip = firstWrong.findLastIndex((v) => v !== undefined);
+    if (slip >= 0) {
+      const why = whyOf(firstWrong[slip], slip);
+      if (why) feedbackEl.append(h('span', { class: 'why' }, ` ${why} `));
+      if (q.playChoice) feedbackEl.append(' ', h('button', { class: 'chip', onclick: () => { T.clear(); stopAll(); compare(firstWrong[slip], slip); } }, '▸ Yours, then the right one'));
+    }
     if (getSettings().sounds && ok && !q.onDone) blip(true);
-    const extra = q.onDone ? q.onDone(ok) || 0 : 0;
+    const extra = (q.onDone && !waiting ? q.onDone(ok) || 0 : 0) + (slip >= 0 && q.why ? 2200 : 0); // time to read
     nextBtn.textContent = 'Next';
     // q.advance: a quick drill that also moves on once a retried question has been answered correctly
     const solved = ok || (q.advance && s.onWrong !== 'reveal');
@@ -258,7 +281,7 @@ export function runQuiz(root, def, s) {
   document.addEventListener('keydown', onKey);
 
   // Wait for a tap before first playback (browsers require a gesture for audio).
-  const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); next(); if (input) choicesEl.scrollIntoView({ block: 'nearest' }); } }, 'Begin');
+  const start = h('button', { class: 'btn primary big start-btn', onclick: () => { start.remove(); ac(); next(); } }, 'Begin');
   choicesEl.append(start);
 
   return () => { T.clear(); stopAll(); if (input?.stop) input.stop(); document.removeEventListener('keydown', onKey); };
