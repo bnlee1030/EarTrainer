@@ -146,12 +146,13 @@ js/course-pages.js, today.js   chapters, exams, transcript, daily plan
 js/content.js     parser for the course text (the format is described at the top)
 content/*.txt     the text of each course
 audio/*/*         instrument samples (sources in audio/README.txt)
+tools/stamp.js    `npm run stamp`: marks the offline cache as a new version
 tests/*           run with `npm test` (Node 22; nothing to install)
 ```
 
 To add an exercise, export `{ id, title, icon, category, desc, defaults, settings, mount(root, settings) }` and register it in `js/app.js`. Most drills only need `runQuiz()` from `ui.js`.
 
-When you add a file, add it to the list in `sw.js` too, and raise `VERSION` there. A test checks the list.
+When you add a file, add it to the list in `sw.js` too. After changing any file of the app, run `npm run stamp`, which raises `VERSION` in `sw.js`; without it, people who already have the app keep the old version. Tests check both. An update shows on the second visit after it is published, once the whole new version has been downloaded.
 
 ## Credits
 

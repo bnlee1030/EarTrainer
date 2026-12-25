@@ -32,8 +32,13 @@ export function scaleNotes(tonic, id) {
 // ---------- chords ----------
 const CHORD_STEP = { 0: 0, 2: 1, 3: 2, 4: 2, 5: 3, 6: 4, 7: 4, 8: 4, 9: 5, 10: 6, 11: 6, 13: 8, 14: 8, 15: 8, 17: 10, 18: 10, 20: 12, 21: 12 };
 export const chordNotes = (root, id) => CHORDS[id].iv.map((x) => above(root, id === 'dim7' && x === 9 ? 6 : CHORD_STEP[x], x));
-/** k-th inversion: move the lowest k notes up an octave. */
-export const invert = (notes, k) => [...notes.slice(k), ...notes.slice(0, k).map((n) => ({ ...n, oct: n.oct + 1 }))];
+/** k-th inversion, lowest note first: note k is in the bass, less than an octave above the root, and the others lie above it. */
+export function invert(notes, k) {
+  if (!k) return notes.slice();
+  const down = (n) => { let oct = n.oct; while (midiOf({ ...n, oct }) - midiOf(notes[0]) >= 12) oct--; return { ...n, oct }; };
+  const bass = down(notes[k]), rest = notes.filter((_, i) => i !== k).map(down);
+  return [bass, ...rest.map((n) => (midiOf(n) < midiOf(bass) ? { ...n, oct: n.oct + 1 } : n)).sort((a, b) => midiOf(a) - midiOf(b))];
+}
 
 // ---------- intervals: [short name, letter steps, semitones] ----------
 export const SPELLED_INTERVALS = [['m2', 1, 1], ['M2', 1, 2], ['A2', 1, 3], ['m3', 2, 3], ['M3', 2, 4], ['d4', 3, 4], ['P4', 3, 5], ['A4', 3, 6], ['d5', 4, 6], ['P5', 4, 7], ['A5', 4, 8], ['m6', 5, 8], ['M6', 5, 9], ['A6', 5, 10], ['d7', 6, 9], ['m7', 6, 10], ['M7', 6, 11], ['P8', 7, 12]];

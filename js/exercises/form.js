@@ -51,6 +51,17 @@ function perform(key, meter, events, bpm, { chords = null, accompany = true, at 
   return at + nBars * bar * tick;
 }
 
+/** A melody in a mode with, for each of the other modes it might be, at least one note that rules that mode out. */
+export function modeMelody(key, tonic, meter, modes) {
+  let r;
+  for (let i = 0; i < 500; i++) {
+    r = rhythmicMelody(key, tonic, meter, 2, 4, { motion: 'small', range: 'octave', leadingTone: false });
+    const used = r.events.filter((e) => e.midi != null).map((e) => mod(e.midi - key.tonicPc, 12));
+    if (modes.every((m) => m === key.mode || used.some((x) => !MODES[m].scale.includes(x)))) break;
+  }
+  return r;
+}
+
 const ex = {
   id: 'form',
   title: 'Form & Meter',
@@ -102,7 +113,7 @@ const ex = {
         const mk = makeKey(pick(KEY_NAMES.major), mode);
         const meter = pick(['3/4', '4/4']);
         const tonic = tonicNear(mk, 64);
-        const r = rhythmicMelody(mk, tonic, meter, 2, 4, { motion: 'small', range: 'octave' });
+        const r = modeMelody(mk, tonic, meter, s.modes);
         const play = () => {
           stopAll();
           // tonic drone (root + fifth) anchors the mode; the melody colours it

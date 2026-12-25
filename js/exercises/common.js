@@ -22,7 +22,8 @@ export const KEY_FIELDS = [
 export function sessionKey(s, session) {
   const d = session.data;
   const mode = s.mode === 'mixed' ? pick(['major', 'minor']) : s.mode;
-  if (!d.key || (s.keyChoice === 'random' && session.count % s.changeEvery === 0) || (s.mode !== 'mixed' && d.key.mode !== s.mode)) {
+  const flip = s.mode === 'mixed' && s.keyChoice !== 'random'; // a fixed tonic: major or minor, drawn afresh each time
+  if (!d.key || flip || (s.keyChoice === 'random' && session.count % s.changeEvery === 0) || (s.mode !== 'mixed' && d.key.mode !== s.mode)) {
     const prev = d.key;
     if (s.keyChoice === 'random') d.key = randomKey(mode, prev);
     else {

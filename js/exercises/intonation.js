@@ -121,12 +121,13 @@ const ex = {
     }
 
     async function begin() {
+      if (tracker) return; // already asking for the microphone
       ac();
       try { tracker = new PitchTracker(onPitch); await tracker.start(); }
-      catch (e) { if (!e.cancelled) toast('Microphone unavailable — allow mic access (HTTPS required).'); return; }
+      catch (e) { tracker = null; if (!e.cancelled) toast('Microphone unavailable — allow mic access (HTTPS required).'); return; }
       newKey(); next();
       clear(controls).append(
-        btn('Hear target', () => { playNote(target.midi, now(), 1); }),
+        btn('Hear target', () => { playNote(target.midi + offset(target.semis) / 100, now(), 1); }),
         btn('Skip', next),
         btn('New drone', () => { newKey(); next(); }),
       );

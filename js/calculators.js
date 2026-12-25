@@ -46,7 +46,7 @@ const PAGES = {
   },
   interval(s, set) {
     const [, steps, semis] = SPELLED_INTERVALS.find(([x]) => x === s.iv), d = s.dir === 'up' ? 1 : -1, from = note(s.from), to = above(from, d * steps, d * semis);
-    const a = note(s.a); let b = note(s.b); if (b.letter < a.letter) b = { ...b, oct: 5 };
+    const a = note(s.a); let b = note(s.b); if (b.letter < a.letter || (b.letter === a.letter && b.acc < a.acc)) b = { ...b, oct: 5 };
     const name = intervalBetween(a, b);
     return [h('h2', { class: 'lesson-h' }, 'Find the note'), field('From', same(NOTES), s.from, (v) => set({ from: v })), field('Interval', SPELLED_INTERVALS.map(([x]) => [x, longInterval(x)]), s.iv, (iv) => set({ iv })), seg([['up', 'Up'], ['down', 'Down']], s.dir, (dir) => set({ dir })),
       result(nameOf(to), `a ${longInterval(s.iv)} ${s.dir === 'up' ? 'above' : 'below'} ${s.from}`.replace(/^a (?=[ao])/, 'an ')), ministaff({ cols: [[from], [to]], label: `${s.from} and ${nameOf(to)}` }), play(() => playSeq([midiOf(from), midiOf(to)], now(), 0.6)),

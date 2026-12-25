@@ -138,12 +138,14 @@ const ex = {
       clear(cfBox).append(h('p', { class: 'caption' }, 'Cantus firmus'), line(cf));
       start();
     }
-    function start() {
+    /** initial: the line so far, when revising it */
+    function start(initial = []) {
       clear(feedback); feedback.className = 'feedback'; clear(list); clear(answer);
       const lo = Math.min(...cf) - (s.place === 'below' ? 12 : 1), hi = Math.max(...cf) + (s.place === 'above' ? 12 : 0);
-      entry = melodyEntry({ key, tonic: cf[cf.length - 1], clef: s.place === 'below' && lo < 55 ? 'bass' : 'treble', meter: null, count: s.species === 1 ? cf.length : cf.length * 2 - 1, range: [lo - (mod(lo, 12) >= 5 ? mod(lo, 12) - 5 : mod(lo, 12)), hi], onChange: buttons });
+      entry = melodyEntry({ key, tonic: cf[cf.length - 1], clef: s.place === 'below' && lo < 55 ? 'bass' : 'treble', meter: null, count: s.species === 1 ? cf.length : cf.length * 2 - 1, range: [lo - (mod(lo, 12) >= 5 ? mod(lo, 12) - 5 : mod(lo, 12)), hi], initial, editable: true, onChange: buttons });
       clear(entryBox).append(entry.el);
       clear(controls).append(btn('Hear cantus', () => { stopAll(); cf.forEach((m, i) => playNote(m, now() + i * unit, unit * 0.95)); }), btn('Hear together', () => playBoth(entry.events().map((e) => e.midi))));
+      if (initial.length) feedback.textContent = 'Tap a note on the staff, then a key, to change it.';
       buttons();
     }
     const buttons = () => clear(actions).append(h('button', { class: 'btn primary', disabled: !entry.complete(), onclick: check }, 'Check'), btn('Show a solution', reveal), btn('New cantus', fresh));
@@ -156,7 +158,7 @@ const ex = {
       feedback.textContent = ok ? (issues.length ? 'Correct. A few refinements to consider:' : 'Correct, and well shaped.') : `${errors.length} rule${errors.length > 1 ? 's' : ''} broken:`;
       clear(list).append(...issues.map((x) => h('li', { class: x.style ? 'muted' : '' }, x.msg + (x.style ? ' (style)' : ''))));
       playBoth(cp);
-      clear(actions).append(btn('Revise', start), btn('Show a solution', reveal), btn('New cantus', fresh, 'primary'));
+      clear(actions).append(btn('Revise', () => start(entry.events())), btn('Show a solution', reveal), btn('New cantus', fresh, 'primary'));
     }
     function reveal() {
       attempts++;

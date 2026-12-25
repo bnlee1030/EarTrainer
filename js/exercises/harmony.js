@@ -25,7 +25,9 @@ export function generateProgression(mode, pool, len, { endCadence = true } = {})
   const dom = ['V7', 'V'].filter(has);
   const cadence = endCadence && dom.length && has(tonic);
   const bodyLen = cadence ? len - 2 : len;
-  const seq = [tonic];
+  // open on the tonic chord, or without one in the pool on whatever comes nearest to it
+  const free = pool.filter((id) => !NEXT[id]), stable = free.filter((id) => fnOf(mode, id) === 'T');
+  const seq = [has(tonic) ? tonic : has(tonic + '6') ? tonic + '6' : pick(stable.length ? stable : free.length ? free : pool)];
   while (seq.length < bodyLen) {
     const prev = seq[seq.length - 1];
     const last = seq.length === bodyLen - 1;
@@ -38,6 +40,7 @@ export function generateProgression(mode, pool, len, { endCadence = true } = {})
     if (cadence && seq.length === bodyLen - 2) cands = cands.filter((id) => !NEXT[id]);
     if (last && cadence) { const f = cands.filter((id) => !tonics.includes(id) && (fnOf(mode, id) !== 'D' || id.endsWith('64'))); if (f.length) cands = f; }
     if (!cands.length) cands = pool.filter((id) => !NEXT[id] && id !== prev);
+    if (!cands.length) cands = pool.filter((id) => id !== prev);
     const pf = fnOf(mode, prev);
     const w = cands.map((id) => W[pf][fnOf(mode, id)] || 0.5);
     let r = Math.random() * w.reduce((a2, b2) => a2 + b2, 0);

@@ -209,7 +209,8 @@ function renderExercise(id, level) {
   const quickHost = h('div', { class: 'quick' });
   if (ex.quick) host.before(quickHost);
   const mount = () => {
-    if (unmount) unmount();
+    // once a level or setting has been changed here, the address must not bring back the level it first named
+    if (unmount) { unmount(); history.replaceState(history.state, '', '#/ex/' + id); }
     if (ex.quick) {
       clear(quickHost).append(settingsForm(ex.quick, s, () => { saveExSettings(id, s); mount(); }));
       if (ex.quick.length > 1) quickHost.prepend(quickSummary(ex.quick, s, quickHost));
@@ -328,7 +329,7 @@ function renderSettings() {
       h('label', { class: 'btn' }, 'Import backup', h('input', { type: 'file', accept: '.json', hidden: true, onchange: async (e) => {
         try { importAll(JSON.parse(await e.target.files[0].text())); toast('Imported'); applyTheme(); setVolume(getSettings().volume); route(); } catch (err) { toast(`Nothing was imported: ${err.message}`); }
       } })),
-      h('button', { class: 'btn danger', onclick: () => { if (confirm('Erase ALL progress?')) { resetStats(); toast('Progress erased'); } } }, 'Erase progress'))));
+      h('button', { class: 'btn danger', onclick: () => { if (confirm('Erase ALL progress? This clears your answers, levels, chapters read, examinations and review cards. Your notes and settings stay.')) { resetStats(); toast('Progress erased'); } } }, 'Erase progress'))));
   app.append(h('p', { class: 'caption center small' }, 'Music engraved in Bravura (SIL OFL); text in Old Standard TT (SIL OFL); piano samples from the Salamander Grand Piano, other instruments from tonejs-instruments, adapted (both CC-BY 3.0).'));
 }
 
@@ -390,7 +391,7 @@ function levelBar(ex, current, choose) {
     const need = Math.ceil(LEVEL_WINDOW * LEVEL_PASS);
     el.append(h('p', { class: 'caption' }, current == null ? 'Your own settings (answers here don’t count toward a level).'
       : `${list[current][0]}. ${st.passed ? 'Passed ✓' : `${st.n ? `${Math.round(st.acc * st.n)} of ${st.n < LEVEL_WINDOW ? st.n : `the last ${LEVEL_WINDOW}`} right · ` : ''}goal: ${need} of ${LEVEL_WINDOW}`}`,
-      st && st.passed && current < list.length - 1 ? [' ', h('a', { class: 'xref', href: `#/ex/${ex.id}/${current + 1}` }, `Go on to level ${current + 2} ›`)] : null));
+      st && st.passed && current < list.length - 1 ? [' ', h('a', { class: 'xref', href: `#/ex/${ex.id}/${current + 1}`, onclick: (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); choose(current + 1); } }, `Go on to level ${current + 2} ›`)] : null));
   };
   draw();
   return { el, draw };

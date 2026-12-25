@@ -1,9 +1,10 @@
-// Offline support. The app itself is cached on install and refreshed from the network whenever
-// there is one; the piano samples are cached separately, so an update does not download them again.
-const VERSION = 'v24';
+// Offline support. Each version of the app is cached whole on install and always served from that cache, so files of
+// two versions never mix. The browser looks for a new sw.js on each visit; the new version is used from the next one on.
+// The piano samples are cached separately, so an update does not download them again.
+// VERSION ends in a fingerprint of the files: run `npm run stamp` after changing any of them (a test checks it).
+const VERSION = 'v26-34271db9';
 const APP = 'shell-' + VERSION;
 const SAMPLES = 'samples-1';
-const TIMEOUT = 4000; // on a poor connection, stop waiting and use the cached copy
 
 const list = (dir, ext, names) => names.split(' ').map((n) => `${dir}/${n}.${ext}`);
 const SHELL = [
@@ -16,7 +17,7 @@ const SHELL = [
 const PIANO = list('audio/piano', 'mp3', 'A1 A2 A3 A4 A5 A6 C1 C2 C3 C4 C5 C6 C7 Ds1 Ds2 Ds3 Ds4 Ds5 Ds6 Ds7 Fs1 Fs2 Fs3 Fs4 Fs5 Fs6');
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(APP).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(APP).then((c) => c.addAll(SHELL.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -39,19 +40,12 @@ const store = (name, req, res) => {
   return res;
 };
 
-async function networkFirst(req) {
-  const cached = await caches.match(req, { ignoreSearch: true });
-  const net = fetch(req).then((r) => store(APP, req, r));
-  if (!cached) return net;
-  const late = new Promise((ok) => setTimeout(() => ok(cached), TIMEOUT));
-  // a server error is as useless as no network at all
-  return Promise.race([net.then((r) => (r.ok ? r : cached)).catch(() => cached), late]);
-}
+const fromShell = async (req) => (await (await caches.open(APP)).match(req, { ignoreSearch: true })) || fetch(req);
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   if (url.pathname.includes('/audio/')) {
     e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((r) => store(SAMPLES, e.request, r))));
-  } else e.respondWith(networkFirst(e.request));
+  } else e.respondWith(fromShell(e.request));
 });

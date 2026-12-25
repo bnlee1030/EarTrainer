@@ -32,18 +32,64 @@ export function fit(key, id, notes) {
   return { frac, downbeatOk, verdict };
 }
 
+/** Does this last segment come home? Not when a tune (or the part of it used here) stops on the dominant. */
+export function closesHome(key, notes, tonic = (POOL[key.mode] || POOL.major)[0]) {
+  if (!notes.length) return true;
+  const last = mod(notes[notes.length - 1].midi, 12);
+  return last === key.tonicPc || (chordPcs(key, tonic).includes(last) && fit(key, tonic, notes).verdict !== 'clash');
+}
+
+/** Judge one chord per segment. A chord never clashes if the pool has nothing better, nor does the tonic under a final do (an accented passing note may come before it). */
+export function judge(key, segments, ids, pool = POOL[key.mode] || POOL.major) {
+  const home = (POOL[key.mode] || POOL.major)[0];
+  return segments.map((notes, i) => {
+    const f = fit(key, ids[i], notes);
+    if (f.verdict !== 'clash') return f.verdict;
+    if (i === segments.length - 1 && ids[i] === home && closesHome(key, notes, home)) return 'ok';
+    const all = pool.map((c) => fit(key, c, notes));
+    return all.every((x) => x.verdict === 'clash') && f.frac >= Math.max(...all.map((x) => x.frac)) ? 'ok' : 'clash';
+  });
+}
+
+/** One segment of melody per chord: a bar, or half of one where the meter divides in two. */
+export function segmentsOf(tune, perBar) {
+  const m = METERS[tune.meter];
+  const full = m.beats * 12;
+  const split = perBar === 2 && (m.beats === 4 || (m.compound && m.beats === 2)) ? full / 2 : full;
+  const out = [];
+  tune.measures.forEach((bar, mi) => {
+    const len = bar.reduce((a, e) => a + e.ticks, 0);
+    if (len < full && mi === 0) return; // pickup: no chord
+    for (let o = 0; o < len; o += split) {
+      const notes = bar.filter((e) => !e.rest && e.start < o + split && e.start + e.ticks > o).map((e) => ({ midi: e.midi, ticks: Math.min(e.start + e.ticks, o + split) - Math.max(e.start, o), start: Math.max(0, e.start - o) }));
+      // the chord is written over the first note to start here, or over one held from before
+      const here = bar.filter((e) => e.start < o + split && e.start + e.ticks > o), starts = here.filter((e) => e.start >= o);
+      const anchor = starts.find((e) => !e.rest) || here.find((e) => !e.rest) || here[0];
+      out.push({ mi, offset: o, ticks: Math.min(split, len - o), notes, anchor });
+    }
+  });
+  return out;
+}
+
+/** The first eight bars of a longer tune, after any upbeat, so that the example ends with a phrase. */
+export function openingOf(tune) {
+  const pickup = tune.measures[0].reduce((a, e) => a + e.ticks, 0) < METERS[tune.meter].beats * 12 ? 1 : 0;
+  return { ...tune, measures: tune.measures.slice(0, pickup + 8) };
+}
+
 /** A sensible harmonization by dynamic programming (fit + functional motion + cadence). */
 export function suggest(key, segments, pool = POOL[key.mode] || POOL.major) {
   const tonic = pool[0];
   const n = segments.length;
+  const home = closesHome(key, segments[n - 1], tonic);
   const best = segments.map(() => ({}));
   pool.forEach((c) => { best[0][c] = { s: fit(key, c, segments[0]).frac * 3 + (c === tonic ? 2 : 0) + (BIAS[c] || 0), prev: null }; });
   for (let i = 1; i < n; i++) {
     pool.forEach((c) => {
       const f = fit(key, c, segments[i]);
       let local = f.frac * 3 + (f.downbeatOk ? 0.8 : -1) + (BIAS[c] || 0);
-      if (i === n - 1) local += c === tonic ? 2.5 : -2;
-      if (i === n - 2 && (c === 'V' || c === 'V7')) local += 1;
+      if (i === n - 1) local += (home ? c === tonic : c === 'V' || c === 'V7') ? 2.5 : home ? -2 : 0;
+      if (home && i === n - 2 && (c === 'V' || c === 'V7')) local += 1;
       let bestPrev = null, bs = -Infinity;
       pool.forEach((p) => {
         if (!best[i - 1][p]) return;
@@ -99,31 +145,13 @@ const ex = {
       }
       const pool = TUNES.filter((t) => t.mode === 'major');
       const t = pick(pool);
-      const p = prepareTune(t, null, 67);
-      return { ...p, measures: p.measures.slice(0, 9) };
-    }
-
-    function buildSegments() {
-      const m = METERS[tune.meter];
-      const full = m.beats * 12;
-      const split = s.perBar === 2 && (m.beats === 4 || (m.compound && m.beats === 2)) ? full / 2 : full;
-      const out = [];
-      tune.measures.forEach((bar, mi) => {
-        const len = bar.reduce((a, e) => a + e.ticks, 0);
-        if (len < full && mi === 0) return; // pickup: no chord
-        for (let o = 0; o < len; o += split) {
-          const notes = bar.filter((e) => !e.rest && e.start < o + split && e.start + e.ticks > o).map((e) => ({ midi: e.midi, ticks: Math.min(e.start + e.ticks, o + split) - Math.max(e.start, o), start: Math.max(0, e.start - o) }));
-          const firstEv = bar.find((e) => e.start >= o && e.start < o + split) || bar[0];
-          out.push({ mi, offset: o, ticks: Math.min(split, len - o), notes, anchor: firstEv });
-        }
-      });
-      return out;
+      return openingOf(prepareTune(t, null, 67));
     }
 
     function newTune() {
       T.clear(); stopAll();
       tune = loadTune();
-      segs = buildSegments();
+      segs = segmentsOf(tune, s.perBar);
       choice = segs.map(() => null);
       cur = 0; checked = false; sugg = null;
       promptEl.innerHTML = '';
@@ -136,15 +164,15 @@ const ex = {
     }
 
     function draw() {
-      const verdicts = checked ? segs.map((sg, i) => (choice[i] ? fit(tune.key, choice[i], sg.notes).verdict : 'clash')) : null;
+      const verdicts = checked ? judge(tune.key, segs.map((sg) => sg.notes), choice, poolNow()) : null;
       const col = { good: null, ok: 'var(--warn)', clash: 'var(--bad)' };
       const measures = tune.measures.map((bar) => bar.map((e) => {
-        const si = segs.findIndex((sg) => sg.anchor === e);
+        const at = segs.map((_, i) => i).filter((i) => segs[i].anchor === e); // two under a note held through the whole bar
         const o = { ...e };
-        if (si >= 0) {
-          o.above = choice[si] ? chordLabel(choice[si]) : (si === cur && !checked ? '?' : '·');
-          if (verdicts) o.aboveColor = col[verdicts[si]];
-          if (sugg) o.lyric = chordLabel(sugg[si]);
+        if (at.length) {
+          o.above = at.map((si) => (choice[si] ? (at.length > 1 && verdicts?.[si] === 'clash' ? '×' : '') + chordLabel(choice[si]) : si === cur && !checked ? '?' : '·')).join(' – ');
+          if (verdicts) o.aboveColor = col[['clash', 'ok', 'good'].find((v) => at.some((si) => verdicts[si] === v))];
+          if (sugg) o.lyric = at.map((si) => chordLabel(sugg[si])).join(' – ');
         }
         return o;
       }));
@@ -154,9 +182,9 @@ const ex = {
       void flat;
       clear(staffBox).append(scoreEl({
         key: tune.key, clef: 'treble', time: METERS[tune.meter].sig, measures: measuresWithAccidentals(tune.key, measures), highlight: hi,
-        clickable: true, onTap: (gi) => { const e = tune.measures.flat()[gi]; const si = segs.findIndex((sg) => sg.mi === e.mi && e.start >= sg.offset && e.start < sg.offset + sg.ticks); if (si >= 0 && !checked) { cur = si; draw(); } },
+        clickable: true, onTap: (gi) => { const e = tune.measures.flat()[gi]; if (checked) return; const at = segs.map((_, i) => i).filter((i) => segs[i].anchor === e); const si = at.length ? at[(at.indexOf(cur) + 1) % at.length] : segs.findIndex((sg) => sg.mi === e.mi && e.start >= sg.offset && e.start < sg.offset + sg.ticks); if (si >= 0) { cur = si; draw(); } },
       }));
-      if (sugg) staffBox.append(h('p', { class: 'caption' }, 'Above the staff: your chords (red = clashes with the melody, brown = possible but weak). Below: a suggested harmonization.'));
+      if (sugg) staffBox.append(h('p', { class: 'caption' }, 'Above the staff: your chords (red = clashes with the melody, brown = possible but weak; of two chords over one held note, × marks the one that clashes). Below: a suggested harmonization.'));
     }
 
     function renderChoices() {
@@ -211,10 +239,10 @@ const ex = {
     function check() {
       checked = true;
       sugg = suggest(tune.key, segs.map((sg) => sg.notes), poolNow());
-      const verdicts = segs.map((sg, i) => fit(tune.key, choice[i], sg.notes).verdict);
+      const verdicts = judge(tune.key, segs.map((sg) => sg.notes), choice, poolNow());
       const good = verdicts.filter((v) => v === 'good').length;
       const clash = verdicts.filter((v) => v === 'clash').length;
-      const endsHome = choice[choice.length - 1] === (POOL[tune.key.mode] || POOL.major)[0];
+      const endsHome = !closesHome(tune.key, segs[segs.length - 1].notes) || choice[choice.length - 1] === (POOL[tune.key.mode] || POOL.major)[0];
       verdicts.forEach((v, i) => record(ex.id, choice[i], v !== 'clash'));
       const ok = clash === 0 && endsHome;
       score.add(ok);
@@ -224,7 +252,7 @@ const ex = {
       draw(); updateActions();
     }
 
-    const onKey = (e) => { if (document.querySelector('.modal-wrap') || !tune) return; const pool = poolNow(); if (/^[1-9]$/.test(e.key) && pool[e.key - 1]) pickChord(pool[e.key - 1]); };
+    const onKey = (e) => { if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('.modal-wrap') || !tune) return; const pool = poolNow(); if (/^[1-9]$/.test(e.key) && pool[e.key - 1]) pickChord(pool[e.key - 1]); };
     document.addEventListener('keydown', onKey);
     const start = btn('Begin', () => { start.remove(); ac(); newTune(); }, 'primary big start-btn');
     actions.append(start);

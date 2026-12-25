@@ -7,7 +7,7 @@ import { record, getSettings, adaptivePick } from '../storage.js';
 import { withDisplayAccidentals } from '../staff.js';
 import { scoreEl } from '../engrave.js';
 import { generateMelody } from '../melody.js';
-import { PitchTracker, centsOff } from '../pitch.js';
+import { PitchTracker, Reattack, centsOff } from '../pitch.js';
 import { KEY_FIELDS, sessionKey, playCadence, degLabel, voiceCenter } from './common.js';
 
 const IV = Object.fromEntries(INTERVALS.map((i) => [i.semis, i]));
@@ -45,7 +45,7 @@ const ex = {
     const T = timers();
     const score = scoreBar();
     const session = { count: 0, data: {} };
-    let tracker = null, task = null, holdStart = null, needRelease = false, trace = [];
+    let tracker = null, task = null, holdStart = null, held = new Reattack(), trace = [];
 
     const promptEl = h('div', { class: 'prompt' });
     const controls = h('div', { class: 'controls' });
@@ -175,7 +175,7 @@ const ex = {
       task = { melody: melodyTask, degree: degreeTask, interval: intervalTask, match: matchTask, roots: rootsTask }[s.task]();
       task.started = performance.now();
       window.__etTask = task; // test hook
-      holdStart = null; needRelease = false; trace = [];
+      holdStart = null; held = new Reattack(); trace = [];
       promptEl.textContent = task.prompt;
       clear(feedbackEl); feedbackEl.className = 'feedback';
       clear(controls).append(...task.refs.map(([l, fn]) => btn(l, () => { stopAll(); fn(); })));
@@ -187,7 +187,7 @@ const ex = {
       task.intro();
     }
 
-    function advance(ok) {
+    function advance(ok, sung = null) {
       if (!task || task.i >= task.notes.length) return;
       const n = task.target();
       task.results[task.i] = ok;
@@ -195,7 +195,7 @@ const ex = {
       const prev = n.midi;
       task.i++;
       holdStart = null;
-      needRelease = task.i < task.notes.length && task.notes[task.i].midi === prev;
+      held.after(prev, task.notes[task.i]?.midi, s.octaveFree, sung);
       if (!ok) { stopAll(); playNote(n.midi, now(), 0.8); }
       if (task.i >= task.notes.length) finish();
       else if (task.onStep) task.onStep(task.i);
@@ -220,7 +220,7 @@ const ex = {
         noteEl.textContent = p.gated ? '…' : '–';
         needle.style.opacity = 0.2;
         holdStart = null;
-        needRelease = false;
+        held.blocks(null);
         trace.push({ t, m: null });
       } else {
         const tgt = task && task.i < task.notes.length ? task.target() : null;
@@ -233,13 +233,11 @@ const ex = {
           needle.style.opacity = 1;
           needle.style.left = `${50 + Math.max(-50, Math.min(50, c / 2))}%`;
           needle.classList.toggle('in', Math.abs(c) <= s.tolerance);
-          if (Math.abs(c) <= s.tolerance && !needRelease) {
+          const inTune = Math.abs(c) <= s.tolerance;
+          if (!held.blocks(p.midi, inTune) && inTune) {
             if (!holdStart) holdStart = t;
-            else if (t - holdStart >= s.hold) advance(true);
-          } else {
-            holdStart = null;
-            if (Math.abs(c) > s.tolerance) needRelease = false;
-          }
+            else if (t - holdStart >= s.hold) advance(true, p.midi);
+          } else holdStart = null;
         }
         trace.push({ t, m: display });
       }

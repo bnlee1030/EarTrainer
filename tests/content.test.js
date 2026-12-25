@@ -1,6 +1,7 @@
 import './browser-stubs.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readShell } from '../tools/stamp.js';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { COURSES, CHAPTERS, TERMS, RELATED, relatedTo, courseById } from '../js/courses.js';
 import { parseContent, wordCount, cardsOf, termsOf } from '../js/content.js';
@@ -79,12 +80,16 @@ test('terms of study point at real courses and levels', () => {
 });
 
 test('the offline list names every file of the app, and nothing that is missing', () => {
-  const sw = text('sw.js').split("self.addEventListener('install'")[0];
-  const { SHELL, PIANO } = new Function(`${sw}; return { SHELL, PIANO };`)();
+  const { SHELL, PIANO } = readShell();
   const files = (d, ext) => readdirSync(new URL(d, root)).filter((f) => f.endsWith(ext)).map((f) => `${d}/${f}`);
   for (const f of [...files('js', '.js'), ...files('js/exercises', '.js'), ...files('content', '.txt'), ...files('css', '.css'), ...files('fonts', '.woff2')]) assert.ok(SHELL.includes(f), `${f} is not cached`);
   assert.deepEqual(files('audio/piano', '.mp3').sort(), PIANO.slice().sort());
   for (const f of SHELL) assert.ok(existsSync(new URL(f, root)), `${f} does not exist`);
+});
+
+test('the offline version was raised after the last change', () => {
+  const { VERSION, fingerprint } = readShell();
+  assert.equal(VERSION.split('-')[1], fingerprint, 'files of the app have changed: run `npm run stamp`');
 });
 
 test('every ranked repertoire work has a matching, complete analysis', () => {
