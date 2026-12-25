@@ -14,7 +14,7 @@ function weighted(pairs) {
   return pairs[pairs.length - 1][0];
 }
 
-export function generateMelody(key, tonicMidi, { length = 6, motion = 'stepwise', range = 'octave', chromatic = false, endTonic = true, startTonicTriad = true } = {}) {
+export function generateMelody(key, tonicMidi, { length = 6, motion = 'stepwise', range = 'octave', chromatic = false, endTonic = true, startTonicTriad = true, leadingTone = true } = {}) {
   const [lo, hi] = RANGES[range];
   const idxs = [];
   const starts = [0, 2, 4, 7].filter((i) => i >= lo && i <= hi);
@@ -53,7 +53,7 @@ export function generateMelody(key, tonicMidi, { length = 6, motion = 'stepwise'
   for (let i = 0; i < idxs.length - 1; i++) {
     const d = mod(idxs[i], 7);
     const next = idxs[i + 1];
-    if (key.mode === 'minor' && d === 6 && next === idxs[i] + 1) alts[i] = 1; // leading tone
+    if (leadingTone && key.mode === 'minor' && d === 6 && next === idxs[i] + 1) alts[i] = 1; // leading tone
     else if (chromatic && i > 0 && Math.random() < 0.3) {
       const wholeUp = key.scale[mod(idxs[i] + 1, 7)] - key.scale[d];
       const gapUp = mod(wholeUp, 12) === 2;

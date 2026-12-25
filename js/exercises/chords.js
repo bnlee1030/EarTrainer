@@ -17,10 +17,17 @@ export function inversionIssue(type, set) {
   return twin ? 'twin' : null;
 }
 
-function voicing(q, rootMidi, inv) {
+/** Semitones above the root for the k-th inversion: member k is lowest, within the octave above the root, and the others lie above it. */
+export function invertIv(iv, k) {
+  if (!k) return iv.slice();
+  const bass = iv[k] % 12;
+  return [bass, ...iv.filter((_, i) => i !== k).map((x) => { let y = x % 12; while (y < bass) y += 12; return y; })].sort((a, b) => a - b);
+}
+
+export function voicing(q, rootMidi, inv) {
   let notes = CHORDS[q].iv.map((i) => rootMidi + i);
   if (notes.length <= 4) {
-    for (let k = 0; k < inv; k++) { const n = notes.shift(); notes.push(n + 12); }
+    notes = invertIv(CHORDS[q].iv, inv).map((i) => rootMidi + i);
   } else {
     // extended chords: root in the bass, upper structure an octave up
     notes = [rootMidi - 12, ...notes.slice(1)];

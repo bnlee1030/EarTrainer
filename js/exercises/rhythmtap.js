@@ -46,7 +46,9 @@ const ex = {
     };
     pad.addEventListener('pointerdown', (e) => { e.preventDefault(); tap(e.timeStamp); });
     const onKey = (e) => {
-      if (e.repeat || e.target.closest('input,select') || document.querySelector('.modal-wrap')) return;
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,select,textarea') || document.querySelector('.modal-wrap')) return;
+      // outside the performance, Space on a button presses that button
+      if (e.key === ' ' && phase !== 'count' && phase !== 'tapping' && e.target.closest('button,a,summary') && !pad.contains(e.target)) return;
       if (e.key === ' ' || /^[a-z]$/i.test(e.key)) { e.preventDefault(); tap(e.timeStamp); }
     };
     document.addEventListener('keydown', onKey);

@@ -62,3 +62,39 @@ test('the daily plan starts with the foundations, then follows weak spots', () =
   for (let i = 0; i < 12; i++) st.record('scales', 'x', i % 2 === 0);
   assert.deepEqual(ids(), ['scales', 'progressive', 'rhythmtap']);
 });
+
+test('cards answered again before they are due stay where they are', () => {
+  const first = st.srsAnswer('a', true, T0);
+  for (let i = 1; i < 7; i++) assert.deepEqual(st.srsAnswer('a', true, T0 + i * 1000), first);
+  assert.equal(st.srsAnswer('a', true, T0 + DAY).b, 2);
+  assert.equal(st.srsAnswer('a', false, T0 + DAY + 1).b, 0);
+});
+
+test('answers saved by another tab are kept', () => {
+  st.record('intervals', 'P4', true);
+  const other = JSON.parse(localStorage.getItem('eartrainer.stats'));
+  other.ex.intervals.n = 5; other.ex.scales = { n: 1, c: 1, items: {}, recent: [1] };
+  localStorage.setItem('eartrainer.stats', JSON.stringify(other));
+  st.record('intervals', 'P4', true);
+  assert.equal(st.getStats().ex.intervals.n, 6);
+  assert.equal(st.getStats().ex.scales.n, 1);
+});
+
+test('when storage is full, answers are still counted while the app is open', () => {
+  const set = localStorage.setItem;
+  localStorage.setItem = () => { throw new Error('full'); };
+  try { st.record('intervals', 'P4', true); st.record('intervals', 'P4', true); assert.equal(st.getStats().ex.intervals.n, 2); } finally { localStorage.setItem = set; }
+  st.record('intervals', 'P4', true);
+  assert.equal(JSON.parse(localStorage.getItem('eartrainer.stats')).ex.intervals.n, 3);
+});
+
+test('erasing all progress leaves only settings and notes', () => {
+  st.record('intervals', 'P4', true); st.markRead('h1'); st.saveExam('x', 90); st.srsAnswer('a', true); st.saveToday({ d: 1 }); st.saveNote('h1', 'mine'); st.saveSettings({ volume: 0.5 });
+  st.resetStats();
+  assert.deepEqual(st.getStats(), { ex: {}, days: {} });
+  assert.deepEqual(st.getProgress(), { read: {}, exams: {} });
+  assert.deepEqual(st.getSrs(), {});
+  assert.equal(st.getToday(), null);
+  assert.equal(st.getNote('h1'), 'mine');
+  assert.equal(st.getSettings().volume, 0.5);
+});

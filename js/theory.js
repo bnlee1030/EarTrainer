@@ -45,9 +45,12 @@ export const MODES = {
   locrian: { scale: [0, 1, 3, 5, 6, 8, 10], parent: 6, name: 'Locrian' },
 };
 
+const ENHARMONIC = { 'C♯': 'D♭', 'D♯': 'E♭', 'E♯': 'F', 'F♯': 'G♭', 'G♯': 'A♭', 'A♯': 'B♭', 'B♯': 'C', 'C♭': 'B', 'D♭': 'C♯', 'E♭': 'D♯', 'F♭': 'E', 'G♭': 'F♯', 'A♭': 'G♯', 'B♭': 'A♯' };
+/** A key by its tonic. One that would need more than seven sharps or flats (D♭ minor) is given its usual name instead (C♯ minor). */
 export function makeKey(name, mode = 'major') {
   const p = parseName(name);
-  return { name, mode, letter: p.letter, tonicPc: p.pc, scale: MODES[mode].scale, label: `${name} ${MODES[mode].name}` };
+  const key = { name, mode, letter: p.letter, tonicPc: p.pc, scale: MODES[mode].scale, label: `${name} ${MODES[mode].name}` };
+  return keySignature(key).count > 7 && ENHARMONIC[name] ? makeKey(ENHARMONIC[name], mode) : key;
 }
 
 export function randomKey(mode = 'major', exclude) {
@@ -90,6 +93,9 @@ const SEMI_TO_DEG = {
   minor: [[0, 0], [1, -1], [1, 0], [2, 0], [2, 1], [3, 0], [3, 1], [4, 0], [5, 0], [5, 1], [6, 0], [6, 1]],
 };
 
+// in the other modes: the degree each semitone belongs to (♭2, ♭3, ♯4, ♭6, ♭7 and so on), whichever form of it the mode has
+const MODE_DEG = [0, 1, 1, 2, 2, 3, 3, 4, 5, 5, 6, 6];
+
 /** Spell an absolute midi note relative to a key (chromatic notes get sensible spellings). */
 export function spellInKey(key, midi) {
   const semis = mod(midi - key.tonicPc, 12);
@@ -98,10 +104,7 @@ export function spellInKey(key, midi) {
   else {
     d = key.scale.indexOf(semis);
     alt = 0;
-    if (d < 0) {
-      const up = key.scale.indexOf(mod(semis + 1, 12));
-      if (up >= 0) { d = up; alt = -1; } else { d = key.scale.indexOf(mod(semis - 1, 12)); alt = 1; }
-    }
+    if (d < 0) { d = MODE_DEG[semis]; alt = semis - key.scale[d]; }
   }
   const s = spellDegree(key, d, alt);
   return spelledNote(midi, s.letter, s.acc);

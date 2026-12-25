@@ -83,6 +83,18 @@ export class PitchTracker {
   }
 }
 
+/** Keeps one held note from passing for two: the next note must be sung anew if it is the same (or, with any octave allowed, the same in another octave). */
+export class Reattack {
+  constructor() { this.need = false; this.from = null; }
+  /** A note has been accepted (sung: the pitch heard, if any); next: the one now wanted, if any. */
+  after(note, next, octaveFree, sung = null) { this.need = next != null && (octaveFree ? (next - note) % 12 === 0 : next === note); this.from = sung; }
+  /** Still the old note? A silence, another pitch or a jump to another octave ends it. */
+  blocks(midi, inTune) {
+    if (midi == null || !inTune || (this.from != null && Math.abs(midi - this.from) > 6)) this.need = false;
+    return this.need;
+  }
+}
+
 /** Signed cents from target, optionally octave-insensitive. */
 export function centsOff(midi, target, octaveFree = true) {
   let d = midi - target;

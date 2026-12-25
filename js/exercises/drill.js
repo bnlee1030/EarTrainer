@@ -8,7 +8,7 @@ import { CLEF } from '../engrave.js';
 import { keyboard } from '../keyboard.js';
 import { pianoInput } from '../piano-input.js';
 import { ministaff } from '../ministaff.js';
-import { inversionIssue } from './chords.js';
+import { inversionIssue, invertIv } from './chords.js';
 import { above, accText, atStep, stepOf, midiOf, nameOf, pcOf, sameNote, scaleNotes, chordNotes, invert, intervalBetween, longInterval, keyWith, ALL_KEYS, SPELLED_INTERVALS } from '../spell.js';
 
 export const TASKS = [
@@ -108,7 +108,7 @@ export function make(s) {
     }
     default: {
       const id = adapt(s.chords), iv = CHORDS[id].iv, root = randInt(48, 59), inv = s.inversions && iv.length < 5 && inversionIssue(id, s.chords) !== 'twin' ? rand(iv.length) : 0;
-      const midis = iv.map((x, i) => root + x + (i < inv ? 12 : 0));
+      const midis = invertIv(iv, inv).map((x) => root + x);
       return { prompt: 'Which chord type is marked?', item: item(CHORDS[id].name), itemFor: (v) => item(CHORDS[v].name), sound: [midis], draw: keys(midis), explain: (v) => why.chord(v, id), parts: [id], choices: () => s.chords.map((k) => ({ value: k, label: CHORDS[k].name, sub: 'C' + CHORDS[k].sym })), text: CHORDS[id].name, why: `root ${PC_BOTH[root % 12]}` };
     }
   }

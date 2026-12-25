@@ -181,6 +181,8 @@ export function runQuiz(root, def, s) {
 
   function next() {
     T.clear(); stopAll();
+    // skipping after a wrong answer still counts as a miss; skipping an untried question does not count
+    if (q && !done && partOk.includes(false)) { if (partOk[part] === false) save(part); score.add(false); }
     q = def.makeQuestion(s, session);
     session.count++;
     part = 0; partOk = []; firstWrong = []; done = false;

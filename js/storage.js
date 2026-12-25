@@ -2,7 +2,8 @@
 
 const PREFIX = 'eartrainer.';
 const read = (k, d) => { try { const v = localStorage.getItem(PREFIX + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
-const write = (k, v) => { try { localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) { /* ignore */ } };
+const unsaved = new Set(); // what could not be written (storage full or blocked) lives on in memory only
+const write = (k, v) => { try { localStorage.setItem(PREFIX + k, JSON.stringify(v)); unsaved.delete(k); } catch (e) { unsaved.add(k); } };
 
 export const GLOBAL_DEFAULTS = {
   instrument: 'piano',
@@ -23,6 +24,7 @@ export function getSettings() {
   return globalCache;
 }
 export function saveSettings(patch) {
+  refresh();
   globalCache = { ...getSettings(), ...patch };
   write('settings', globalCache);
 }
@@ -32,7 +34,14 @@ export const hasExSettings = (id) => read('ex.' + id, null) != null;
 export function saveExSettings(id, s) { write('ex.' + id, s); }
 
 // ---------- Stats ----------
-let statsCache = null;
+let statsCache = null, srsCache = null;
+/** Forget the copies in memory: another tab may have saved since. Called before every change, so that no tab overwrites another's work. */
+function refresh() {
+  if (!unsaved.has('settings')) globalCache = null;
+  if (!unsaved.has('stats')) statsCache = null;
+  if (!unsaved.has('srs')) srsCache = null;
+}
+globalThis.addEventListener?.('storage', (e) => { if (e.key == null || e.key.startsWith(PREFIX)) refresh(); });
 export function getStats() {
   if (!statsCache) statsCache = read('stats', { ex: {}, days: {} });
   return statsCache;
@@ -61,6 +70,7 @@ export function onRecord(fn) { listeners.add(fn); return () => listeners.delete(
 
 /** Record one answered question. item: key identifying what was asked; given: what was answered instead, if wrong. */
 export function record(exId, item, correct, given = null) {
+  refresh();
   const s = getStats();
   const e = (s.ex[exId] ||= { n: 0, c: 0, items: {}, recent: [] });
   e.n++; if (correct) e.c++;
@@ -119,10 +129,12 @@ export function streakDays() {
   return n;
 }
 
+/** Forget one exercise's record, or without an id all progress: answers, levels, chapters read, examinations, review cards and today's plan. */
 export function resetStats(exId) {
-  const s = getStats();
-  if (exId) delete s.ex[exId]; else { statsCache = { ex: {}, days: {} }; }
-  write('stats', exId ? s : statsCache);
+  refresh();
+  if (exId) { delete getStats().ex[exId]; write('stats', statsCache); return; }
+  statsCache = { ex: {}, days: {} }; srsCache = {};
+  write('stats', statsCache); write('srs', srsCache); write('progress', { read: {}, exams: {} }); write('today', null); write('backup', { at: Date.now(), n: 0 });
 }
 
 // ---------- Course progress: chapters read, exam results, today's practice ----------
@@ -136,12 +148,14 @@ export const saveToday = (t) => write('today', t);
 
 // ---------- Spaced repetition (Leitner boxes) ----------
 export const BOX_DAYS = [0, 1, 3, 7, 16, 35, 90];
-let srsCache = null;
 export function getSrs() { if (!srsCache) srsCache = read('srs', {}); return srsCache; }
 const DAY = 864e5;
 export function srsAnswer(key, correct, now = Date.now()) {
+  refresh();
   const all = getSrs();
   const c = all[key] || { b: 0, due: 0 };
+  // knowing a card again before it is due says nothing about remembering it for longer
+  if (correct && c.b > 0 && c.due > now) return c;
   // a miss returns within the session (10 minutes); each success moves the card to a longer interval
   const b = correct ? Math.min(c.b + 1, BOX_DAYS.length - 1) : 0;
   all[key] = { b, due: now + (correct ? BOX_DAYS[b] * DAY : 6e5) };

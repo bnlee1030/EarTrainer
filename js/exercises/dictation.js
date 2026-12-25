@@ -19,8 +19,9 @@ export function rhythmicMelody(key, tonic, meter, level, nMeasures, pitchOpts) {
   const durs = bars.flatMap((b) => b.flatMap((c) => c.d));
   const n = durs.filter((d) => d > 0).length;
   const pitches = generateMelody(key, tonic, { ...pitchOpts, length: n });
+  const tuplet = (ticks) => !m.compound && (ticks === 4 || ticks === 8);
   let k = 0;
-  const events = durs.map((d) => (d < 0 ? { midi: null, ticks: -d } : { ...pitches[k++], ticks: d }));
+  const events = durs.map((d) => (d < 0 ? { midi: null, ticks: -d, tuplet: tuplet(-d) } : { ...pitches[k++], ticks: d, tuplet: tuplet(d) }));
   return { events, caps: bars.map(() => m.beats * 12), meter };
 }
 
@@ -109,8 +110,8 @@ const ex = {
       );
       const notes = target.filter((e) => e.midi != null);
       entry = melodyEntry({
-        key, tonic, meter, caps, count: target.length,
-        given: s.firstGiven ? [{ midi: target[0].midi, ticks: target[0].ticks }] : [],
+        key, tonic, meter, caps, count: target.length, triplets: s.level >= 6,
+        given: s.firstGiven ? [{ midi: target[0].midi ?? null, ticks: target[0].ticks }] : [],
         range: keyboardRange(notes.map((n) => n.midi), tonic),
         lyric: s.showDegrees ? (midi) => degLabel(mod(midi - tonic, 12)) : null,
         onChange: updateActions,
@@ -132,12 +133,12 @@ const ex = {
       const answer = entry.events();
       const res = compareRhythmic(target.map((e) => ({ midi: e.midi ?? null, ticks: e.ticks })), answer);
       target.forEach((e, i) => { if (e.midi != null && !(s.firstGiven && i === 0)) record(ex.id, `${key.mode}:${e.semis}`, !!res.perTarget[i]); });
-      const all = res.right === res.notes && answer.length === target.length;
+      const all = res.right === res.notes && !res.extra;
       score.add(all);
       entry.lock(res.colors);
       feedbackEl.className = 'feedback ' + (all ? 'good' : 'bad');
       feedbackEl.textContent = all ? 'Perfect.'
-        : s.rhythm ? `${res.right} of ${res.notes} notes fully right — pitch ${res.pitchRight}/${res.notes}, rhythm ${res.rhythmRight}/${res.notes}. Brown = right pitch, wrong duration. The melody was:`
+        : s.rhythm ? `${res.right} of ${res.notes} notes fully right — pitch ${res.pitchRight}/${res.notes}, rhythm ${res.rhythmRight}/${res.notes}${res.extra ? `, ${res.extra} extra note${res.extra > 1 ? 's' : ''}` : ''}. Brown = right pitch, wrong duration. The melody was:`
           : `${res.right} of ${res.notes} notes correct. The melody was:`;
       if (!all) {
         const lyr = (e) => (e.midi != null ? { lyric: degLabel(e.semis) } : {});

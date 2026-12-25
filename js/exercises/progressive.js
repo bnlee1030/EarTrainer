@@ -10,7 +10,7 @@ import { measuresWithAccidentals } from '../staff.js';
 import { METERS, generateRhythm, playRhythm } from '../rhythm.js';
 import { UNITS, unitKey, buildMelody, degreePath, alterations, pitchesFor, describeLeaps, CHORD } from '../curriculum.js';
 import { noteLabel, doLocation, addTakadimi } from '../syllables.js';
-import { PitchTracker, centsOff } from '../pitch.js';
+import { PitchTracker, Reattack, centsOff } from '../pitch.js';
 import { playCadence } from './common.js';
 import rhythmtap from './rhythmtap.js';
 
@@ -97,11 +97,20 @@ const ex = {
     let panelCleanup = null;
 
     // ---- shared microphone ----
-    let tracker = null, listener = null;
-    const mic = async () => {
-      if (tracker) return true;
+    let tracker = null, listener = null, starting = null, panelNo = 0, waiting = false;
+    const listen = async () => {
       try { tracker = new PitchTracker((p) => listener && listener(p)); await tracker.start(); return true; }
-      catch (e) { tracker = null; if (!e.cancelled) toast('Microphone unavailable — allow mic access (HTTPS required).'); return false; }
+      catch (e) { tracker = null; starting = null; if (!e.cancelled) toast('Microphone unavailable — allow mic access (HTTPS required).'); return false; }
+    };
+    /** True once the microphone is on. False if it is refused, if this is a second tap during the prompt, or if another panel was opened meanwhile. */
+    const mic = async () => {
+      if (waiting) return false;
+      const mine = panelNo;
+      waiting = true;
+      const ok = await (starting ||= listen());
+      if (mine !== panelNo) return false;
+      waiting = false;
+      return ok;
     };
 
     const unitSel = h('select', { 'aria-label': 'Unit', onchange: (e) => { s.unit = Number(e.target.value); save(); renderUnit(); } },
@@ -118,6 +127,7 @@ const ex = {
     function renderUnit() { blurb.textContent = UNITS[s.unit].blurb; renderPanel(); }
     function renderPanel() {
       if (panelCleanup) panelCleanup();
+      panelNo++; waiting = false;
       T.clear(); stopAll(); listener = null;
       clear(panel);
       panelCleanup = { melody: melodyPanel, patterns: patternPanel, rhythm: rhythmPanel, improvise: improvisePanel }[s.activity](panel, UNITS[s.unit]) || null;
@@ -247,7 +257,8 @@ const ex = {
       }
 
       function singFollow() {
-        let i = 0, holdStart = null, needRelease = false;
+        let i = 0, holdStart = null;
+        const held = new Reattack();
         const res = [];
         curIdx = 0; draw();
         listener = (p) => {
@@ -255,17 +266,17 @@ const ex = {
           const n = mel.notes[i];
           const c = pm.show(p, n.midi, s.tolerance, s.octaveFree);
           const t = performance.now();
-          if (c == null) { holdStart = null; needRelease = false; return; }
-          if (Math.abs(c) <= s.tolerance && !needRelease) {
+          const inTune = c != null && Math.abs(c) <= s.tolerance;
+          if (!held.blocks(p.midi, inTune) && inTune) {
             if (!holdStart) holdStart = t;
-            else if (t - holdStart > 260) advance(true);
-          } else { holdStart = null; if (Math.abs(c) > s.tolerance) needRelease = false; }
+            else if (t - holdStart > 260) advance(true, p.midi);
+          } else holdStart = null;
         };
-        const advance = (ok) => {
+        const advance = (ok, sung) => {
           res[i] = ok; colors[i] = ok ? null : 'var(--bad)';
           const prev = mel.notes[i].midi;
           i++; holdStart = null;
-          needRelease = i < mel.notes.length && mel.notes[i].midi === prev;
+          held.after(prev, mel.notes[i]?.midi, s.octaveFree, sung);
           if (!ok) { stopAll(); playNote(prev, now(), 0.7); }
           curIdx = i < mel.notes.length ? i : -1;
           draw();
@@ -303,7 +314,7 @@ const ex = {
     // =====================================================================
     function patternPanel(el, unit) {
       const score = scoreBar();
-      let key, tonic, pat, idx, res, holdStart, needRelease, count = 0;
+      let key, tonic, pat, idx, res, holdStart, held, count = 0;
       const head = h('div', { class: 'prompt' });
       const line = h('div', { class: 'solf-line' });
       const meter = pitchMeter();
@@ -334,7 +345,7 @@ const ex = {
         if (count % 8 === 0) { newKey(); orient = true; }
         const path = degreePath(s.patternLen, unit, { endOnDo: false });
         pat = pitchesFor(path, alterations(path, key, unit), key, tonic);
-        idx = 0; res = []; holdStart = null; needRelease = false;
+        idx = 0; res = []; holdStart = null; held = new Reattack();
         head.innerHTML = '';
         head.append(s.patternMode === 'echo' ? 'Echo' : 'Read', h('small', {}, ` — ${key.label}; ${s.patternMode === 'echo' ? 'listen, then sing it back on solfège' : 'sing the syllables (do is given)'}`));
         clear(feedback); feedback.className = 'feedback';
@@ -350,18 +361,18 @@ const ex = {
         if (idx >= pat.length) return;
         const c = meter.show(p, pat[idx].midi, s.tolerance, s.octaveFree);
         const t = performance.now();
-        if (c == null) { holdStart = null; needRelease = false; return; }
-        if (Math.abs(c) <= s.tolerance && !needRelease) {
+        const inTune = c != null && Math.abs(c) <= s.tolerance;
+        if (!held.blocks(p.midi, inTune) && inTune) {
           if (!holdStart) holdStart = t;
           else if (t - holdStart > 240) {
             res[idx] = res[idx] !== false;
             const prev = pat[idx].midi;
             idx++; holdStart = null;
-            needRelease = idx < pat.length && pat[idx].midi === prev;
+            held.after(prev, pat[idx]?.midi, s.octaveFree, p.midi);
             drawLine(false);
             if (idx >= pat.length) finish(false);
           }
-        } else { holdStart = null; if (Math.abs(c) > s.tolerance) needRelease = false; }
+        } else holdStart = null;
       }
       function finish(gaveUp) {
         listener = null;

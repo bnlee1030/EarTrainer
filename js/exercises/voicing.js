@@ -9,7 +9,7 @@ const MEMBER = ['Root', '3rd', '5th', '7th'];
 const TENSIONS = [[13, '♭9'], [14, '9'], [15, '♯9'], [18, '♯11'], [20, '♭13'], [21, '13']];
 
 /** Build a voicing: bass member index, top member index, open/close. Returns midi list low→high. */
-function build(type, rootMidi, { bassIdx = 0, topIdx = null, open = false }) {
+export function build(type, rootMidi, { bassIdx = 0, topIdx = null, open = false }) {
   const iv = CHORDS[type].iv;
   const pcs = iv.map((x) => rootMidi + x);
   const bass = pcs[bassIdx] - 12;
@@ -25,10 +25,9 @@ function build(type, rootMidi, { bassIdx = 0, topIdx = null, open = false }) {
     upper = pcs.slice().sort((a, b) => a - b);
   }
   if (open) {
-    // spread: drop the second-highest voice an octave (drop-2) and add room above the bass
-    const u = upper.slice().sort((a, b) => a - b);
-    if (u.length >= 3) { const i = u.length - 2; u[i] -= 12; }
-    upper = u.sort((a, b) => a - b).map((m) => (m - bass < 7 ? m + 12 : m));
+    // spread: drop the second-highest voice an octave (drop-2), or where that would crowd the bass, raise the second-lowest
+    const drop = upper.map((m, i) => (i === upper.length - 2 ? m - 12 : m));
+    upper = (Math.min(...drop) - bass >= 7 ? drop : upper.map((m, i) => (i === 1 ? m + 12 : m))).sort((a, b) => a - b);
   }
   return [bass, ...upper.filter((m) => m > bass)];
 }

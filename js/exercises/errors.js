@@ -80,17 +80,21 @@ const ex = {
 
     function newExample() {
       T.clear(); stopAll();
-      const src = load();
-      key = src.key; meter = src.meter; caps = src.caps; title = src.title;
-      written = src.events;
-      const c = corrupt(written);
-      played = c.out; wrong = c.bad;
+      // a few very short melodies have no note that could be played wrong; take another
+      for (let i = 0; i < 100; i++) {
+        const src = load();
+        key = src.key; meter = src.meter; caps = src.caps; title = src.title;
+        written = src.events;
+        const c = corrupt(written);
+        played = c.out; wrong = c.bad;
+        if (wrong.size) break;
+      }
       picked = new Set(); checked = false;
       promptEl.innerHTML = '';
       promptEl.append(`${key.label}, ${meter}`, h('small', {}, ' — follow the score and tap every note that sounds different'));
       titleEl.textContent = title;
       clear(feedbackEl); feedbackEl.className = 'feedback';
-      clear(controls).append(btn('Play performance', () => { stopAll(); playEvents(played, s.tempo, { meter, countIn: true }); }), btn('Cadence', () => { stopAll(); playCadence(key); }));
+      clear(controls).append(btn('Play performance', () => { T.clear(); stopAll(); playEvents(played, s.tempo, { meter, countIn: true }); }), btn('Cadence', () => { T.clear(); stopAll(); playCadence(key); }));
       draw(); updateActions();
       const t = playCadence(key, 'I-IV-V-I', now(), 0.55);
       T.at(t, () => playEvents(played, s.tempo, { meter, countIn: true, at: t + 0.3 }));
@@ -113,7 +117,7 @@ const ex = {
 
     function updateActions() {
       clear(actions);
-      if (checked) { actions.append(btn('Hear as written', () => { stopAll(); playEvents(written, s.tempo, { meter, countIn: true }); }), btn('Hear the performance', () => { stopAll(); playEvents(played, s.tempo, { meter, countIn: true }); }), btn('Next', newExample, 'primary')); return; }
+      if (checked) { actions.append(btn('Hear as written', () => { T.clear(); stopAll(); playEvents(written, s.tempo, { meter, countIn: true }); }), btn('Hear the performance', () => { T.clear(); stopAll(); playEvents(played, s.tempo, { meter, countIn: true }); }), btn('Next', newExample, 'primary')); return; }
       actions.append(btn('Check', check, 'primary'));
     }
 

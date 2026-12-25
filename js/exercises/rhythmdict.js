@@ -64,7 +64,7 @@ const ex = {
       for (const c of cellsFor(s.meter, s.level)) {
         const fits = cellTicks(c) <= remInBar && !checked;
         const b = h('button', { class: 'cell-btn', disabled: !fits, 'aria-label': 'rhythm cell', onclick: () => { answer.push(c); drawAnswer(); drawPalette(); updateActions(); } });
-        b.innerHTML = engrave({ clef: 'perc', sp: 6.5, width: 400, justify: false, measures: rhythmEvents([[c]], s.meter), endBar: 'none' });
+        b.innerHTML = engrave({ clef: 'perc', sp: 6.5, width: 400, compound: m.compound, justify: false, measures: rhythmEvents([[c]], s.meter), endBar: 'none' });
         palette.append(b);
       }
     }
